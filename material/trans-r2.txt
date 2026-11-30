@@ -1,0 +1,56 @@
+# 翻譯複習（二） (book p.28–29) — from the 翻譯／寫作 workbook (photo IMG_3969)
+# No printed answers; reference translations derived by Claude (~!), need teacher review.
+@section tr-r2 | 翻譯複習（二） | Translation review (2) | 試題演練 1–8（每題兩句）
+@overview 綜合複習翻譯（五）到（八）的句型：被動語態、關係子句、複句與連接詞、介系詞片語。每題有前後兩句。書中沒有印出解答，參考答案為本 app 推導，請老師審閱。
+
+@group 試題演練
+@page 28
+
+Q 1 | trans | 試題演練 1
+stem: 很多餐廳會鼓勵顧客在網路上對於他們的食物和服務留下正面評論。
+  令人失望的是，很多餐廳並不如人們聲稱的這樣如此令人滿意。
+= Many restaurants encourage customers to leave positive reviews about their food and service online. Disappointingly, many restaurants are not as satisfying as people claim.
+~! encourage sb. to V. 鼓勵某人做…；「對於」about / regarding + 名詞；「令人失望的是」Disappointingly / To our disappointment；「不如…這樣」not as … as …。
+
+Q 2 | trans | 試題演練 2
+stem: 因為害怕被批評或是嘲笑，公開演講是我們許多人的惡夢。
+  在鏡子前面練習以及把我們的表現錄影下來都是值得嘗試的方法。
+= Because of the fear of being criticized or laughed at, public speaking is a nightmare for many of us. Practicing in front of a mirror and recording our performance are both methods worth trying.
+~! 「因為害怕被…」because of the fear of being + Vpp（介系詞片語 + 被動）；「值得嘗試」worth trying；兩個動名詞片語當主詞，動詞用複數 are。
+
+Q 3 | trans | 試題演練 3
+stem: 研究指出，現今臺灣年輕人最嚮往的工作是管理社群媒體頁面。
+  這讓上一個世代的人感到訝異，但這也反映出社會趨勢的轉變。
+= Studies show that the job (that) young people in Taiwan long for most nowadays is managing social media pages. This surprises the older generation, but it also reflects a change in social trends.
+~! 「最嚮往的工作」用關係子句 the job (that) … long for / desire most；「上一個世代的人」the older / previous generation；兩句用 but 連接。
+
+Q 4 | trans | 試題演練 4
+stem: 很多人根據工作的薪水或是社會地位來選擇他們的大學主修。
+  因為他們高中都把時間花在讀書上，很難知道自己真正的興趣是什麼。
+= Many people choose their college majors based on the salary or social status of jobs. Since they spent all their time studying in high school, it is hard for them to know what their real interests are.
+~! 「根據」based on / according to；spend time (in) V-ing 花時間做…；「自己真正的興趣是什麼」用名詞子句 what their real interests are。
+
+@page 29
+Q 5 | trans | 試題演練 5
+stem: 很多人都期待參與學校舉辦的畢業旅行，因為和同學出遊是難得的經驗。
+  除了一些知名的主題樂園，博物館和購物商場也是常見的目的地。
+= Many people look forward to joining the graduation trip held by the school because traveling with classmates is a rare experience. In addition to some famous theme parks, museums and shopping malls are also common destinations.
+~! 「學校舉辦的畢業旅行」用分詞片語 held by the school（= which is held by …）；look forward to + V-ing；「除了」In addition to / Besides。
+
+Q 6 | trans | 試題演練 6
+stem: 透過不同政策，政府試圖說服大眾減少塑膠產品的使用。
+  許多商店也會提供折扣給攜帶自己的容器或是購物袋的消費者。
+= Through different policies, the government tries to persuade the public to reduce the use of plastic products. Many stores also offer discounts to customers who bring their own containers or shopping bags.
+~! 「透過」Through + 名詞；persuade sb. to V.；「攜帶自己的容器的消費者」用關係子句 customers who bring their own containers。
+
+Q 7 | trans | 試題演練 7
+stem: 過去幾年來，有機食品和素食餐廳變得越來越受歡迎。
+  顯然大眾願意付出更高的金額來得到更高的品質與更好的口味。
+= Over the past few years, organic food and vegetarian restaurants have become increasingly popular. Obviously, the public is willing to pay more for higher quality and better taste.
+~! 「過去幾年來」配現在完成式；「越來越受歡迎」increasingly / more and more popular；be willing to V. 願意；「為了得到」for + 名詞。
+
+Q 8 | trans | 試題演練 8
+stem: 在便利商店，我們可以購買各樣的日常必需品，以及滿足生活需求。
+  但最近有人建議便利商店縮短營業時間，以減少人力和電力的負擔。
+= At convenience stores, we can buy all kinds of daily necessities and meet our everyday needs. However, it has recently been suggested that convenience stores shorten their business hours to reduce the burden on manpower and electricity.
+~! 「有人建議」可用被動 It has been suggested that …，that 子句動詞用原形 shorten（suggest 後接 should 省略）；「營業時間」business hours；「負擔」the burden on N.。

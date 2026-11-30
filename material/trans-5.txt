@@ -1,0 +1,107 @@
+# Translation (五) · 使用「被動語態」句型 (book p.16–18) — from the 翻譯／寫作 workbook (photos IMG_3963–3964)
+# 歷屆試題解題範例 1–5: printed. 試題演練 1–8: derived by Claude (~!), need teacher review.
+@section tr-5 | 翻譯（五）：使用「被動語態」句型 | Translation: the passive voice | 學測重點：使用「被動語態」句型
+@overview 翻譯試題中有「被…、讓…、遭…、由…、受…、挨…」等關鍵字，須使用被動語態作答：be 動詞 + Vpp +（by 對象）。也要熟記使用被動語態的常用搭配詞語，特別注意各自搭配的不同介係詞。歷屆範例 5 題附書上的替換詞；試題演練 8 題的參考答案為本 app 推導，請老師審閱。
+
+@group 學測重點：使用「被動語態」句型
+@page 16
+= 被動語態句型
+be 動詞 + Vpp +（by 對象）
+翻譯試題中有被…、讓…、遭…、由…、受…、挨…等關鍵字，須使用被動語態作答。
+= 其他使用被動語態的常用搭配詞語
+這些搭配詞語所搭配的不同介係詞需要特別注意。
+> be limited / restricted / confined to N/Ving  侷限於……
+> be addicted to N/Ving  對……上癮
+> be used / accustomed to N/Ving  習慣於……
+> be opposed to N/Ving  對……反對
+> be acquainted with ...  對……熟悉
+> be engaged in ...  從事於……
+> be covered with ...  覆蓋著……
+> be concerned about ...  對……關心
+> be exposed to N/Ving  暴露於……
+> be supposed to VR  應該要……
+> be made up / composed + of ...  由……組成
+> be dressed in ...  穿著……
+> be located / situated + 介系詞 + 位置  位於……
+> be devoted / committed / dedicated to N/Ving  奉獻、致力於……
+> be known / famous / noted / celebrated for ...  以……著名
+
+@group 歷屆試題解題範例
+
+Q 1 | trans | 110學測
+stem: 交通法規必須嚴格執行，以確保所有用路人的安全。
+= Traffic laws must be enforced strictly to ensure the safety of all road users.
+~替換 laws: regulations
+
+Q 2 | trans | 109指考補考
+stem: 學習不再侷限於學校內的正規教育，非正式學習已開始扮演重要的角色。
+= Learning is no longer limited to formal education in school; non-formal learning has begun to play an important role.
+~替換 formal: regular
+~替換 non-formal: informal
+~備註 因兩個完整句子沒有連接詞，此處使用分號（;）來當連接詞。
+
+Q 3 | trans | 106學測
+stem: 世界大學運動會（The Universiade）是一項國際體育與文化盛事，每兩年一次由不同城市舉辦。
+= The Universiade is an international sporting and culture event which is hosted by different cities every two years.
+~替換 event: festival
+~替換 every two years: every other year / biennially
+~替換 hosted: held
+~備註 比較 biannually：一年兩次。
+
+Q 4 | trans | 106學測
+stem: 玉山（Jade Mountain）在冬天常常覆蓋著厚厚的積雪，使整個山頂閃耀如玉。
+= Jade Mountain is often covered with thick snow in the winter, which makes the entire peak shine like jade.
+~替換 thick: heavy / deep
+~替換 the entire peak: the whole mountaintop
+~替換 which makes: making
+~替換 shine: shimmer / glisten
+
+Q 5 | trans | 100學測
+stem: 臺灣的夜市早已被認為足以代表我們的在地文化。
+= (1) (The) night markets in Taiwan have already been regarded as representing our local culture. ／ (2) Taiwan's night markets have long been considered to (well) represent our local culture.
+~替換 regarded: recognized / considered / known / thought of
+~替換 considered: known / thought / recognized
+
+@group 試題演練
+@page 17
+
+Q 6 | trans | 試題演練 1
+stem: 普遍相信，習慣熬夜的學生容易在上課時有睡意。
+= It is widely believed that students who are used to staying up late tend to feel sleepy in class.
+~! 「普遍相信」用被動 It is widely / generally believed that …；「習慣熬夜」be used / accustomed to staying up late（to 後接 V-ing）；「容易…」tend to V. / be likely to V.。
+
+Q 7 | trans | 試題演練 2
+stem: 過去幾年裡，有幾條新的法律被通過來確保道路安全。
+= Over the past few years, several new laws have been passed to ensure road safety.
+~! 「被通過」用被動 have been passed；「過去幾年裡」配現在完成式；「來確保」to V. 表目的。
+
+Q 8 | trans | 試題演練 3
+stem: 地震過後，地面佈滿落石，主要的道路也被阻斷。
+= After the earthquake, the ground was covered with fallen rocks, and the main roads were blocked as well.
+~! 「佈滿」be covered with；「被阻斷」be blocked；「落石」fallen rocks。
+
+@page 18
+Q 9 | trans | 試題演練 4
+stem: 這些文件在彙整之後，會在一週內寄給每個申請者。
+= After these documents are compiled, they will be sent to every applicant within a week.
+~! 文件是「被」彙整、「被」寄出，兩處都用被動：are compiled、will be sent to；「一週內」within a week。
+
+Q 10 | trans | 試題演練 5
+stem: Joyce 被視為班上的榜樣，因為她總會盡全力幫忙同學。
+= Joyce is regarded as a role model in the class because she always tries her best to help her classmates.
+~! 「被視為」be regarded / seen / viewed as；「榜樣」role model；「盡全力」try / do one's best。
+
+Q 11 | trans | 試題演練 6
+stem: 穿件輕便的外套或是塗防曬乳可以保護你免於接觸有害的陽光。
+= Wearing a light jacket or applying sunscreen can protect you from being exposed to harmful sunlight.
+~! 動名詞片語當主詞 Wearing … or applying …；「免於接觸」protect sb. from being exposed to N.（be exposed to 暴露於）。
+
+Q 12 | trans | 試題演練 7
+stem: 我們都很欽佩 Ken，因為他數十年來都致力於慈善工作。
+= We all admire Ken because he has been devoted to charity work for decades.
+~! 「致力於」be devoted / dedicated / committed to N.；「數十年來」for decades 配現在完成式 has been devoted。
+
+Q 13 | trans | 試題演練 8
+stem: 為了找到最棒的解藥，每天都有許多實驗在進行。
+= To find the best cure, many experiments are conducted every day.
+~! 實驗是「被」進行，用被動 are conducted / carried out；「為了」To V. 表目的；「解藥」cure / remedy。

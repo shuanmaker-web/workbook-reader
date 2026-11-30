@@ -1,0 +1,105 @@
+# Translation (七) · 使用「複句與連接詞」句型 (book p.22–24) — from the 翻譯／寫作 workbook (photos IMG_3966–3967)
+# 歷屆試題解題範例 1–6: printed. 試題演練 1–8: derived by Claude (~!), need teacher review.
+@section tr-7 | 翻譯（七）：使用「複句與連接詞」句型 | Translation: compound & complex sentences | 學測重點：使用「複句與連接詞」句型
+@overview 有時中文裡會使用「逗號」連接兩個句子，無須使用連接詞也不影響文意關係理解；但在英文中，兩個句子之間必須使用連接詞。對等連接詞 and、for、or、but、so；從屬連接詞依時間、因果、轉折、條件選用。歷屆範例 6 題附書上的替換詞；試題演練 8 題的參考答案為本 app 推導，請老師審閱。
+
+@group 學測重點：使用「複句與連接詞」句型
+@page 22
+= 複句與連接詞
+有時中文裡會使用「逗號」連接兩個句子，無須使用連接詞也不影響文意關係理解；但在英文中，兩個句子之間必須使用連接詞。
++例 I was too tired yesterday, so I went to bed early. | 我昨天實在太累，（所以）很早就去睡了。
+= 對等連接詞
+and、for（當「因為」解釋，放句中）、or、but、so
+= 從屬連接詞：時間
+before、after、when、while、since、as soon as、once、until
+= 從屬連接詞：因果
+because、so ... that ...
+= 從屬連接詞：轉折
+although、though、even though
+= 從屬連接詞：條件
+if、unless、as long as、wh-ever、no matter wh-
+
+@group 歷屆試題解題範例
+
+Q 1 | trans | 111學測
+stem: 在享受寵物所帶來的歡樂時，我們不該忽略要善盡照顧他們的責任。
+= While enjoying the pleasure pets give us, we should not neglect our duty to take good care of them.
+~替換 pleasure: joy / happiness
+~替換 neglect: ignore / overlook
+~替換 duty: responsibility
+
+Q 2 | trans | 109學測
+stem: 其實，在面對同儕壓力的時候，我們應該學習堅持自己的原則。
+= In fact, when faced with peer pressure, we should learn to stick to our principles.
+~替換 faced with: dealing with
+
+Q 3 | trans | 104指考改
+stem: 除了購買生活必需品，顧客也可以在便利商店繳費，以及甚至領取網路訂購之商品。
+= In addition to buying daily necessities, customers can pay their bills at the convenience stores, and even pick up the goods ordered online.
+~替換 In addition to: Besides
+
+Q 4 | trans | 107學測
+stem: （當）颱風來襲時，我們應準備足夠的食物，並待在室內，若有必要，應迅速移動至安全的地方。
+= When a typhoon hits, we should prepare enough food, and stay indoors. If necessary, we should move fast to safe places.
+~替換 hits: strikes
+~替換 enough: sufficient
+~替換 fast: quickly / swiftly
+
+@page 23
+Q 5 | trans | 105指考
+stem: 蚊子一旦叮咬過某些傳染病的患者，就可能將病毒傳給其他人。
+= Once mosquitoes bite patients with certain contagious diseases, they can pass the virus to other people.
+~替換 Once: As soon as
+~替換 pass: transmit
+~替換 contagious: infectious
+
+Q 6 | trans | 105指考
+stem: 它們在人類中快速散播疾病，（且）造成的死亡遠超乎我們所能想像。
+= They can spread diseases among humans quickly and cause far more deaths than we can imagine.
+~替換 spread: transmit
+~替換 cause: lead to / result in
+~替換 quickly: rapidly
+
+@group 試題演練
+@page 23
+
+Q 7 | trans | 試題演練 1
+stem: 日本是相當受到臺灣人歡迎的旅遊目的地，每年都有數百萬人前往旅遊。
+= Japan is a travel destination that is very popular with Taiwanese people, and millions of them travel there every year.
+~! 中文用逗號連接兩個句子，英文要加對等連接詞 and；「受…歡迎」be popular with / among；「數百萬人」millions of people。
+
+Q 8 | trans | 試題演練 2
+stem: 無法否認的是，這個比賽相當競爭，有成千上萬的人報名。
+= It is undeniable that this competition is very competitive, for thousands of people have signed up for it.
+~! 後句說明原因，用 for（因為，放句中）或 because 連接；「無法否認的是」It is undeniable that …；「成千上萬的」thousands of；「報名」sign up for / register for。
+
+Q 9 | trans | 試題演練 3
+stem: 既然你已經做足準備，我相信你一定可以達到你的目標。
+= Since you have made full preparations, I believe (that) you can definitely achieve your goal.
+~! 「既然」用從屬連接詞 since / now that；「做足準備」be well prepared / make full preparations；「達到目標」achieve / reach one's goal。
+
+Q 10 | trans | 試題演練 4
+stem: 均衡的飲食對於身心健康不可或缺，你最好不要吃太多垃圾食物。
+= A balanced diet is essential to physical and mental health, so you had better not eat too much junk food.
+~! 前句是原因、後句是建議，用 so 連接；「不可或缺」be essential / indispensable to；「最好不要」had better not V.；junk food 為不可數，用 too much。
+
+Q 11 | trans | 試題演練 5
+stem: 很多大學在寒暑假都有提供營隊，你可以根據自己的興趣挑選。
+= Many universities offer camps during winter and summer vacations, and you can choose one according to your own interests.
+~! 兩個完整句子用 and 連接；「根據」according to / based on；「寒暑假」winter and summer vacations。
+
+@page 24
+Q 12 | trans | 試題演練 6
+stem: 網路購物在青少年間相當盛行，各種生活必需品都可以買得到。
+= Online shopping is very popular among teenagers because all kinds of daily necessities can be bought online.
+~! 後句說明盛行的原因，用 because 連接；「生活必需品」daily necessities；「可以買得到」can be bought / are available online。
+
+Q 13 | trans | 試題演練 7
+stem: 馬拉松相當有挑戰性，要長期規律訓練才能讓你成功完賽。
+= A marathon is very challenging, so you need long-term regular training before you can successfully finish the race.
+~! 前因後果用 so 連接；「要…才能…」可用 … before / only if …；「成功完賽」successfully finish / complete the race。
+
+Q 14 | trans | 試題演練 8
+stem: 他的夢想之一就是騎單車環島，沿途拍下美景的照片與家人分享。
+= One of his dreams is to cycle around the island and take pictures of the beautiful scenery along the way so that he can share them with his family.
+~! 「騎單車環島」cycle / ride a bike around the island；「沿途」along the way；「與家人分享」用 so that … 表目的，或 and share them with his family。

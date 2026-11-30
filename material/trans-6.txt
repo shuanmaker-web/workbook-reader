@@ -1,0 +1,108 @@
+# Translation (六) · 使用「關係子句」句型 (book p.19–21) — from the 翻譯／寫作 workbook (photos IMG_3964–3965)
+# 歷屆試題解題範例 1–5: printed. 試題演練 1–8: derived by Claude (~!), need teacher review.
+@section tr-6 | 翻譯（六）：使用「關係子句」句型 | Translation: relative clauses | 學測重點：使用「關係子句」句型
+@overview 翻譯試題中，句子有【…包含某動詞 + 的 + 名詞】結構，則需使用關係子句，且內容由後往前翻譯作答：人用 who / whom、東西用 which / that、地方用 where、時間用 when、原因用 why。歷屆範例 5 題附書上的替換詞；試題演練 8 題的參考答案為本 app 推導，請老師審閱。
+
+@group 學測重點：使用「關係子句」句型
+@page 19
+= 關係子句
+翻譯試題中，句子有【…包含某動詞 + 的 + 名詞】結構，則需使用關係子句，且內容由後往前翻譯作答。
++例 能提供營養的食物 → the food which/that can provide nutrients | 「能提供營養」修飾「食物」
+= …包含某動詞的人：who / whom 關係子句
+當受詞可省略。
++例 The girl who is playing the piano is my sister. | 正在彈鋼琴的那個女孩是我的妹妹。
+= …包含某動詞的東西：which / that 關係子句
+當受詞可省略。
++例 The smartphone (which) Leo bought yesterday is very expensive. | Leo 昨天買的手機非常昂貴。
+= …包含某動詞的地方：where 關係子句
++例 The hotel where we stayed last night had a beautiful view. | 我們昨晚入住的飯店景色很美。
+= …包含某動詞的時間：when 關係子句
++例 2010 was the year when Jane and her husband first met. | 2010 年是 Jane 跟老公初次相遇的年份。
+= …包含某動詞的原因：why 關係子句
++例 Nobody knows the reason why the project was canceled. | 沒有人知道這個專案被取消的原因。
+
+@group 歷屆試題解題範例
+
+Q 1 | trans | 114學測
+stem: 過去在科幻電影中出現的神奇物件，正在逐一成真。
+= Amazing things that appeared in sci-fi movies in the past are now becoming real / reality one by one.
+~替換 amazing: fantastic
+~替換 things: objects
+~替換 sci-fi: science-fiction
+~替換 movies: films
+
+@page 20
+Q 2 | trans | 108學測
+stem: 對於強調職場效率的人而言，高鐵當然是商務旅行的首選。
+= For people who emphasize workplace efficiency, the High Speed Rail is certainly the first choice for business trip.
+~替換 emphasize: stress / put emphasis on / put stress on / lay emphasis on / lay stress on
+~替換 choice: option
+~補充 對…人而言：For those / people who + V ...；For he / one who + Vs ...
+
+Q 3 | trans | 101指考
+stem: 有些我們認為安全的包裝食品可能含有對人體有害的成分。
+= Some packaged foods (that / which) we think safe might contain ingredients that are harmful to the human body.
+~替換 think: consider / presume / deem
+~替換 might: may / probably / possibly
+~替換 ingredients: elements / substance
+~替換 harmful to: dangerous for
+
+Q 4 | trans | 101學測
+stem: 拍攝這些電影的地點也成為熱門的觀光景點。
+= The locations where these movies were shot have become popular tourist spots.
+~替換 locations: places / spots
+~替換 where: in which
+~替換 movies: films
+~替換 shot: made
+~替換 popular: hot
+~替換 tourist: sightseeing
+~替換 spots: attractions / sites
+
+Q 5 | trans | 107指考
+stem: 然而，「快速時尚」所鼓勵的「快速消費」製造了大量的廢棄物，造成巨大的汙染問題。
+= However, the "fast consumption" that "fast fashion" encourages has produced huge amounts of waste, and resulted in enormous pollution problems.
+~替換 However: Nevertheless
+
+@group 試題演練
+@page 20
+
+Q 6 | trans | 試題演練 1
+stem: 這個於 1950 年設立的市集相當受到當地人以及遊客的歡迎。
+= This market, which was established in 1950, is quite popular with both locals and tourists.
+~! 「於 1950 年設立的市集」用關係子句 which was established in 1950 修飾 market（市集是「被」設立，用被動）；「受…歡迎」be popular with / among。
+
+Q 7 | trans | 試題演練 2
+stem: 這群外國旅客，來自數十個不同國家，都對我們的文化很感興趣。
+= This group of foreign travelers, who come from dozens of different countries, are all very interested in our culture.
+~! 補充說明的「來自數十個不同國家」用非限定關係子句 , who come from …,；「數十個」dozens of；be interested in 對…感興趣。
+
+@page 21
+Q 8 | trans | 試題演練 3
+stem: 在這本傳記當中，他分享了很多青少年經常面對的情緒問題。
+= In this biography, he shares many emotional problems that teenagers often face.
+~! 「青少年經常面對的情緒問題」→ emotional problems that / which teenagers often face（關係代名詞當受詞，可省略）；「傳記」biography。
+
+Q 9 | trans | 試題演練 4
+stem: 這些由當地民眾拍攝的短影片讓這個小鎮成為一個家喻戶曉的名字。
+= These short videos, which were filmed by local residents, have made this small town a household name.
+~! 「由當地民眾拍攝的短影片」用關係子句 which were filmed / shot by local residents（被動）；make + O + N. 使…成為…；「家喻戶曉的名字」a household name。
+
+Q 10 | trans | 試題演練 5
+stem: 我們媽媽準備的午餐便當通常都會比較美味且營養。
+= The lunch boxes (that) our mothers prepare are usually more delicious and nutritious.
+~! 「我們媽媽準備的午餐便當」→ the lunch boxes (that / which) our mothers prepare，關係代名詞當受詞可省略；「美味且營養」delicious and nutritious，用比較級 more。
+
+Q 11 | trans | 試題演練 6
+stem: 這棟房子，主人是一位有錢的企業家，已經有超過百年的歷史。
+= This house, whose owner is a wealthy entrepreneur, has a history of more than a hundred years.
+~! 「主人是…」表所有關係，用 whose：This house, whose owner is …,；「有超過百年的歷史」has a history of more than a hundred years / is over a century old。
+
+Q 12 | trans | 試題演練 7
+stem: 你有見到 Kevin，那位和我們一起上大學的神秘男子嗎？
+= Have you met Kevin, the mysterious man who went to college with us?
+~! 「和我們一起上大學的神秘男子」為 Kevin 的同位語，用 the mysterious man who went to college with us；「上大學」go to college。
+
+Q 13 | trans | 試題演練 8
+stem: 所有的學生都期待校慶，那一天會有很多慶祝活動舉辦。
+= All the students are looking forward to the school anniversary, when many celebrations will be held.
+~! 「那一天會有…」補充說明時間，用非限定關係副詞 , when …；look forward to N. 期待；「舉辦」be held（被動）。

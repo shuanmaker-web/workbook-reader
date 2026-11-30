@@ -1,0 +1,102 @@
+# Translation (八) · 使用「介系詞片語」 (book p.25–27) — from the 翻譯／寫作 workbook (photos IMG_3967–3968)
+# 歷屆試題解題範例 1–4: printed. 試題演練 1–8: derived by Claude (~!), need teacher review.
+@section tr-8 | 翻譯（八）：使用「介系詞片語」 | Translation: prepositional phrases | 學測重點：使用「介系詞片語」
+@overview 翻譯試題內容含描述方式、原因、條件、目的、關係等資訊，可透過介系詞片語來作答。介系詞片語 = 介系詞 + 名詞／動名詞。歷屆範例 4 題附書上的替換詞；試題演練 8 題的參考答案為本 app 推導，請老師審閱。
+
+@group 學測重點：使用「介系詞片語」
+@page 25
+= 介系詞片語
+翻譯試題內容含描述方式、原因、條件、目的、關係等資訊，可透過介系詞片語來作答。介系詞片語 = 介系詞 + 名詞／動名詞。
+= 描述動作的方式
+by、with、in、like、as、through、via（透過）+ 名詞／動名詞
++例 We can learn new skills via the Internet. | 我們可以透過網路學習新技能。
+= 描述行為的原因
+because of、due to、as a result of、thanks to、on account of + 名詞／動名詞
++例 The project failed as a result of poor management. | 由於不當管理，這個專案失敗了。
+= 描述某事成立的條件
+in case of、under、without、with + 名詞／動名詞
++例 In case of an emergency, follow the safety instructions. | 如果發生緊急情況，請遵循安全指示。
+= 描述行為的目的
+for、with the aim of、for the purpose of + 名詞／動名詞
++例 He is saving money for a new car. | 他存錢是為了買新車。
+= 描述人事物關聯
+about、concerning、regarding、related to、in terms of（就…而言）+ 名詞／動名詞
++例 This regulation is concerning student conduct. | 這項規定是關於學生的行為準則。
+
+@group 歷屆試題解題範例
+
+Q 1 | trans | 109指考
+stem: 現今多數人可以親自或透過線上導覽，享受探索文化珍寶的樂趣。
+= Nowadays, many people can enjoy the fun of exploring cultural treasures in person or via online tour.
+~替換 Nowadays: Now / At present
+~替換 many: most / most of the / a majority of
+~替換 the fun: the pleasure
+~替換 via: through
+
+@page 26
+Q 2 | trans | 103指考
+stem: 藉由決心與努力，很多人成功了，不但獲利更多，還過著更健康的生活。
+= Through determination and efforts, many people have succeeded. They have not only made more profits but also lived a healthier life.
+~替換 Through: With / Because of / Due to / On account of
+~替換 efforts: hard work
+
+Q 3 | trans | 101指考
+stem: 為了我們自身的健康，在購買食物前我們應仔細閱讀包裝上的說明。
+= For our own health, we need to read the instructions on the package carefully before buying foods.
+~替換 need to: should / ought to
+~替換 instructions: description / explanations
+~替換 carefully: thoroughly / completely
+~替換 buying: purchasing
+
+Q 4 | trans | 96指考
+stem: 有了高速鐵路，我們可以在半天內往返臺灣南北兩地。
+= With the High-Speed Rail system, we can travel back and forth between the south and north of Taiwan in a half day.
+~替換 system: network / link / service
+~替換 can: are able to
+~替換 back and forth: to and from
+~替換 in: within
+~替換 a half day: half a day
+
+@group 試題演練
+@page 26
+
+Q 5 | trans | 試題演練 1
+stem: 根據天氣預報，週末山區可能會下豪雨，所以我們最好取消我們的旅行。
+= According to the weather forecast, there may be heavy rain in the mountains this weekend, so we had better cancel our trip.
+~! 「根據」According to + 名詞；「豪雨」heavy rain / torrential rain；「最好」had better V.。
+
+Q 6 | trans | 試題演練 2
+stem: 除了規律運動，Mark 也會在閒暇時間和家人一起進行休閒活動。
+= In addition to exercising regularly, Mark also does leisure activities with his family in his free time.
+~! 「除了…（還有）」In addition to / Besides + 動名詞；「閒暇時間」free / spare time；「休閒活動」leisure activities。
+
+Q 7 | trans | 試題演練 3
+stem: 無法否認的是，很多人成功的代價是他們的健康。
+= It is undeniable that many people's success comes at the cost of their health.
+~! 「以…為代價」at the cost / expense of + 名詞；「無法否認的是」It is undeniable that …。
+
+Q 8 | trans | 試題演練 4
+stem: 除了物理之外，他通過了所有其他的科目。
+= Except for physics, he passed all the other subjects.
+~! 「除了…之外（排除）」用 except (for) + 名詞，與 besides / in addition to（包含）不同；「所有其他的科目」all the other subjects。
+
+@page 27
+Q 9 | trans | 試題演練 5
+stem: 因為這位歌手的高人氣，我排隊排了五小時才買到演唱會門票。
+= Because of the singer's great popularity, I waited in line for five hours to get a concert ticket.
+~! 「因為」+ 名詞用 because of / due to / owing to；「排隊」wait / stand in line；「才買到」to get / buy …。
+
+Q 10 | trans | 試題演練 6
+stem: 藉由耐心的溝通和說明，我總算說服他加入我們的團隊。
+= Through patient communication and explanation, I finally persuaded him to join our team.
+~! 「藉由」Through / By means of + 名詞；persuade sb. to V. 說服某人做…；「總算」finally / at last。
+
+Q 11 | trans | 試題演練 7
+stem: 為了禮節，你最好親自遞交邀請函給他。
+= For the sake of politeness, you had better hand the invitation to him in person.
+~! 「為了…」For the sake of / Out of + 名詞；「禮節」politeness / courtesy；「親自」in person。
+
+Q 12 | trans | 試題演練 8
+stem: 和自助旅行比較起來，參加旅行社的旅行比較方便且安全。
+= Compared with backpacking / traveling independently, joining a tour organized by a travel agency is more convenient and safer.
+~! 「和…比較起來」Compared with / to + 名詞／動名詞；「自助旅行」backpacking / independent travel；動名詞片語 joining a tour … 當主詞。
