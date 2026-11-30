@@ -1,0 +1,41 @@
+# 寫作（四） · 主題寫作：從選項中做選擇及說明 (book p.36–37) — from the 翻譯／寫作 workbook (photo IMG_3972)
+# 歷屆寫作範例: prompt + model essay printed. 試題演練: model essay written by Claude (~!), not in the book.
+@section wr-4 | 寫作（四）：從選項中做選擇及說明 | Writing: making a choice | 學測重點：主題寫作
+@overview 寫作題會要求於兩者（或以上）的圖片或選項敘述中做選擇，並闡述原因。1. 第一段常要求敘述不同選擇的各自特色，第二段要給出（沒有）選擇與原因。2. 此類題型務必闡述自身選擇、提供選擇之理由、敘述特色細節。
+
+@group 實用句型
+@page 36
+= 引出選擇
+> Among these options, I would choose ...  在這些選項中，我會選擇……。
+> Given a choice between ... and ..., I would go for ...  要在……和……之間選擇，我會選擇……。
+> When it comes to ..., I prefer ..., so I would choose ...  說到……，我更喜歡……，所以我會選擇……。
++例 Among the courses recommended, the photography class is definitely the one I would choose because I want to improve my skills in capturing moments. | 在推薦的課程中，攝影課絕對是我會選擇的，因為我想提升拍攝技術。
+= 提供選擇之理由
+> The reason I selected / chose ... is that ...  我選擇……的原因是……。
+> I find the ... very ... because ...  我發現……很……，因為……。
+> One of the main reasons I chose ...  我選擇……的主要原因之一……。
++例 The reason I choose this book is that it provides valuable insights into leadership. | 我選擇這本書的原因是它提供了關於領導力的寶貴見解。
+= 敘述特色細節
+> From the ..., it seems that it is about / may contain / can serve as ...  從……看來，它似乎與……有關／可能包含／可以作為……。
+> Based on what I know about the ..., I imagine ...  根據我對……的了解，我想像……。
+> One of the most distinctive features of ... is ..., which makes it ...  ……最顯著的特徵之一是……，這使得它……。
++例 From the title, it seems that this book is about personal development and success strategies. | 從書名來看，這本書似乎是關於個人成長與成功策略。
+
+@group 歷屆寫作範例
+@page 37
+
+Q 1 | write | 104學測
+stem: 提示：下面兩本書是學校建議的暑假閱讀書籍，請依書名想想看該書的內容，並思考你會選擇哪一本書閱讀，為什麼？請在第一段說明你會選哪一本書及你認為該書的內容大概會是什麼，第二段提出你選擇該書的理由。
+  書一：Everyone is Beautiful: Respect Others & Be Yourself（Caroline Strong）
+  書二：Leadership is a Choice: Conquer Your Fears & You Can Be a Leader Too（Austin Young）
+= Given a choice between these two books, I would go for Everyone is Beautiful: Respect Others & Be Yourself. From the title, it seems that it is about self-acceptance and treating others with kindness. Based on what I know about similar books, this one probably discusses the importance of embracing differences, building self-confidence, and respecting others' uniqueness. It may also provide real-life stories and advice on overcoming insecurities and fostering positive relationships. ¶ The reason I chose this book is that I believe self-acceptance and respect are essential in today's society. I find the message of being yourself practical because many people struggle with self-doubt and external judgment. One of the most distinctive features of this book is its focus on both self-respect and respect for others, which makes it valuable for personal growth. Additionally, I want to learn how to maintain a positive mindset and appreciate people for who they are. This book can serve as an inspiring guide to becoming more confident and empathetic.
+~ 範文照錄書上「歷屆寫作範例」。第一段用 Given a choice between …, I would go for …、From the title, it seems that it is about …、Based on what I know about … 說明選擇與推測內容；第二段用 The reason I chose … is that …、I find … practical because …、One of the most distinctive features of … is …, which makes it … 提出理由。
+
+@group 試題演練
+@page 37
+
+Q 2 | write | 試題演練
+stem: 說明：依提示寫一篇英文作文，文長至少 120 個單詞（words）。
+  提示：分組報告是高中各項課程或是社團活動中常見的安排，同學常需要兩人或是多人一組，準備口頭、完成書面報告，或是某項表演或是展出，在團隊中，同學也需要扮演各種不同的角色。請同學寫一篇兩段的文章，第一段分享自己在高中曾經有過的團隊分組合作經驗，第二段則根據第一段的經驗，討論自己在團隊中，比較偏好領導者或是組員的角色，並說明原因。
+= Last semester, my history teacher asked us to work in groups of four and give a twenty-minute presentation on the Industrial Revolution. At first, nobody wanted to take charge, and our first meeting ended without any decisions. Since the deadline was approaching, I volunteered to divide the work. One classmate searched for information, another designed the slides, and the third practiced the opening. I put everything together and made sure we kept to our schedule. Although we argued over a few details, our presentation turned out well, and the teacher praised our clear structure. ¶ Given a choice between being a leader and being a team member, I would go for the role of a team member. The reason I chose this role is that I find it less stressful to focus on one task and do it well. Being a leader in that project taught me a lot, but I spent so much time organizing others that I had little energy left for my own part. One of the main reasons I prefer being a member is that I enjoy researching and writing, which are my strengths. Of course, if no one steps forward, I am still willing to lead, because a team without direction can hardly succeed.
+~! 書上沒有範文，以上範文為本 app 撰寫，僅供參考。第一段敘述分組合作經驗；第二段用 Given a choice between … and …, I would go for …、The reason I chose … is that …、One of the main reasons I … 說明偏好的角色與原因。

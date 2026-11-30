@@ -1,0 +1,43 @@
+# 寫作（三） · 主題寫作：說明／介紹／細節敘述 (book p.34–35) — from the 翻譯／寫作 workbook (photo IMG_3971)
+# 歷屆寫作範例: prompt + model essay printed. 試題演練: model essay written by Claude (~!), not in the book.
+@section wr-3 | 寫作（三）：說明／介紹／細節敘述 | Writing: describing & introducing | 學測重點：主題寫作
+@overview 此題型為主題式寫作題型之一，同樣為夾敘述夾議論的類型。1. 要求介紹特定事物特色並給出細節。2. 重點在於敘述特色與解釋，且要帶出原因與支持句。3. 第二段常要求敘述推廣該事物的方法。
+
+@group 實用句型
+@page 34
+= 開頭引入論點
+> I would like to introduce ... because ...  想介紹……，因為……。
+> One of my favorite ... is ...  最喜歡的……之一是……。
+> The reason I admire/appreciate ... is that ...  欣賞／喜歡……的原因是……。
+= 描述特色
+> One of the most distinctive features of ... is ...  ……最獨特的特色之一是……。
+> This ... is known for ...  這個……以……聞名。
+> What sets ... apart is ..., which allows ...  讓……與眾不同的是……，這使……。
+> Another noteworthy reason why ... is ...  ……另一個值得注意的原因是……。
+> The defining characteristic of ... is ...  ……的標誌性特徵是……。
+= 說明原因
+> What attracts me the most about ... is ...  ……最吸引我的是……。
+> The primary reason why I am fond of ... is that ...  我喜歡……的主要原因是……。
+> What fascinates me the most about ... is ...  ……最令我著迷的是……。
+> One compelling reason why ... is that ...  ……的一個令人信服的理由是……。
+> The most remarkable aspect of ... is ..., which makes it ...  ……最顯著的特點是……，這使它……。
+> I hold a deep appreciation for ... due to ...  我對……有深厚的欣賞，因為……。
+= 結尾強調
+> Overall, I highly recommend ... because ...  總的來說，我強烈推薦……，因為……。
+
+@group 歷屆寫作範例
+@page 35
+
+Q 1 | write | 108學測
+stem: 提示：身為臺灣的一份子，臺灣最讓你感到驕傲的是什麼？請以此為題，寫一篇英文作文。第一段描述臺灣最讓你引以為榮的二個面向或事物（例如：人、事、物、文化、制度等），並說明它們為何讓你引以為榮；第二段則說明你認為可以用什麼方式來介紹或行銷這些臺灣特色，讓世人更了解臺灣。
+= Taiwan is a place I take great pride in, and I would like to introduce its food culture and metro system because they highlight the country's uniqueness and convenience. One of the most distinctive features of Taiwan is its diverse and flavorful cuisine. From night market snacks to famous dishes like beef noodle soup and bubble tea, Taiwanese food attracts both locals and tourists. What sets our cuisine apart is its affordability and accessibility, which allows everyone to enjoy delicious meals at low prices. Another noteworthy reason why Taiwan stands out is its efficient metro system. The MRT in Taipei and Kaohsiung is clean, reliable, and easy to navigate, making public transport smooth and convenient. ¶ To promote these aspects, we can use digital media and tourism campaigns. The primary reason why I am fond of Taiwanese food is that it represents our culture, so we should hold more international food festivals. Meanwhile, one compelling reason why the MRT deserves recognition is that it enhances urban mobility, so we should collaborate with influencers to introduce Taiwan's transport system. Overall, I highly recommend Taiwan for its delicious food and efficient MRT because they make life enjoyable and convenient.
+~ 範文照錄書上「歷屆寫作範例」。以 I would like to introduce … because … 引入兩個面向，用 One of the most distinctive features of …、What sets … apart is …, which allows …、Another noteworthy reason why … 描述特色；第二段用 The primary reason why I am fond of … is that …、one compelling reason why … is that … 說明推廣方式，以 Overall, I highly recommend … because … 結尾。
+
+@group 試題演練
+@page 35
+
+Q 2 | write | 試題演練
+stem: 說明：依提示寫一篇英文作文，文長至少 120 個單詞（words）。
+  提示：每個人都有一些不好的習慣，可能涉及生活作息、人際相處，或是學業表現等。請同學寫一篇兩段的文章，第一段介紹一項自己的壞習慣，以及這項壞習慣對你造成的影響，第二段請同學分享是否有試過戒掉這項壞習慣。若有的話，成果如何？是否有其他可以改進的方法？若沒有試過，請分享原因，以及提出可能的解決方案。
+= I would like to introduce one of my worst habits: staying up late on my phone. What sets this habit apart from others is that it seems harmless at first, which allows it to grow without my noticing. Every night I tell myself I will check my messages for only five minutes, but I often end up scrolling through short videos until after midnight. As a result, I feel exhausted the next morning and find it hard to concentrate in class. My grades in math, the subject that requires the most focus, have dropped noticeably this semester. ¶ I have tried to break this habit, and the results have been mixed. At first, I simply promised myself to go to bed earlier, but willpower alone did not work. Then I started leaving my phone in the living room and using a traditional alarm clock instead. One compelling reason why this method works is that the phone is no longer within reach when I feel tempted. Now I fall asleep before eleven on most nights. To improve further, I plan to set a screen-time limit and read a book before bed. Overall, I highly recommend this approach to anyone with the same problem because a good night's sleep makes every day more productive.
+~! 書上沒有範文，以上範文為本 app 撰寫，僅供參考。第一段用 I would like to introduce …、What sets … apart is …, which allows … 介紹壞習慣與影響；第二段說明嘗試戒除的過程與成果，用 One compelling reason why … is that … 說明方法有效的原因，以 Overall, I highly recommend … because … 結尾。
