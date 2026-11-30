@@ -14,7 +14,7 @@ import os, shutil, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, 'dist')
 FILES = ['index.html', 'app.js', 'style.css', 'sw.js', 'manifest.webmanifest',
-         'data.js', 'dictionary.js', 'assets/icon-192.png', 'assets/icon-512.png']
+         'data.js', 'dictionary.js', 'assets/icon-180.png', 'assets/icon-192.png', 'assets/icon-512.png']
 
 
 def main():

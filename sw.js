@@ -1,5 +1,5 @@
-const CACHE='workbook-reader-v15'; // keep in sync with app.js
-const CORE=['./','index.html','style.css','app.js','data.js','dictionary.js','manifest.webmanifest','assets/icon-192.png','assets/icon-512.png'];
+const CACHE='workbook-reader-v16'; // keep in sync with app.js
+const CORE=['./','index.html','style.css','app.js','data.js','dictionary.js','manifest.webmanifest','assets/icon-180.png','assets/icon-192.png','assets/icon-512.png'];
 // original-page scans are optional: cached when present, ignored when missing
 const PAGES=Array.from({length:40},(_,i)=>i+1).flatMap(n=>[`assets/page-${n}.jpg`,...(n<10?[`assets/page-0${n}.jpg`]:[])]);
 async function notify(message){for(const client of await self.clients.matchAll({includeUncontrolled:true}))client.postMessage(message)}
