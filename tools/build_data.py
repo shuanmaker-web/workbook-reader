@@ -63,6 +63,8 @@ UNITS = [
     {'id': 'w8', 'book': 'win', 'kind': 'unit', 'title': 'Unit 8', 'sub': '綜合測驗・文意選填・篇章結構・閱讀測驗・混合題'},
     {'id': 'w9', 'book': 'win', 'kind': 'unit', 'title': 'Unit 9', 'sub': '綜合測驗・文意選填・篇章結構・閱讀測驗・混合題'},
     {'id': 'w10', 'book': 'win', 'kind': 'unit', 'title': 'Unit 10', 'sub': '綜合測驗・文意選填・篇章結構・閱讀測驗・混合題'},
+    {'id': 'w14', 'book': 'win', 'kind': 'unit', 'title': 'Unit 14', 'sub': '綜合測驗・文意選填・篇章結構・閱讀測驗・混合題'},
+    {'id': 'w15', 'book': 'win', 'kind': 'unit', 'title': 'Unit 15', 'sub': '綜合測驗・文意選填・篇章結構・閱讀測驗・混合題'},
     {'id': 'cz41', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 41', 'sub': 'Energy・綜合測驗・文意選填・篇章結構'},
     {'id': 'cz42', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 42', 'sub': 'Energy・綜合測驗・文意選填・篇章結構'},
     {'id': 'cz43', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 43', 'sub': 'Energy・綜合測驗・文意選填・篇章結構'},
@@ -94,7 +96,7 @@ VOCAB_META = {
 # sections whose id prefix is not the unit id
 UNIT_OF = {'tr-1': 'tr1', 'tr-2': 'tr2', 'tr-3': 'tr3', 'tr-4': 'tr4', 'tr-r1': 'trr1', 'tr-5': 'tr5', 'tr-6': 'tr6', 'tr-7': 'tr7', 'tr-8': 'tr8', 'tr-r2': 'trr2',
            'wr-1': 'wr1', 'wr-2': 'wr2', 'wr-3': 'wr3', 'wr-4': 'wr4', 'gs1-vocab': 'gs1',
-           'gsat-08': 'w8', 'gsat-09': 'w9', 'gsat-10': 'w10',
+           'gsat-08': 'w8', 'gsat-09': 'w9', 'gsat-10': 'w10', 'gsat-14': 'w14', 'gsat-15': 'w15',
            'cloze-41': 'cz41', 'cloze-42': 'cz42', 'cloze-43': 'cz43', 'cloze-44': 'cz44',
            'cloze-45': 'cz45', 'cloze-46': 'cz46', 'cloze-47': 'cz47', 'cloze-48': 'cz48',
            'cloze-49': 'cz49', 'cloze-50': 'cz50', 'cloze-51': 'cz51', 'cloze-52': 'cz52',
@@ -117,7 +119,7 @@ ORDER = ['u1-vocab', 'u1-drill', 'u1-cloze', 'u1-struct', 'u1-reading',
          'cloze-45', 'cloze-46', 'cloze-47', 'cloze-48',
          'cloze-49', 'cloze-50', 'cloze-51', 'cloze-52',
          'cloze-53', 'cloze-54',
-         'gsat-08', 'gsat-09', 'gsat-10']
+         'gsat-08', 'gsat-09', 'gsat-10', 'gsat-14', 'gsat-15']
 FILES = {'u1-vocab': 'u1-words.txt', 'u1-drill': 'u1-drill.txt', 'u1-cloze': 'u1-cloze.txt',
          'u1-struct': 'u1-struct.txt', 'u1-reading': 'u1-reading.txt',
          'u2-vocab': 'u2-words.txt', 'u2-drill': 'u2-drill.txt', 'u2-cloze': 'u2-cloze.txt',
@@ -135,7 +137,8 @@ FILES = {'u1-vocab': 'u1-words.txt', 'u1-drill': 'u1-drill.txt', 'u1-cloze': 'u1
          'cloze-49': 'cloze-49.txt', 'cloze-50': 'cloze-50.txt',
          'cloze-51': 'cloze-51.txt', 'cloze-52': 'cloze-52.txt',
          'cloze-53': 'cloze-53.txt', 'cloze-54': 'cloze-54.txt',
-         'gsat-08': 'gsat-08.txt', 'gsat-09': 'gsat-09.txt', 'gsat-10': 'gsat-10.txt'}
+         'gsat-08': 'gsat-08.txt', 'gsat-09': 'gsat-09.txt', 'gsat-10': 'gsat-10.txt',
+         'gsat-14': 'gsat-14.txt', 'gsat-15': 'gsat-15.txt'}
 ORDER += [f'l35-{n:02d}' for n in L35_UNITS]
 FILES.update({f'l35-{n:02d}': f'l35-{n:02d}.txt' for n in L35_UNITS})
 
@@ -374,6 +377,17 @@ def collect_text(sections):
 TOKEN = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)?")
 
 CONTEXT = {
+    'shoeless': '人名：“Shoeless” Joe Jackson（「赤腳」喬・傑克森，美國職棒打者）', 'sox': '球隊名：Chicago White Sox 芝加哥白襪隊（Black Sox Scandal 黑襪醜聞）',
+    'mlb': '縮寫：MLB 美國職棒大聯盟', 'emin': '人名：Tracey Emin（翠西・艾敏，英國藝術家）',
+    'tracey': '人名：Tracey Emin（翠西・艾敏，英國藝術家）', 'richard': '人名：Richard Prince（理查・普林斯，美國藝術家）',
+    "d'avignon": '畫作名：Les Demoiselles d\'Avignon《亞維農的少女》（畢卡索，1907）', 'demoiselles': '畫作名：Les Demoiselles d\'Avignon《亞維農的少女》（畢卡索，1907）',
+    'superbugs': 'n. 超級細菌（superbug 的複數，對抗生素有抗藥性的細菌）', 'musk': '人名：Elon Musk（伊隆・馬斯克）；n. 麝香',
+    'brunel': '人名：Isambard Kingdom Brunel（布魯內爾，英國工程師）', 'isambard': '人名：Isambard Kingdom Brunel（布魯內爾，英國工程師）',
+    'rezwan': '人名：Mohammed Rezwan（孟加拉建築師，水上學校創辦人）', 'mohammed': '人名：Mohammed Rezwan（孟加拉建築師，水上學校創辦人）',
+    'benedict': '人名：Benedict Cumberbatch（班尼迪克・康柏拜區，英國演員）', 'cumberbatch': '人名：Benedict Cumberbatch（班尼迪克・康柏拜區，英國演員）',
+    'sherlock': '影集名：Sherlock《新世紀福爾摩斯》', 'hamlet': '劇名：Hamlet《哈姆雷特》（莎士比亞）；n. 小村莊',
+    'lambert': '人名：Kelly Lambert（凱莉・蘭伯特，神經科學家）', 'rov': '縮寫：ROV rat-operated vehicle 老鼠駕駛車',
+    'froot': '品牌名：Froot Loops（家樂氏彩色圈圈穀片）', 'bafta': '縮寫：BAFTA 英國電影學院獎',
     'vaaler': '人名：Johan Vaaler（約翰・瓦勒），挪威發明家，與迴紋針的發明有關',
     'gem': '公司名：Gem Manufacturing Ltd.（英國），生產雙迴圈迴紋針；此處的 Gem clip 指該款迴紋針',
     'oslo': '地名：奧斯陸（挪威首都）', 'norway': '地名：挪威', 'norwegian': 'a. 挪威的；n. 挪威人',

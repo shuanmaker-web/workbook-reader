@@ -1,0 +1,265 @@
+# Beat the GSAT · Unit 15 (book p.122–129) — photographed by the teacher.
+# No printed answer key: all answers and analyses derived by Claude (~!). Student marks are NOT transcribed.
+@section gsat-15 | Unit 15 | Unit 15 | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
+@overview Beat the GSAT Unit 15。一、綜合測驗（1–5）；二、文意選填（6–15）；三、篇章結構（16–19）；四、閱讀測驗（20–23）；五、混合題（24–27）。書中沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、綜合測驗
+
+@passage
+When it comes to having a baby, there are many different customs and myths around the world. No matter where you live, news of a pregnancy will [[1]] lead to a flood of traditions and tales. One of the most popular things that people like to focus on is anticipating the baby's gender.
+
+A popular ritual in the Dominican Republic, for example, claims to [[2]] a baby's gender by having the pregnant woman choose one of three chairs to sit on. Hiding under each chair is [[3]] a spoon, knife, [[3]] fork. If she chooses to sit on the chair with the spoon, her baby will be a girl; if she picks the knife, it's a boy. The fork means that the baby's gender is uncertain. In the U.S., many people are resolute that the unborn baby's heartbeat relates to the gender, [[4]] in other countries the shape of the mother's belly is thought to be significant.
+
+There's no [[5]] explanation for any of these beliefs, yet many people heed them—at least until a doctor is able to say for sure if the baby is a boy or girl.
+@end
+
+Q 1 | choice | Unit 15
+stem: （第 1 格）
+A: ready
+B: likely
+C: costly
+D: cozy
+= B
+~! will likely lead to 很可能會帶來…；likely 在此當副詞修飾 lead。ready、costly、cozy 都是形容詞，不能放在助動詞 will 與原形動詞之間，語意也不合。
+
+Q 2 | choice | Unit 15
+stem: （第 2 格）
+A: acquire
+B: tolerate
+C: penetrate
+D: determine
+= D
+~! 這個儀式聲稱可以「判定」寶寶的性別，determine a baby's gender。acquire 獲得、tolerate 容忍、penetrate 穿透，皆不合語意。
+
+Q 3 | choice | Unit 15
+stem: （第 3 格，兩空）
+A: either; or
+B: neither; nor
+C: not only; but
+D: both; and
+= A
+~! 每張椅子底下藏的「不是湯匙、刀子，就是叉子」，三者擇一，either A, B, or C。(B) 都沒有；(C)(D) 每張椅子下不會同時有好幾樣。
+
+Q 4 | choice | Unit 15
+stem: （第 4 格）
+A: while
+B: thus
+C: once
+D: since
+= A
+~! 前後對比：在美國很多人相信胎兒心跳和性別有關，「而」在其他國家，人們認為媽媽肚子的形狀才重要；while 表對比「而、然而」。thus 是副詞，不能連接兩個子句。
+
+Q 5 | choice | Unit 15
+stem: （第 5 格）
+A: suspicious
+B: supreme
+C: scientific
+D: subjective
+= C
+~! 這些說法都沒有「科學的」解釋，但很多人還是相信，直到醫生能確定性別為止，故選 scientific。suspicious 可疑的、supreme 最高的、subjective 主觀的，皆不合語意。
+
+@group 二、文意選填
+@bank
+A: rhythm
+B: abuse
+C: rarely
+D: expressing
+E: immediately
+F: nonviolence
+G: contain
+H: poetic
+I: taste
+J: encourage
+
+@passage
+What's your perception of hip-hop music? Do you [[6]] think of badly-behaved men firing off a variety of abusive words while displaying their contempt for women, the police, and each other? Have you heard about gangs shooting and murdering each other? It's true that many hip-hop songs [[7]] these stereotypes, but that is a result of the music taken in another direction in order to appeal to popular [[8]]. People are excited by this kind of negativity, and the music industry wants to make easy money. Actually, there is another side to hip-hop music that many people [[9]] hear.
+
+Many hip-hop figures, past and present, preach a message of [[10]]. They are good at [[11]] opposition to oppression. They also stand against the [[12]] faced by poor Americans, especially black Americans. The best performers are [[13]] as they tell stories from the lives of America's oppressed people, and they are not afraid to criticize the government or society as a whole. They may use slang and bad language, but they do it with a purpose, not just to shock and offend people or to [[14]] kids to buy their records.
+
+Hip-hop is one of the most popular genres of contemporary music, but next time you listen to a hip-hop track, don't just get lost in the [[15]]. Instead, try to figure out the meaning behind the words.
+@end
+
+Q 6 | bank | Unit 15
+stem: （第 6 格）
+= E
+~! Do you ___ think of …：空格為修飾動詞 think 的副詞；一提到嘻哈，你是否「立刻」想到滿口髒話的壞男人？故選 immediately。
+
+Q 7 | bank | Unit 15
+stem: （第 7 格）
+= G
+~! many hip-hop songs ___ these stereotypes：複數主詞後接原形動詞；許多嘻哈歌曲確實「包含」這些刻板印象，故選 contain。
+
+Q 8 | bank | Unit 15
+stem: （第 8 格）
+= I
+~! appeal to popular taste 迎合大眾口味；後句說大家喜歡這種負面內容，唱片業想賺快錢，故選 taste。
+
+Q 9 | bank | Unit 15
+stem: （第 9 格）
+= C
+~! another side … that many people ___ hear：空格為副詞；嘻哈還有許多人「很少」聽到的另一面，故選 rarely。
+
+Q 10 | bank | Unit 15
+stem: （第 10 格）
+= F
+~! preach a message of ___：of 後接名詞；與前段的槍殺、暴力相反，許多嘻哈人物宣揚「非暴力」，故選 nonviolence。
+
+Q 11 | bank | Unit 15
+stem: （第 11 格）
+= D
+~! be good at + V-ing；他們擅長「表達」對壓迫的反對，express opposition，故選 expressing。
+
+Q 12 | bank | Unit 15
+stem: （第 12 格）
+= B
+~! the ___ faced by poor Americans：the 後接名詞；他們也反對貧窮美國人（尤其是黑人）所受到的「虐待」，故選 abuse。
+
+Q 13 | bank | Unit 15
+stem: （第 13 格）
+= H
+~! The best performers are ___：be 動詞後接形容詞；最好的表演者在講述受壓迫者的生命故事時很有「詩意」，故選 poetic。
+
+Q 14 | bank | Unit 15
+stem: （第 14 格）
+= J
+~! to ___ kids to buy their records：encourage sb to V 鼓勵某人做…；與前面 to shock and offend 並列，故選 encourage。
+
+Q 15 | bank | Unit 15
+stem: （第 15 格）
+= A
+~! don't just get lost in the ___. Instead, try to figure out the meaning behind the words：不要只沉浸在「節奏」裡，而要了解歌詞的意義，故選 rhythm。
+
+@group 三、篇章結構
+@bank
+A: In addition to flooding problems, he also fights against child marriage.
+B: The country is situated a mere 10 meters above sea level.
+C: At the same time, its environmentally-friendly methods are helping to reduce pollution in a highly populated area of the world.
+D: The organization also makes use of existing and new technological appliances.
+E: His idea was to use Bangladesh's many canals to deliver education and technology to inaccessible areas.
+
+@passage
+In Bangladesh, annual flooding causes many complications. [[16]] When floods hit, thousands of people are prevented from attending school, denied decent medical care, and left without clean drinking water.
+
+During the 1998 rainy season, about 700 people perished and 21 million were left homeless by flooding. That same year, college student, Mohammed Rezwan, acknowledged the problems his country had to contend with and decided to intervene. Rezwan scraped together about US$500 and founded a nonprofit organization. [[17]] Through a fleet of floating schools, libraries, and health clinics, Rezwan dreamed of ending poverty. Having taught himself how to draft grant applications through Internet research, Rezwan generated enough funding to build the first floating school. Today, his fleet has dozens of boats. Nearly 100,000 people in routinely-flooded districts have access to the organization's services, which now include training centers and rainwater harvesting centers.
+
+[[18]] For example, the boats have solar panels mounted to the roofs, which allow them to offer charging stations for solar lanterns made from recycled kerosene lamps. The lamps provide light while reducing the air pollution associated with kerosene.
+
+What started as one student's humble idea has grown into an influential organization that benefits tens of thousands of Bangladeshis. [[19]] It's a perfect example of a great idea floating to the surface.
+@end
+
+Q 16 | bank | Unit 15
+stem: （第 16 格）請由方框中選出最適合的句子。
+= B
+~! 前句說孟加拉每年淹水造成許多問題；(B) 說明原因：這個國家只比海平面高 10 公尺；後句再描述淹水時的影響。
+
+Q 17 | bank | Unit 15
+stem: （第 17 格）請由方框中選出最適合的句子。
+= E
+~! 前句說 Rezwan 成立非營利組織；(E) His idea 說明他的構想：利用孟加拉眾多的運河，把教育和科技送到交通不便的地區；後句 Through a fleet of floating schools … 接續說明。
+
+Q 18 | bank | Unit 15
+stem: （第 18 格）請由方框中選出最適合的句子。
+= D
+~! 本段主旨句：這個組織也運用既有與新的科技設備；後句 For example 舉例：船頂裝太陽能板（新科技），為用回收煤油燈改成的太陽能燈（既有設備）充電。
+
+Q 19 | bank | Unit 15
+stem: （第 19 格）請由方框中選出最適合的句子。
+= C
+~! 結論段：這個構想發展成造福數萬人的組織；(C) At the same time 再補充：它的環保做法也在人口稠密地區幫忙減少汙染，呼應上一段減少煤油空氣汙染。(A) 童婚文中完全沒提到，是多餘選項。
+
+@group 四、閱讀測驗
+
+@passage
+Known for playing "complicated geniuses," Benedict Cumberbatch has performed in numerous theatrical, television, and film productions, and has been nominated for, and won, many awards.
+
+In his early career, Cumberbatch took on several major theater roles before landing the lead role in the film Hawking. His portrayal of the famous physicist's intellect and fading health was extensively praised and earned him his first BAFTA award nomination. This led to a diversity of roles in films across various genres: a science fiction villain in Star Trek, a World War II hero in The Imitation Game, and a superhero in Doctor Strange. However, Cumberbatch is best known for his long-standing role in the TV series Sherlock, for which he has received international acclaim. In 2015, Cumberbatch returned to the stage, playing the lead in Hamlet. He uttered the hope that his fame would attract new audiences to Shakespeare. All 100,000 tickets sold out in minutes. Cumberbatch has also lent his voice to animated characters, narrated various films and radio shows, and voiced a character on an episode of The Simpsons.
+
+However, it is Cumberbatch's activism that is most remarkable. The actor has been a patron of various charities and has addressed a range of social issues, from raising money for the homeless to helping Syrian refugees. In a video he told refugees: "As people watching this tragedy unfold from the safety of our homes, with our safe children, we want to say that we see you, we hear you, and help is coming."
+
+Cumberbatch's movie feats and activism were recognized in 2015, when Queen Elizabeth II named him Commander of the Most Excellent Order of the British Empire.
+@end
+
+Q 20 | choice | Unit 15
+stem: Which of the following expressions best captures the spirit of Benedict Cumberbatch?
+A: "God helps those who help themselves."
+B: "Life is much easier with a sense of humor."
+C: "Selfless giving is the art of living."
+D: "The early bird catches the worm."
+= C
+~! 第 3 段 it is Cumberbatch's activism that is most remarkable：他贊助慈善、幫助遊民與敘利亞難民，最能代表他的精神是「無私付出是生活的藝術」。(A) 天助自助者、(B) 幽默感、(D) 早起的鳥兒有蟲吃，皆與文意無關。
+
+Q 21 | choice | Unit 15
+stem: According to the passage, which of these achievements is Benedict Cumberbatch most well-known for?
+A: A part in a successful play
+B: A role in a TV series
+C: An award from the Queen
+D: A character in The Simpsons
+= B
+~! 第 2 段 Cumberbatch is best known for his long-standing role in the TV series Sherlock。
+
+Q 22 | choice | Unit 15
+stem: What does "This" refer to in the second paragraph?
+A: His performance as Stephen Hawking
+B: His devotion to charitable work
+C: His several performances in plays
+D: His roles in a diverse range of movies
+= A
+~! 前句：他在電影 Hawking 中飾演這位知名物理學家，演出廣受好評並獲得 BAFTA 提名；This 指這次演出，讓他之後接到各類型電影角色。(D) 是 This 帶來的結果，不是 This 本身。
+
+Q 23 | choice | Unit 15
+stem: Which of these is NOT used to support the idea that Benedict Cumberbatch is a successful actor and humanitarian?
+A: Examples of awards he has won and been nominated for
+B: Stories of social causes and charities he has supported
+C: The impressive amount of ticket sales for a play he was in
+D: The large amount of money he has earned as an actor
+= D
+~! 文中提到獎項與提名 (A)、慈善與社會議題 (B)、Hamlet 十萬張票數分鐘售罄 (C)；完全沒提到他當演員賺了多少錢。
+
+@group 五、混合題
+
+@passage
+A scientist had the idea that if rats could teach themselves to complete a challenge such as learning to drive, it might reduce their stress levels. If proven to be the case, it could result in wider implications for human mental health treatment.
+
+Kelly Lambert, study author, trained two groups of young rats: one bunch raised in an "enriched environment" with toys, ladders, balls and pieces of wood designed to spark mental stimulation, and another reared in a standard, unexciting lab cage. The rats learned to enter a custom "rat-operated vehicle," or ROV, adorably constructed from a one-gallon plastic container turned on its side.
+
+Once inside, the rat racers would stand on an aluminum plate and press on a copper bar that would trigger the wheels' motor. They'd hold down on the bar until they propelled their tiny car to the end of their enclosure, where they collected their reward: Froot Loops (a sugary cereal). When it came time to drive, the rats that had played with ladders, balls and toys were more adept at operating and steering the ROV. Their unstimulated counterparts effectively "failed their driving test," Lambert said.
+
+In examining their fecal matter, Lambert found that the rats trained to drive produced higher levels of the hormones that manage stress. It's evidence that mastering a complex task, like driving a car, boosted the rats' emotional resilience.
+
+The brains of humans and rats share nearly all of the same areas and neurochemicals—they're just smaller in rodents. So, these results have implications for human health, too. Lambert explained that emotional resilience is one of the first lines of defense against mental illnesses like depression and that learning what behaviors build that up could clue physicians in on how to treat those illnesses in humans. "Anything that reduces stress can build resilience against the onset of mental illness," Lambert concluded.
+@end
+
+Q 24 | choice | Unit 15
+stem: Which of the following can be inferred from the passage?
+A: Most mammals have similar brain structures.
+B: Rewards can enhance motivation in youngsters.
+C: Doing stimulating tasks helps prepare us for challenges.
+D: Having a sweet tooth can actually improve driving skill.
+= C
+~! 在「豐富環境」中玩過梯子、球、玩具的老鼠，開車時更熟練；學會開車這種複雜任務也提升了情緒韌性。可推論：做有刺激性的活動能幫我們準備好面對挑戰。(A) 文中只比較人類和老鼠，不能推到大多數哺乳類；(B)(D) 文中沒有這樣的結論。
+
+Q 25 | choice | Unit 15
+stem: Based on the information provided in the text, which behaviors could build resilience against mental illness?
+  （附圖：(A) Brainstorming 腦力激盪　(B) Playing 玩耍　(C) Driving 開車　(D) Studying 讀書）
+A: Brainstorming
+B: Playing
+C: Driving
+D: Studying
+= C
+~! 第 4 段：學開車的老鼠產生較多調節壓力的荷爾蒙，證明 mastering a complex task, like driving a car, boosted the rats' emotional resilience，故選 Driving。
+
+Q 26 | multi | Unit 15
+stem: Which could be triggers to make rats "drive" a car? (More than one answer is possible.)
+A: a motor
+B: a piece of wood
+C: a copper bar
+D: a sweetened cereal
+E: an aluminum plate
+F: plastic ladders
+= CDE
+~! 第 3 段：老鼠站在鋁板 (E) 上、按下銅棒 (C) 才會啟動輪子的馬達；開到終點能拿到獎勵 Froot Loops 含糖穀片 (D)，是讓牠們願意開車的誘因。(A) 馬達是被觸發的對象；(B)(F) 是豐富環境裡的玩具。注意：「鋁板」是否算 trigger、「含糖穀片」是否算 trigger，取決於題意解讀（機械觸發 vs. 動機），請老師確認標準答案範圍。
+
+Q 27 | fill | 27
+stem: The steps of scientific discovery include observation, hypothesis, experiment, analysis, and conclusion. Copy a sentence from the passage which represents the stage of analysis.
+= In examining their fecal matter, Lambert found that the rats trained to drive produced higher levels of the hormones that manage stress.
+~! 第 4 段第一句：檢查老鼠的糞便，發現學開車的老鼠產生較多調節壓力的荷爾蒙——這是分析實驗資料的階段。首段的 A scientist had the idea … 是假設；第 2、3 段是實驗；最後一句 Lambert concluded 是結論。

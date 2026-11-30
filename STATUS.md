@@ -73,3 +73,9 @@
 53. Sansevieria trifasciata、Trysdale、Ventomarme、Pinanga subterranea、Countess of Chinchón、cinchona、quinine、Mirabilis jalapa、Cuscuta（dodder）、Victoria amazonica、Yamaki pine、Kacey Wong、polygyny、Luisa Neubauer、StrongMinds、Utopia（Thomas More）、xenophobia、ageism 等新專有名詞已加進 `tools/build_data.py` 的 `CONTEXT` 字典。**這個 session 沒有 `ecdict.csv`，所以只重新產生了 `data.js`，`dictionary.js` 還沒更新**——這些新詞目前點字典可能查不到，請老師之後在有 `ecdict.csv` 的環境執行 `python3 tools/build_data.py /path/to/ecdict.csv` 補跑一次，把這批 CONTEXT 收進 `dictionary.js`。CACHE 版本已更新為 `workbook-reader-v13`。
 54. **尚未 push**：這次的變更（`material/cloze-49.txt`–`cloze-54.txt`、`tools/build_data.py`、`data.js`、`app.js`／`sw.js` 的 CACHE 版本）目前只在本機 clone，等老師確認後再 push 到 GitHub（repo 為公開部署，push 後會直接反映在正式網站上）。
 
+
+## Beat the GSAT Unit 14–15(2026-12-01,來自老師拍的課本 p.114–129)
+55. 新增 Beat the GSAT Unit 14、15(`material/gsat-14.txt`、`gsat-15.txt`),結構同 Unit 8–10。Unit 14:Shoeless Joe Jackson 黑襪醜聞、Richard Prince 的 Instagram 作品爭議、加工食品(HFCS、抗生素與超級細菌)、成年禮／通過儀式、Hyperloop。Unit 15:各國猜胎兒性別的習俗、嘻哈音樂的另一面、孟加拉水上學校(Mohammed Rezwan)、Benedict Cumberbatch、老鼠學開車與情緒韌性。
+56. **書中沒有附解答,全部答案與解析是 Claude 推導**(標「推導」)。需要特別確認:Unit 14 第 24 題(Hyperloop 的推動介質,我選 AIR,依據是 compressed air 與 low-pressure tube);Unit 15 第 26 題多選(我給 CDE:銅棒、含糖穀片、鋁板,取決於 trigger 指機械觸發還是誘因);Unit 15 第 18／19 題(D 與 C 都和第 3 段有關,我判 18=D、19=C)。
+57. Unit 14 混合題第 26 題拆成 26a–26d(Q26–29),第 27 題抄寫句子為 Q30;`app.js` 的 `qLabel` 調整為 src 是純數字(如 "27")時也顯示「第 27 題」。圖片題(Unit 14 第 24、25 題、Unit 15 第 25 題)用文字描述。
+58. 新專有名詞(Shoeless Joe、White Sox、Tracey Emin、Les Demoiselles d'Avignon、superbugs、Elon Musk、Brunel、Rezwan、Cumberbatch、Sherlock、Hamlet、Kelly Lambert、ROV、Froot Loops、BAFTA 等)已加進 `CONTEXT`;已用 ECDICT 重新產生 data.js 與 dictionary.js。CACHE 版本更新為 `workbook-reader-v20`。尚未 push。

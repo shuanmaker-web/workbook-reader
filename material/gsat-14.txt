@@ -1,0 +1,281 @@
+# Beat the GSAT · Unit 14 (book p.114–121) — photographed by the teacher.
+# No printed answer key: all answers and analyses derived by Claude (~!). Student marks are NOT transcribed.
+# Sub-items of a question (26a, 26b …) are separate Q numbers whose src is "26a" etc.
+@section gsat-14 | Unit 14 | Unit 14 | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
+@overview Beat the GSAT Unit 14。一、綜合測驗（1–5）；二、文意選填（6–15）；三、篇章結構（16–19）；四、閱讀測驗（20–23）；五、混合題（24–27）。書中沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、綜合測驗
+
+@passage
+Many children grow up idolizing athletes. Professional athletes [[1]] characteristics like determination, dedication, and commitment that serve as inspiration to children. Furthermore, professional athletes are believed to stand above corruption and are heroes that young people want to copy.
+
+However, there is an episode in American history which shows [[2]] corruption can shatter that image. "Shoeless" Joe Jackson was known as one of the greatest batters ever, but his reputation was forever damaged for his role in the infamous "Black Sox Scandal." During the 1919 World Series, a group of Chicago White Sox players, including Shoeless Joe, [[3]] bribes to deliberately lose games. The players were prosecuted for their crime and eventually received life bans from the MLB for disgracing the sport.
+
+Many condemned Shoeless Joe for his participation in the crime, although some disputed the evidence and were convinced of his innocence. They pointed to the fact [[4]] Shoeless Joe was the best player during the Series, and [[4]] he even set a Series record for the number of base hits. According to legend, when Jackson came out of the courtroom, he met a child who was mourning the fall from grace of his idol. The child [[5]] Shoeless Joe with the words "Say it ain't so, Joe." The line has since become immortalized within American folklore.
+@end
+
+Q 1 | choice | Unit 14
+stem: （第 1 格）
+A: possess
+B: address
+C: acclaim
+D: propose
+= A
+~! 職業運動員「擁有」決心、奉獻、投入等特質，成為孩子的榜樣，故選 possess。address 處理、acclaim 稱讚、propose 提議，皆不合語意。
+
+Q 2 | choice | Unit 14
+stem: （第 2 格）
+A: when
+B: what
+C: how
+D: why
+= C
+~! shows how corruption can shatter that image：名詞子句當 shows 的受詞，空格後是完整子句，語意為「腐敗『如何』粉碎這個形象」，故選 how。what 後需接不完整子句；when / why 語意不合。
+
+Q 3 | choice | Unit 14
+stem: （第 3 格）
+A: and accepted
+B: to accept
+C: accepting
+D: accepted
+= D
+~! 主詞 a group of Chicago White Sox players（including Shoeless Joe 為插入語）缺少主要動詞；1919 年的事用過去式 accepted bribes「收受賄賂」。(A) 前面沒有可對等連接的動詞。
+
+Q 4 | choice | Unit 14
+stem: （第 4 格，兩空）
+A: which; ×
+B: that; that
+C: that; which
+D: ×; when
+= B
+~! the fact that + 完整子句（同位語子句），that 不可省略；and 後面再接第二個同位語子句，同樣用 that：the fact that … and that he even set a Series record。
+
+Q 5 | choice | Unit 14
+stem: （第 5 格）
+A: figured out
+B: corresponded to
+C: pleaded with
+D: applied for
+= C
+~! 傷心的孩子用 "Say it ain't so, Joe."（告訴我這不是真的）「懇求」他，plead with sb 懇求某人。figure out 理解、correspond to 符合、apply for 申請，皆不合語意。
+
+@group 二、文意選填
+@bank
+A: raised
+B: understandably
+C: ownership
+D: social
+E: namely
+F: automatically
+G: display
+H: sparking
+I: comments
+J: depicting
+
+@passage
+The art world has often caused controversy. As early as the 14th century, Michelangelo angered the Catholic Church with his paintings [[6]] naked figures. Picasso's 1907 work, Les Demoiselles D'Avignon troubled many with its cubist representation of women. More recently, in 1998, the British artist Tracey Emin exhibited an unmade bed in an art gallery, [[7]] huge debate. The most common question people ask themselves also seems to be the one that is the most difficult to answer, [[8]] "Is it art?"
+
+The question was [[9]] again in 2014. An exhibit by American artist Richard Prince entitled New Portraits went on [[10]] in New York. The exhibition consisted of 38 images that had been taken from the [[11]] networking site Instagram. The only thing that Prince changed about the pictures was to remove the original [[12]] on the post and replace them with his own. As well as questioning the merit of the pictures in terms of art, the exhibition also prompted debate regarding [[13]] rights. Many of the original Instagram users were [[14]] upset that their posts had been used in this way, especially when Prince's pictures started to sell for thousands of dollars.
+
+Richard Prince is not worried about the criticism, nor about the court cases that have been brought against him. In fact, all the buzz surrounding his "art" has made him a very rich man. Does this mean that any works that hang in a gallery should [[15]] be considered art? The debate rages on.
+@end
+
+Q 6 | bank | Unit 14
+stem: （第 6 格）
+= J
+~! his paintings ___ naked figures：空格接受詞、修飾 paintings，用現在分詞；「描繪」裸體人物的畫作，故選 depicting。
+
+Q 7 | bank | Unit 14
+stem: （第 7 格）
+= H
+~! 逗號後用分詞構句表結果：展出一張沒整理的床，「引發」巨大爭議，spark debate，故選 sparking。
+
+Q 8 | bank | Unit 14
+stem: （第 8 格）
+= E
+~! the one …, namely "Is it art?"：namely「也就是」，用來具體說明前面的 the one（那個最常問的問題）。
+
+Q 9 | bank | Unit 14
+stem: （第 9 格）
+= A
+~! The question was ___ again：被動語態需要過去分詞；這個問題在 2014 年再度「被提出」，raise a question，故選 raised。
+
+Q 10 | bank | Unit 14
+stem: （第 10 格）
+= G
+~! go on display 公開展出；Richard Prince 的作品在紐約展出，故選 display。
+
+Q 11 | bank | Unit 14
+stem: （第 11 格）
+= D
+~! social networking site 社群網站（Instagram），故選 social。
+
+Q 12 | bank | Unit 14
+stem: （第 12 格）
+= I
+~! the original ___ on the post … replace them with his own：空格為複數名詞（them）；他把貼文原本的「留言」換成自己的，故選 comments。
+
+Q 13 | bank | Unit 14
+stem: （第 13 格）
+= C
+~! ownership rights 所有權；未經同意拿別人的 Instagram 照片展出、販售，引發所有權爭議，故選 ownership。
+
+Q 14 | bank | Unit 14
+stem: （第 14 格）
+= B
+~! were ___ upset：空格為修飾形容詞的副詞；照片被這樣使用、還賣到數千美元，原作者生氣「是可以理解的」，故選 understandably。
+
+Q 15 | bank | Unit 14
+stem: （第 15 格）
+= F
+~! should ___ be considered art：助動詞與 be 之間放副詞；掛在畫廊裡的作品就「自動」算是藝術嗎？故選 automatically。
+
+@group 三、篇章結構
+@bank
+A: A study conducted by researchers at Princeton University showed the effects of this in rats.
+B: In some cases, the addition of harmful substances occurs before something even becomes food.
+C: In truth, almost everything we eat has in some way been altered in the manufacturing process, often to make it last longer.
+D: This could cause big trouble for the generations to come, since bacteria will keep evolving and could become impossible to kill.
+E: According to a study, processed food has been found to contribute to several health problems.
+
+@passage
+If you hear the term "processed food," images of things like potato chips and packaged cookies might be the only things that spring to mind. [[16]] This has been caused by globalization, as food is often in transit for a long time. Unfortunately, some of the things that we are adding to our food may be causing more problems than they're solving.
+
+One of the most controversial modern food additives is high fructose corn syrup (HFCS), a cheap sugar substitute. This may taste as sweet as the real thing, but it is not used by the body in the same way. The liver is more likely to store HFCS as fat rather than use it for energy. [[17]] One group was fed a diet that contained HFCS, while the other had sugar. Those in the HFCS group ended up putting on 48 percent more weight than the sugar group even though the calorie amount in the two diets was equal, showing that eating items with HFCS results in exaggerated weight gain. Not only does the consumption of large amounts of HFCS increase one's risk of obesity, but it also contributes to the development of heart disease and diabetes. If you want to avoid eating HFCS, you'll have to do more than pass on desserts; it's included in everything from soda to spaghetti sauce.
+
+[[18]] Years ago, farmers discovered that regularly giving their livestock small doses of antibiotics caused the animals to become bigger and heavier. Since this means that more money can be made when the meat is sold, the farming industry continues this practice today, despite the fact that it is partly responsible for a global health crisis. People so often come into contact with antibiotics nowadays that their excessive use around the world has led to the creation of superbugs. These bacteria don't respond to customary medical treatments, so new ways to fight them must be found. [[19]] The only way to halt the progression of this problem is to eat meats that are specifically labelled as being antibiotic-free.
+
+We have never had more convenient food choices available than we do today, but it comes at a price. It's important that we be cautious about what we eat, and that we always pay close attention to the ingredients in our food.
+@end
+
+Q 16 | bank | Unit 14
+stem: （第 16 格）請由方框中選出最適合的句子。
+= C
+~! 前句：一提到加工食品，大家只想到洋芋片、包裝餅乾；(C) In truth 轉折：其實幾乎所有食物都經過加工，常是為了保存更久。後句 This has been caused by globalization, as food is often in transit for a long time 正好解釋「為了保存更久」。
+
+Q 17 | bank | Unit 14
+stem: （第 17 格）請由方框中選出最適合的句子。
+= A
+~! 前句說肝臟較容易把 HFCS 存成脂肪；(A) 普林斯頓大學用老鼠做研究，證實 this 的影響；後句 One group … the other … 正是實驗的兩組。
+
+Q 18 | bank | Unit 14
+stem: （第 18 格）請由方框中選出最適合的句子。
+= B
+~! 本段主旨句：有些有害物質在東西「還沒成為食物之前」就加進去了；下文說農夫在牲畜活著時就餵抗生素，正是例子。
+
+Q 19 | bank | Unit 14
+stem: （第 19 格）請由方框中選出最適合的句子。
+= D
+~! 前句說超級細菌對一般療法沒反應，必須找新方法對付；(D) This 指此情況，細菌會持續演化、可能殺不死，對後代造成大麻煩；後句 The only way to halt the progression of this problem 接續。(E) 泛談加工食品造成健康問題的研究，是多餘選項。
+
+@group 四、閱讀測驗
+
+@passage
+Cultures around the world have special rituals to celebrate big events in personal development. These traditions are called rites of passage, and they mark important milestones in a person's journey through life. Many rites of passage have deep symbolic value for participants, and their social identities are significantly changed after completing the rituals.
+
+Some rites of passage include complicated feats or tests, while others are just a natural part of growing up. The most obvious example of the latter, also known as coming-of-age rites, is when a child reaches the age at which he or she has the legal rights and responsibilities of an adult. These include becoming old enough to vote in elections, serving in the military, or purchasing alcohol and tobacco. In the United States, 16-year-olds are eligible for a driver's license, so for American youths, the age of 16 symbolizes a beginning of independence. These young drivers no longer have to depend on their parents for transportation.
+
+Often, ceremonies are used to commemorate big changes in people's lives. High school and college graduations are major events that mark students' completion of different levels of education and signal their entry into the next stage. When an officer in the navy reaches a higher rank, he hosts a "wetting-down" party, at the end of which his fellow sailors throw him into the ocean (or at least pour water on his head). Similarly, Christians go through a water ceremony called baptism. Depending on the rules of the particular church, newborn infants or adults are immersed in water, which symbolizes purity and cleansing. After a person is baptized, they become a full member of the church. All of these traditions have existed for centuries and will most likely continue to do so.
+@end
+
+Q 20 | choice | Unit 14
+stem: What is the passage mainly about?
+A: How different cultures celebrate birthdays
+B: Customs relating to significant life changes
+C: Traditions celebrating people's physical growth
+D: Religious ceremonies involving young people
+= B
+~! 全文介紹「成年禮／通過儀式」(rites of passage)：標記人生重要里程碑的習俗，如成年、畢業、晉升、受洗。(A) 生日、(C) 身體成長、(D) 只談宗教儀式，都太偏狹。
+
+Q 21 | choice | Unit 14
+stem: According to the article, which of the following CANNOT be categorized as a rite of passage?
+A: A party for a recently promoted naval officer
+B: An overseas trip to another country
+C: A baptism of a child in a church
+D: A student graduating from university
+= B
+~! 第 3 段舉出海軍軍官晉升的 wetting-down party (A)、受洗 (C)、畢業 (D)；文中沒有提到出國旅行。
+
+Q 22 | choice | Unit 14
+stem: Which of the following is closest in meaning to the word "commemorate" in the third paragraph?
+A: Impose
+B: Celebrate
+C: Tolerate
+D: Symbolize
+= B
+~! ceremonies are used to commemorate big changes in people's lives：用典禮來「紀念、慶祝」人生重大改變；與首句 special rituals to celebrate big events 呼應，故選 Celebrate。
+
+Q 23 | choice | Unit 14
+stem: Why would a sailor be thrown into the ocean by other sailors, according to the article?
+A: Because he is being trained
+B: Because he is being baptized
+C: Because he has been promoted
+D: Because he has broken a rule
+= C
+~! 第 3 段 When an officer in the navy reaches a higher rank, he hosts a "wetting-down" party, at the end of which his fellow sailors throw him into the ocean。(B) 受洗是基督徒的另一種水的儀式，不是被同袍丟進海裡。
+
+@group 五、混合題
+
+@passage
+The year is 2030. You're in a sleek pod-like capsule that's levitating inside a low-pressure steel tube and accelerating across the country at speeds of more than 600 miles per hour. This is Hyperloop, the futuristic transportation method pitched by Elon Musk, drawing on 100-year-old principles updated for the 21st century.
+
+Big companies are investing serious money into projects to get Hyperloop off the ground, and advocates say the technology's more sustainable than aviation and significantly faster than high-speed trains. For all its futuristic claims, Hyperloop's roots lie well in the past. It isn't a new concept, because the concept of vacuum transportation's been around for quite some time. Isambard Kingdom Brunel, a pioneering British engineer, experimented with using compressed air to transport carriages in the late 1800s.
+
+Despite Brunel's efforts, it was more than a century before Musk premiered his futuristic transportation concept. In 2013, he described Hyperloop as "a cross between a Concorde, a rail gun and an air hockey table." There's no denying the appeal of Hyperloop—for one thing, it's pretty cool. The idea of whisking passengers across the country at super high speed in a levitating tube is an impressive idea. All the pods we've seen so far are sleek, streamlined structures that wouldn't look out of place in a futuristic sci-fi movie.
+
+Then there's the speed. Hyperloop will enable people to go from one city to another at a max speed of 670 miles per hour. It holds benefits over air travel because Hyperloop will depart more frequently. Hyperloop is intended to be affordable too. The various companies involved in developing the technology also say they plan for the service to be a mass transit system with ticket prices more comparable to railways than aviation.
+@end
+
+Q 24 | choice | Unit 14
+stem: What medium is used to activate the Hyperloop?
+  （附圖：四個元素圖示）
+A: WATER
+B: FIRE
+C: AIR
+D: EARTH
+= C
+~! 第 2 段：Hyperloop 屬於「真空運輸」概念，源自 Brunel 用 compressed air（壓縮空氣）推動車廂的實驗；首段也說膠囊在 low-pressure（低氣壓）管中懸浮前進。與空氣（氣壓）有關，故選 AIR。
+
+Q 25 | choice | Unit 14
+stem: Based on the information given in the passage, how might the Hyperloop look?
+  （A）纜車：吊在纜線上的車廂。
+  （B）高速列車：行駛在地面軌道上。
+  （C）超音速客機（像協和號）。
+  （D）管子裡的流線型車廂：在透明圓形管道中行駛的膠囊列車。
+  （以上依書中圖片描述）
+A: (A)
+B: (B)
+C: (C)
+D: (D)
+= D
+~! 首段 a sleek pod-like capsule that's levitating inside a low-pressure steel tube；第 3 段 sleek, streamlined structures。在管子裡行駛的流線型膠囊車廂，故選 (D)。
+
+Q 26 | fill | 26a
+stem: The following table outlines the benefits of Hyperloop. Use information from the passage to fill in the blanks.
+  Environment — It is more sustainable than ___a.___.
+  Economy — Its prices are ___b.___ to railways.
+  Convenience — It departs ___c.___ than airplanes.
+  Mobility — It is faster than ___d.___.
+  a. ______
+= aviation | air travel | airplanes | planes
+~! 第 2 段 advocates say the technology's more sustainable than aviation。
+
+Q 27 | fill | 26b
+stem: b. Its prices are ______ to railways.
+= comparable | more comparable | similar
+~! 第 4 段 ticket prices more comparable to railways than aviation。
+
+Q 28 | fill | 26c
+stem: c. It departs ______ than airplanes.
+= more frequently | more often
+~! 第 4 段 It holds benefits over air travel because Hyperloop will depart more frequently。
+
+Q 29 | fill | 26d
+stem: d. It is faster than ______.
+= high-speed trains | high speed trains
+~! 第 2 段 significantly faster than high-speed trains。
+
+Q 30 | fill | 27
+stem: How did Elon Musk describe the concept of Hyperloop? Copy a sentence from the passage.
+= In 2013, he described Hyperloop as "a cross between a Concorde, a rail gun and an air hockey table." | In 2013, he described Hyperloop as a cross between a Concorde, a rail gun and an air hockey table. | He described Hyperloop as "a cross between a Concorde, a rail gun and an air hockey table."
+~! 第 3 段 In 2013, he described Hyperloop as "a cross between a Concorde, a rail gun and an air hockey table."（協和號超音速客機、軌道砲與空氣曲棍球桌的綜合體）。
