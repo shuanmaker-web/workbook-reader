@@ -99,3 +99,206 @@ input.response{min-height:46px}.tag-derived{display:inline-block;font-size:10px;
 .qdock .qstem{font-size:calc(var(--reading) - 2px)}
 @media(max-width:680px){.qdock{bottom:var(--navh,64px)}.qdock-body{padding:12px 16px 16px}.qdock-meta{gap:6px}}
 body.has-qdock .bottom{z-index:30}
+
+
+/* =====================================================================
+   v15: Reading Lab editorial theme
+   (paper background, 1px black hairlines, square corners, mono labels,
+   orange accent) — same look as Reading Lab v16+.
+   ===================================================================== */
+:root{--accent:#ff4a1c;--bg:#efeee7;--paper:#f7f6f0;--ink:#111;--muted:#555;--green:#111;--lime:#ff4a1c;--line:#111;--wash:#e6e4d8;--hov:#e6e4d8;--shadow:none;
+ --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+ --sans:"Inter Tight","Helvetica Neue",Helvetica,Arial,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink)}
+button{border:1px solid var(--line);border-radius:0;background:transparent}
+button:hover:not(:disabled){background:var(--hov)}
+button:focus-visible,a:focus-visible,.word:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.primary,.primary:hover:not(:disabled){background:#111;color:var(--bg);border-color:#111;font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.primary:hover:not(:disabled){background:var(--accent);color:#111}
+
+/* header — big uppercase wordmark + hairline cells */
+.top{height:auto;min-height:68px;padding:0;align-items:stretch;background:var(--bg);border-bottom:1px solid #111}
+.brand{padding:max(12px,env(safe-area-inset-top)) 28px 12px;border-right:1px solid #111;gap:0;font-size:clamp(24px,3.4vw,40px);line-height:.92;font-weight:800;letter-spacing:-.045em;text-transform:uppercase}
+.brand-icon{display:none}
+.brand small{display:none}
+.top-right{gap:0;align-items:stretch}
+.connection{display:flex;align-items:center;padding:0 22px;border-left:1px solid #111;font:600 11px var(--mono);letter-spacing:.1em;color:#111;text-transform:uppercase}
+.connection:before{width:7px;height:7px;background:#aaa}
+.connection.ready:before{background:var(--accent)}
+.top .iconbtn{border:0;border-left:1px solid #111;padding:0 24px;min-height:56px;font:600 12px var(--mono);letter-spacing:.1em}
+.top .iconbtn:hover{background:#111;color:var(--bg)}
+
+/* layout + sidebar */
+.layout{gap:40px;padding:30px 28px 130px}
+aside{top:98px;height:calc(100dvh - 130px)}
+.side-caption,.eyebrow,.unit-caption,.article-label,.qnum,.progress-label{font:600 11px var(--mono);letter-spacing:.14em;color:#111;text-transform:uppercase}
+.side-caption:before,.unit-caption:before{content:"/ ";color:var(--accent)}
+#chapterList{gap:0;border-top:1px solid #111}
+.chapter{border-radius:0;border-bottom:1px solid #111;color:#111;padding:11px 12px}
+.chapter:hover{background:var(--hov)}
+.chapter .num{font:600 12px var(--mono);color:var(--accent);opacity:1}
+.chapter b{font-weight:700}
+.chapter.active{background:#111;color:var(--bg)}
+.chapter.active .num{color:var(--accent)}
+.side-footer{border-top:1px solid #111;font:600 10px/1.9 var(--mono);letter-spacing:.06em;color:#111b}
+
+/* hero → bordered editorial block */
+.hero{background:transparent;color:#111;border:1px solid #111;border-radius:0;box-shadow:none;padding:26px 28px}
+.hero:after{display:none}
+.hero .eyebrow{color:#111}
+.hero .eyebrow:before{content:"● ";color:var(--accent);font-size:9px;vertical-align:1px}
+.hero h1{font-size:clamp(28px,3.6vw,42px);line-height:1.1;font-weight:800;letter-spacing:-.035em;margin:12px 0 10px}
+.hero p,.hero-lead{color:#111c}
+.pill{border:1px solid #111;border-radius:0;color:#111;font:600 10.5px var(--mono);letter-spacing:.06em;padding:4px 9px}
+.hero .pill:first-child{background:var(--accent);color:#111;border-color:#111}
+
+/* tabs, chips, switchers */
+.gtab,.filters button,.unit-chip,.sourcebtn{border:1px solid #111;border-radius:0;background:transparent;color:#111;font:600 12px var(--mono);letter-spacing:.06em}
+.gtab.active,.filters .active,.gtab.active:hover,.filters .active:hover{background:#111;color:var(--bg);border-color:#111}
+.kind-tabs{background:transparent;border:1px solid #111;border-radius:0;padding:0;gap:0}
+.kind-tab{border:0;border-right:1px solid #111;border-radius:0;color:#111;font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.kind-tab:last-child{border-right:0}
+.kind-tab small{background:transparent;border:1px solid currentColor;border-radius:0;opacity:.8}
+.kind-tab.active,.kind-tab.active:hover{background:#111;color:var(--bg)}
+.kind-tab.active small{background:transparent}
+.unit-chip:hover{border-color:#111}
+.unit-chip.active,.unit-chip.active:hover{background:var(--accent);border-color:#111;color:#111}
+.sectionbar h2,.groupbar h2{font-size:17px;font-weight:800;letter-spacing:-.01em;color:#111}
+
+/* cards: paper panels with hairlines, no shadow */
+.reading-card,.qcard,.analysis-card,.empty,.word-row,.entry,.toc-row,.navrow a,.resume-card,dialog{background:var(--paper);border:1px solid #111;border-radius:0;box-shadow:none}
+.passage,.qstem,.option,.analysis-card .answer-full,.analysis-card .qexcerpt,.text-answer,.response,.bank-list,.dock-body,.chip,.entry .ex,.entry .boxed,.trans-answer .alts{font-family:var(--sans)}
+.passage{line-height:1.75}
+.qstem{font-weight:600}
+.word:hover,.word.tapped{background:var(--accent);color:#111}
+.blank{border:1px solid #111;border-radius:0;background:#fff;color:#111;font:700 12px var(--mono);padding:0 7px;min-width:44px}
+.gap-answer{background:var(--accent);color:#111;border-radius:0;font:700 15px var(--sans)}
+.qtop{border-bottom:1px dashed #111;padding-bottom:10px}
+.answer-tag{background:#111;color:var(--bg);border-radius:0;font:600 11px var(--mono);letter-spacing:.06em}
+
+/* options */
+.option,.chip{border:1px solid #111;border-radius:0;background:var(--bg);color:#111}
+.option:hover:not(:disabled),.chip:hover:not(:disabled){background:var(--hov)}
+.option .letter,.chip .letter{font:700 12px var(--mono);color:#111}
+.option.selected,.chip.selected,.option.selected:hover,.chip.selected:hover{background:var(--accent);border-color:#111;color:#111}
+.option.correct,.chip.correct,.option.correct:hover,.chip.correct:hover{background:#bbf7d0;border-color:#111;color:#111}
+.option.wrong,.chip.wrong,.option.wrong:hover,.chip.wrong:hover{background:#fecaca;border-color:#111;color:#111}
+.reveal,.to-analysis{font:600 11px var(--mono);letter-spacing:.08em;color:#111;text-transform:uppercase}
+.to-analysis:after{color:var(--accent)}
+
+/* answer / note blocks — orange rule on the left like Reading Lab tips */
+.text-answer,.overview,.entry .ex,.entry .boxed,.lock-note,.trans-switch{background:#fff;border:0;border-left:3px solid var(--accent);border-radius:0}
+.response,.search{background:var(--paper);border:1px solid #111;border-radius:0}
+.note-tag,.exp-tag,.tag-derived,.entry .boxed .src{border-radius:0;font:600 10px var(--mono);letter-spacing:.06em;border:1px solid #111;background:transparent;color:#111}
+.tag-derived{background:#fde68a}
+.analysis-card h3{font-size:15px;font-weight:800}
+.analysis-card .explain{color:#111c}
+.notebox{border-top:1px dashed #111;color:#111b}
+.navrow a:hover{background:var(--hov)}
+
+/* words */
+.entry h3,.word-row h3{font:800 21px var(--sans);letter-spacing:-.01em}
+.entry .phrases b{font:700 15px var(--sans)}
+.starbtn{border:0}
+.starbtn:hover{background:transparent!important}
+
+/* home + book contents: hairline grid with [01] counters */
+.book-grid{gap:0;border-top:1px solid #111;border-left:1px solid #111;counter-reset:bk}
+.book-card{border:0;border-right:1px solid #111;border-bottom:1px solid #111;border-radius:0;box-shadow:none;background:transparent;counter-increment:bk}
+.book-card:hover{background:var(--paper)}
+.book-num{font:600 12px var(--mono);color:var(--accent);letter-spacing:.08em}
+.book-body b{font-size:24px;font-weight:800;letter-spacing:-.03em}
+.book-meta{font:600 11px var(--mono);letter-spacing:.06em;color:#111b}
+.book-resume{background:transparent;border:1px solid #111;border-radius:0;color:#111;font:600 11px var(--mono)}
+.book-go{color:#111}
+.book-card.is-empty{opacity:.55}
+.plan-list span{border:1px dashed #111;border-radius:0}
+.resume-card{background:#111;color:var(--bg);border-color:#111}
+.resume-card span{font:600 11px var(--mono);letter-spacing:.12em;color:var(--accent)}
+.resume-card small{color:#efeee7bb}
+.resume{background:var(--accent);color:#111;border-radius:0;font:600 12px var(--mono)}
+.toc{gap:0;border-top:1px solid #111}
+.toc-row{border-top:0}
+.toc-row:hover{background:#fff}
+.toc-main b{font-weight:800}
+.toc-side{border-left:1px solid #111;font:600 11px var(--mono);letter-spacing:.08em;color:#111}
+.progress-track{background:#11111122}.progress-fill{background:var(--accent)}
+
+/* bank dock + question dock */
+.bank-dock,.qdock{background:var(--paper);border:1px solid #111;border-radius:0;box-shadow:none}
+.qdock{border-width:1px 0 0}
+.dock-toggle,.qdock-toggle{background:var(--bg);border-bottom:1px solid #111;color:#111;font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.dock-opt b,.bank-list b{font:700 12px var(--mono);color:#111}
+.qdock-nav{border:1px solid #111;border-radius:0}
+.qdock-pos{font:600 11px var(--mono);color:#111}
+
+/* bottom nav: square strip, active = black + orange dot */
+.bottom{background:var(--bg);border:1px solid #111;border-radius:0;padding:0;box-shadow:none;bottom:18px}
+.bottom a{border-radius:0;border-right:1px solid #111;color:#111;font:600 12px var(--mono);letter-spacing:.08em;padding:12px 24px}
+.bottom a:last-child{border-right:0}
+.bottom a:hover{background:var(--hov)}
+.bottom a span{font-size:17px}
+.bottom a.active,.bottom a.active:hover{background:#111;color:var(--bg)}
+.bottom a.active:before{content:"●";color:var(--accent);font-size:8px}
+
+/* popups */
+#wordTip,#toast{background:#111;color:var(--bg);border-radius:0;box-shadow:none}
+#wordTip strong{color:var(--accent);font:800 18px var(--sans)}
+#toast{font:600 12px var(--mono);letter-spacing:.04em}
+dialog{border-radius:0}
+dialog::backdrop{background:#1118;backdrop-filter:none}
+.dialog-head{border-bottom:1px solid #111;padding-bottom:12px}
+.dialog-head h2{font-weight:800;letter-spacing:-.02em}
+.settingrow button{min-width:52px;font:600 13px var(--mono)}
+.switch input,.settingrow input{accent-color:#111}
+#source img{border:1px solid #111}
+.mobile-chapters{border:1px solid #111;border-radius:0;background:var(--paper)}
+
+/* dark (夜間閱讀): ink background, paper hairlines, same orange accent */
+.dark{--bg:#141414;--paper:#1d1d1b;--ink:#efeee7;--muted:#b5b3a8;--line:#efeee7;--wash:#2a2a27;--hov:#2a2a27;--green:#efeee7}
+.dark body,body.dark{color:var(--ink)}
+.dark .top,.dark .brand,.dark .connection,.dark .top .iconbtn,.dark .chapter,.dark #chapterList,.dark .side-footer,.dark .hero,.dark .pill,
+.dark .gtab,.dark .filters button,.dark .unit-chip,.dark .sourcebtn,.dark .kind-tabs,.dark .kind-tab,.dark .reading-card,.dark .qcard,.dark .analysis-card,
+.dark .empty,.dark .word-row,.dark .entry,.dark .toc,.dark .toc-row,.dark .toc-side,.dark .navrow a,.dark .option,.dark .chip,.dark .blank,.dark .qtop,
+.dark .bank-dock,.dark .qdock,.dark .dock-toggle,.dark .qdock-toggle,.dark .qdock-nav,.dark .bottom,.dark .bottom a,.dark .book-grid,.dark .book-card,
+.dark .book-resume,.dark .response,.dark .search,.dark dialog,.dark .dialog-head,.dark .notebox,.dark .note-tag,.dark .exp-tag,.dark .mobile-chapters{border-color:#efeee7}
+.dark .connection,.dark .side-caption,.dark .eyebrow,.dark .unit-caption,.dark .article-label,.dark .qnum,.dark .chapter,.dark .hero,.dark .hero .eyebrow,.dark .pill,
+.dark .gtab,.dark .filters button,.dark .unit-chip,.dark .sourcebtn,.dark .kind-tab,.dark .option,.dark .chip,.dark .option .letter,.dark .chip .letter,
+.dark .reveal,.dark .to-analysis,.dark .toc-side,.dark .bottom a,.dark .book-go,.dark .book-resume,.dark .qdock-pos,.dark .dock-opt b,.dark .bank-list b,
+.dark .dock-toggle,.dark .qdock-toggle,.dark .sectionbar h2,.dark .groupbar h2,.dark .note-tag,.dark .exp-tag{color:var(--ink)}
+.dark .hero p,.dark .hero-lead,.dark .analysis-card .explain,.dark .side-footer,.dark .book-meta{color:#efeee7bb}
+.dark .chapter.active,.dark .gtab.active,.dark .filters .active,.dark .kind-tab.active,.dark .bottom a.active,.dark .answer-tag,.dark .resume-card,.dark .top .iconbtn:hover{background:#efeee7;color:#111}
+.dark .chapter.active .num{color:var(--accent)}
+.dark .resume-card small{color:#111b}
+.dark .text-answer,.dark .overview,.dark .entry .ex,.dark .entry .boxed,.dark .lock-note,.dark .trans-switch,.dark .blank{background:#232320;color:var(--ink)}
+.dark .option.selected,.dark .chip.selected,.dark .unit-chip.active,.dark .hero .pill:first-child,.dark .word:hover,.dark .word.tapped,.dark .gap-answer{background:var(--accent);color:#111}
+.dark .option.correct,.dark .chip.correct,.dark .qcard .option.correct{background:#bbf7d0;color:#111}
+.dark .option.wrong,.dark .chip.wrong{background:#fecaca;color:#111}
+.dark .primary{background:#efeee7;color:#111}
+.dark .tag-derived{background:#fde68a;color:#111}
+.dark #wordTip,.dark #toast{background:#efeee7;color:#111}
+.dark #wordTip strong{color:#c2410c}
+
+@media(max-width:900px){.layout{gap:24px;padding:24px 20px 120px}.brand{padding-left:20px;padding-right:20px}}
+@media(max-width:680px){
+ .top{min-height:56px;height:auto}
+ .brand{font-size:22px;padding:max(10px,env(safe-area-inset-top)) 16px 10px}
+ .connection{padding:0 12px;font-size:9px;max-width:none}
+ .top .iconbtn{padding:0 16px;min-height:52px}
+ .layout{padding:20px 14px 120px}
+ .hero{padding:20px}
+ .bottom{bottom:0;border-width:1px 0 0;padding:0 0 env(safe-area-inset-bottom)}
+ .bottom a{padding:9px 4px;font-size:10px;letter-spacing:.04em}
+ .bottom a.active:before{display:none}
+ .reading-card,.qcard,.analysis-card{border-radius:0}
+}
+/* v15 fit-ups: keep the sidebar switcher inside its column; CJK in mono labels needs less tracking */
+.kind-tab{min-width:0;padding:8px 4px;gap:4px;font-size:10.5px;letter-spacing:.03em}
+.kind-tab small{border:0;padding:0;font-size:10px}
+.kind-tab small:before{content:"(";}.kind-tab small:after{content:")"}
+.pill,.gtab,.unit-chip,.answer-tag,.book-resume,.toc-side,.bottom a,.reveal,.to-analysis,.connection,#toast,.qdock-pos,.dock-toggle,.qdock-toggle{letter-spacing:.02em}
+aside{overflow-x:hidden}
+.dark .hero,.dark .chapter.active .num{background:transparent}
+.dark .chapter.active{background:#efeee7}
+.kind-tab{font-size:10px;letter-spacing:0;overflow:hidden;white-space:nowrap}
+.kind-tabs{grid-auto-columns:auto}
