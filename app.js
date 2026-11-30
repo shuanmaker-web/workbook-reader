@@ -3,7 +3,7 @@
    items: group | entries | bank | passage | q   (q.type: choice | multi | bank | fill | trans)
    Translation (trans) questions: students answer on paper; the app only offers a "看參考答案" button,
    controlled by a teacher switch (state.transOn, remembered in localStorage). */
-const CACHE='workbook-reader-v16'; // keep in sync with sw.js
+const CACHE='workbook-reader-v17'; // keep in sync with sw.js
 const STORE='workbook-reader-v1';
 const exam=window.EXAM,dict=window.DICTIONARY||{};
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -44,6 +44,15 @@ const bookUnits=b=>exam.units.filter(u=>(u.book||books[0].id)===b.id);
 const bookSections=b=>exam.sections.filter(s=>bookOf(s)===b);
 const lastSection=b=>{const secs=bookSections(b);return secs.find(s=>s.id===state.bookSection[b.id])||secs[0]};
 const isLesson=()=>mode==='read'||mode==='analysis';
+/* reading-page layouts:
+   passage mode (綜合測驗、篇章結構、閱讀測驗…): passages in the page, questions answered only in the bottom 作答區
+   solo mode (試題演練、Level 3–5…, no passage): one question at a time in the page, styled like the 作答區, no bottom dock
+   list mode (翻譯、寫作): unchanged question list */
+const hasPassage=s=>s.items.some(i=>i.t==='passage');
+const isPassageMode=s=>hasPassage(s)&&questions(s).length>0;
+const isSolo=s=>!hasPassage(s)&&questions(s).length>0&&!questions(s).some(isTrans);
+exam.sections.forEach(s=>{let p=-1,g='';s.items.forEach((it,i)=>{if(it.t==='passage')p=i;if(it.t==='group')g=it.title;if(it.t==='q'){it.pidx=p;it.group=g}})});
+let lockScrollUntil=0;
 /* unit switcher: a book's units are grouped by kind ('unit' | 'trans'); the sidebar shows one unit at a time */
 const KINDS=[['unit','Units'],['trans','Translation'],['write','Writing']];
 const kindOf=u=>u&&(u.kind==='trans'||u.kind==='write')?u.kind:'unit';
@@ -55,7 +64,7 @@ const chipLabel=u=>{const m=u.title.match(/^Unit\s+(.+)$/);return m?m[1]:u.title
 
 /* ---------- section chrome ---------- */
 function chapterSelect(){const opts=bookUnits(book).map(u=>{const secs=exam.sections.filter(s=>s.unit===u.id);if(!secs.length)return '';return `<optgroup label="${esc(u.title)}">${secs.map(s=>`<option value="${s.id}" ${s.id===section.id?'selected':''}>${esc(s.title)}　${esc(s.range)}</option>`).join('')}</optgroup>`}).join('');return `<select class="mobile-chapters" id="chapterSelect" aria-label="選擇單元">${opts}</select>`}
-function hero(analysis=false){const nq=questions(section).length,ne=section.items.filter(i=>i.t==='entries').reduce((n,i)=>n+i.list.length,0);return `<section class="hero"><div class="eyebrow">${esc(book.title)} · ${analysis?'TEACHER’S DESK / 解析備課':esc((unitOf(section.unit)||{}).title||'WORKBOOK').toUpperCase()}</div><h1>${esc(section.english)}</h1><div class="pillrow"><span class="pill">${esc(section.title)}</span><span class="pill">${esc(section.range)}</span>${nq?`<span class="pill">${nq} 題</span>`:''}${ne?`<span class="pill">${ne} 個單字／片語</span>`:''}</div></section>${unitSwitch('mobile-switch')}${chapterSelect()}`}
+function hero(analysis=false,tabs=''){const u=unitOf(section.unit);return `<section class="hero lesson" id="lessonHero"><div class="eyebrow">${esc(book.title)} · ${esc((u||{}).title||'WORKBOOK').toUpperCase()} · ${esc(section.title)}${analysis?' · 解析備課':''}</div><h1>${esc(section.english)}</h1>${tabs}</section>${unitSwitch('mobile-switch')}${chapterSelect()}`}
 function navrow(){const secs=bookSections(book),i=secs.indexOf(section),prev=secs[i-1],next=secs[i+1];return `<div class="navrow">${prev?`<a href="#${mode}/${prev.id}">← ${esc(prev.title)}</a>`:`<a href="#book/${book.id}">← ${esc(book.title)} 目錄</a>`}${next?`<a href="#${mode}/${next.id}">${esc(next.title)} →</a>`:'<a href="#home">回到首頁，換一本書 →</a>'}</div>`}
 function transSwitch(){return hasTrans(section)?`<div class="trans-switch"><span class="hint">老師可在這裡決定要不要顯示翻譯參考答案與範文。</span><label class="switch"><input type="checkbox" id="transToggle" ${state.transOn?'checked':''}>顯示參考答案</label></div>`:''}
 
@@ -90,7 +99,7 @@ function renderQuestion(q){const s=section,key=qkey(s,q),revealed=isRevealed(s,q
  return `<article class="qcard" id="q-${key}"><div class="qtop"><span class="qnum">${esc(qLabel(q))}</span>${tag?`<span class="answer-tag">${esc(tag)}</span>`:''}</div><div class="qstem">${text(q.stem,s)}</div>${q.type==='multi'?'<p class="hint">本題為多選。</p>':''}${body}<div class="qactions">${showBtn?`<button class="reveal" data-reveal="${key}">${revealed?'收起答案 ↑':isWrite(q)?'看範文 ↓':isTrans(q)?'看參考答案 ↓':'顯示答案 ↓'}</button>`:`<span class="hint">${!q.ans?'學生在紙上寫作（本題沒有範文）':'參考答案已關閉'}</span>`}${showBtn&&!isTrans(q)?`<a class="to-analysis" href="#analysis/${s.id}/${q.n}">查看解析 ↗</a>`:'<span></span>'}</div></article>`}
 /* compact version of a question rendered inside the fixed bottom dock, with prev/next jump controls */
 function renderDockQuestion(key){const hit=qIndex[key];if(!hit||hit.s!==section)return '';const{s,q}=hit,revealed=isRevealed(s,q),{body,tag}=questionBody(q);
- const showBtn=canSee(q)&&!!q.ans,qs=questions(s),idx=qs.findIndex(x=>x.n===q.n),prevK=idx>0?qkey(s,qs[idx-1]):'',nextK=idx<qs.length-1?qkey(s,qs[idx+1]):'';
+ const showBtn=canSee(q)&&!!q.ans,qs=navList(),idx=qs.findIndex(x=>x.n===q.n),prevK=idx>0?qkey(s,qs[idx-1]):'',nextK=idx<qs.length-1?qkey(s,qs[idx+1]):'';
  return `<div class="qdock-card">
   <div class="qdock-top">
    <button type="button" class="qdock-nav" data-dock-jump="${esc(prevK)}" ${prevK?'':'disabled'} aria-label="上一題">‹</button>
@@ -100,25 +109,32 @@ function renderDockQuestion(key){const hit=qIndex[key];if(!hit||hit.s!==section)
   <div class="qstem">${text(q.stem,s)}</div>${q.type==='multi'?'<p class="hint">本題為多選。</p>':''}${body}
   <div class="qactions">${showBtn?`<button class="reveal" data-reveal="${key}">${revealed?'收起答案 ↑':isWrite(q)?'看範文 ↓':isTrans(q)?'看參考答案 ↓':'顯示答案 ↓'}</button>`:`<span class="hint">${!q.ans?'學生在紙上寫作（本題沒有範文）':'參考答案已關閉'}</span>`}${showBtn&&!isTrans(q)?`<a class="to-analysis" href="#analysis/${s.id}/${q.n}">查看解析 ↗</a>`:'<span></span>'}</div>
  </div>`}
-function renderItem(it){switch(it.t){case 'group':return `<div class="sectionbar groupbar"><h2>${esc(it.title)}</h2></div>`;case 'entries':return it.list.map(renderEntry).join('');case 'bank':return renderBank(it);case 'passage':return `<div class="reading-card"><div class="article-label">THE PASSAGE / 文章</div><div class="passage">${it.paras.map(p=>`<p>${text(p,section,true)}</p>`).join('')}</div></div>`;case 'q':return renderQuestion(it)}return ''}
+function renderItem(it){switch(it.t){case 'group':return `<div class="sectionbar groupbar"><h2>${esc(it.title)}</h2></div>`;case 'entries':return it.list.map(renderEntry).join('');case 'bank':return renderBank(it);case 'passage':return `<div class="reading-card" id="p-${section.id}-${section.items.indexOf(it)}" data-pidx="${section.items.indexOf(it)}"><div class="article-label">THE PASSAGE / 文章</div><div class="passage">${it.paras.map(p=>`<p>${text(p,section,true)}</p>`).join('')}</div></div>`;case 'q':return renderQuestion(it)}return ''}
 function answeredCount(s){return questions(s).filter(q=>{const k=qkey(s,q);return q.type==='fill'?(state.drafts[k]||'').trim():state.picks[k]}).length}
 function groupSegments(s){const pre=[],segs=[];let cur=null;for(const it of s.items){if(it.t==='group'){cur={title:it.title,items:[]};segs.push(cur)}else if(cur)cur.items.push(it);else pre.push(it)}return{pre,segs}}
 const gtabLabel=t=>String(t).replace(/^[一二三四五六七八九十]+、\s*/,'');
 function renderBankDock(b){const short=b.opts.every(o=>o.length<=24);return `<div class="bank-dock ${short?'short':'long'}" id="bankDock"><button class="dock-toggle" id="dockToggle" aria-expanded="true"><span>選項${short?'（單字庫）':'（句庫）'}</span><span class="dock-caret">▾</span></button><div class="dock-body">${b.opts.map((o,i)=>`<div class="dock-opt"><b>${String.fromCharCode(65+i)}</b><span>${wordify(o)}</span></div>`).join('')}</div></div>`}
 /* fixed bottom dock: mirrors whichever question is currently in view, so students don't scroll between the passage and the answer options */
-function renderQDock(){const qs=questions(section);if(!qs.length)return '';
- if(!activeQKey||!qIndex[activeQKey]||qIndex[activeQKey].s!==section)activeQKey=qkey(section,qs[0]);
+function readTab(){const {pre,segs}=groupSegments(section),hasTabs=segs.length>=2;if(!state.groupTab)state.groupTab={};
+ let tab=hasTabs?(state.groupTab[section.id]??'all'):'all';if(tab!=='all'&&!(tab>=0&&tab<segs.length))tab='all';return{pre,segs,hasTabs,tab}}
+function tabItems(){const{pre,segs,tab}=readTab();return tab==='all'?section.items:pre.concat(segs[tab].items)}
+function navList(){return mode==='read'?tabItems().filter(i=>i.t==='q'):questions(section)}
+function renderQDock(){const qs=navList();if(!qs.length)return '';
+ if(!activeQKey||!qIndex[activeQKey]||qIndex[activeQKey].s!==section||!qs.includes(qIndex[activeQKey].q))activeQKey=qkey(section,qs[0]);
  return `<div class="qdock ${dockCollapsed?'collapsed':''}" id="qDock"><button type="button" class="qdock-toggle" id="qDockToggle" aria-expanded="${!dockCollapsed}"><span>${dockCollapsed?'展開作答區 ▴':'收起作答區 ▾'}</span></button><div class="qdock-body">${renderDockQuestion(activeQKey)}</div></div>`}
+function soloKey(){const qs=navList(),k=(state.soloQ||{})[section.id];return qs.some(q=>qkey(section,q)===k)?k:(qs[0]?qkey(section,qs[0]):'')}
+function renderSolo(){const key=soloKey();if(!key)return '';activeQKey=key;const q=qIndex[key].q;
+ return `<section class="qsolo" id="qSolo">${q.group?`<div class="article-label">${esc(gtabLabel(q.group))}</div>`:''}${renderDockQuestion(key)}</section>`}
 function renderRead(){const nq=questions(section).length,done=answeredCount(section);
- const {pre,segs}=groupSegments(section),hasTabs=segs.length>=2;
- if(!state.groupTab)state.groupTab={};
- let tab=hasTabs?(state.groupTab[section.id]??'all'):'all';
- if(tab!=='all'&&!(tab>=0&&tab<segs.length))tab='all';
- const tabbar=hasTabs?`<div class="grouptabs"><button class="gtab ${tab==='all'?'active':''}" data-gtab="all">全部</button>${segs.map((g,i)=>`<button class="gtab ${tab===i?'active':''}" data-gtab="${i}">${esc(gtabLabel(g.title))}</button>`).join('')}</div>`:'';
- let bodyHtml,dock='';
- if(tab==='all'){bodyHtml=section.items.map(renderItem).join('')}
- else{const seg=segs[tab],bank=seg.items.find(it=>it.t==='bank'),flow=seg.items.filter(it=>it.t!=='bank');bodyHtml=pre.map(renderItem).join('')+flow.map(renderItem).join('');if(bank)dock=renderBankDock(bank)}
- return `${hero()}${tabbar}<div class="toolbar"><span class="hint">✦ 點單字查義 · 點選項作答</span>${nq?`<label class="switch"><input type="checkbox" id="showAll" ${showAll?'checked':''}>顯示全部答案</label>`:''}</div>${transSwitch()}${section.overview?`<div class="overview">${esc(section.overview)}</div>`:''}${section.pages&&section.pages.length?`<div class="sectionbar"><span></span><button class="sourcebtn" id="openSource">原書頁面核對 ↗</button></div>`:''}${nq?`<div class="progress-label">已作答 ${done} / ${questions(section).filter(q=>!isTrans(q)).length} 題</div>`:''}${bodyHtml}${dock}${navrow()}<div class="notebox">${esc(exam.notice||'')}</div>${renderQDock()}`}
+ const {segs,hasTabs,tab}=readTab(),items=tabItems();
+ const tabbar=hasTabs?`<div class="grouptabs">${[['all','全部'],...segs.map((g,i)=>[i,gtabLabel(g.title)])].map(([v,l])=>`<button class="gtab ${tab===v?'active':''}" data-gtab="${v}">${esc(l)}</button>`).join('')}</div>`:'';
+ const solo=isSolo(section),pmode=isPassageMode(section);
+ const bodyHtml=solo?items.filter(it=>it.t==='entries').map(renderItem).join('')+renderSolo()
+  :pmode?items.filter(it=>it.t!=='q').map(renderItem).join('')
+  :items.map(renderItem).join('');
+ const intro=`${section.overview?`<div class="overview">${esc(section.overview)}</div>`:''}${section.pages&&section.pages.length?`<div class="sectionbar"><span></span><button class="sourcebtn" id="openSource">原書頁面核對 ↗</button></div>`:''}`;
+ const hint=solo?'✦ 點單字查義 · 用 ‹ › 換題':pmode?'✦ 點單字查義 · 點空格或在下方作答區作答':'✦ 點單字查義 · 點選項作答';
+ return `${hero(false,tabbar)}<div class="toolbar"><span class="hint">${hint}</span>${nq?`<label class="switch"><input type="checkbox" id="showAll" ${showAll?'checked':''}>顯示全部答案</label>`:''}</div>${transSwitch()}${solo?'':intro}${nq?`<div class="progress-label">已作答 ${done} / ${questions(section).filter(q=>!isTrans(q)).length} 題</div>`:''}${bodyHtml}${solo?intro:''}${navrow()}<div class="notebox">${esc(exam.notice||'')}</div>${solo?'':renderQDock()}`}
 
 /* ---------- analysis ---------- */
 function renderAnalysisQ(q){const s=section,key=qkey(s,q),hide=isTrans(q)&&!state.transOn;let ctx=q.type==='bank'||/^（第/.test(q.stem)?blankContext(s,q):'';const excerpt=ctx?wordify(ctx):text(q.stem,s);
@@ -141,7 +157,7 @@ function renderWords(){const all=Object.values(state.words),starred=all.filter(w
 function wordRows(){const list=Object.values(state.words).filter(w=>(wordFilter!=='star'||w.star)&&(!search||`${w.word} ${w.meaning}`.toLowerCase().includes(search.toLowerCase()))).sort((a,b)=>b.time-a.time);return list.length?list.map(w=>`<article class="word-row"><div><h3>${text(w.word)}</h3><p>${esc(w.meaning)}</p></div><button class="starbtn" data-star="${esc(w.word.toLowerCase())}" aria-label="${w.star?'取消收藏':'收藏'} ${esc(w.word)}" aria-pressed="${!!w.star}">${w.star?'★':'☆'}</button></article>`).join(''):`<div class="empty">${wordFilter==='star'?'還沒有收藏單字。<br>點單字旁的 ☆ 就能留下重點。':'讓第一個單字，成為這趟路的起點。<br>到題目頁點一下任何英文單字，詞義會停留 2 秒，並自動收進這裡。'}</div>`}
 
 /* ---------- dock positioning / active-question tracking ---------- */
-function syncNavHeight(){const nav=$('.bottom');if(nav)document.documentElement.style.setProperty('--navh',nav.offsetHeight+'px')}
+function syncNavHeight(){const nav=$('.bottom'),top=$('.top'),hero=$('#lessonHero'),root=document.documentElement.style;if(nav)root.setProperty('--navh',nav.offsetHeight+'px');const th=top?top.offsetHeight:0;root.setProperty('--toph',th+'px');root.setProperty('--stick',(th+(hero?hero.offsetHeight:0))+'px')}
 function syncDockSpace(){const layout=document.querySelector('.layout'),dock=$('#qDock');
  if(dock&&mode==='read'){layout&&(layout.style.paddingBottom=(dock.offsetHeight+40)+'px');document.body.classList.add('has-qdock')}
  else{layout&&(layout.style.paddingBottom='');document.body.classList.remove('has-qdock')}}
@@ -149,8 +165,21 @@ function pickActiveKey(){const cards=[...document.querySelectorAll('#main .qcard
  const line=innerHeight*0.38;let best=null,bestDist=Infinity;
  for(const c of cards){const r=c.getBoundingClientRect(),d=Math.abs(r.top-line);if(d<bestDist){bestDist=d;best=c}}
  return best?best.id.slice(2):null}
-function updateDockOnScroll(){if(mode!=='read')return;const key=pickActiveKey();if(!key||key===activeQKey)return;
- activeQKey=key;const body=document.querySelector('#qDock .qdock-body');if(body){body.innerHTML=renderDockQuestion(activeQKey);syncDockSpace()}}
+function markBlank(){document.querySelectorAll('#main .blank.cur').forEach(b=>b.classList.remove('cur'));const hit=qIndex[activeQKey];if(hit&&hit.s===section)document.querySelector(`#main .blank[data-gap="${hit.q.n}"]`)?.classList.add('cur')}
+function refreshDock(){const body=document.querySelector('#qDock .qdock-body');if(body){body.innerHTML=renderDockQuestion(activeQKey);markBlank();syncDockSpace()}}
+/* passage mode: show question k in the dock; optionally bring its blank / passage into view */
+function setActive(k,scroll){if(!qIndex[k])return;activeQKey=k;if(dockCollapsed){dockCollapsed=false;const d=$('#qDock');if(d){d.classList.remove('collapsed');const t=$('#qDockToggle');t.querySelector('span').textContent='收起作答區 ▾';t.setAttribute('aria-expanded',true)}}refreshDock();
+ if(!scroll)return;const q=qIndex[k].q,target=document.querySelector(`#main .blank[data-gap="${q.n}"]`)||document.getElementById(`p-${section.id}-${q.pidx}`);if(!target)return;
+ const r=target.getBoundingClientRect(),stick=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--stick'))||0,dock=$('#qDock'),bottom=innerHeight-(dock?dock.offsetHeight:0)-(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--navh'))||0);
+ const isBlank=target.classList.contains('blank'),visible=Math.max(120,bottom-stick);
+ if(isBlank?(r.top<stick+8||r.bottom>bottom-8):(r.top>bottom-60||r.bottom<stick+60)){lockScrollUntil=Date.now()+1200;window.scrollTo({top:Math.max(0,scrollY+r.top-stick-(isBlank?visible*0.35:12)),behavior:'smooth'})}}
+/* passage mode: when a different passage scrolls into view, the dock jumps to that passage's first question */
+function passageInView(){const cards=[...document.querySelectorAll('#main .reading-card[data-pidx]')];if(!cards.length)return null;const stick=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--stick'))||0,line=stick+innerHeight*0.15;let best=null;
+ for(const c of cards){const r=c.getBoundingClientRect();if(r.top<=line)best=c;else break}return best||cards[0]}
+function updateDockOnScroll(){if(mode!=='read'||isSolo(section))return;
+ if(isPassageMode(section)){if(Date.now()<lockScrollUntil)return;const card=passageInView();if(!card)return;const pidx=+card.dataset.pidx,cur=qIndex[activeQKey];if(cur&&cur.s===section&&cur.q.pidx===pidx)return;
+  const first=navList().find(q=>q.pidx===pidx);if(first){activeQKey=qkey(section,first);refreshDock()}return}
+ const key=pickActiveKey();if(!key||key===activeQKey)return;activeQKey=key;refreshDock()}
 
 /* ---------- routing / render ---------- */
 function unitSwitch(extra=''){const cur=unitOf(section&&section.unit),kinds=KINDS.filter(([k])=>liveUnits(book,k).length),curKind=kindOf(cur),units=liveUnits(book,curKind);if(!units.length)return '';
@@ -166,24 +195,28 @@ function render(){const parts=location.hash.slice(1).split('/');const r=parts[0]
  else if(isLesson()){book=bookById(state.book)||books[0];section=exam.sections.find(s=>s.id===parts[1])||lastSection(book)||exam.sections[0];book=bookOf(section)}
  else{book=bookById(state.book)||books[0];section=lastSection(book)}
  state.book=book.id;if(isLesson()){state.section=section.id;state.bookSection[book.id]=section.id;const u=unitOf(section.unit);if(u){state.unitSection={...(state.unitSection||{}),[u.id]:section.id};state.kindUnit={...(state.kindUnit||{}),[book.id+'/'+kindOf(u)]:u.id}}}persist();
- activeQKey=null;dockCollapsed=false;
+ activeQKey=null;dockCollapsed=false;let deep='';
+ if(mode==='read'&&parts[2]&&qIndex[section.id+'-'+parts[2]]&&(isSolo(section)||isPassageMode(section))){deep=section.id+'-'+parts[2];const q=qIndex[deep].q;if(!tabItems().includes(q)){state.groupTab[section.id]='all'}if(isSolo(section))state.soloQ={...(state.soloQ||{}),[section.id]:deep};else activeQKey=deep;persist()}
  $('#main').innerHTML=mode==='home'?renderHome():mode==='book'?renderBook():mode==='words'?renderWords():mode==='analysis'?renderAnalysis():renderRead();
  $('#chapterList').innerHTML=sidebar();
  document.querySelectorAll('[data-nav]').forEach(a=>{const nav=a.dataset.nav;a.classList.toggle('active',nav===mode||(nav==='home'&&mode==='book'));if(nav==='read'||nav==='analysis')a.href=section?'#'+nav+'/'+section.id:'#book/'+book.id});
  document.title=`${mode==='home'?'首頁':mode==='book'?book.title+' · 目錄':mode==='words'?'我的單字':section.title+' · '+(mode==='analysis'?'解析備課':'題目閱讀')}｜Workbook 隨身讀`;
  syncNavHeight();
- requestAnimationFrame(()=>{if(isLesson()&&parts[2]){document.getElementById((mode==='analysis'?'a-':'q-')+section.id+'-'+parts[2])?.scrollIntoView()}else window.scrollTo(0,isLesson()?state.positions[mode+'/'+section.id]||0:0);updateDockOnScroll();syncDockSpace()})}
-function rerenderHere(){const y=scrollY;$('#main').innerHTML=mode==='home'?renderHome():mode==='book'?renderBook():mode==='read'?renderRead():mode==='words'?renderWords():renderAnalysis();window.scrollTo(0,y);requestAnimationFrame(()=>{updateDockOnScroll();syncDockSpace()})}
+ requestAnimationFrame(()=>{syncNavHeight();if(deep){window.scrollTo(0,0);if(isPassageMode(section))setActive(deep,true)}else if(isLesson()&&parts[2]){document.getElementById((mode==='analysis'?'a-':'q-')+section.id+'-'+parts[2])?.scrollIntoView()}else window.scrollTo(0,isLesson()?state.positions[mode+'/'+section.id]||0:0);markBlank();updateDockOnScroll();syncDockSpace()})}
+function rerenderHere(){const y=scrollY;$('#main').innerHTML=mode==='home'?renderHome():mode==='book'?renderBook():mode==='read'?renderRead():mode==='words'?renderWords():renderAnalysis();window.scrollTo(0,y);requestAnimationFrame(()=>{syncNavHeight();markBlank();updateDockOnScroll();syncDockSpace()})}
 function chooseSection(id){state.section=id;persist();location.hash=mode+'/'+id}
 function setTrans(on){state.transOn=on;persist();applySettings();if(isLesson())rerenderHere()}
 
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{
  const word=e.target.closest('.word');if(word){e.preventDefault();e.stopPropagation();const raw=word.dataset.word.replaceAll('’',"'"),key=raw.toLowerCase(),d=lookup(raw);clearTimeout(tipTimer);document.querySelector('.word.tapped')?.classList.remove('tapped');word.classList.add('tapped');const tip=$('#wordTip');tip.innerHTML=`<strong>${esc(raw)}${d.phonetic?`<small>/${esc(d.phonetic)}/</small>`:''}</strong>${esc(d.meaning)}`;tip.hidden=false;const rect=word.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(14,Math.min(rect.left,innerWidth-w-14))+'px';tip.style.top=Math.max(10,rect.top>h+20?rect.top-h-9:Math.min(innerHeight-h-90,rect.bottom+9))+'px';tipTimer=setTimeout(()=>{tip.hidden=true;word.classList.remove('tapped')},2000);state.words[key]={word:key,...d,star:state.words[key]?.star||false,time:Date.now()};persist();return}
- const djump=e.target.closest('[data-dock-jump]');if(djump){const k=djump.dataset.dockJump;if(k)document.getElementById('q-'+k)?.scrollIntoView({behavior:'smooth',block:'center'});return}
+ const djump=e.target.closest('[data-dock-jump]');if(djump){const k=djump.dataset.dockJump;if(!k)return;
+  if(mode==='read'&&isSolo(section)){state.soloQ={...(state.soloQ||{}),[section.id]:k};persist();const box=$('#qSolo');if(box){box.outerHTML=renderSolo()}return}
+  if(mode==='read'&&isPassageMode(section)){setActive(k,true);return}
+  document.getElementById('q-'+k)?.scrollIntoView({behavior:'smooth',block:'center'});return}
  const qdt=e.target.closest('#qDockToggle');if(qdt){dockCollapsed=!dockCollapsed;const d=$('#qDock');if(d){d.classList.toggle('collapsed',dockCollapsed);qdt.querySelector('span').textContent=dockCollapsed?'展開作答區 ▴':'收起作答區 ▾';qdt.setAttribute('aria-expanded',!dockCollapsed)}syncDockSpace();return}
- const gap=e.target.closest('[data-gap]');if(gap){e.preventDefault();document.getElementById(`q-${section.id}-${gap.dataset.gap}`)?.scrollIntoView({behavior:'smooth'});return}
- const gtab=e.target.closest('[data-gtab]');if(gtab){const v=gtab.dataset.gtab;if(!state.groupTab)state.groupTab={};state.groupTab[section.id]=v==='all'?'all':+v;persist();rerenderHere();window.scrollTo(0,0);return}
+ const gap=e.target.closest('[data-gap]');if(gap){e.preventDefault();const k=`${section.id}-${gap.dataset.gap}`;if(mode==='read'&&isPassageMode(section)){setActive(k,false);return}document.getElementById('q-'+k)?.scrollIntoView({behavior:'smooth'});return}
+ const gtab=e.target.closest('[data-gtab]');if(gtab){const v=gtab.dataset.gtab;if(!state.groupTab)state.groupTab={};state.groupTab[section.id]=v==='all'?'all':+v;persist();activeQKey=null;rerenderHere();window.scrollTo(0,0);return}
  const dockT=e.target.closest('#dockToggle');if(dockT){const d=$('#bankDock');if(d){d.classList.toggle('collapsed');dockT.setAttribute('aria-expanded',d.classList.contains('collapsed')?'false':'true')}return}
  const opt=e.target.closest('[data-choice]');if(opt){const k=opt.dataset.choice,{q}=qIndex[k],l=opt.dataset.letter;if(q.type==='multi'){const val=state.picks[k]??'';state.picks[k]=(val.includes(l)?val.replace(l,''):val+l).split('').sort().join('')}else state.picks[k]=l;persist();rerenderHere();return}
  const reveal=e.target.closest('[data-reveal]');if(reveal){const k=reveal.dataset.reveal;if(showAll){showAll=false;state.revealed[k]=false}else state.revealed[k]=!state.revealed[k];persist();rerenderHere();return}
