@@ -1,0 +1,77 @@
+# Unit 5 · 03 篇章結構 (photo IMG_3935, source pages 76–77)
+# Printed explanations copied for 歷屆範例 1–2; 類題練習 3–6 answers derived by Claude.
+@section u5-struct | 篇章結構 | Parallel structures | 學測重點：類似句構
+@overview 文章中，前後句常會使用類似句型或平行結構，來表達內容的堆疊或條列闡述，類似排比、對仗概念。找出空格前後重複的句型（時間推移、You'll see ...、They ... 等），就能判斷哪一句接得上。歷屆範例 2 題附原書解析；類題練習 4 題為本 app 推導的答案。
+
+@group 學測重點：類似句構
+@page 76
+= 類似句構
+文章中，前後句常會使用類似句型或平行結構，來表達內容的堆疊或條列闡述，類似排比、對仗概念，篇章結構也可利用此特點作為判斷要領。
++例 Exercise offers numerous benefits for physical and mental health alike. It improves cardiovascular function, helping the heart pump blood more efficiently, which reduces the risk of heart disease and promotes better circulation. It builds muscle strength, allowing individuals to perform daily activities with ease. Additionally, it supports bone health and helps prevent injuries. Exercise also improves flexibility and balance, which are crucial for maintaining mobility as we age. It boosts mood by reducing symptoms of depression and anxiety through the release of endorphins and serotonin. Moreover, it increases energy levels, enhances alertness, improves sleep quality, and sharpens focus throughout the day. | 段落類似句構：條列式闡述。以 It improves ...、It builds ...、it supports ...、It boosts ...、it increases ... 句構進行文意堆疊，表達運動對健康的多種好處。
+
+@group 歷屆試題範例
+@bank
+A: Linger a bit and you will see that the Parisian stereotypes are still alive and well.
+B: By the end of the 18th century, all of Paris was intoxicated with coffee and the city supported some 700 cafes.
+C: The cafes in Paris were originally only established as exclusive dining clubs for the wealthy elite, serving only gourmet meals and fine wines.
+
+@passage
+It is impossible to imagine Paris without its cafes. The city has some 12,000 cafes varying in size, grandeur, and significance. The cafes are like an extension of the French living room, a place to start and end the day, to gossip and debate.
+
+When did the cafes in France start? The oldest cafe in Paris is Le Procope. It was opened in 1686 by Francesco Procopio dei Coltelli, the man who turned France into a coffee-drinking society. Le Procope attracted Paris's political and literary elite, and thus played an important part among the upper class. [[1]] These were like all-male clubs, with many functioning as centers of political life and discussion. By the 1840s the number of cafes had grown to 3,000. The men who gathered in these cafes and set the theme of the times included journalists, playwrights and writers. Around the turn of the 20th century, the sidewalk cafes became the meeting halls for artists and literary figures.
+
+Nowadays in Paris cafes still play the role of picture windows for observing contemporary life. The artists gathered at the cafe may not be as great as those of the past, but faces worth watching are just the same. [[2]] You'll see the old men in navy berets; ultra-thin, bronzed women with hair dyed bright orange; and schoolchildren sharing an afternoon chocolate with their mothers. The cafe in Paris has always been a place for seeing and being seen.
+@end
+
+@page 77
+Q 1 | bank | 97指考改
+stem: （第 1 格）請由方框中選出最適合的句子。
+= B
+~ 類似句構判斷點：時間推移；文意皆提及不同年份的事件，可判斷答案為選項 (B)。It was opened in 1686 ...、By the end of the 18th century ...、By the 1840s ...、Around the turn of the 20th century ...
+~文意 巴黎最古老的咖啡館是 Le Procope，它是由 Francesco Procopio dei Coltelli 於 1686 年開設，就是這個人把法國變成了一個喝咖啡的社會……(B) 到 18 世紀末，整個巴黎都為咖啡所陶醉，這座城市擁有大約 700 家咖啡館。這些咖啡館看起來像是全男性俱樂部，其中有許多的功能是用來作為政治生活和討論的中心。到 1840 年代，咖啡館數量已增加到 3,000 家。……20 世紀初，路邊咖啡館成為藝術家和文學人物的聚會場所。
+
+Q 2 | bank | 97指考改
+stem: （第 2 格）請由方框中選出最適合的句子。
+= A
+~ 類似句構斷點：You'll see ...；文意皆陳述在巴黎街道所見景象，可判斷答案為選項 (A)。you will see that the Parisian stereotypes、You'll see the old men ..., bronzed women ..., and schoolchildren ...
+~文意 如今在巴黎，咖啡館仍扮演著觀察當代生活的觀景窗角色。聚集在咖啡店的藝術家也許沒有以前的來的偉大，但依舊仍有看頭。(A) 稍作停留，你會發現各種典型的巴黎人仍然存在。你會看到戴著貝雷帽的老人；身材超級苗條、古銅膚色、染著橘黃髮的女人；學童和他們母親一起分享午後巧克力。巴黎咖啡館永遠是一個觀看和被觀看的地方。
+~補充 選項 (C) 巴黎開設咖啡館最初只是為了當作富裕精英人士的專屬餐飲俱樂部，因此僅供應美食和優質葡萄酒。
+
+@group 類題練習
+@bank
+A: Governments began to listen, and slowly, the tides began to turn.
+B: The fight for women's suffrage was not just about casting a vote.
+C: In 1910, American workers took to the streets demanding equal salary for all races.
+D: They formed associations and leagues, and they wrote articles and pamphlets.
+E: The victories won by the suffrage movement were not just important milestones in women's history.
+
+@passage
+The struggle for women's suffrage in Europe was a long and hard journey, marked by determination and strength. In the late 19th century, women began to organize and demand their right to vote. [[3]] Bolder activists took up the fight the hard way, by chaining themselves to railings, disrupting public meetings, and going on hunger strikes.
+
+The efforts of these women did not go unnoticed. [[4]] In 1918, the United Kingdom granted limited voting rights to women over the age of 30. In 1919, Germany allowed women to vote and participate in elections for the first time. Sweden granted women the right to vote in 1921, followed by France in 1944, and Switzerland in 1971.
+
+[[5]] It was about challenging unfair systems and changing social norms. Those fighters endured ridicule, arrest, violence and imprisonment, not to mention disappointment and setbacks. Despite strong resistance, they persisted and kept striving.
+
+Today, women's suffrage is a key part of democratic societies across Europe. [[6]] They were also vital moments in the broader history of democracy. The story of women's suffrage in Europe is a story of courage and determination, a story that continues to inspire movements for gender equality around the world.
+@end
+
+Q 3 | bank | 類題 1
+stem: （第 1 格）請由方框中選出最適合的句子。
+= D
+~! 前句說女性開始「組織起來」爭取投票權，(D) 的 They formed associations and leagues ... 正是組織的具體作法；後句 Bolder activists ... 再以「更大膽的人」作對照，形成條列堆疊。
+
+Q 4 | bank | 類題 2
+stem: （第 2 格）請由方框中選出最適合的句子。
+= A
+~! 前句說她們的努力沒有被忽視，(A) 政府開始傾聽、情勢逐漸扭轉，接著用 In 1918 ...、In 1919 ... 等年份條列各國賦予投票權，文意連貫。
+
+Q 5 | bank | 類題 3
+stem: （第 3 格）請由方框中選出最適合的句子。
+= B
+~! 空格後 It was about challenging unfair systems ... 與 (B) ... was not just about casting a vote 構成 not just about A ... it was about B 的類似句構：爭取投票權不只是為了投下一票，更是挑戰不公的制度。
+
+Q 6 | bank | 類題 4
+stem: （第 4 格）請由方框中選出最適合的句子。
+= E
+~! 空格後 They were also vital moments in the broader history of democracy 與 (E) ... were not just important milestones in women's history 呼應：not just ... also ...，They 指 the victories。
+~! 選項 (C) 講的是美國工人爭取同工同酬，與歐洲婦女投票權無關，為干擾選項。

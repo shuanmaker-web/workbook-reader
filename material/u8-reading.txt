@@ -1,0 +1,105 @@
+# Unit 8 · 04 閱讀測驗、混合題 (photos IMG_3957–3958, source pages 120–123)
+# Printed explanations copied for 歷屆範例 1–3; 類題練習 4–9 answers derived by Claude.
+# Pictures, map and line graphs in the book are described in words.
+@section u8-reading | 閱讀測驗、混合題 | Reading texts & graphics | 學測重點：圖文判讀
+@overview 圖文判讀題的選項設計為圖片。圖片題判斷點通常會在單一段落中（外觀、位置、功能運用……等），可從段落的首句（主題句）以及後方支持句找到對應關鍵字。書中的圖片、地圖與折線圖在 app 中改以文字描述。歷屆範例附原書解析；類題練習（混合題）的答案為本 app 推導。
+
+@group 學測重點：圖文判讀
+@page 120
+= 圖文判讀
+選項設計為圖片。圖片題判斷點通常會在單一段落中（外觀、位置、功能運用……等），可從段落的首句（主題句）以及後方支持句找到對應關鍵字。
+
+@group 歷屆試題範例
+
+@passage
+One fine morning in 1941, Swiss engineer George de Mestral went for a walk in the woods with his dog. Upon their return home, he found a lot of burrs (from plants) stuck to the dog's fur and his pants. He immediately rushed to his microscope and examined the burrs attached on his pants—feeling a lightbulb moment coming on.
+
+Upon closer examination, de Mestral observed that the burrs, which appeared straight to the naked eye, actually contained many small hooks that clung firmly to the loops in the fabric of his pants. He determined that if he could recreate the same thing, making hooks-and-loops that bind to each other firmly, he could produce a strong fastener with many uses.
+
+De Mestral's first challenge was finding a fabric for a strong bonding system. He first tried cotton, but it proved too soft and could not withstand repeated openings and closures. After years of research and testing, he learned that synthetics worked best and eventually settled on heat-treated nylon, a strong and durable substance. By 1955, he had completed an improved version of the product, with each square inch of material containing 300 hooks, which made it stay fastened and yet easy enough to pull apart when needed. Named "Velcro," from the French words velours (velvet) and crochet (hook), the new product received a patent from the Swiss government in 1955. De Mestral thus began mass-producing Velcro, opening plants in Europe and eventually into Canada and the United States.
+
+Initially Velcro did not fare well. As most fashion critics considered it ugly and cheap-looking, the use of Velcro was limited to athletic equipment. In the early 1960s, the product received a huge boost in popularity when NASA began using it in a lot of equipment that went into space along with astronauts. Today, de Mestral's design is found almost everywhere: clothing and footwear, toys, airline seat cushions, blood pressure cuffs and surgeons' gowns. Most impressively, the magical fastener was used in the first human artificial heart transplantation to hold together parts of the device.
+@end
+
+Q 1 | choice | 113學測
+stem: Which of the following pictures shows de Mestral's invention?
+  （原書為照片，以文字描述）
+A: 照片：衣物上的金屬按扣（子母扣）。
+B: 照片：兩手把一條毛面與鉤面相黏的帶子撕開（魔鬼氈）。
+C: 照片：螺旋彈簧繩與金屬鉤環。
+D: 照片：布料邊緣一排金屬鉤眼扣。
+= B
+~ 哪張圖片展示了 de Mestral 的發明？具體敘述 de Mestral 發明在第三段中，可判讀出文章所述的是魔鬼氈，故答案為選項 (B)。
+~文意 1955 年，他完成了該產品的改良版，每平方英寸的材料包含 300 個鉤子，這使該產品保持固定狀態，但在需要時又方便拆開。
+
+@page 121
+@passage
+Situated off the coast of Tanzania and washed by the warm, clean waters of the Indian Ocean, Zanzibar is a tropical archipelago comprised of several scattered islands. This popular beach destination is now famous for its white sand beaches, slender palms, and turquoise seas. But few people know that in the past, control of Zanzibar meant access to unimaginable wealth.
+
+From ancient times, Zanzibar has been a trading hotspot, thanks to its location on the trade route between Arabia and Africa. Traders from Asia had already visited the islands 900 years before the arrival of its first permanent settlers from the African mainland (around 1000 AD). In the 8th century, Persian merchants built settlements here, which grew over the next four centuries into their trading posts. Between the 12th and 15th centuries, trade increased between Arabia, Persia, and Zanzibar, bringing the archipelago both wealth and power.
+
+During the Age of Exploration, commerce in Zanzibar quickly boomed, largely due to the rise of the spice trade. At the close of the 15th century, Europeans' craze for spices gave rise to the Spice Route, a network of sea lanes joining Europe with the Far East, where most spices came from. In 1498, Portuguese explorer Vasco da Gama made the first sea voyage to India, via the southernmost tip of Africa. In 1499, he arrived at Zanzibar, an archipelago sitting at the crossroads of the Spice Route. The islands soon attracted traders from different lands. Hundreds of ships sailing the Spice Route docked here, bringing spices and goods for transaction, and Zanzibar became one of the biggest trading centers in the world.
+
+Since the 16th century, Zanzibar has come under the rule of the Portuguese, the Arabians, and then the British, each leaving a mark on the place. The paths of various religions also crossed here: Muslims have lived peacefully with Christians and Buddhists on the islands for centuries. The unique cultural intersections, scented with the aroma of cloves, vanilla, and cinnamon floating in the air, give these jewels on the Indian Ocean an amazing charm that goes far beyond tropical beach fun.
+@end
+
+Q 2 | fill | 112學測改
+stem: According to the passage and the following map, we can attribute the prosperity of commerce in Zanzibar, a trading hotspot most likely located on ______ (Choose A–D), to the emergence of ______. （第一格）
+  （原書附世界地圖，以文字描述）A：大西洋東岸、歐洲與非洲西北角之間；B：非洲東岸、印度洋西側（坦尚尼亞外海）；C：阿拉伯半島與印度之間的海域；D：非洲大陸最南端。
+= B
+~ 根據文章和圖片，我們可以將桑給巴爾的商業繁榮歸因於______的出現，桑給巴爾是一個最有可能位於______（選擇圖片中 A–D）的貿易熱點。找出文章中與地圖線索與貿易相關的關鍵字詞，可判斷答案為 spice trade 香料貿易；(B)。
+~第一段 Situated off the coast of Tanzania and washed by the warm, clean waters of the Indian Ocean, Zanzibar is a tropical archipelago comprised of several scattered islands.（Zanzibar 位於坦尚尼亞岸附近，被印度洋溫暖乾淨的海水沖刷。）
+~第二段 Zanzibar has been a trading hotspot, thanks to its location on the trade route between Arabia and Africa.（Zanzibar 一直是重要貿易據點，這要歸功於它位於阿拉伯和非洲之間的貿易路線上。）
+
+Q 3 | fill | 112學測改
+stem: ... we can attribute the prosperity of commerce in Zanzibar ... to the emergence of ______. （第二格）
+= spice trade | the spice trade | the Spice Route | Spice Route
+~ 第三段 During the Age of Exploration, commerce in Zanzibar quickly boomed, largely due to the rise of the spice trade.（在大航海時代，桑給巴爾的商業迅速繁榮，這主要歸功於香料貿易的興起。）故填 spice trade。
+
+@group 類題練習
+@page 122
+
+@passage
+The refugee crisis has been a growing challenge for Europe over the past decade, with countries adopting different policies in response to the influx. Germany, Sweden, and France have been at the forefront, offering refuge to large numbers of displaced people, especially during the peak of the crisis in 2015-2016. During this period, Germany alone welcomed over 1 million asylum seekers, primarily from Syria, Afghanistan, and Iraq. In contrast, Eastern European countries like Hungary and Poland implemented restrictive measures, including border fences and strict asylum laws. These contrasting policies reflect varying political priorities, public opinions, and economic capacities across Europe.
+
+Statistical trends over time show the shifting nature of asylum applications. According to the UNHCR, the number of asylum applications in Germany peaked in 2015, reaching over 890,000, but dropped significantly in subsequent years, with around 240,000 applications filed in 2022. Sweden followed a similar trend, receiving over 160,000 applications in 2015 but fewer than 30,000 in recent years. In contrast, countries like France have seen a steady increase in applications in the first few years before witnessing a great drop and then a sharp increase, showing growth in most years surveyed. Meanwhile, countries with restrictive policies, such as Hungary, have seen consistently low numbers, processing fewer than 50 applications annually since 2017.
+
+The long-term effects of these policies vary. Countries like Germany and Sweden have faced integration challenges, such as housing shortages and public backlash, but have also benefited from the economic contributions of refugees. Conversely, nations with restrictive policies avoid integration issues but face criticism for lacking solidarity in global humanitarian efforts. The data reveals not only a geographical divide but also how European countries adapt their policies over time to balance national interests with international responsibilities.
+@end
+
+Q 4 | choice | 類題 1
+stem: What is the best title for this passage?
+A: The Refugee Crisis: Europe's Diverse Policies.
+B: The Evolution of Asylum Applications in Germany and France.
+C: Problems Refugees Across Europe Face.
+D: Humanitarian Efforts in Eastern European Countries.
+= A
+~! 全文談歐洲各國面對難民潮採取的不同政策（德、瑞、法較開放，匈、波較嚴格）、申請數的變化趨勢與長期影響，(A)「難民危機：歐洲多元的政策」最能涵蓋。(B) 只是第 2 段的部分內容；(C) 文中談的是各國而非難民面臨的問題；(D) 東歐國家反而是限制性政策。
+
+@page 123
+Q 5 | multi | 類題 2
+stem: Which of the following graphs best represent the trends on asylum applications discussed in the second paragraph?（多選題）
+  （原書為四張 2015–2022 年申請數折線圖，以文字描述）
+A: Germany：2015 年約 90 萬件最高，2016–2017 年大幅下降，2020 年約 10 萬件最低，2022 年回升到約 22 萬件。
+B: Sweden：2015 年約 3 萬件，2016 年升到約 8 萬件，2018 年降到約 2 萬件，2019 年暴增到約 16 萬件，之後降到 2 萬件以下。
+C: France：2015 年約 8 萬件，逐年上升到 2019 年約 13 萬件，2020 年驟降到約 9 萬件，2021–2022 年急升到約 13.5 萬件。
+D: Hungary：2015 年約 10 萬件，2016 年降到約 4.5 萬件，2017 年約 2 萬件，之後逐年下降，2021–2022 年接近 0。
+= AC
+~! (A) 德國 2015 年最高（超過 89 萬）、之後大幅下降、2022 年約 24 萬件，與第 2 段相符。(C) 法國頭幾年穩定上升、接著大跌再急升、多數年份成長，與文中描述相符。
+~! (B) 文中說瑞典 2015 年超過 16 萬件、近年少於 3 萬件，但圖中 2015 年只有約 3 萬件，高峰在 2019 年，不符。(D) 文中說匈牙利自 2017 年起每年少於 50 件，但圖中 2017 年仍有約 2 萬件，不符。
+
+Q 6 | fill | 類題 3(1)
+stem: Please fill in the following blanks with words from the passage. Remember to change the form if necessary.
+  (1) European countries adopted different refugee policies during the 2015-2016 crisis, with Germany and Sweden being more welcoming, while countries like Hungary imposed greater ______.
+= restrictions | restriction
+~! 第 1 段 Hungary and Poland implemented restrictive measures；impose restrictions 施加限制，greater 後接名詞，故把 restrictive 變化為名詞 restrictions。
+
+Q 7 | fill | 類題 3(2)
+stem: (2) While refugees may find it challenging to integrate into local communities, they do bring benefits, one of which is that they will ______ to local economy.
+= contribute
+~! 第 3 段 have also benefited from the economic contributions of refugees；助動詞 will 後接原形動詞，contribute to N. 對……有貢獻，故把 contributions 變化為 contribute。
+
+Q 8 | fill | 類題 4
+stem: Which word from the passage means "occurring or coming after something in time; following in order or sequence"?
+= subsequent
+~! 第 2 段 dropped significantly in subsequent years：subsequent 隨後的、後來的，符合「時間上在某事之後發生」的定義。

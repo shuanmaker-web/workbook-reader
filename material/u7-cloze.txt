@@ -1,0 +1,257 @@
+# Unit 7 · 02 綜合測驗 (photos IMG_3947–3948, source pages 100–103)
+# Printed explanations copied for 歷屆範例; 類題練習 answers derived by Claude.
+@section u7-cloze | 綜合測驗 | Tenses & subjunctive | 學測重點：時態與假設語氣
+@overview 綜合測驗的時態與假設語氣題：先看時間線索（過去時間點、since、by the time…）判斷時態，再分辨「與現在／過去／未來事實相反」的假設語氣，以及 may/must/should + have + Vpp 對過去的推測。歷屆範例附原書解析；類題練習為本 app 推導的答案。
+
+@group 學測重點：常考重點時態
+@page 100
+= 過去簡單式
+敘述過去發生的事情，常與「過去時間點」連用。
+比較 (1) used to + V  過去曾經／經常……　(2) be/get + used/accustomed to + N/V-ing  現在習慣於……　(3) be used + to V/for N  被用來……
++例 We had a dog named Max, but he died a few years ago. / We used to have a dog named Max. / We're used to the noise of the traffic. | 過去簡單式、used to、be used to 的比較
+= 現在完成式：have/has Vpp
+(1) 表「已經／尚未」：just 剛剛、already 已經、yet 尚未
+(2) 表「經驗、次數」：ever 曾經、never 不曾、once 一次、twice 兩次、several times 幾次
+(3) 持續一段時間的動作、狀態：recently, lately, of late 最近；so far, up to now/the present, as yet, till now 到目前為止；in/over/for/during + the past + 一段時間 過去……以來；(ever) since + 過去時間點 自從……；for + 一段時間 持續……
+＊比較 現在完成進行式 have/has + been V-ing：從過去到現在仍然持續在進行的動作
+= 過去完成式：had + Vpp
+(1) 以過去某時間點，回溯過往做的某件事。
+(2) 在過去時間發生的兩件事，先發生的使用過去完成式，後發生的使用過去簡單式。
++例 The train had already left before we arrived at the station. | 我們到車站前火車已經開走了。
+補充 By the time（到了……的時候）與完成式的應用：(1) By the time + S + V過..., S + had + Vpp...　(2) By the time + S + V現..., S + will + have + Vpp...
+
+@group 學測重點：含有 V原 與 have + Vpp 的延伸句法
+@page 100
+= 時態軸上的邏輯
+在時態軸上，現在完成式仍舊比現在簡單式更早一些，故可以用此邏輯，理解下方句型。
+= may/might/could/can/should/must + V原
+表達對現在的推測或要求
+= may/might/could/can/should/must + have + Vpp
+表達對過去的推測（此時的 can/could 可翻作可能、可以，must 翻作必定）
++例 Anna could have been at the party, but I didn't see her. / Jack may have forgotten our meeting today. | 對過去的推測
+= seem/appear + to V原 ／ seem/appear + to have Vpp
+表達看似現在…… ／ 表達看似過去……
+= S + beV + said/reported/believed + to V原 ／ to have Vpp
+據說／報導／相信…… ／ 據說／報導／相信……過去……
+
+@group 學測重點：與事實相反假設語氣
+@page 101
+= 理解邏輯
+與事實相反假設，條件句時態要「往後退一個時態」，亦即與現在相反 → 過去式，與過去相反 → 過去完成式。
+= 與現在事實相反
+If + S + V過/were..., S + would/should/could/might + V.
+= 與過去事實相反
+If + S + had + Vpp..., S + would/should/could/might + have + Vpp.
+= 與未來事實相反
+If + S + were to + V..., S + would/should/could/might + V.
+= 混合型
+If + S + had + Vpp + 過去時間, S + would/should/could/might + V + 現在時間.
+= 若非
+(1) If it were not for + N., S + would/should/could/might + V. = But for/Without + N., S + would/should/could/might + V.
+(2) If it had not been for + N., S + would/should/could/might + have + Vpp. = But for/Without + N., S + would/should/could/might + have + Vpp.
++例 If Lisa knew how to swim, she could join us at the pool. / If I were to win the lottery, I would buy a big house. / If my sister had studied medicine, she would be a doctor now. / He talks as if he knew the victim, but actually he doesn't. / But for his help, I wouldn't have completed the project on time. | 假設語氣例句
+
+@group 歷屆試題範例
+@page 101
+
+Q 1 | choice | 110學測
+stem: Finally, on 25 June 1977, a seventh and final bolt struck Sullivan as he was fishing in a pond. "I don't believe God is after me," he theorized. "If he was, the first bolt ______ enough. Best I can figure is that I have some chemical, some mineral, in my body that draws lightning. I just wish I knew."
+A: was
+B: had been
+C: would be
+D: would have been
+= D
+~ Sullivan 說的話用引號，所以前半段是與現在事實相反，be 動詞在口語中常用 was，後半段則是與過去事實相反的假設情況，故答案為選項 (D) would have been。
+~文意 ……最後，在 1977 年 6 月 25 日，當 Sullivan 在池塘裡釣魚時，他遭遇第七次，同時也是最後一次的雷擊。他推論說：「我不相信上帝在追我。如果是的話，那麼第一次雷擊就足夠了。我認為我體內的某些化學物質或是礦物質會吸引閃電。但願我知道原因。」
+
+Q 2 | choice | 111學測
+stem: In the early days of aviation, plane windows ______ square in shape. Then as commercial air travel became popular in the 1950s and airplanes began flying higher and faster, three planes mysteriously broke apart in midair.
+A: used to be
+B: were to be
+C: would have been
+D: must have been
+= A
+~ 從 In the early days 可知指過去曾經的航空業，且內容為過去的事實，非對過去的推測，故答案為選項 (A) used to be。
+~文意 早期的航空業，飛機窗戶的形狀是方形的。隨後，隨著商業航空旅行在 1950 年代開始流行，飛機開始飛得更高更快，三架飛機在半空中神秘地解體。
+
+@page 102
+Q 3 | choice | 109學測
+stem: Over the centuries, henna tattoos ______ used in weddings and holiday celebrations because they are thought to carry blessings from the gods.
+A: were being
+B: have been
+C: will be
+D: had to be
+= B
+~ 關鍵字為 Over the centuries，表過去幾世紀以來到現在，故答案為選項 (B) have been。
+~文意 幾個世紀以來，漢娜彩繪紋身已被用於婚禮和節日慶祝活動，因為它們被認為帶有神的祝福。
+
+Q 4 | choice | 111學測
+stem: Following Richard Booth, many local people opened their own bookshops, and the small town soon became a model of sustainable rural development and tourism. Since the 1970s, book towns like Hay-on-Wye ______ up all over the world.
+A: spring
+B: sprang
+C: had sprung
+D: have been springing
+= D
+~ 自 1970 年到現在仍持續進行的狀態，故答案為選項 (D) have been springing。
+~文意 繼 Richard Booth 之後，許多當地人開設了自己的書店，這個小鎮很快就成為鄉村永續發展和旅遊業的典範。自 1970 年後，像 Hay-on-Wye 這樣的圖書小鎮如雨後春筍般在世界各地興起。
+
+Q 5 | choice | 109學測
+stem: It was Alexander Fleming's first day coming back to work after a long vacation. Before the vacation, he ______ in the sink a number of petri dishes in which he had been growing bacteria.
+A: would pile
+B: had piled
+C: was piling
+D: might have piled
+= B
+~ 從文意中可得知培養皿堆放在假期前，故答案為過去完成式的選項 (B) had piled。
+~文意 這是 Alexander Fleming 在長假後返回工作的第一天。假期前，他在水槽裡堆了一些培養細菌的培養皿。
+
+Q 6 | choice | 107指考
+stem: If you can't think of anything that would have injured your nail, consider the fact that nails grow very slowly, so the injury ______ weeks before the spots ever appeared.
+A: might occur
+B: would occur
+C: will have occurred
+D: may have occurred
+= D
+~ 語意為對過去狀態的推測，故答案為選項 (D) may have occurred。
+~文意 如果你想不出任何會傷害指甲的因素，考慮一下指甲長得很慢的這個事實，所以傷害可能在斑點出現之前幾週就已發生。
+
+Q 7 | choice | 105學測
+stem: Throughout the process of questioning, all the signals are recorded on a single strip of moving paper. Once the questions are finished, the examiner analyzes the results to determine if the person tested ______ truthful.
+A: was being
+B: would be
+C: was to be
+D: would have been
+= A
+~ 從語意判斷，是問訊結束後審查者才會分析結果來判定受測者當時有沒有誠實以對，故答案為選項 (A) was being。過去進行式，表「當時正在發生的動作」。
+~文意 在從頭到尾整個問訊過程中，所有訊號都記錄在一張移動的紙條上。測謊完成後，測謊檢核者會分析結果以確定被測試者當時是否誠實。
+
+@page 103
+Q 8 | choice | 104學測
+stem: Apples have been grown for thousands of years in Asia and Europe, and ______ to North America by European colonists in the 17th century.
+A: bring
+B: have brought
+C: were brought
+D: have been brought
+= C
+~ 此題誤導的點為前方現在完成式，考生容易落入陷阱選與之相同的時態。但應了解的是前後兩句為獨立語意互不干擾，且空格後方有關鍵字 in the 17th century，故選過去式，同時需搭配被動。答案為選項 (C) were brought。
+~文意 蘋果在亞洲和歐洲已有數千年的種植歷史，並於 17 世紀被歐洲殖民者帶到北美。
+
+Q 9 | choice | 113學測
+stem: How did people get to work on time before alarm clocks were widely used? During the second Industrial Age, people toiled at unusual hours in mines or factories and often had to get up for work early in the morning. They ______ alarm clocks because adjustable alarms had been invented by the mid-19th century. But the new device was still relatively expensive and unreliable.
+A: must be using
+B: could have used
+C: had hardly used
+D: were mostly using
+= B
+~ 文意提到可調式鬧鐘很早就發明，所以人們本可以使用鬧鐘，但後方提到因為價格與可靠性作罷，所以答案為選項 (B) could have + Vpp，表達「過去本可以……但最終卻沒有做」的事實。
+~文意 在鬧鐘廣泛使用之前，人們是如何準時上班的呢？在第二個工業時代，人們於不尋常的時間在礦場或工廠裡辛苦工作，且常常必須早起去上班。他們本來可以使用鬧鐘，因為可調式鬧鐘在 19 世紀中葉就已發明。但此新設備仍相較之下昂貴且不可靠。
+
+@group 類題練習 ①
+@page 103
+
+@passage
+Amazon.com, founded by Jeff Bezos in 1994, has undergone remarkable growth and transformation since its beginning. Initially started as an online bookstore, it [[10]] its offerings to include a wide array of products over the last decade, becoming the world's largest online retailer. With its customer-centric approach, efficient logistics, and pioneering innovations like Amazon Prime and Kindle, Amazon [[11]] the e-commerce landscape, before other competitors like Shopee came into being.
+
+These days, Amazon's future development appears promising. The company has its sight [[12]] on diversifying its business ventures and branching into cloud computing, entertainment, and artificial intelligence. To cut down on labor cost, it is also about time that Amazon [[13]] drone delivery and cashier-less stores. With its [[14]] resources, technological prowess, and relentless focus on customer satisfaction, Amazon is poised to remain a dominant force in the global marketplace. It will keep shaping the future of e-commerce and beyond.
+@end
+
+Q 10 | choice | 類題 1
+stem: （第 1 格）
+A: is expanding
+B: will expand
+C: has expanded
+D: had expanded
+= C
+~! 句末 over the last decade「過去十年來」是現在完成式的時間線索，表從過去持續到現在的狀態，故選 (C) has expanded。
+
+Q 11 | choice | 類題 2
+stem: （第 2 格）
+A: revolutionizes
+B: revolutionizing
+C: was revolutionized
+D: had revolutionized
+= D
+~! 過去發生的兩件事：Amazon 先徹底改變電商版圖，之後 Shopee 等競爭者才出現（came into being，過去式）。先發生的用過去完成式，且 Amazon 是主動改變，故選 (D) had revolutionized。(C) 為被動，不合語意。
+
+Q 12 | choice | 類題 3
+stem: （第 3 格）
+A: set
+B: setting
+C: to set
+D: been set
+= A
+~! have one's sight(s) set on N. 把目標放在……；have + 受詞 + 過去分詞，set 的過去分詞仍為 set，故選 (A)。
+
+Q 13 | choice | 類題 4
+stem: （第 4 格）
+A: adopt
+B: adopting
+C: adopted
+D: adopts
+= C
+~! It is (about/high) time that + S + 過去式動詞：是該……的時候了（與現在事實相反的假設語氣，表示早該做卻還沒做），故選 (C) adopted。
+
+Q 14 | choice | 類題 5
+stem: （第 5 格）
+A: plain
+B: tough
+C: mean
+D: vast
+= D
+~! 與 technological prowess、relentless focus 並列，說明 Amazon 能保持主導地位的優勢：「龐大的」資源，vast resources。(A) 樸素的 (B) 艱難的 (C) 吝嗇的，皆不合語意。
+
+@group 類題練習 ②
+@page 104
+
+@passage
+The Spanish flu in 1918 is the deadliest in history, causing about 20 to 50 million deaths. Without vaccines and effective drugs then, citizens were ordered to wear masks and public places were shut. Officials advised people to refrain from shaking hands and to stay indoors. [[15]], bodies had still been piling up before the pandemic ran its course and came to an end.
+
+The flu had quite serious impacts on society. It wiped out many families and business activities. Basic services like garbage collection and mail delivery stopped because there were too many [[16]] workers. The flu ended by the summer of 1919 since those [[17]] either died or developed immunity.
+
+However, not until 2008 was the cause of the fatal flu [[18]], almost 90 years later. Researchers announced that a group of three genes enabled the virus to weaken a victim's lungs and clear the way for bacterial pneumonia. Most agree that poor hygiene and sanitation standards back then [[19]] the horrible death tolls. On reflection, the devastation caused by the Spanish flu of 1918 highlights the critical importance of ongoing research and alertness in combating infectious diseases.
+@end
+
+Q 15 | choice | 類題 6
+stem: （第 6 格）
+A: Generally speaking
+B: In light of this
+C: Even so
+D: In consequence
+= C
+~! 前句說政府要求戴口罩、關閉公共場所、避免握手；後句卻說疫情結束前屍體仍不斷堆積，前後為讓步轉折，故選 (C) Even so 即使如此。(A) 一般而言 (B) 有鑑於此 (D) 因此。
+
+Q 16 | choice | 類題 7
+stem: （第 7 格）
+A: striking-flu
+B: flu-stricken
+C: flu-strike
+D: struck-flu
+= B
+~! 複合形容詞「名詞 + 過去分詞」表被動：flu-stricken workers 被流感侵襲的（染上流感的）工人。strike 的過去分詞 stricken 常用於「受……侵襲」，故選 (B)。
+
+Q 17 | choice | 類題 8
+stem: （第 8 格）
+A: infectious
+B: infecting
+C: infected
+D: to infect
+= C
+~! those (who were) infected 那些被感染的人：關係子句省略後留下過去分詞表被動，故選 (C) infected。(A) infectious 指「具傳染性的」，不合語意。
+
+Q 18 | choice | 類題 9
+stem: （第 9 格）
+A: discover
+B: discovers
+C: discovered
+D: discovering
+= C
+~! Not until + 時間 置於句首要倒裝：not until 2008 was the cause ... discovered。主詞 the cause 是「被發現」，be 動詞 + 過去分詞的被動，故選 (C) discovered。
+
+Q 19 | choice | 類題 10
+stem: （第 10 格）
+A: may contribute to
+B: might have contributed to
+C: has been contributing to
+D: would contribute to
+= B
+~! back then 指 1918 年當時，大多數人「認為」衛生條件差可能促成了驚人的死亡人數，是對過去的推測：might/may + have + Vpp，故選 (B) might have contributed to。

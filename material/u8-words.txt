@@ -1,0 +1,363 @@
+# Unit 8 · 01 單字、片語 (photos IMG_3952–3954, source pages 111–115)
+# Phonetic line: "[...]" right after "= word".
+@section u8-vocab
+@group A 學測重點單字
+
+@page 111
+= consent
+[kənˈsɛnt]
+vi./vt./n. 同意；允許
+= purchase
+[ˈpɝtʃəs]
+n./vt. 購買
+= stroke
+[strok]
+n. 一擊；中風
+vt. 撫摸；勾畫
+= flip
+[flɪp]
+vt./vi./n. 翻轉；擲
+= violent
+[ˈvaɪələnt]
+a. 暴力的；猛烈的
+= shortly
+[ˈʃɔrtlɪ]
+adv. 不久；馬上
+= dump
+[dʌmp]
+vt. 傾倒；拋棄
+n. 垃圾場
+= crash
+[kræʃ]
+vt./vi./n. 碰撞；墜落
+= scatter
+[ˈskætɚ]
+vt./vi./n. 消散；分散；驅散
+= delight
+[dɪˈlaɪt]
+vt./vi. 取悅
+n. 高興；愉快
+= singular
+[ˈsɪŋgjəlɚ]
+a. 單一的
+= combat
+[ˈkɑmbæt]
+n. 戰鬥；爭鬥
+vt. 與……戰鬥；反對
+= subtract
+[səbˈtrækt]
+vt. 減去；扣除
+= transform
+[trænsˈfɔrm]
+vt./vi. 改變；轉變
+= universal
+[ˌjunəˈvɝsl̩]
+a. 普遍的；通用的
+= moderate
+[ˈmɑdərɪt]
+a. 適度的；溫和的
+vt. 使穩定；使緩和
+= manual
+[ˈmænjʊəl]
+a. 手工的
+n. 手冊；手工書
+= accent
+[ˈæksɛnt]
+n. 口音；重音
+vt. 強調
+= accuse
+[əˈkjuz]
+vt. 指控；譴責
+= reform
+[rɪˈfɔrm]
+vt./vi./n. 改革；改造
+= absorb
+[əbˈsɔrb]
+vt. 吸收；理解
+= renew
+[rɪˈnju]
+vt. 更新；恢復
+= context
+[ˈkɑntɛkst]
+n. 上下文；背景
+= mock
+[mɑk]
+vt./vi./n. 嘲笑；模仿
+adj. 仿製的
+n. 模擬考
+= massive
+[ˈmæsɪv]
+a. 巨大的；大量的
+= ragged
+[ˈrægɪd]
+a. 破舊的；衣衫襤褸的
+= pace
+[pes]
+n. 步伐；速度
+vt./vi. 踱步
+= tackle
+[ˈtækl̩]
+vt./vi. 處理；應付
+n. 工具；裝備；美式足球的擒抱
+= sacrifice
+[ˈsækrəˌfaɪs]
+n./vt. 犧牲；獻祭
+= favorable
+[ˈfevərəbl̩]
+a. 有利的；支持的
+= sentiment
+[ˈsɛntəmənt]
+n. 感情；情緒
+= manifest
+[ˈmænəˌfɛst]
+a. 明顯的；顯然的
+vt. 表明；顯示
+= benefit
+[ˈbɛnəfɪt]
+n. 利益；好處
+vt./vi. 有益於；使受益
+> be of benefit to N./V.  對／做……有益的
+> benefit from N.  從……獲益
++同義 advantage
+= beneficial
+[ˌbɛnəˈfɪʃəl]
+a. 對……有益的
+> be beneficial to N.  對……有益
+
+@page 112
+= tight
+[taɪt]
+a. 緊的；牢固的
+adv. 緊緊地
+> be tight on N.  對……緊缺
+> hold tight to N.  緊緊抓住
+= tighten
+[ˈtaɪtn̩]
+vt./vi. 變緊；加強
+> tighten on N.  對……加強、加強對……的控制
+= replace
+[rɪˈples]
+vt. 取代；歸還
+> replace A with B  以 B 取代 A
+= replacement
+[rɪˈplesmənt]
+n. 取代；歸還
+> a replacement for ...  取代……
+> make a replacement  做出更換
+= liberty
+[ˈlɪbɚtɪ]
+n. 自由
+n. 特權；許可
+n. 冒犯的行為
+> civil liberties  公民自由
+> have the liberty to V.  擁有做……的特權
+> take the liberty of V-ing  冒昧地做……
+= liberal
+[ˈlɪbərəl]
+a. 自由的；開明的
+> a liberal society/attitude/idea  自由開放的社會／態度／想法
+> liberal-minded  思想開放的
+= pollute
+[pəˈlut]
+vt. 汙染；敗壞
++同義 contaminate
+= pollution
+[pəˈluʃən]
+n. 汙染；汙染物
+> air/water/environmental/noise pollution  空氣／水／環境／噪音汙染
+= pollutant
+[pəˈlutənt]
+n. 汙染物；汙染源
+= multiple
+[ˈmʌltəpl̩]
+a. 多樣的；複合的
+> multiple tasks  多項任務
+> multitasking  多工處理，同時做多樣事情
+= multiply
+[ˈmʌltəˌplaɪ]
+vt. 使相乘
+vt./vi. 增加
+vi. 繁殖
+> multiply N. by N.  將……乘以……
+> multiply income  增加收入
++同義 increase
+= access
+[ˈæksɛs]
+n. 通道；途徑
+n. 使用權；接近的機會
+vt. 存取；使用
+vt. 進入
+> have access to N.  有通道接近……
+> access to N.  接近／使用……的權利
+> access a file/database  存取檔案／資料庫
++同義 entry、approach（通道）；enter（進入）
+= accessible
+[ækˈsɛsəbl̩]
+a. 可接近的；可進入的
+a. 易使用的；易取得的
+a. 可理解的；易懂的
+> handicapped-accessible  無障礙的；殘障者可使用的
+> be accessible to N.  易接近……
+> make N. accessible  使……可使用
+> be accessible to N.  對……來說好理解
++同義 understandable
+
+@page 113
+= reward
+[rɪˈwɔrd]
+vt. 獎勵；回報
+n. 獎勵；報酬
+> reward N. with N.  用……獎勵……
+> reward N. for N./V-ing  因……獎勵
+> receive a reward for N.  因……而獲得獎勵
+* 104學測 | To teach children right from wrong, some parents will reward their children when they behave well and punish them when they misbehave. | 為了教導孩子分辨是非，有些父母會在孩子表現好的時候獎勵他們，在表現不好的時候懲罰他們。
+= rewarding
+[rɪˈwɔrdɪŋ]
+a. 有益的
+= disaster
+[dɪˈzæstɚ]
+n. 災難
+> natural disasters  天災
++同義 catastrophe
+= disastrous
+[dɪˈzæstrəs]
+a. 災難性的
+> a disastrous impact/effect/result  災難性的衝擊／影響／後果
+= loose
+[lus]
+vt./vi. 釋放；放開
+a. 寬鬆的；不緊的
+a. 不受限制的；自由的
+a. 散亂的；未固定的
+adv. 鬆散地；自由地
+> loose N. from ...  將某物從……中解開／釋放
+> loose clothing/knot  寬鬆的衣服／結
+> loose regulations  寬鬆的規定
+> loose hair/papers  散亂的頭髮／文件
+> let something hang loose  使某物懸掛鬆散
++同義 untied
+= loosen
+[ˈlusn̩]
+vt./vi. 鬆開；放鬆
+> loosen N. on N.  在……上寬鬆限制
+* 103學測 | These warm-up exercises are designed to help people loosen their muscles and prevent injury. | 這些熱身運動旨在幫助人們放鬆肌肉並防止受傷。
+= confident
+[ˈkɑnfədənt]
+a. 有自信的；充滿信心的
+a. 確信的；堅信的
+> be confident about N.  對……有信心
+> be confident in V-ing  對做……有信心
+> be confident that ...  確信某事
++同義 convinced
+= confidential
+[ˌkɑnfəˈdɛnʃəl]
+a. 機密的；秘密的
+> confidential documents  機密文件
+> be confidential about N.  對……保密
+= confidence
+[ˈkɑnfədəns]
+n. 信心；自信
+n. 信任；秘密
+> have confidence in N.  對……有信心
+> place confidence in N.  對……表達信任
+> take sb. into one's confidence  向某人吐露秘密
+= document
+[ˈdɑkjəmənt]
+n. 文件；公文；記錄
+vt. 記錄
+> be documented in N.  被記錄在……中
+= documentary
+[ˌdɑkjəˈmɛntərɪ]
+n. 紀錄片
+a. 紀實的
+> a documentary film  紀實影片
+= consume
+[kənˈsjum]
+vt./vi. 消耗；花費
+> time-consuming  耗時的
+= consumer
+[kənˈsjumɚ]
+n. 消費者
+> consumer goods  消費性商品
+
+@page 114
+= consumption
+[kənˈsʌmpʃən]
+n. 消耗；消費
+> consumption of oil/fuel/electricity  油／燃料／電的消耗
+> be unfit for human consumption  不適合給人食用
+= overwhelm
+[ˌovɚˈhwɛlm]
+vt. 壓倒；淹沒；征服
+> be overwhelmed with + 情緒  充滿某種強烈的情緒
+> be overwhelmed by + 事  快被某事壓垮
+= overwhelming
+[ˌovɚˈhwɛlmɪŋ]
+a. 難以抵擋的；極大的
+> an overwhelming urge  一種抑制不住的衝動
+> an overwhelming majority  絕大多數人
+= diagnose
+[ˈdaɪəgnoz]
+vt. 診斷；判斷
+> be diagnosed as/with ...  被診斷為……
+= diagnosis
+[ˌdaɪəgˈnosɪs]
+n. 診斷
+= reserve
+[rɪˈzɝv]
+vt. 預約；保留
+> reserve a table  預訂餐桌
+> reserve a seat  預留座位
+= reserved
+[rɪˈzɝvd]
+a. 內向的；預訂的
+> a reserved personality  性格內向
+> reserved seating  預留座位
+= reservation
+[ˌrɛzɚˈveʃən]
+n. 預訂；保留；保護區
+> make/cancel a reservation  做／取消預訂
+> a wildlife reservation  野生動物保護區
+
+@group B 學測重點片語
+@page 114
+= except for ...
+除……之外，其他都……
+= fall apart
+破裂
+= fall into ...
+屬於……的類別
+= fall short of ...
+短缺
+= far beyond ...
+遠超出
+= far from ...
+一點也不
+= feel like V-ing
+想要……
+= fight against ...
+與……對抗
+= fight for ...
+爭取；為了……而奮鬥
+= fight over ...
+因為……而爭吵
+= figure out ...
+想出；理解
+= fill in / out ...
+填寫
+= flip through ...
+快速瀏覽；草草翻閱
+= for the record
+鄭重聲明
+= for example / instance
+舉例來說
+= for one thing
+一方面（＊常搭配 for another）
+= for the sake of ...
+看在……的份上；由於……
+= free of / from
+沒有……；免於……
+= from case to case
+因案例而異
+= from hand to mouth
+僅能糊口

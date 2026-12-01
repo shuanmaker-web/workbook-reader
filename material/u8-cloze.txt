@@ -1,0 +1,169 @@
+# Unit 8 · 02 文意選填 (photo IMG_3955, source pages 116–117)
+# Printed explanations copied for 歷屆範例 1–10; 類題練習 11–20 answers derived by Claude.
+@section u8-cloze | 文意選填 | Word-bank cloze | 學測重點：主題：商業與經濟
+@overview 文意選填：先判斷選項詞性，再用句構（空格前後是什麼詞性）縮小範圍，最後依文意與詞意選出答案。歷屆範例 10 題附原書解析；類題練習 10 題為本 app 推導的答案。
+
+@group 解題步驟
+@page 116
+= 先判斷選項詞性
+(A) spread 動詞／名詞　(B) culture 名詞　(C) trapped 動詞（ed／pp）　(D) adored 動詞（ed／pp）　(E) alive 形容詞
+(F) monopoly 名詞　(G) illegal 形容詞　(H) supply 動詞／名詞　(I) wealthier 形容詞（比較級）　(J) evidence 名詞
+= 以句構判斷各空格詞性，再依文意和詞意選出正答
+空格前後的詞性與語法位置（冠詞後接名詞、be 動詞後的被動／形容詞、介系詞與名詞之間的形容詞…）先縮小範圍，再看文意。
+
+@group 歷屆試題範例
+@bank
+A: spread
+B: culture
+C: trapped
+D: adored
+E: alive
+F: monopoly
+G: illegal
+H: supply
+I: wealthier
+J: evidence
+
+@passage
+Aquaculture is the farming of any aquatic plant or animal. Aquaculture is of great importance because it reduces the possibility of over fishing wild fish, and also improves the quality and increases the [[1]] of fish for human consumption.
+
+Ancient civilizations throughout the world engaged in different types of fish farming. The indigenous people in Australia are believed to have raised eels as early as 6000 BC. Abundant [[2]] indicates they developed volcanic floodplains near Lake Condah into channels and dams, then captured eels and preserved them to eat all year round. The earliest records of fish [[3]], however, are from China, where the practice was in wide use around 2500 BC. When the waters subsided after river floods, some fish, mainly carp, were [[4]] in lakes. Early fish farmers then fed their brood using nymphs and silkworm feces, and ate them afterwards.
+
+In Europe, aquaculture first began in ancient Rome. The Romans, who [[5]] sea fish and oysters, created oyster farms which were similar to swimming pools. Fish and crustaceans (such as shrimps and crabs) caught in lagoons were kept [[6]] in these pools until it was time to eat them. The farms were often built inside [[7]] homes, where well-to-do families could invite their guests over and choose the fish they wished to eat. This Roman tradition was later adopted by Christian monasteries in central Europe.
+
+During the Middle Ages, aquaculture [[8]] in Europe, since far away from the seacoasts and the big rivers, fish had to be salted so they did not rot. Throughout feudal Europe, monastic orders and the aristocracy were the main users of freshwater fish, for they had a [[9]] over the land, forests, and water courses while the common people could seldom build ponds of their own. As with hunting, [[10]] fishing was severely punished and the less well-off would have to wait a few centuries before fresh fish was served on their plates.
+@end
+
+Q 1 | bank | 107指考
+stem: （第 1 格）
+= H
+~ the 是冠詞，空格應為名詞，依文意可判斷答案為 (H) supply 供應量。
+~文意 ……減少了過度捕撈野生魚類的可能性，也改善了品質並增加魚類的供應量讓人類食用。
+
+Q 2 | bank | 107指考
+stem: （第 2 格）
+= J
+~ abundant 是形容詞，indicates 是單數動詞，空格應為名詞，依文意可判斷答案為 (J) evidence 證據。
+~文意 大量證據指出，他們將康達湖附近的火山洪氾區開發成渠道和水壩。
+
+Q 3 | bank | 107指考
+stem: （第 3 格）
+= B
+~ of 是介系詞，空格應為名詞，依文意可判斷答案為 (B) culture 養殖。
+~文意 然而，最早的魚類養殖記錄來自中國，這種做法在西元前 2500 年左右就已廣泛使用。
+
+Q 4 | bank | 107指考
+stem: （第 4 格）
+= C
+~ were 後方空格應為動名詞／形容詞／動詞（被動），依文意可判斷答案為 (C) trapped 被困住。
+~文意 當河川洪水退去後，一些魚類（主要是鯉魚）被困在湖泊中。
+
+Q 5 | bank | 107指考
+stem: （第 5 格）
+= D
+~ 此句子為過去式，空格是關係子句裡的動詞，依文意可判斷答案為 (D) adored 喜愛。
+~文意 喜愛海魚和牡蠣的羅馬人建立了類似游泳池的牡蠣養殖場。
+
+Q 6 | bank | 107指考
+stem: （第 6 格）
+= E
+~ 空格句為 be kept adj./V-ing/Vpp 用法，依文意可判斷答案為 (E) alive 活著的。
+~文意 湖中捕獲的魚和甲殼類動物（如蝦和蟹）被存活在這些水池中，直到可以食用為止。
+
+Q 7 | bank | 107指考
+stem: （第 7 格）
+= I
+~ inside 是介系詞，homes 是名詞，空格應為形容詞，依文意可判斷答案為 (I) wealthier 較富裕的。
+~文意 養殖場通常建在較富裕的住宅內，富裕家庭可以邀請客人來這裡選擇他們想吃的魚。
+
+Q 8 | bank | 107指考
+stem: （第 8 格）
+= A
+~ aquaculture 是名詞，空格應為不及物動詞，依文意可判斷答案為 (A) spread 傳播。
+~文意 中世紀期間，水產養殖業在歐洲傳播，因遠離海岸和大河，魚必須鹽醃才不會腐爛。
+
+Q 9 | bank | 107指考
+stem: （第 9 格）
+= F
+~ a 是冠詞，空格應為名詞，依文意可判斷答案為 (F) monopoly 獨佔權。
+~文意 ……修道院和貴族是淡水魚的主要使用者，因為他們壟斷土地、森林和水道……。
+
+Q 10 | bank | 107指考
+stem: （第 10 格）
+= G
+~ fishing 是名詞，空格應為形容詞，依文意可判斷答案為 (G) illegal 非法的。
+~文意 與狩獵一樣，非法捕魚也會被嚴厲懲罰，較不富裕的人要等幾個世紀才能吃新鮮的魚。
+
+@group 類題練習
+@page 117
+@bank
+A: dramatically
+B: independently
+C: anonymous
+D: hesitant
+E: caution
+F: freedom
+G: phenomenon
+H: boundaries
+I: supply
+J: facilitating
+
+@passage
+In recent years, cryptocurrency has emerged as a powerful force in the financial world. Unlike traditional currencies issued by governments, such as the US dollar or the euro, cryptocurrency operates [[11]] of any central authority. The concept of cryptocurrency, pioneered by Bitcoin in 2009, has since evolved into a global [[12]], transforming the way we perceive and engage in financial transactions throughout the world.
+
+Cryptocurrency has gained popularity for several reasons. Firstly, it offers users autonomy over their finances without going through banks. Such [[13]] ensures transparency and reduces the risk of fraud or manipulation. Besides, cryptocurrencies enable fast and borderless transactions, allowing individuals to transfer funds across geographical [[14]] with minimal fees and delays. Furthermore, the limited [[15]] of some cryptocurrencies, such as Bitcoin, boosts their demand and therefore their potential long-term value growth. The underlying blockchain technology adds another layer of trust and reliability to the system, further [[16]] its adoption.
+
+However, one should be aware of the risks involved. One is that prices of cryptocurrencies can rise and fall [[17]] within short periods. Moreover, without proper regulations or laws in place, governments and financial institutions worldwide are mostly [[18]] to accept or recognize them. Last, since users get to remain [[19]] on the platform, it's nearly impossible to bring to justice criminals who deposit or withdraw their funds in cryptocurrencies.
+
+All in all, it is essential to approach cryptocurrencies with [[20]] and to recognize both their potential benefits and inherent downsides. Still, the emergence of cryptocurrency represents a transformative shift that must not be overlooked.
+@end
+
+Q 11 | bank | 類題 1
+stem: （第 1 格）
+= B
+~! 空格修飾動詞 operates，需要副詞，且後接 of：independently of N. 不受……控制、獨立於……。加密貨幣不同於政府發行的貨幣，不受任何中央機構控制，故選 (B) independently。
+
+Q 12 | bank | 類題 2
+stem: （第 2 格）
+= G
+~! a global + 名詞（單數）；加密貨幣從 2009 年比特幣開始，已演變成全球性的「現象」，故選 (G) phenomenon。
+
+Q 13 | bank | 類題 3
+stem: （第 3 格）
+= F
+~! Such + 名詞，指前句 autonomy over their finances without going through banks；不經銀行、自主掌控財務的「自由」確保透明度，故選 (F) freedom。
+
+Q 14 | bank | 類題 4
+stem: （第 4 格）
+= H
+~! across geographical + 複數名詞；跨國界、無國界的交易（borderless transactions）即跨越地理「疆界」，故選 (H) boundaries。
+
+Q 15 | bank | 類題 5
+stem: （第 5 格）
+= I
+~! the limited + 名詞 + of；比特幣等加密貨幣「供給量」有限，因而提高需求與長期增值潛力，故選 (I) supply。
+
+Q 16 | bank | 類題 6
+stem: （第 6 格）
+= J
+~! 逗號後的分詞構句，further 為副詞修飾後方的 V-ing；區塊鏈技術增加信任與可靠度，進一步「促進」加密貨幣的採用，故選 (J) facilitating。
+
+Q 17 | bank | 類題 7
+stem: （第 7 格）
+= A
+~! 空格修飾動詞 rise and fall，需要副詞；價格在短期內「劇烈地」漲跌，是風險之一，故選 (A) dramatically。
+
+Q 18 | bank | 類題 8
+stem: （第 8 格）
+= D
+~! be 動詞 + 副詞 mostly + 形容詞 + to V.；沒有適當法規，各國政府與金融機構大多「猶豫」是否接受或承認加密貨幣，be hesitant to V.，故選 (D) hesitant。
+
+Q 19 | bank | 類題 9
+stem: （第 9 格）
+= C
+~! remain 為連綴動詞，後接形容詞；使用者在平台上可保持「匿名」，因此幾乎無法將用加密貨幣存提款的罪犯繩之以法，故選 (C) anonymous。
+
+Q 20 | bank | 類題 10
+stem: （第 10 格）
+= E
+~! with + 名詞；approach N. with caution 謹慎地看待……，與後句「同時認識好處與壞處」呼應，故選 (E) caution。

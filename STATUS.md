@@ -79,3 +79,18 @@
 56. **書中沒有附解答,全部答案與解析是 Claude 推導**(標「推導」)。需要特別確認:Unit 14 第 24 題(Hyperloop 的推動介質,我選 AIR,依據是 compressed air 與 low-pressure tube);Unit 15 第 26 題多選(我給 CDE:銅棒、含糖穀片、鋁板,取決於 trigger 指機械觸發還是誘因);Unit 15 第 18／19 題(D 與 C 都和第 3 段有關,我判 18=D、19=C)。
 57. Unit 14 混合題第 26 題拆成 26a–26d(Q26–29),第 27 題抄寫句子為 Q30;`app.js` 的 `qLabel` 調整為 src 是純數字(如 "27")時也顯示「第 27 題」。圖片題(Unit 14 第 24、25 題、Unit 15 第 25 題)用文字描述。
 58. 新專有名詞(Shoeless Joe、White Sox、Tracey Emin、Les Demoiselles d'Avignon、superbugs、Elon Musk、Brunel、Rezwan、Cumberbatch、Sherlock、Hamlet、Kelly Lambert、ROV、Froot Loops、BAFTA 等)已加進 `CONTEXT`;已用 ECDICT 重新產生 data.js 與 dictionary.js。CACHE 版本更新為 `workbook-reader-v20`。尚未 push。
+
+## Grand Slam Unit 5–8 + 大滿貫特訓（二）(2026-12-01,來自老師 Google Drive 資料夾的照片 IMG_3930–3961,原書 p.67–128)
+58. 新增 Unit 5(形容詞與副詞／類似句構／字詞推論（二）詞組推論)、Unit 6(文意選填：飲食與旅遊／段落開頭／寫作手法題)、Unit 7(時態與假設語氣／段落結尾／是非論述題)、Unit 8(文意選填：商業與經濟／選項排序及排除／圖文判讀),每單元 5 節:單字、片語(附音標)・試題演練・綜合測驗或文意選填・篇章結構・閱讀測驗、混合題。另新增「大滿貫特訓（二）」35 題(詞彙 10、綜合測驗 5、文意選填 10、篇章結構 4、閱讀混合題 4 組)。Unit 5 單字表 p.67(先前缺的那頁,IMG_3930)已補上。
+59. **解答**:只有 Unit 5 試題演練 1–14、綜合測驗類題 1–5 有解答本(先前 session 已核對)。其餘所有試題演練、類題練習、特訓（二）的答案與解析都是 Claude 推導(標「推導」)。歷屆試題範例照抄書上解析。照片上學生的鉛筆／紅筆作答沒有收錄,也沒有拿來當答案依據。
+60. 需要老師特別確認的推導:
+    - Unit 6 試題演練 12(compromise vs negotiate,我選 compromise,依 meeting the demands halfway)。
+    - Unit 6 文意選填類題選項庫:照片上選項被學生塗改,我讀為 essential / architectural / pedestrians / alert / Hence / appreciate / insight / boasts / immerse / Additionally,請對照原書。
+    - Unit 7 綜合測驗類題第 2 格(had revolutionized,依「在 Shopee 出現之前」用過去完成式)。
+    - Unit 7 閱讀類題(SBA)第 1 題 TRUE / FALSE / NOT GIVEN 拆成 6 小題(Q5–10);第 4 題組織順序答案 A → D → B → C。
+    - Unit 8 閱讀類題第 2 題多選(折線圖題)我給 AC:Sweden 圖的高峰在 2019 而非 2015、Hungary 圖 2017 年仍約 2 萬件,與文中不符。
+    - 特訓（二）第 2 題(significant vs artistic)、第 10 題(spell consequences)、第 32 題多選(Amy:AB;Jane:CE)。
+61. 圖片題改用文字描述:Unit 8 歷屆第 1 題(四張扣具照片)、第 2 題(世界地圖 A–D 位置)、類題第 2 題(四國申請數折線圖,依線條形狀描述)。
+62. 這批沒有加 `@pages`(repo 裡沒有原書掃描圖),和 Unit 3–4 一樣不顯示「原書頁面核對」按鈕;各節內仍以 `@page` 標示原書頁碼。
+63. p.129 是 Unit 9 的開頭(單字表),這次沒有收,等 Unit 9 的照片到齊再一起做。
+64. 新專有名詞(Le Procope、Lin Hwai-min、Chiayi、George de Mestral、Velcro、Zanzibar、James Hoban、Charles Feeney、Thylacoleo carnifex、gabelle、bara'a、SBA、Shopee、cryptocurrency、blockchain 等)已加進 `CONTEXT`;`build_data.py` 的「no gloss」清單不再列出 's 形式。dictionary.js 已用 ECDICT 重新產生。CACHE 更新為 `workbook-reader-v21`。

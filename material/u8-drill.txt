@@ -1,0 +1,109 @@
+# Unit 8 · 01 單字、片語 · 試題演練 (photo IMG_3954, source pages 114–115)
+# No answer key photographed for this page; answers derived from context by Claude.
+@section u8-drill | 試題演練 | Vocabulary practice | 1–14
+@overview 先做文意字彙與詞類變化（看首尾字母拼出單字，必要時變化詞類）、單字配合題，最後是學測詞彙題。本段答案皆為本 app 依語意推導，書中沒有印出解答。
+
+@group 文意字彙與詞類變化（依首尾字母填入單字）
+
+Q 1 | fill | 試題演練
+stem: We have been told that this document contains some highly c______l information, which should not be disclosed to anyone lower than a department head.
+= confidential
+~! 這份文件含有高度「機密」的資訊，不得透露給部門主管以下的人。highly + 形容詞修飾 information，故填 confidential。
+
+Q 2 | fill | 試題演練
+stem: The mayor claimed that this new policy would bring many b______ts to the city, especially to people who are commuting by MRT.
+= benefits
+~! 市長宣稱這項新政策會為城市帶來許多「好處」，特別是搭捷運通勤的人。many + 複數名詞，故填 benefits。
+
+Q 3 | fill | 試題演練
+stem: In this sci-fi movie, an alien species m______ies rapidly and threatens to take over the earth and the leading characters are trying to eliminate it.
+= multiplies
+~! 這部科幻電影中，一種外星物種快速「繁殖」並威脅要占領地球。主詞 an alien species 為單數，動詞加 -es，故填 multiplies。
+
+Q 4 | fill | 試題演練
+stem: When you are assembling a desk or chair yourself, you should make sure that the screws are t______ned properly so that it won't fall apart.
+= tightened
+~! 自己組裝桌椅時，要確定螺絲有適當「鎖緊」，才不會散開。are + 過去分詞（被動），故填 tightened。
+
+@group 單字配合題
+@bank
+A: disasters
+B: purchase
+C: accessible
+D: consumption
+E: replaced
+F: liberal
+G: delight
+H: dump
+
+Q 5 | bank | 試題演練
+stem: The severe flooding caused by the typhoon was considered one of the biggest ______ ever in the region, damaging a lot of infrastructure and displacing thousands of people.
+= A
+~! 颱風引起的嚴重水災被認為是當地有史以來最大的「災難」之一。one of the + 最高級 + 複數名詞，disasters。
+
+Q 6 | bank | 試題演練
+stem: The university is known for its ______ policies, encouraging students to freely pursue their academic goals and other interests in a spirit of openness.
+= F
+~! 這所大學以「開明、自由的」政策聞名，鼓勵學生以開放的精神自由追求學業目標與其他興趣。liberal 自由的；開明的，修飾 policies。
+
+Q 7 | bank | 試題演練
+stem: This online learning platform is designed to be easily ______ so that anyone, no matter where they are, can use its features and functions without difficulty.
+= C
+~! 這個線上學習平台設計成容易「使用、取得」，讓任何人無論身在何處都能輕鬆使用。be easily accessible 易於使用。
+
+Q 8 | bank | 試題演練
+stem: The government has introduced new policies to reduce energy ______, aiming to lower carbon emissions and create a cleaner environment.
+= D
+~! 政府推出新政策以減少能源「消耗」，目標是降低碳排放。energy consumption 能源消耗。
+
+Q 9 | bank | 試題演練
+stem: The sales manager made a huge mistake and lost a contract the company needed very much, so he was fired and quickly ______ by someone else.
+= E
+~! 業務經理犯了大錯、丟了公司很需要的合約，所以被開除並很快「被別人取代」。was fired and (was) replaced，被動語態用過去分詞。
+
+@group 學測詞彙題
+
+Q 10 | choice | 學測詞彙題
+stem: Without making ______, tourists might struggle to find accommodation during the peak travel season in this popular destination.
+A: reforms
+B: reservations
+C: replacements
+D: sentiments
+= B
+~! 在這個熱門景點的旅遊旺季，沒有事先「預訂」，遊客可能很難找到住宿。make reservations 預訂。(A) 改革 (B) 預訂 (C) 替換 (D) 情感。
+
+Q 11 | choice | 學測詞彙題
+stem: Since some dangerous ______, such as heavy metals, were discovered in that river, the authorities have banned people from swimming there while they investigate.
+A: tackles
+B: consents
+C: pollutants
+D: documents
+= C
+~! 由於河中發現重金屬等危險「汙染物」，當局禁止民眾在調查期間下水游泳。(A) 工具 (B) 同意 (C) 汙染物 (D) 文件。
+
+Q 12 | choice | 學測詞彙題
+stem: Some people consider coffee bad for health; however, according to research, it can benefit people if it is taken in ______ amounts.
+A: rewarding
+B: moderate
+C: beneficial
+D: favorable
+= B
+~! 有些人認為咖啡有害健康，但研究指出「適量」飲用對人有益。in moderate amounts 適量地。(A) 有益的 (B) 適度的 (C) 有益的 (D) 有利的；beneficial 雖有「有益」之意，但不修飾 amounts。
+
+Q 13 | choice | 學測詞彙題
+stem: Seeing her boyfriend again, safe and sound and back from the war, Lydia couldn't help but be ______ with happiness.
+A: overwhelmed
+B: accused
+C: purchased
+D: mocked
+= A
+~! 看到男友從戰場平安歸來，Lydia 忍不住「充滿」喜悅。be overwhelmed with + 情緒 充滿某種強烈的情緒。(A) 壓倒 (B) 指控 (C) 購買 (D) 嘲笑。
+
+Q 14 | choice | 學測詞彙題
+stem: A celebrity's private jet is reported to have ______ in the mountains due to engine failure during stormy weather.
+A: crashed
+B: combated
+C: consumed
+D: loosened
+= A
+~! 據報導，一位名人的私人飛機在暴風雨中因引擎故障「墜毀」在山區。be reported to have + Vpp 據報導已……。(A) 墜落 (B) 戰鬥 (C) 消耗 (D) 鬆開。

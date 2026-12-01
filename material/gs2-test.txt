@@ -1,0 +1,333 @@
+# 大滿貫特訓（二） (photos IMG_3959–3961, source pages 124–128)
+# No printed answer key; all answers and analyses derived by Claude (~!).
+# Sub-items of a question (32a, 32b, 33(1) …) are separate Q numbers.
+@section gs2-test | 大滿貫特訓（二） | Grand Slam drill (2) | 詞彙題・綜合測驗・文意選填・篇章結構・閱讀測驗
+@overview Unit 5–8 之後的綜合演練：詞彙題（1–10）、綜合測驗（11–15）、文意選填（16–25）、篇章結構（26–29）、閱讀測驗・混合題（30–33）。書中沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 詞彙題
+@page 124
+
+Q 1 | choice | 詞彙題
+stem: To maintain an effective system, the manager emphasized the need to ______ resources strategically, especially under tight deadlines.
+A: scatter
+B: allocate
+C: accelerate
+D: transform
+= B
+~! 為維持有效的系統，經理強調在期限緊迫時要有策略地「分配」資源；allocate resources 分配資源。scatter 分散、accelerate 加速、transform 轉變，皆不合語意。
+
+Q 2 | choice | 詞彙題
+stem: The author's latest novel, which explores the complexities of human emotions, is widely regarded as a(n) ______ piece of contemporary literature.
+A: intimate
+B: consistent
+C: significant
+D: artistic
+= C
+~! 這本探討人類情感複雜性的新小說被廣泛認為是當代文學中「重要的」作品；be widely regarded as a significant piece of ... 被公認為……的重要作品。intimate 親密的、consistent 一致的；artistic 藝術的雖可修飾作品，但「被廣泛公認」強調的是地位與份量，故選 significant。
+
+Q 3 | choice | 詞彙題
+stem: The team was instructed to ______ the potential risks associated with the new policy before presenting it to the investors.
+A: broaden
+B: calculate
+C: mislead
+D: retreat
+= B
+~! 團隊被指示在向投資人報告前，先「估算」新政策的潛在風險；calculate the risks 估算風險。broaden 擴大、mislead 誤導、retreat 撤退，皆不合語意。
+
+Q 4 | choice | 詞彙題
+stem: Although the speech was delivered with confidence, its content was criticized for lacking ______ evidence to support the claims made.
+A: empirical
+B: suspicious
+C: defensive
+D: reluctant
+= A
+~! 雖然演講充滿自信，內容卻被批評缺乏支持其論點的「實證的」證據；empirical evidence 實證證據。suspicious 可疑的、defensive 防禦的、reluctant 不情願的，皆不合語意。
+
+Q 5 | choice | 詞彙題
+stem: The conservation project aims to ______ endangered species by creating habitats that simulate their natural environments.
+A: enlarge
+B: imply
+C: contain
+D: breed
+= D
+~! 保育計畫打算藉由打造模擬自然環境的棲地來「繁殖」瀕危物種；breed endangered species 繁殖瀕危物種（Unit 7 單字）。enlarge 擴大、imply 暗示、contain 包含，皆不合語意。
+
+Q 6 | choice | 詞彙題
+stem: After the scandal, the politician made an effort to ______ his public image through a series of charitable acts.
+A: forbid
+B: renew
+C: confess
+D: persist
+= B
+~! 醜聞過後，這位政治人物努力透過一連串慈善行動「重塑、恢復」公眾形象；renew 更新、恢復（Unit 8 單字）。forbid 禁止、confess 坦承、persist 堅持，皆不合語意。
+
+Q 7 | choice | 詞彙題
+stem: In a highly competitive market, businesses often ______ their products as eco-friendly to attract environmentally conscious consumers.
+A: cultivate
+B: promote
+C: negotiate
+D: embarrass
+= B
+~! 在高度競爭的市場中，企業常把產品「宣傳」為環保商品以吸引有環保意識的消費者；promote A as B 將 A 宣傳為 B（Unit 6 單字）。cultivate 培養、negotiate 協商、embarrass 使難堪，皆不合語意。
+
+Q 8 | choice | 詞彙題
+stem: Despite the challenges of balancing work and family, she managed to ______ a successful career while maintaining a close bond with her children.
+A: recite
+B: evolve
+C: sustain
+D: request
+= C
+~! 儘管要兼顧工作與家庭，她仍設法「維持」成功的事業，同時和孩子保持親密關係；sustain a career 維持事業。recite 背誦、evolve 演化、request 要求，皆不合語意。
+
+Q 9 | choice | 詞彙題
+stem: The professor's lecture sought to ______ the relationship between historical events and their influence on modern society.
+A: illustrate
+B: cherish
+C: possess
+D: surrender
+= A
+~! 教授的演講試圖「闡述、舉例說明」歷史事件與其對現代社會影響之間的關係；illustrate 闡述（Unit 7 單字）。cherish 珍惜、possess 擁有、surrender 投降，皆不合語意。
+
+Q 10 | choice | 詞彙題
+stem: Scientists warn that rising global temperatures could ______ severe consequences for coastal cities, including flooding and habitat loss.
+A: charge
+B: contract
+C: spell
+D: hinder
+= C
+~! 科學家警告，全球氣溫上升可能「意味著、招致」沿海城市的嚴重後果；spell 在此作「招致、意味著（壞事）」解，spell disaster/trouble/consequences 為常見搭配。charge 收費、contract 收縮、hinder 阻礙，皆不合語意。
+
+@group 綜合測驗
+@page 125
+
+@passage
+Jellyfish, among the most fascinating marine creatures, have roamed the oceans for over 500 million years, making them older than dinosaurs. These mesmerizing animals [[11]] their see-through, umbrella-shaped bodies and trailing tentacles, which give them an ethereal appearance. [[12]] their simple anatomy—lacking a brain, heart, or bones—jellyfish have adapted remarkably well to various marine environments.
+
+Jellyfish use their tentacles to capture prey, releasing venom to immobilize small fish and plankton. Some species are harmless to humans, while others, like the box jellyfish, [[13]] the most venomous creatures in the world. The pulsating movements of many jellyfish species allow them to drift with ocean currents, showcasing their elegant yet efficient mobility.
+
+In recent years, jellyfish have gained attention for their [[14]]. Blooms, or large swarms, of jellyfish can disrupt marine ecosystems and affect fisheries. However, they also play an important role in the ocean's food chain, [[15]] a vital food source for sea turtles and other predators.
+
+With their timeless beauty and intriguing behavior, jellyfish continue to captivate scientists and ocean lovers alike, offering endless opportunities for study and admiration.
+@end
+
+Q 11 | choice | 綜合測驗
+stem: （第 11 格）
+A: are packed with
+B: are amazed at
+C: are renowned for
+D: are determined by
+= C
+~! 水母「以」透明的傘狀身體與拖曳的觸手「聞名」；be renowned for N. 以……著稱。be packed with 充滿、be amazed at 對……感到驚訝（主詞須為人）、be determined by 由……決定，皆不合語意。
+
+Q 12 | choice | 綜合測驗
+stem: （第 12 格）
+A: In addition to
+B: Compared with
+C: Due to
+D: Despite
+= D
+~! 構造簡單（沒有腦、心臟或骨頭），水母「卻」非常能適應各種海洋環境，前後為讓步關係，故選 Despite 儘管。In addition to 除了……之外、Compared with 與……相比、Due to 由於，皆不合語意。
+
+Q 13 | choice | 綜合測驗
+stem: （第 13 格）
+A: result in
+B: rank among
+C: resort to
+D: roll up
+= B
+~! 有些種類對人無害，而有些（如箱形水母）「名列」世上最毒的生物之中；rank among + 最高級複數名詞 名列……之中。result in 導致、resort to 訴諸、roll up 捲起，皆不合語意。
+
+Q 14 | choice | 綜合測驗
+stem: （第 14 格）
+A: diminishing numbers
+B: physical appearance
+C: ecological impact
+D: genetic makeup
+= C
+~! 空格後說水母大量繁殖會擾亂海洋生態、影響漁業，但也是食物鏈的重要一環，都在談水母的「生態影響」，故選 ecological impact。diminishing numbers 數量減少（文中說的是大量出現）、physical appearance 外觀、genetic makeup 基因組成，皆不合語意。
+
+Q 15 | choice | 綜合測驗
+stem: （第 15 格）
+A: served as
+B: serving as
+C: which serves
+D: to serve as
+= B
+~! 逗號後的分詞構句補充說明前句：主詞 they（水母）主動「作為」重要的食物來源，用現在分詞 serving as。served as 為被動或時態不合；which serves 缺少 as 且先行詞不明；to serve as 表目的，不合語意。
+
+@group 文意選填
+@bank
+A: enduring
+B: cater to
+C: knocked down
+D: stability
+E: perseverance
+F: resilient
+G: reflects
+H: cherished
+I: resume
+J: principles
+
+@passage
+The roly-poly doll, a timeless symbol of resilience and balance, has captivated people of all ages across cultures. These dolls are uniquely designed to [[16]] an upright position no matter how far they are pushed, making them a fascinating combination of engineering and playfulness. Traditionally crafted from lightweight materials like wood or plastic, their [[17]] comes from a carefully calculated weight distribution. This ensures they always regain their original stance. This simple yet ingenious design [[18]] the adaptability and creativity of toy makers throughout history.
+
+Originating in ancient China, roly-poly dolls were initially made as toys to entertain children. Over time, they evolved into cultural symbols, representing [[19]] and optimism. The doll's ability to recover from any fall brings to mind the image of a(n) [[20]] person who has the capacity to endure and overcome challenges. Its design, grounded in the [[21]] of physics, also highlights the innovative spirit of early craftsmen who combined artistry with practical engineering to create these delightful objects.
+
+In the modern era, roly-poly dolls continue to be [[22]] for both their aesthetic and symbolic value. Manufacturers have adapted their designs to [[23]] contemporary tastes, marketing them as stress-relief toys or decorative items for desks. The [[24]] appeal of these dolls lies in their ability to remind us of life's lessons. That is, no matter how many times we are [[25]], we can always rise again. As both a cultural artifact and a playful object, the roly-poly doll remains a timeless treasure that embodies the universal human spirit of resilience and creativity.
+@end
+
+Q 16 | bank | 文意選填
+stem: （第 16 格）
+= I
+~! be designed to + 原形動詞，後接受詞 an upright position；不倒翁無論被推多遠都能「恢復」直立姿勢，與下文 regain their original stance 呼應，故選 (I) resume。
+
+Q 17 | bank | 文意選填
+stem: （第 17 格）
+= D
+~! 所有格 their 後接名詞，作 comes from 的主詞；不倒翁的「穩定性」來自精確計算的重量分布，故選 (D) stability。
+
+Q 18 | bank | 文意選填
+stem: （第 18 格）
+= G
+~! 主詞 This simple yet ingenious design 為單數，空格需要加 -s 的動詞；這個簡單卻巧妙的設計「反映」出歷代玩具製造者的適應力與創意，故選 (G) reflects。
+
+Q 19 | bank | 文意選填
+stem: （第 19 格）
+= E
+~! representing A and optimism，與 optimism 對等的名詞；不倒翁象徵「毅力、堅持不懈」與樂觀，故選 (E) perseverance。
+
+Q 20 | bank | 文意選填
+stem: （第 20 格）
+= F
+~! a(n) + 形容詞 + person；跌倒後總能站起，讓人想到能忍受並克服挑戰、「有韌性的」人，故選 (F) resilient。
+
+Q 21 | bank | 文意選填
+stem: （第 21 格）
+= J
+~! the + 名詞 + of physics；設計建立在物理學的「原理」上，be grounded in the principles of ... 以……原理為基礎，故選 (J) principles。
+
+Q 22 | bank | 文意選填
+stem: （第 22 格）
+= H
+~! continue to be + 過去分詞（被動）；不倒翁因美感與象徵價值而持續「受到珍愛」，故選 (H) cherished。
+
+Q 23 | bank | 文意選填
+stem: （第 23 格）
+= B
+~! adapt ... to + 原形動詞（表目的），後接受詞 contemporary tastes；製造商調整設計以「迎合」當代品味，cater to N. 迎合，故選 (B) cater to。
+
+Q 24 | bank | 文意選填
+stem: （第 24 格）
+= A
+~! The + 形容詞 + appeal；這些娃娃「歷久不衰的」魅力在於提醒我們人生的道理，enduring appeal 持久的吸引力，故選 (A) enduring。
+
+Q 25 | bank | 文意選填
+stem: （第 25 格）
+= C
+~! are + 過去分詞（被動）；無論被「擊倒」多少次，我們總能再站起來，與 rise again 對比，故選 (C) knocked down。
+
+@group 篇章結構
+@page 126
+@bank
+A: This hands-on approach promotes personal growth while fostering a strong sense of community.
+B: Male scouts have historically outnumbered female scouts in most age groups.
+C: These initiatives empower participants to make a positive difference both in their communities and the much wider world.
+D: In the modern era, scouting continues to thrive as a global movement supported by dedicated volunteers and leaders.
+E: Initially focused on character building and civic duty, the organization has evolved to address modern issues like environmental conservation and digital literacy.
+
+@passage
+Scouting has long been a symbol of camaraderie, leadership, and outdoor adventure. Since the early 20th century, the Boy Scouts organization has helped young people develop important life skills and a meaningful connection to nature. Through activities such as hiking, camping, and survival training, participants not only learn to face challenges but also gain a sense of responsibility and teamwork. [[26]] As a result, scouting has become a transformative experience for youth worldwide.
+
+The success of scouting can be attributed to its ability to adapt to changing times. [[27]] For instance, today's merit badges cover topics such as sustainable living and coding, which reflect its commitment to staying relevant. By continuously updating its programs while remaining true to its core mission, scouting ensures that it continues to provide meaningful and enriching experiences for new generations.
+
+[[28]] Even though it faces challenges such as shifting youth interests and societal changes, the organization has embraced innovation without losing sight of its foundational values. For example, its activities now extend beyond traditional outdoor pursuits to include community service projects, leadership training, and international exchanges. [[29]] By evolving with the times and preserving its essential principles, scouting has established itself as a timeless institution that inspires young people to lead, serve, and thrive.
+@end
+
+Q 26 | bank | 篇章結構
+stem: （第 26 格）請由方框中選出最適合的句子。
+= A
+~! 前句列舉健行、露營、求生訓練等「親身實作」活動，(A) This hands-on approach 承接這些活動，說它促進個人成長並培養群體意識；空格後 As a result 再總結童軍成為改變青少年的經驗。
+
+Q 27 | bank | 篇章結構
+stem: （第 27 格）請由方框中選出最適合的句子。
+= E
+~! 前句說童軍成功在於能適應時代變化，(E) 說它從品格與公民責任演進到處理環保、數位素養等現代議題；空格後 For instance, today's merit badges cover ... sustainable living and coding 正是 (E) 的例子。
+
+Q 28 | bank | 篇章結構
+stem: （第 28 格）請由方框中選出最適合的句子。
+= D
+~! 段落開頭：(D) 說在現代童軍仍以全球運動的形式蓬勃發展，接著用 Even though it faces challenges ... 讓步說明它雖面臨挑戰仍擁抱創新，it 指 scouting。
+
+Q 29 | bank | 篇章結構
+stem: （第 29 格）請由方框中選出最適合的句子。
+= C
+~! 前句列舉社區服務、領導訓練、國際交流等活動，(C) These initiatives 承接這些活動，說它們讓參與者能為社區與更廣大的世界帶來正面改變。
+~! 選項 (B) 談男女童軍人數比例，文中沒有相關內容，為干擾選項。
+
+@group 閱讀測驗・混合題
+@page 127
+
+@passage
+Amy and Jane made comments on checking online reviews before visiting a store or restaurant. Read their opinions and answer the questions below.
+
+Amy: As a frequent online shopper, I find myself constantly relying on online reviews before making any purchase. To me, these reviews provide invaluable insights that go beyond the product descriptions offered by sellers. For instance, customer feedback often highlights real-world usage, potential flaws, and even tips for better utilization. This allows me to make informed decisions and avoid unnecessary disappointments.
+
+Moreover, I appreciate the sense of community that comes with online reviews. When people share their experiences with a product, it feels like a collective effort to ensure others make better choices. Reading both positive and negative reviews helps me weigh the pros and cons of a product effectively. In my opinion, these reviews not only save time but also minimize the risk of wasting money on subpar products. With so much information at my fingertips, I feel more empowered and confident as a consumer.
+
+Jane: Online reviews, while helpful in theory, are not without their flaws. Critics argue that these reviews often fail to paint an accurate picture of products or services. For one thing, many reviews are subjective and reflect individual biases which may not align with the experiences of other consumers. Additionally, there is growing concern about the authenticity of online feedback. Fake reviews, whether overly positive or intentionally negative, can mislead potential buyers and distort the perception of a product.
+
+Another issue lies in the overwhelming quantity of information available. Consumers may find themselves spending excessive time sifting through hundreds of reviews, many of which may be contradictory. This can lead to confusion and decision fatigue rather than clarity. Furthermore, some individuals may become overly reliant on reviews, neglecting their own judgment and preferences. While online reviews aim to guide consumers, they can inadvertently complicate the decision-making process without the intention to do so.
+@end
+
+Q 30 | choice | 30
+stem: Which of the following words has the closest definition to the word "inadvertently"?
+A: Not deliberately.
+B: Not universally.
+C: Impractically.
+D: Insignificantly.
+= A
+~! Jane 最後一句 they can inadvertently complicate the decision-making process without the intention to do so：後面的 without the intention to do so「並非有意如此」直接解釋了 inadvertently（無意中地），故選 (A) Not deliberately。
+
+Q 31 | choice | 31
+stem: What can be inferred from Amy's and Jane's comments?
+A: The rise of online reviews reflects a growing reliance on peer feedback in consumer behavior.
+B: Consumers are becoming less trusting of traditional marketing due to the influence of reviews.
+C: Both Amy and Jane agree that reviews are critical for understanding product flaws.
+D: Over time, online reviews may need stricter regulation to address fake or biased feedback.
+= A
+~! Amy 說自己購物前總是依賴評論，Jane 也提到有些人變得過度依賴評論，可推論消費者越來越依賴其他消費者的回饋，故選 (A)。(B) 兩人都沒談傳統行銷；(C) 只有 Amy 提到評論能看出產品缺點；(D) 兩人都沒提到監管。
+
+@page 128
+Q 32 | multi | 32a
+stem: Please select the items that correspond to the views of Amy and Jane respectively.（複選題）Amy: ______
+A: Viewing online reviews as a reliable source of practical information.
+B: Emphasizing the value of the sense of community created by reviews.
+C: Believing reviews can make it more complicated to make decisions.
+D: Pointing out that the vast majority of online comments aren't reliable.
+E: Highlighting the risk of becoming overly dependent on reviews.
+F: Being committed to leaving comments online.
+= AB
+~! Amy 第 1 段說評論提供實際使用、缺點與使用訣竅等寶貴資訊（A）；第 2 段說欣賞評論帶來的社群感（B）。
+
+Q 33 | multi | 32b
+stem: Please select the items that correspond to the views of Amy and Jane respectively.（複選題）Jane: ______
+A: Viewing online reviews as a reliable source of practical information.
+B: Emphasizing the value of the sense of community created by reviews.
+C: Believing reviews can make it more complicated to make decisions.
+D: Pointing out that the vast majority of online comments aren't reliable.
+E: Highlighting the risk of becoming overly dependent on reviews.
+F: Being committed to leaving comments online.
+= CE
+~! Jane 說大量互相矛盾的評論會造成困惑與決策疲勞、無意中讓決策更複雜（C），也說有些人過度依賴評論而忽略自己的判斷（E）。
+~! (D) Jane 只說許多評論主觀、有些是假評論，沒有說「絕大多數」不可靠；(F) 兩人都沒提到自己會留言。
+
+Q 34 | fill | 33a
+stem: Please fill in the blanks below with words from the comments above. Remember to change the form if necessary.
+  (1) Amy is convinced that customers will be better ______ with online reviews before they make a decision.
+= informed
+~! Amy 說 This allows me to make informed decisions；be better informed 更了解情況、資訊更充足，故填 informed。
+
+Q 35 | fill | 33b
+stem: (2) Too many reviews with contradictory feedback might ______ consumers instead of helping them.
+= confuse
+~! Jane 說 hundreds of reviews, many of which may be contradictory. This can lead to confusion ...；助動詞 might 後接原形動詞，故把 confusion 變化為 confuse。

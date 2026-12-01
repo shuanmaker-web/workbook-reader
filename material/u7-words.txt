@@ -1,0 +1,414 @@
+# Unit 7 · 01 單字、片語 (photos IMG_3944–3946, source pages 94–98)
+# Phonetic line: "[...]" right after "= word".
+@section u7-vocab
+@group A 學測重點單字
+
+@page 94
+= convert
+[kənˈvɝt]
+vt./vi. 轉變；改變
+= mighty
+[ˈmaɪtɪ]
+a. 強大的；巨大的
+= tricky
+[ˈtrɪkɪ]
+a. 棘手的；狡猾的
+= lately
+[ˈletlɪ]
+adv. 最近；不久前
+= suffer
+[ˈsʌfɚ]
+vi. 受苦；遭受
+= shrink
+[ʃrɪŋk]
+vi. 收縮；縮小
+vt. 使縮小
+= temper
+[ˈtɛmpɚ]
+n. 脾氣；情緒
+vt. 調和；使緩和
+= logical
+[ˈlɑdʒɪkl̩]
+a. 合乎邏輯的
+= roughly
+[ˈrʌflɪ]
+adv. 大約；粗略地
+= contempt
+[kənˈtɛmpt]
+n. 輕視；蔑視
+= opponent
+[əˈponənt]
+n. 對手；反對者
+= meanwhile
+[ˈminˌhwaɪl]
+adv. 同時；期間
+= politician
+[ˌpɑləˈtɪʃən]
+n. 政治家
+= splendid
+[ˈsplɛndɪd]
+a. 極好的；華麗的
+= regarding
+[rɪˈgɑrdɪŋ]
+prep. 關於
+= breed
+[brid]
+vt./vi. 繁殖；飼養
+n. 品種；種類
+= vital
+[ˈvaɪtl̩]
+a. 重要的；致命的
+= choke
+[tʃok]
+vt./vi. 窒息；阻塞
+= mislead
+[mɪsˈlid]
+vt. 誤導；欺騙
+= chorus
+[ˈkorəs]
+n. 合唱；合唱團
+= bulletin
+[ˈbʊlətɪn]
+n. 公告；公報
+= extent
+[ɪkˈstɛnt]
+n. 程度；範圍
+= illustrate
+[ˈɪləstret]
+vt. 闡述；舉例說明；畫插圖
+= neglect
+[nɪˈglɛkt]
+vt./vi. 忽視；疏忽
+= spark
+[spɑrk]
+vt. 引發；點燃
+n. 火花；閃光
+= overthrow
+[ˌovɚˈθro]
+vt./vi. 推翻；打倒
+= calculate
+[ˈkælkjəˌlet]
+vt. 計算；估算
+= capacity
+[kəˈpæsətɪ]
+n. 容量；能力
+= reputation
+[ˌrɛpjəˈteʃən]
+n. 名譽；聲譽
+= transparent
+[trænsˈpɛrənt]
+a. 透明的；清澈的
+= contagious
+[kənˈtedʒəs]
+a. 傳染性的
+= contemporary
+[kənˈtɛmpəˌrɛrɪ]
+a. 當代的；同時代的
+n. 同時代的人
+= sympathy
+[ˈsɪmpəθɪ]
+n. 同情
+> feel sympathy for N.  對……表示同情
+> have no sympathy for ...  不同情……
++同義 pity、compassion
+= sympathetic
+[ˌsɪmpəˈθɛtɪk]
+a. 有同情心的
+> be sympathetic about/over N.  對……表示同情
+= significant
+[sɪgˈnɪfɪkənt]
+a. 重要的；顯著的
++同義 important、noticeable
+= significance
+[sɪgˈnɪfɪkəns]
+n. 重要性；重大
+n. 意義；含義
+> be of great significance  相當重要
+> carry significance for N.  對……有深層意義
+
+@page 95
+= recognize
+[ˈrɛkəgˌnaɪz]
+vt. 承認；認可
+vt. 認出；辨認
+> recognize sb. for sth.  因某事而認可某人
++同義 acknowledge（承認）；identify（認出）
+= recognition
+[ˌrɛkəgˈnɪʃən]
+n. 承認；認可
+n. 識別；辨認
+> beyond recognition  認不出來
++同義 acknowledgment、approval（承認）；identification、realization（識別）
+= tumble
+[ˈtʌmbl̩]
+vi. 跌倒；翻滾
+> tumble down  跌倒
+> tumble into/out of N.  滾進……／從……跌出
+* 110學測 | Lisa tumbled onto the ground and injured her ankle while she was playing basketball yesterday. | Lisa 昨天在打籃球時摔倒在地並傷到了腳踝。
+= stumble
+[ˈstʌmbl̩]
+vi. 絆倒；跌跌撞撞
+vi. 偶然碰見
+> stumble along  跌跌撞撞地走
+> stumble on/over N.  被某物絆倒
+> stumble on/upon/across N.  偶然發現……
+* 108學測 | Tommy, please put your toys into the box, or you might stumble on them and hurt yourself. | Tom，請將玩具放在盒子裡，否則你可能會被它們絆倒並受傷。
+= rumble
+[ˈrʌmbl̩]
+vi./vt. 隆隆作響
+> My stomach rumbles.  我的肚子飢腸轆轆。
+> Thunders rumble.  雷聲轟隆響。
+= crumble
+[ˈkrʌmbl̩]
+vi./vt. 崩潰；粉碎
+> crumble to N.  碎成……
+> crumble under pressure  在壓力下崩潰
+= mumble
+[ˈmʌmbl̩]
+vi./vt. 含糊地說
+> mumble under one's breath  小聲嘟噥
+* 104指考 | Tom mumbled something before he left the room, but I couldn't figure out exactly what he said. | Tom 離開房間前嘟囔了幾句，但我聽不清楚他到底說了些什麼。
+= grumble
+[ˈgrʌmbl̩]
+vi./vt. 抱怨；發牢騷
+> grumble about/over N.  抱怨某事
+> grumble at sb.  對某人抱怨
+= humble
+[ˈhʌmbl̩]
+a. 謙虛的；卑微的；不起眼的
+vt. 使謙卑；使威信掃地
+* 107指考 | After an argument with the parents of his students, the teacher finally admitted his mistake and humbled himself to ask for their forgiveness. | 在與學生家長發生爭執後，老師終於承認了自己的錯誤，謙卑地請求家長的原諒。
+= predict
+[prɪˈdɪkt]
+vt. 預測；預言
++同義 forecast
+* 108學測 | The weather bureau predicted that the typhoon would bring strong winds and heavy rains and warned everyone of possible danger. | 氣象局預計颱風將帶來強風和暴雨，並警告大家可能的危險。
+
+@page 96
+= prediction
+[prɪˈdɪkʃən]
+n. 預測；預言
+> make a prediction (about ...)  （對某事）做出預測
+= predictable
+[prɪˈdɪktəbl̩]
+a. 可預測的；老套的
+> be predictable from N.  根據……可預測
+= depart
+[dɪˈpɑrt]
+vi. 離開；啟程
+vi. 背離；違反
+> depart from/for + 地點  從某地離開／啟程前往某地
+> depart from N.  偏離某事
+= departure
+[dɪˈpɑrtʃɚ]
+n. 離開；出發
+n. 偏離；背離
+> on departure  離開時
+> departure/arrival  出境／入境
+> departure from the truth  違背事實
+* 104學測 | The airport was closed because of the snowstorm, and our departure for Paris was delayed until the following day. | 機場因為暴風雪關閉，我們前往巴黎的航班不得不推遲到隔天。
+= innovate
+[ˈɪnəˌvet]
+vi. 創新；革新
++同義 invent
+= innovation
+[ˌɪnəˈveʃən]
+n. 創新
+> make innovations in N.  在某領域有所創新
+= innovative
+[ˈɪnəˌvetɪv]
+a. 創新的；革新的
+> be innovative in N.  在……有創新性
+= suspend
+[səˈspɛnd]
+vt./vi. 暫停；中止
+vt. 吊銷；剝奪資格
+vt. 懸掛；懸吊
+> suspend for + 時間  暫停一段時間
+> license + be suspended  執照被吊銷
+> be suspended from school/work  被停學／停職
+> be suspended from the ceiling  從天花板懸吊下來
+= suspense
+[səˈspɛns]
+n. 懸念；懸疑
+> keep sb. in suspense  使人處於懸念
+> The suspense is killing me.  這種等待答案或結果的懸念真是讓我快瘋了。
+= suspension
+[səˈspɛnʃən]
+n. 暫停；中止
+n. 停職；停學
+n. 懸掛；懸浮
+> the suspension of/from N.  暫停某事
+> suspension from school  停學處分
+> a suspension bridge  吊橋
+= applaud
+[əˈplɔd]
+vt./vi. 鼓掌；讚許
+> applaud sb. for N.  因某事讚賞某人
+= applause
+[əˈplɔz]
+n. 鼓掌；掌聲
+> a round of applause  熱烈掌聲
+= rise
+[raɪz]
+vi. 上升；升起
+vi. 增加；增強
+> rise above N.  超越某事
+> rise to prominence  嶄露頭角；崛起
+> rise by + 數量  增加……數量
+> rise to + 數字  增至某數量
+= arise
+[əˈraɪz]
+vi. 出現；產生
+vi. 起身；起立
+> arise from N.  因……引起
+> arise out of N.  因……產生
+> arise from N.  從……起身
+= arouse
+[əˈraʊz]
+vt. 引起；激發
+vt. 喚醒；使……活躍
+> arouse curiosity  激起好奇心
+> arouse sb.'s N.  激發人的（情感）
+> arouse sb. from N.  將人從……中喚醒
+
+@page 97
+= raise
+[rez]
+vt. 舉起；抬起
+vt. 增加；提高
+vt. 飼養；培育
+vt. 提出；引起
++同義 lift、elevate
+> raise prices  提高價格
+> raise awareness  提升意識
+> raise cattle  飼養牲畜
+> raise children  養育孩子
+> raise a question  提出問題
+> raise concerns  引起擔憂
+= infect
+[ɪnˈfɛkt]
+vt. 傳染；感染
+vt. 影響
+> infect sb. with N.  使人感染某疾病
+> infect the atmosphere  改變氣氛
+= infectious
+[ɪnˈfɛkʃəs]
+a. 傳染的；有感染力的
+> be infectious to ...  對……具有傳染性
+* 110指考 | People with infectious illnesses should avoid public places to keep diseases from spreading. | 患有傳染病的人應避免前往公共場所，以免疾病傳播。
+= infection
+[ɪnˈfɛkʃən]
+n. 感染；影響
+> infection with N.  被某病感染
+= oblige
+[əˈblaɪdʒ]
+vt. 迫使
+> oblige sb. to V.  迫使人做……
++同義 compel、enforce
+= obligation
+[ˌɑbləˈgeʃən]
+n. 義務；責任
+> be under an obligation to V.  有義務去做……
+= obligatory
+[əˈblɪgəˌtorɪ]
+a. 義不容辭的；有義務的；必須的
+= connect
+[kəˈnɛkt]
+vt./vi. 連接；聯繫
+> connect A to/with B  將 A 連接到 B、A 與 B 建立聯繫
+= disconnect
+[ˌdɪskəˈnɛkt]
+vt. 使分離；斷開
+> disconnect A from B  將 A 與 B 斷開
+= connection
+[kəˈnɛkʃən]
+n. 連接；聯繫；關係
+> a connection between A and B  A 和 B 之間的關係
+= represent
+[ˌrɛprɪˈzɛnt]
+vt./vi. 代表；代理
+vt. 象徵；表示
+vt. 描繪；呈現
++同義 stand for（代表）；demonstrate、display（呈現）
+> The dove represents peace.  鴿子象徵和平。
+= representation
+[ˌrɛprɪzɛnˈteʃən]
+n. 代表；象徵；呈現
+> proportional representation  按比例的代表制度（各政黨按其所得票數在國會或議會中取得席次的選舉制度）
+= representative
+[ˌrɛprɪˈzɛntətɪv]
+n. 代表；代理人
+a. 代表的；典型的
+> sales representative  銷售代表
+> be representative of N.  表現／典型……的樣子
+> a representative sample  具代表性的樣本
+* 105學測 | The results of this survey are not reliable because the people it questioned were not a properly representative sample of the population. | 這項調查的結果並不可靠，因為調查對象並不是整個研究族群的典型或代表性樣本。
+
+@page 98
+= urge
+[ɝdʒ]
+vt. 催促；力勸；激勵；慫恿
+n. 衝動；強烈願望
+> urge sb. to V.  力勸人做……
+> an urge to V.  想要做……的衝動
++同義 press（催促）；impulse（衝動）
+= urgent
+[ˈɝdʒənt]
+a. 緊急的；急迫的
+> urgent request  緊急請求
+> in urgent need of ...  急迫地需要……
++同義 immediate、imperative
+= harm
+[hɑrm]
+n. 傷害；損害
+vt. 傷害；損害
+> do/cause harm to N.  對……造成傷害
++同義 damage、injury
+= harmful
+[ˈhɑrmfəl]
+a. 有害的
+> be harmful to N.  對……有害
+
+@group B 學測重點片語
+@page 98
+= come down
+倒下；（價格／水準）下降
+= come off
+（從某物／處）脫落、分離
+= come to
+醒來
+= come to an end
+結束
+= come to pass
+發生
+= come up with ...
+想出（方法）＊主詞為人
+= contrary to N.
+與……相反
+= cope with ...
+處理……
+= count on ...
+仰賴……
+= crack down on ...
+嚴加取締
+= cross out ...
+（因有誤而）劃掉
+= cut down on ...
+消減……
+= cut in
+插話；超車
+= cut off
+切斷
+= die down
+逐漸減弱
+= do without ...
+沒有……也能將就……
+= due to N.
+由於
+= end up + V-ing/A./介詞片語
+結果為……
+= even so
+即使如此
+= every now and then/again
+偶爾

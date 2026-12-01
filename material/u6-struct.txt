@@ -1,0 +1,89 @@
+# Unit 6 · 03 篇章結構 (photo IMG_3941, source pages 88–89)
+# Printed explanations copied for 歷屆範例 1–3; 類題練習 4–7 answers derived by Claude.
+@section u6-struct | 篇章結構 | Paragraph openings | 學測重點：段落開頭
+@overview 段落開頭具承先啟後之用，須將前段內容納入判斷是否具備轉折／承接／對比等邏輯。當空格句為段落開頭，要由前段文意與空格後句語意來判斷。歷屆範例 3 題附原書解析；類題練習 4 題為本 app 推導的答案。
+
+@group 學測重點：段落開頭
+@page 88
+= 段落開頭
+段落開頭具承先啟後之用，須將前段內容納入判斷是否具備轉折／承接／對比等邏輯。
+當空格句為段落開頭，要由前段文意與空格後句語意來判斷。
+
+@group 歷屆試題範例
+@bank
+A: Over time, researchers have come to realize the importance of exercising when injured.
+B: Dr. Weinstein is not alone in his treatment of sports injury, but the specific advice can differ from specialist to specialist.
+C: This seems to run counter to the common practice.
+D: All injuries require immediate and intense physical activity.
+
+@passage
+While Dr. Weinstein, a surgeon at Dartmouth College, was trying to lift a heavy box, he twisted his back. The pain was agonizing. The surgeon could not sit, and when he lay down he could barely get up. So he decided to go out for a run. He took an aspirin, iced the injured area, and off he went. When he returned, he felt "pretty good."
+
+[[1]] When people have sprained a muscle or tendon, they are usually advised not to go right back to exercising until the pain goes away. But Dr. Weinstein says that approach is outdated and counterproductive. In fact, when active people consult him, he usually tells them to just keep exercising.
+
+[[2]] Many suggest that most patients can continue with the sport they love. They nevertheless caution that a cutback may be necessary, such as running shorter distances or going more slowly. Others say the patients may need to engage in sports outside of their usual, main sport (that is, to cross-train), at least some of the time. Still others say the safest thing to do is cross-train all the time until the pain is gone. For example, an injured runner might end up cycling and swimming instead of running. Their consensus, however, is that unless the injury involves something as serious as a broken bone or a ripped muscle, moderate exercise can actually speed healing.
+
+[[3]] Thus, more and more patients are now advised to keep moving despite the pain. The rule of thumb, however, is to see a doctor first and get an accurate diagnosis. If a serious injury is ruled out and the pain is not getting worse after exercising, then the exercise "makes a lot of sense."
+@end
+
+Q 1 | bank | 113學測改
+stem: （第 1 格）請由方框中選出最適合的句子。
+= C
+~ 前後語意明顯相反，可判斷答案應為選項 (C)。選項 (C) this 意指前段中 Weinstein 醫師扭傷後的做法。
+~前段文意 Weinstein 醫師背部扭傷時，在吃了止痛藥、冰敷且去跑步後反而感覺好很多。
+~文意 (C) 這似乎有悖於通常的做法。當人們扭傷肌肉或肌腱時，他們通常會被建議在疼痛消失之前不要立即恢復運動。
+
+@page 89
+Q 2 | bank | 113學測改
+stem: （第 2 格）請由方框中選出最適合的句子。
+= B
+~ 空格前後語意為延續且相同，就是受傷後仍可繼續運動，可判斷答案應為選項 (B)。
+~前段文意 Weinstein 醫師認為扭傷後不能運動是過時想法，建議傷者依舊可以繼續運動。
+~文意 (B) Weinstein 博士並不是唯一一位這樣治療運動傷害的人，但不同專家的具體建議可能有所不同。許多人建議大多數患者可以繼續他們喜愛的運動。
+
+Q 3 | bank | 113學測改
+stem: （第 3 格）請由方框中選出最適合的句子。
+= A
+~ 前後語意為延續且相同，可判斷答案應為選項 (A)。
+~前段文意 幾個不同運動傷害後的運動建議，共識都是「除非傷勢嚴重，否則適度運動是可以加速痊癒的。」
+~文意 (A) 隨著時間的推移，研究人員逐漸意識到受傷後運動的重要性。因此，現在愈來愈多的患者被建議儘管疼痛仍要繼續活動。
+~補充 選項 (D) 所有傷害都需要立即進行劇烈的體力活動。
+
+@group 類題練習
+@bank
+A: The various honors bestowed upon him have truly set him apart from other artists in Taiwan.
+B: Growing up, Lin was considered rather withdrawn and introverted, seldom taking the initiative to converse with others.
+C: They are essential for creating performances that resonate with both local and international audiences.
+D: In 1973, Lin founded the Cloud Gate Dance Theatre, named after an ancient Chinese dance.
+E: His journey in dance began somewhat later, during his university years, when he started to explore modern dance as a creative outlet.
+
+@passage
+Lin Hwai-min, born in 1947 in Chiayi, Taiwan, is a renowned dancer, choreographer, and founder of Cloud Gate Dance Theatre, one of Asia's leading contemporary dance companies. Lin's early years were marked by a profound love for literature and arts, which he pursued alongside his academic studies in journalism.
+
+[[4]] This newfound passion led him to study at the Martha Graham Center of Contemporary Dance in New York. Here he immersed himself in the techniques and philosophies of modern dance, setting the stage for his future innovations.
+
+[[5]] The company quickly gained recognition for its unique blend of traditional Asian movements and modern dance techniques. Lin's choreographic works often draw inspiration from Taiwanese folklore, Chinese opera, and Asian mythology. [[6]]
+
+Throughout his prominent career, Lin Hwai-min has received numerous enviable recognitions. [[7]] Lin's dedication to dance and his innovative spirit have not only elevated Taiwanese performing arts on the global stage but also inspired a deeper appreciation for the cultural richness and artistic potential of Asia.
+@end
+
+Q 4 | bank | 類題 1
+stem: （第 1 格）請由方框中選出最適合的句子。
+= E
+~! 段落開頭承接前段：前段說林懷民早年熱愛文學藝術、主修新聞；(E) 說他的舞蹈之路在大學時期才開始、把現代舞當創作出口，空格後 This newfound passion「這份新發現的熱情」正是指 (E) 的現代舞。
+
+Q 5 | bank | 類題 2
+stem: （第 2 格）請由方框中選出最適合的句子。
+= D
+~! 段落開頭：前段說他在紐約學現代舞、為日後的創新鋪路；(D) 1973 年創辦雲門舞集，空格後 The company quickly gained recognition 的 The company 即指雲門舞集。
+
+Q 6 | bank | 類題 3
+stem: （第 3 格）請由方框中選出最適合的句子。
+= C
+~! 段落結尾：前句說他的編舞取材自臺灣民間故事、中國戲曲與亞洲神話；(C) They 指這些文化元素，是創作出能引起國內外觀眾共鳴的作品所不可或缺的，語意延續。
+
+Q 7 | bank | 類題 4
+stem: （第 4 格）請由方框中選出最適合的句子。
+= A
+~! 前句說他獲得無數令人欽羨的肯定；(A) The various honors bestowed upon him 承接 recognitions，說這些榮譽使他在臺灣藝術家中脫穎而出。
+~! 選項 (B) 說他從小內向寡言，與文中描述無關，為干擾選項。

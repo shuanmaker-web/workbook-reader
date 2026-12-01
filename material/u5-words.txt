@@ -1,0 +1,363 @@
+# Unit 5 · 01 單字、片語 (photos IMG_3930–3932, source pages 66–70)
+# Phonetic line: "[...]" right after "= word".
+@section u5-vocab
+@group A 學測重點單字
+
+@page 67
+= disorder
+[dɪsˈɔrdɚ]
+n. 混亂；失調
+= physical
+[ˈfɪzɪkl̩]
+a. 身體的；物理的
+= product
+[ˈprɑdʌkt]
+n. 產品；成果
+= aware
+[əˈwɛr]
+a. 意識到的；知道的
+= probable
+[ˈprɑbəbl̩]
+a. 很可能的；大概的
+= fulfill
+[fʊlˈfɪl]
+vt. 履行；實現
+= retire
+[rɪˈtaɪr]
+vi. 退休；退役
+= hollow
+[ˈhɑlo]
+a. 空的；中空的
+vt. 挖空
+= career
+[kəˈrɪr]
+n. 職業；生涯
+= gap
+[gæp]
+n. 裂縫；差距
+= medal
+[ˈmɛdl̩]
+n. 獎牌；勳章
+= clue
+[klu]
+n. 線索；提示
+= rigid
+[ˈrɪdʒɪd]
+a. 嚴格的；堅硬的
+= cradle
+[ˈkredl̩]
+n. 搖籃；發源地
+vt. 撫育；把……放在搖籃裡
+= prominent
+[ˈprɑmənənt]
+a. 突出的；顯著的
+= productive
+[prəˈdʌktɪv]
+a. 富有成效的；有生產力的
+= squeeze
+[skwiz]
+vt. 擠壓
+vi. 擠壓；緊握
+= artificial
+[ˌɑrtəˈfɪʃəl]
+a. 人工的；人造的
+= audience
+[ˈɔdɪəns]
+n. 觀眾；聽眾
+= precise
+[prɪˈsaɪs]
+a. 精確的；準確的
+= hesitate
+[ˈhɛzəˌtet]
+vt./vi. 猶豫；遲疑
+= artistic
+[ɑrˈtɪstɪk]
+a. 藝術的；有美感的
+= civilian
+[sɪˈvɪljən]
+n. 平民；百姓
+= disturb
+[dɪsˈtɝb]
+vt. 打擾；使不安
+= endure
+[ɪnˈdjʊr]
+vt./vi. 忍耐；持續
+= gallery
+[ˈgælərɪ]
+n. 畫廊；美術館
+= conceive
+[kənˈsiv]
+vt. 構思；設想
+vi. 形成概念
+= conduct
+[kənˈdʌkt]
+vt. 進行；引導／指揮；傳導
+n. 行為；指導 [ˈkɑndʌkt]
+= signal
+[ˈsɪgnl̩]
+n. 信號；標誌
+vt. 發信號；標誌
+= confession
+[kənˈfɛʃən]
+n. 坦承；告白
+= memorize
+[ˈmɛməˌraɪz]
+vt. 記住；背誦
+= expectation
+[ˌɛkspɛkˈteʃən]
+n. 期待；期望
+= acquaint
+[əˈkwent]
+vt. 使熟悉；使了解
+> acquaint sb. with N.  使某人熟悉某事物
+> be acquainted with N.  熟悉某事
+= acquaintance
+[əˈkwentəns]
+n. 相識的人；熟悉
+> a casual acquaintance  泛泛之交
+
+@page 68
+= escalate
+[ˈɛskəˌlet]
+vt./vi. 升級；加劇
+> escalate into N.  升級成……
+= escalator
+[ˈɛskəˌletɚ]
+n. 手扶梯
+> an upward/downward escalator  上行／下行手扶梯
+= evolve
+[ɪˈvɑlv]
+vi. 演化；進化
+> evolve from/into N.  從……演化而來／演化成……
+= evolution
+[ˌɛvəˈluʃən]
+n. 演化；發展
+> theory of evolution  演化論
+= donate
+[ˈdonet]
+vt./vi. 捐贈；捐獻
+> donate blood/money  捐血／錢
+= donation
+[doˈneʃən]
+n. 捐贈；捐款
+> make a donation  做出捐贈
+= donor
+[ˈdonɚ]
+n. 捐贈者；贈與者
+> anonymous donor  匿名捐贈者
+> organ donor  器官捐贈者
+= accommodate
+[əˈkɑməˌdet]
+vt. 容納；為……提供住宿
+vt. 適應；迎合
+> accommodate guests  為客人提供住宿
+> accommodate oneself to N.  使自己適應……
+* 110學測 | The rides are designed to accommodate wheelchair riders so that every family member can enjoy the fun. | 這些遊樂設施是專門為輪椅乘客而設計的，以使每個家庭成員都能享受樂趣。
+= accommodation
+[əˌkɑməˈdeʃən]
+n. 住宿；適應
+> temporary accommodation  臨時住處
+> overnight accommodation  過夜住處
+= intense
+[ɪnˈtɛns]
+a. 強烈的；劇烈的
+> intense heat/cold  極熱／冷
+> intense pain  劇烈疼痛
+= intensity
+[ɪnˈtɛnsətɪ]
+n. 強度；強烈
+n. 專注；集中
+> increase/reduce the intensity of ...  提高／降低……強度
+> intensity in N.  在……的強度
++同義 concentration
+= intensify
+[ɪnˈtɛnsəˌfaɪ]
+vt./vi. 增強；加劇
++同義 escalate
+* 111學測 | Scientists found that sharp corners are natural weak spots where stress concentrates. The problem is intensified when airplanes fly at higher altitudes, where the difference between the inside and outside pressure increases, causing added stress. | 科學家發現，尖角是應力集中的天然弱點。當飛機在更高海拔處飛行時，問題會變得更加嚴重，因為機艙內外壓力之間的差異會增加，從而導致額外的壓力。
+= casual
+[ˈkæʒuəl]
+a. 隨意的；非正式的
+a. 偶然的；臨時的
+> be casual about N.  對……是隨意的、漫不經心的
+> casual clothes  便服
+> a casual glance  偶然的一瞥；乍看之下
+= casualty
+[ˈkæʒuəltɪ]
+n. 傷亡者；損失
+> suffer casualties in N.  在……中遭受傷亡
+
+@page 69
+= norm
+[nɔrm]
+n. 規範；標準；常態；平均值
+> social norm  社會常規
+= normal
+[ˈnɔrml̩]
+a. 正常的；標準的
+> normal distribution  常態分布
+= abnormal
+[æbˈnɔrml̩]
+a. 不正常的
++同義 unusual
+= misery
+[ˈmɪzərɪ]
+n. 悲慘；不幸的事
+> suffer misery  遭受痛苦
+= miserable
+[ˈmɪzərəbl̩]
+a. 悲慘的；糟糕的
+> be miserable about N.  對某事感到痛苦
+> a miserable failure  糟糕的失敗
+= defend
+[dɪˈfɛnd]
+vt./vi. 防守；保護
+vt. 為……辯護；支持
+> defend A against B  防禦 A 免受 B 威脅
+> be defended by N.  被……保護
+> defend an argument  為論點辯護
+= defensive
+[dɪˈfɛnsɪv]
+a. 防禦的；防備的
+n. 防守狀態
+> defensive measures  防禦措施
+> be on the defensive  處於防禦狀態
+= solid
+[ˈsɑlɪd]
+n. 固體
+a. 固體的；堅固的
+a. 實在的；可靠的
+> solid, liquid, gas  固體、液體、氣體
+> solid structure  堅固的結構
+> be (as) solid as a rock  堅如磐石
+> solid evidence  證據確鑿
+> solid performance  穩健的表現
+= solidarity
+[ˌsɑləˈdærətɪ]
+n. 團結；一致
+= proper
+[ˈprɑpɚ]
+a. 適合的；恰當的
+> be proper for N.  對……恰當
+= properly
+[ˈprɑpɚlɪ]
+adv. 適當地；正確地
+> dress properly  穿著得體
+> work properly  正確運作
+* 106學測 | John's clock is not functioning properly. The alarm rings even when it's not set to go off. | 約翰的時鐘沒有運作正常。即使鬧鈴未設定，鬧鐘也會響起。
+= property
+[ˈprɑpɚtɪ]
+n. 財產；所有物
+n. 特性；屬性
+> private/public property  私有／公有財產
++同義 attribute 特性
+= fright
+[fraɪt]
+n. 驚嚇；恐懼
+> stage fright  怯場
+> in fright  驚恐中
+= frighten
+[ˈfraɪtn̩]
+vt. 使驚嚇；使害怕
+> be frightened of N./V-ing  害怕……
+> be frightened by N.  被……嚇到
+= engage
+[ɪnˈgedʒ]
+vt. 吸引
+vt. 聘用；雇用
+vi. 參與；投入
+> engage one's interest  吸引某人的興趣
+> engage sb. as + 職位  聘用某人作為某職位
+> engage in N.  參與……
+> engage with N.  與……互動
+= engaged
+[ɪnˈgedʒd]
+a. 訂婚的
+a. 忙碌的；使用中的
+a. 投入的；參與的
+> be engaged to sb.  與某人訂婚
+> the phone/toilet is engaged  電話忙線中／廁所使用中
+> fully engaged  完全投入
+> engaged in learning  投入學習
+
+@page 70
+= engagement
+[ɪnˈgedʒmənt]
+n. 訂婚
+n. 約定；會面
+n. 參與；投入
+> engagement to sb.  與……訂婚
+> a business engagement  商務會面
+> engagement in N.  參與……
+= delicate
+[ˈdɛləkət]
+a. 脆弱的；精緻的
+a. 需要小心處理的
+> delicate skin  精緻的皮膚
+> delicate balance  微妙的平衡
+> delicate issue  棘手的問題
+= delicacy
+[ˈdɛləkəsɪ]
+n. 美食；脆弱；精細
+> French delicacies  法國美食
+= circular
+[ˈsɝkjəlɚ]
+a. 環形的
+n. 傳單
+> a circular shape  圓形；環狀
+= circulate
+[ˈsɝkjəˌlet]
+vt./vi. 流通；循環
+vt./vi. 傳播；散布
+> Blood circulates inside the body.  血液在體內流通
+> rumors/news circulate ...  謠言／新聞散布
+= circulation
+[ˌsɝkjəˈleʃən]
+n. 循環；流通
+n. 發行量；流通量
+> blood circulation  血液循環
+> money circulation  資金流通
+> in wide circulation  廣泛流傳
+
+@group B 學測重點片語
+@page 70
+= before long
+不久
+= behind sb.'s back
+背著某人
+= beyond doubt
+毫無疑問地
+= blend with ...
+與……混合
+= break down
+打破；故障；崩潰；瓦解
+= break even
+收支平衡；不賺不賠
+= break into ...
+強行闖入
+= break off ...
+中斷；折斷
+= break sb.'s neck
+做極大努力
+= break through ...
+突破……
+= bring about ...
+造成
+= bring up ...
+養育
+= build on ...
+以……為基礎
+= bump into ...
+偶然遇見
+= by all means
+當然可以
+= by and by
+不久
+= by and large
+大體而言
+= by birth
+天生的
+= by chance/accident
+碰巧；意外地
+= by contrast
+相較之下

@@ -1,0 +1,109 @@
+# Unit 6 · 01 單字、片語 · 試題演練 (photo IMG_3939, source page 85)
+# No answer key photographed for this page; answers derived from context by Claude.
+@section u6-drill | 試題演練 | Vocabulary practice | 1–14
+@overview 先做文意字彙與詞類變化（看首尾字母拼出單字，必要時變化詞類）、單字配合題，最後是學測詞彙題。本段答案皆為本 app 依語意推導，書中沒有印出解答。
+
+@group 文意字彙與詞類變化（依首尾字母填入單字）
+
+Q 1 | fill | 試題演練
+stem: The clerk reminds the customer to keep the r______t as proof of purchase in case he needs to return or exchange the product later.
+= receipt
+~! 店員提醒顧客保留「收據」作為購買證明，以便日後退換貨。the + 名詞，as proof of purchase 購買證明，故填 receipt。
+
+Q 2 | fill | 試題演練
+stem: The massive wildfire a few days ago caused widespread d______n, leaving entire communities in ruins and wildlife habitats destroyed.
+= destruction
+~! 幾天前的大火造成大範圍的「破壞」，整個社區成為廢墟、野生動物棲地被摧毀。形容詞 widespread 後接名詞，cause destruction 造成破壞，故填 destruction。
+
+Q 3 | fill | 試題演練
+stem: The referee warned the coach not to i______re with the game by shouting instructions from the sidelines, but she just ignored him.
+= interfere
+~! 裁判警告教練不要在場邊大喊指示來「干擾」比賽。warn sb. not to + 原形動詞；interfere with N. 妨礙……，故填 interfere。
+
+Q 4 | fill | 試題演練
+stem: Jane thought she did really well on the entrance examination, and she was o______c about the outcome, although most of her classmates doubted her.
+= optimistic
+~! Jane 認為自己考得很好，對結果感到「樂觀」，雖然同學大多不看好。be 動詞後接形容詞，be optimistic about N. 對……樂觀，故填 optimistic。
+
+@group 單字配合題
+@bank
+A: enclose
+B: adjust
+C: tendency
+D: reasonable
+E: temptation
+F: equipment
+G: promote
+H: promising
+
+Q 5 | bank | 試題演練
+stem: This smartphone is way too expensive, even though it has a lot of fancy functions. I just need a simple phone at a ______ price.
+= D
+~! 這支智慧型手機雖然功能很多卻太貴，我只需要一支價格「合理」的簡單手機。a + 形容詞 + price，reasonable price 合理的價格。
+
+Q 6 | bank | 試題演練
+stem: Recent studies show a growing ______ for younger generations to prefer remote working over traditional office jobs.
+= C
+~! 研究顯示年輕世代越來越「傾向」偏好遠距工作而非傳統辦公室工作。a growing + 名詞，a tendency for sb. to V. 某人傾向……。
+
+Q 7 | bank | 試題演練
+stem: The coach thought the girl had talent for tennis, and she would have a ______ future if she kept improving her skills.
+= H
+~! 教練認為女孩有網球天分，只要持續精進就會有「光明的、有前途的」未來。a promising future 前途光明。
+
+Q 8 | bank | 試題演練
+stem: To ______ the new product, the marketing department has launched a series of campaigns on TV, social media and shopping platforms.
+= G
+~! 為了「推廣」新產品，行銷部門在電視、社群媒體與購物平台推出一系列活動。To + 原形動詞表目的，promote a product 推廣產品。
+
+Q 9 | bank | 試題演練
+stem: Despite her strict diet, she couldn't resist the ______ of eating a slice of the rich chocolate cake and now she felt terribly sorry for that.
+= E
+~! 儘管嚴格節食，她還是抵擋不了吃一片濃郁巧克力蛋糕的「誘惑」。resist the temptation of V-ing 抵抗……的誘惑。
+
+@group 學測詞彙題
+
+Q 10 | choice | 學測詞彙題
+stem: The politician was accused of trying to ______ his involvement in the scandal by deleting critical files and shredding documentary evidence.
+A: wander
+B: prompt
+C: conceal
+D: impress
+= C
+~! 這位政治人物被指控刪除關鍵檔案、銷毀書面證據，企圖「隱瞞」他涉入醜聞。(A) 漫遊 (B) 促使 (C) 隱藏；隱瞞 (D) 使印象深刻。
+
+Q 11 | choice | 學測詞彙題
+stem: Countries rich in natural ______ such as oil and minerals often face challenges in managing them sustainably for future generations.
+A: surroundings
+B: protests
+C: resources
+D: volumes
+= C
+~! 富有石油、礦產等天然「資源」的國家，常面臨如何為後代永續管理的挑戰。natural resources 天然資源。(A) 周遭環境 (B) 抗議 (C) 資源 (D) 體積；音量。
+
+Q 12 | choice | 學測詞彙題
+stem: To end the ongoing strike, the management agreed to ______ on salary adjustments, meeting some of the workers' demands halfway.
+A: frustrate
+B: compromise
+C: negotiate
+D: cripple
+= B
+~! 為結束罷工，資方同意在調薪上「讓步、妥協」，部分滿足工人的要求（meet ... halfway 各退一步）。compromise on N. 在……上妥協。(C) negotiate 談判雖可接 on，但 meeting the demands halfway 指的是妥協的結果，故選 (B)。(A) 使沮喪 (D) 使癱瘓。
+
+Q 13 | choice | 學測詞彙題
+stem: Charles Darwin's On the Origin of Species is considered ______ to the study of evolution through natural selection, and it paved the way for many advances in modern biology.
+A: indispensable
+B: competitive
+C: accurate
+D: sticky
+= A
+~! 達爾文的《物種起源》被認為對以天擇研究演化「不可或缺」，為現代生物學的許多進展鋪路。be indispensable to N. 對……不可或缺。(B) 競爭的 (C) 準確的 (D) 黏的。
+
+Q 14 | choice | 學測詞彙題
+stem: The manager warned Eddie that failure to meet the deadline could endanger the project, which would almost certainly ______ the business relationship with their biggest customer.
+A: inform
+B: transfer
+C: install
+D: terminate
+= D
+~! 經理警告 Eddie 若沒趕上期限會危及專案，幾乎肯定會「終止」與最大客戶的商業關係。(A) 通知 (B) 轉移 (C) 安裝 (D) 終止。

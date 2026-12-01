@@ -1,0 +1,171 @@
+# Unit 6 · 02 文意選填 (photo IMG_3940, source pages 86–87)
+# Printed explanations copied for 歷屆範例 1–10; 類題練習 11–20 answers derived by Claude.
+@section u6-cloze | 文意選填 | Word-bank cloze | 學測重點：主題：飲食與旅遊
+@overview 文意選填：先判斷選項詞性，再用句構（空格前後是什麼詞性）縮小範圍，最後依文意與詞意選出答案。歷屆範例 10 題附原書解析；類題練習 10 題為本 app 推導的答案。
+
+@group 解題步驟
+@page 86
+= 先判斷選項詞性
+(A) exotic 形容詞　(B) delicacy 名詞　(C) dates back 動詞（-es）　(D) implies 動詞（-es）　(E) appetizing 形容詞
+(F) mixture 名詞　(G) goes by 動詞（-es）　(H) unchanged 形容詞　(I) challenge 名詞／動詞　(J) favor 名詞／動詞
+= 以句構判斷各空格詞性，再依文意和詞意選出正答
+空格前後的詞性與語法位置（冠詞後接名詞、單數主詞後接加 -s 的動詞、連綴動詞後接形容詞…）先縮小範圍，再看文意。
+
+@group 歷屆試題範例
+@bank
+A: exotic
+B: delicacy
+C: dates back
+D: implies
+E: appetizing
+F: mixture
+G: goes by
+H: unchanged
+I: challenge
+J: favor
+
+@passage
+Hundreds of years ago, a savory idea—called the century egg—was hatched in rural China. As the story goes, a farmer found naturally preserved duck eggs in a muddy pool of water and slaked lime. After surviving a tasting, he set out to replicate them manually, resulting in a [[1]] that would endure for centuries as a comfort food in Hong Kong, China and parts of Southeast Asia.
+
+Though details of the century egg's discovery are undocumented, scientists estimate that it [[2]] more than 500 years to the Ming Dynasty. And aside from some techniques used for large-scale production today, the egg preservation process has remained relatively [[3]].
+
+To make the eggs, a vat is typically filled with a combination of strong black tea, lime, salt and freshly burned wood ashes, and left to cool overnight. The next day, duck, quail, or chicken eggs are added to the [[4]]. Then they soak anywhere from 7 weeks to 3 months—not for a century as the name [[5]].
+
+The century egg also [[6]] many other names, such as hundred-year egg, thousand-year egg, or millennium egg. But no matter what it's called, this common snack has a rather uncommon taste and is often grouped by travelers with other [[7]] Asian foods such as chicken feet or snake soup. Getting beyond the egg's appearance is the first [[8]]. Instead of being white with a bright orange yolk, the jelly-like egg takes on a less [[9]] dark brown and swampy green hue. There's also a pungent ammonia-like odor to contend with, which has earned the snack yet another nickname: the "horse urine egg."
+
+While the century egg draws a following from older generations and curious travelers, it is falling out of [[10]] with the younger set, who are weary of China's preserved and fermented foods. The future of the humble snack is uncertain, but chefs in Chinese restaurants are still trying to preserve this nostalgic bite of culinary heritage.
+@end
+
+Q 1 | bank | 106指考
+stem: （第 1 格）
+= B
+~ result in 是動詞片語，而前面又有冠詞，故空格應為名詞，依文意可判斷答案為 (B) delicacy 佳餚。
+~文意 在一次品嚐後，他開始手工複製它們，從而創造出一種美味佳餚……
+
+Q 2 | bank | 106指考
+stem: （第 2 格）
+= C
+~ it 為代名詞，空格應為單數動詞，依文意可判斷答案為 (C) dates back 追溯。
+~文意 儘管皮蛋的發現細節沒有記錄，但科學家估計它的歷史可以追溯到 500 多年前的明朝。
+
+Q 3 | bank | 106指考
+stem: （第 3 格）
+= H
+~ remain 是連綴動詞，故空格應為形容詞，依文意可判斷答案為 (H) unchanged 未改變的。
+~文意 除了當今大規模生產所使用的一些技術之外，雞蛋的保存過程相對保持不變。
+
+Q 4 | bank | 106指考
+stem: （第 4 格）
+= F
+~ the 是冠詞，空格應為名詞，依文意可判斷答案為 (F) mixture 混合物。
+~文意 第二天，將鴨蛋、鵪鶉蛋或雞蛋加入混合物中。
+
+Q 5 | bank | 106指考
+stem: （第 5 格）
+= D
+~ as the name 後，空格應為單數用動詞，依文意可判斷答案為 (D) implies 暗示。
+~文意 然後，它們會浸泡七週到三個月，而不是顧名思義，浸泡一個世紀。
+
+Q 6 | bank | 106指考
+stem: （第 6 格）
+= G
+~ The century egg 是主詞，故空格應為動詞，依文意可判斷答案為 (G) goes by。
+~文意 皮蛋還有許多其他名稱，例如百年蛋、千年蛋或千年蛋。
+
+Q 7 | bank | 106指考
+stem: （第 7 格）
+= A
+~ with 是介系詞，Asian foods 是名詞，空格應為形容詞，依文意可判斷答案為 (A) exotic 異國的。
+~文意 ……旅行者經常將其與其他異國風味的亞洲食物（例如雞腳或蛇湯）歸在一起。
+
+Q 8 | bank | 106指考
+stem: （第 8 格）
+= I
+~ the first 是形容詞，空格應為名詞，依文意可判斷答案為 (I) challenge 挑戰。
+~文意 克服皮蛋的外觀是第一個挑戰。
+
+Q 9 | bank | 106指考
+stem: （第 9 格）
+= E
+~ less 是副詞，hue 是名詞，空格為形容詞，依文意可判斷答案為 (E) appetizing 引起食慾的。
+~文意 這種果凍狀的雞蛋不是白色的、帶有明亮的橙色蛋黃，而是呈現出不太令人有胃口的深棕色和沼澤綠色。
+
+Q 10 | bank | 106指考
+stem: （第 10 格）
+= J
+~ of 是介系詞，空格應為名詞，依文意可判斷答案為 (J) favor 偏愛。fall out of favor 失寵。
+~文意 雖然皮蛋吸引了老一輩和好奇的旅行者的追隨者，但它正在失去年輕人的青睞，他們厭倦了中國的醃製和發酵食品。
+
+@group 類題練習
+@page 87
+@bank
+A: essential
+B: architectural
+C: pedestrians
+D: alert
+E: Hence
+F: appreciate
+G: insight
+H: boasts
+I: immerse
+J: Additionally
+
+@passage
+As I arrived in Brunei, a small yet captivating country nestled on the northern coast of the island of Borneo, I was immediately struck by its unique blend of tradition and modernity. Despite its size, Brunei [[11]] a rich cultural heritage and a strong Islamic identity.
+
+Exploring Brunei, one is met with cultural and natural charms. Several mosques, with their golden dome and marble facade, stand as symbols of the country's Islamic heritage and [[12]] achievements. The capital city is also home to bustling markets full of exotic spices and vibrant textiles, as well as museums that offer [[13]] into Brunei's royalty and maritime history. Beyond the city limits, rainforests and beaches await, inviting travelers to [[14]] themselves and get lost in the untouched beauty of Borneo's wilderness.
+
+While in Brunei, it's [[15]] to respect the country's Islamic customs and traditions. Public displays of affection should be kept to a minimum. [[16]], travelers must be mindful of Brunei's strict laws, including bans on alcohol consumption. Navigating the streets of Brunei can also be challenging for [[17]], as the country's infrastructure is primarily designed for various vehicles rather than foot traffic. [[18]], sidewalks may be narrow or nonexistent in some areas, and crossing busy roads can be daunting. However, as long as they stay [[19]], travelers can still explore the sights and sounds of Brunei on foot. They can [[20]] the local culture while soaking up the atmosphere of this enchanting gem.
+
+Despite these considerations, exploring Brunei allows one to experience a culture steeped in tradition and a landscape brimming with natural splendor.
+@end
+
+Q 11 | bank | 類題 1
+stem: （第 1 格）
+= H
+~! 主詞 Brunei 為單數，空格需要加 -s 的動詞，且後接受詞 a rich cultural heritage；boast 擁有（值得自豪的東西），故選 (H) boasts。
+
+Q 12 | bank | 類題 2
+stem: （第 2 格）
+= B
+~! 空格在 and 後、名詞 achievements 前，需要形容詞；清真寺的金色圓頂與大理石外牆象徵伊斯蘭傳統與「建築上的」成就，故選 (B) architectural。
+
+Q 13 | bank | 類題 3
+stem: （第 3 格）
+= G
+~! offer 後需要名詞作受詞，且接 into；insight into N. 對……的洞察、深入了解。博物館讓人深入了解汶萊王室與航海歷史，故選 (G) insight。
+
+Q 14 | bank | 類題 4
+stem: （第 4 格）
+= I
+~! invite sb. to + 原形動詞，空格後接 themselves；immerse oneself (in) 使自己沉浸，與 get lost in the untouched beauty 呼應，故選 (I) immerse。
+
+Q 15 | bank | 類題 5
+stem: （第 5 格）
+= A
+~! it's + 形容詞 + to V. 的虛主詞句型；在汶萊尊重伊斯蘭習俗是「必要的」，故選 (A) essential。
+
+Q 16 | bank | 類題 6
+stem: （第 6 格）
+= J
+~! 空格在句首、後有逗號，需要轉承副詞；前句說公開場合少有親密舉動，本句再補充要留意禁酒等嚴格法律，為附加關係，故選 (J) Additionally 此外。
+
+Q 17 | bank | 類題 7
+stem: （第 7 格）
+= C
+~! for 後需要名詞；道路主要為車輛設計而非徒步交通（foot traffic），對「行人」來說很有挑戰性，故選 (C) pedestrians。
+
+Q 18 | bank | 類題 8
+stem: （第 8 格）
+= E
+~! 空格在句首、後有逗號，需要轉承副詞；因為基礎建設以車輛為主，「因此」人行道狹窄或甚至沒有，為因果關係，故選 (E) Hence。
+
+Q 19 | bank | 類題 9
+stem: （第 9 格）
+= D
+~! stay 為連綴動詞，後接形容詞；過馬路令人卻步，但只要保持「警覺」就能徒步探索，故選 (D) alert。
+
+Q 20 | bank | 類題 10
+stem: （第 10 格）
+= F
+~! 助動詞 can 後接原形動詞，受詞是 the local culture；徒步時可以「欣賞」在地文化，故選 (F) appreciate。

@@ -1,0 +1,377 @@
+# Unit 6 · 01 單字、片語 (photos IMG_3937–3939, source pages 81–84)
+# Phonetic line: "[...]" right after "= word".
+@section u6-vocab
+@group A 學測重點單字
+
+@page 81
+= remote
+[rɪˈmot]
+a. 遙遠的；偏僻的
+= conceal
+[kənˈsil]
+vt. 隱藏；隱瞞
+= sticky
+[ˈstɪkɪ]
+a. 黏的；溼熱的
+= raw
+[rɔ]
+a. 生的；未加工的
+= tag
+[tæg]
+n./vt. 標籤；標記
+= resource
+[ˈrisˌors]
+n. 資源；財力
+= kit
+[kɪt]
+n. 工具箱；成套工具
+= volume
+[ˈvɑljəm]
+n. 體積；音量
+= wander
+[ˈwɑndɚ]
+vi. 漫遊；閒逛
+= enclose
+[ɪnˈkloz]
+vt. 圍住；包圍
+= receipt
+[rɪˈsit]
+n. 收據；發票
+= loyal
+[ˈlɔɪəl]
+a. 忠誠的；忠心的
+= compromise
+[ˈkɑmprəˌmaɪz]
+n./vt. 妥協；折衷；讓步
+= reasonable
+[ˈriznəbl̩]
+a. 合理的；有道理的
+= optimistic
+[ˌɑptəˈmɪstɪk]
+a. 樂觀的
+= negotiate
+[nɪˈgoʃɪˌet]
+vt./vi. 談判；協商
+= brutal
+[ˈbrutl̩]
+a. 殘忍的；野蠻的
+= prompt
+[prɑmpt]
+a. 迅速的；即時的
+vt. 促使；激勵
+= acquire
+[əˈkwaɪr]
+vt. 獲得；取得
+= adjust
+[əˈdʒʌst]
+vt./vi. 調整；適應
+= protest
+[prəˈtɛst]
+vt./vi./n. 抗議；反對
+= promote
+[prəˈmot]
+vt. 促進；提升
+= obstacle
+[ˈɑbstəkl̩]
+n. 障礙；阻礙
+= frustrate
+[ˈfrʌstret]
+vt. 使沮喪；挫敗
+= flatter
+[ˈflætɚ]
+vt. 奉承；諂媚
+= transfer
+[trænsˈfɝ]
+vt./vi./n. 轉移；調動
+= inflation
+[ɪnˈfleʃən]
+n. 通貨膨脹；膨脹
+= cripple
+[ˈkrɪpl̩]
+vt. 使癱瘓；削弱
+n. 瘸子；跛者
+= promising
+[ˈprɑmɪsɪŋ]
+a. 有前途的；有希望的
+= conference
+[ˈkɑnfərəns]
+n. 會議；討論會
+= manufacture
+[ˌmænjəˈfæktʃɚ]
+vt. 製造；生產
+n. 製造；產品
+= consequence
+[ˈkɑnsəˌkwɛns]
+n. 結果；後果
+= inform
+[ɪnˈfɔrm]
+vt. 通知；告知
+vi. 告密；檢舉
+> inform sb. of N./about N./that ...  通知某人……
+> inform on/against sb.  檢舉某人
+= information
+[ˌɪnfɚˈmeʃən]
+n. 資訊；消息
+> up-to-date information  最新資訊
+= informative
+[ɪnˈfɔrmətɪv]
+a. 提供資訊的；增長見聞的
+> informative article/session  資訊豐富的文章／增長見聞的活動
+
+@page 82
+= adapt
+[əˈdæpt]
+vt./vi. 調整；適應
+vt. 改編；改寫
+> adapt to ...  適應……
+> be adapted from ...  改編自……
+= adaptation
+[ˌædəpˈteʃən]
+n. 調整；適應
+n. 改編；改寫
+> evolutionary adaptations  演化的適應
+> film adaptation  改編電影
+= adopt
+[əˈdɑpt]
+vt. 採用；採取
+vt. 收養；領養
+> adopt a policy  採用政策
+> adopt a strategy  採用策略
+> adopt a child  領養孩子
+= adoption
+[əˈdɑpʃən]
+n. 採用；收養；正式通過
+> put a child up for adoption  將孩子給人收養
+= accurate
+[ˈækjərɪt]
+a. 準確的；無誤的
+> be accurate in/at N.  在……上準確無誤
+= accuracy
+[ˈækjərəsɪ]
+n. 準確性；正確性
+> with accuracy  準確地
+= compete
+[kəmˈpit]
+vi. 競爭；比賽
+> compete with/against N.  與……競爭
+> compete for ...  為了……而競爭
+= competition
+[ˌkɑmpəˈtɪʃən]
+n. 競賽；比賽
+> competition between ...  兩者間的競爭
+= competitor
+[kəmˈpɛtətɚ]
+n. 競爭者；對手
+> major/main/chief competitor  主要競爭對手
+= competitive
+[kəmˈpɛtətɪv]
+a. 競爭的；有競爭力的；好競爭的
+> competitive market  競爭激烈的市場
+> competitive price  具競爭力的價格
+> a highly competitive person  非常好勝的人
+= competing
+[kəmˈpitɪŋ]
+a. 互相競爭的；相互矛盾的
+> competing interests  利益互相衝突
+> competing brands  競爭品牌
+* 107學測 | There are several competing stories about the origin of the fortune cookie. | 關於幸運餅乾的起源眾說紛紜。
+= install
+[ɪnˈstɔl]
+v. 安裝；設置
+> install software  安裝軟體
+= installation
+[ˌɪnstəˈleʃən]
+n. 安裝；設置
+n. 裝置；設備
+> free installation  免費安裝
+> a nuclear installation  核能設施
+= installment
+[ɪnˈstɔlmənt]
+n. 分期付款
+> pay in installments  分期付款
+= equip
+[ɪˈkwɪp]
+vt. 裝備；配備
+vt. 賦予能力
+> equip sb. with ...  為某人配備……
+> equip oneself with ...  為自己準備……
+= equipment
+[ɪˈkwɪpmənt]
+n. 設備；裝備
+> office equipment  辦公室設備
+= terminal
+[ˈtɝmənl̩]
+n. 航廈；總站
+n. 終端機
+a. 末期的；末端的
+> airport terminal  機場航廈
+> bus terminal  公車總站
+> terminal illness  末期疾病
+> terminal stage  終末階段
+= terminate
+[ˈtɝməˌnet]
+vt./vi. 終止；結束
+> terminate a contract/sb.'s employment  終止合約／僱傭關係
+
+@page 83
+= pulse
+[pʌls]
+n. 脈搏；跳動
+vi./vt. 脈動；跳動
+> take sb.'s pulse  量脈搏
+= impulse
+[ˈɪmpʌls]
+n. 衝動；一時興起
+n. 推動力；刺激
+> the impulse to V.  做某事的衝動
+> an impulse buy/purchase  一時衝動下的購買
+> on impulse  憑衝動地
+> an impulse for N.  針對某事的推動力
+* 93學測 | Jane usually buys things on impulse. Her purchases seem to be driven by some sudden force. | Jane 通常憑衝動買東西。她的購買似乎是由某種突然的力量或慾望所驅動的。
+= dispense
+[dɪˈspɛns]
+vt. 分配；分發
+vi. 省掉；免除
+> dispense food  分發食物
+> dispense aid  提供援助
+> dispense with ...  免除某事物
+= indispensable
+[ˌɪndɪsˈpɛnsəbl̩]
+a. 不可或缺的
+> be indispensable to ...  對……是不可或缺的
++同義 essential
+= tempt
+[tɛmpt]
+vt. 引誘；誘惑
+> tempt sb. to V./into V-ing  誘惑人做……
+> tempt sb. with N.  用……引誘
+= temptation
+[tɛmpˈteʃən]
+n. 誘惑；引誘
+> give in to temptation  屈服於誘惑
+= tend
+[tɛnd]
+vi. 傾向
+vt./vi. 照料；照顧
+> tend to V.  傾向做某事
+> tend towards N.  傾向某種情況
+> tend the garden  照顧花園
+> tend to a patient  照顧病人
+* 103學測 | The baby panda Yuan Zai was separated from her mother at Taipei Zoo because of a minor injury that occurred during her birth. She was tended by zookeepers for a while. | 臺北動物園的小熊貓圓仔因出生時受了輕傷，與母親失散。她由動物園管理員照顧了一段時間。
+= tendency
+[ˈtɛndənsɪ]
+n. 傾向；趨勢
+> a tendency towards N.  有……的傾向／趨勢
+= interfere
+[ˌɪntɚˈfɪr]
+vi. 干涉；干預
+vi. 妨礙；阻礙
+> interfere in N.  干涉某事
+> interfere with N.  妨礙某事
+= interference
+[ˌɪntɚˈfɪrəns]
+n. 干涉；干預
+n. 妨礙；阻礙
+> political interference  政治干預
+> signal/radio interference  信號／無線電干擾
+= destroy
+[dɪˈstrɔɪ]
+vt. 破壞；摧毀
+vt. 消滅；終結
++同義 ruin、demolish
+= destruction
+[dɪˈstrʌkʃən]
+n. 摧毀；破壞
+> cause/lead to destruction  導致破壞
+= destructive
+[dɪˈstrʌktɪv]
+a. 具破壞性的；毀滅性的
+> destructive to N.  對某事物有破壞性
++同義 damaging、harmful
+
+@page 84
+= impress
+[ɪmˈprɛs]
+vt. 使印象深刻
+> impress sb. with sth.  以……讓某人印象深刻
+= impression
+[ɪmˈprɛʃən]
+n. 印象；感覺
+> make an impression  給人留下印象
+> a good first impression  好的第一印象
+= impressive
+[ɪmˈprɛsɪv]
+a. 令人印象深刻的
++同義 remarkable、striking
+= surround
+[səˈraʊnd]
+vt. 環繞；包圍
+vt. 圍住；圍困
+> be surrounded by/with N.  被某物環繞
+> surround an area  包圍某地
+= surroundings
+[səˈraʊndɪŋz]
+n. (pl.) 周遭環境；生活環境
+> natural surroundings  自然環境
++同義 environment
+= present
+[ˈprɛznt]
+n. 禮物
+n. 現在；當下
+a. 當前的；現在的
+a. 在場的；出席的
+vt. 呈現；展示 [prɪˈzɛnt]
+> live in the present  活在當下
+> the present  現在；當下
+> be present at N.  出席……場合
+> present in + 地點  在某地出現
+> present N. to N.  將……展示給……
+= presence
+[ˈprɛzns]
+n. 存在；出席
+> in the presence of N.  在……面前
+> presence at N.  出席於……
+* 109學測 | Not all dimples are formed by a genetic defect, though; some may appear due to the presence of excessive fat on the face. | 不過，並非所有酒窩都是由遺傳缺陷形成的。有些可能是由於臉部脂肪過多而出現。
+
+@group B 學測重點片語
+@page 84
+= by no means
+絕不
+= by surprise
+使驚訝／措手不及
+= by the same token
+同樣地
+= by the way
+附帶一提
+= call for ...
+呼籲；需要
+= call off ...
+取消
+= call on ...
+號召；動員
+= call ... into question
+對……提出懷疑
+= carry on
+繼續
+= catch on
+變得流行
+= catch sb.'s breath
+屏氣凝神
+= catch up (with ...)
+趕上……；跟上……
+= cater to N.
+迎合
+= check out ...
+檢查……；退房
+= clean up after ...
+清理善後
+= come about
+發生
+= come across ...
+巧遇
+= come after ...
+接著……而來
+= come around
+拜訪；想通；恢復知覺
+= come by ...
+得到……（= obtain, acquire）

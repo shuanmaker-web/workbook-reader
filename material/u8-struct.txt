@@ -1,0 +1,100 @@
+# Unit 8 · 03 篇章結構 (photo IMG_3956, source pages 118–119)
+# Printed explanations copied for 歷屆範例 1–4; 類題練習 5–8 answers derived by Claude.
+@section u8-struct | 篇章結構 | Ordering & elimination | 學測重點：選項排序及排除
+@overview 透過文章主題與選項內容來做符合邏輯的選項排序和排除判斷：表文章主旨的句子常出現在首、尾段落；有專有名詞或針對特定細節說明的選項，通常位於文章中間段落；有轉折詞的選項，通常位於段中後部分。歷屆範例 4 題附原書解析；類題練習 4 題為本 app 推導的答案。
+
+@group 學測重點：選項排序及排除
+@page 118
+= 選項排序及排除
+透過文章主題與選項內容來做符合邏輯的選項排序和排除判斷。可由以下三點找線索：
+1. 透過文章主題與選項內容，表文章主旨的句子，在首、尾段落，常出現具開啟下文、總結上文。
+2. 選項中具有專有名詞，或針對特定細節說明，通常位於文章中間段落。
+3. 選項中有轉折詞，通常位於段中後部分。
+
+@group 歷屆試題範例
+@bank
+A: With the collapse of the royal family, calm was restored gradually.
+B: External threats closely shaped the course of the Revolution.
+C: The common household could not afford to buy enough food to meet their basic needs.
+D: The anger quickly built up, culminating in the massive riots of the French Revolution in 1789.
+E: Meanwhile, peasants' resentment against the gabelle was spreading.
+
+@passage
+The causes of the French revolution are complex and still widely debated among historians. However, many scholars agree that food played an important role in the socio-political upheaval. Specifically, bread and salt, two most essential elements in the French cuisine, were at the heart of the conflict.
+
+A main component in the French daily meal, bread was often tied up with the national identity. Studies show that the average 18th-century French worker spent half his daily wage on bread. In 1788 and 1789, however, when the grain crops failed two years in a row, the price of bread shot up to 88 percent of his earnings. [[1]] The great majority of the French population was starving. Some even resorted to theft or prostitution to stay alive.
+
+[[2]] Started in the 15th century, this tax on salt consumption was applied particularly to the poor, while the nobility and the privileged were exempted. The high rate and unequal distribution of the tax provoked widespread illegal dealing in salt by smugglers, leading to skyrocketing salt prices.
+
+However, the royal court at Versailles was isolated from and indifferent to the escalating crisis. The desperate population thus blamed the ruling class for the famine and economic disturbances. [[3]] The results include the storming of the Bastille, a medieval fortress and prison in Paris, and the eventual beheading of King Louis XVI and his wife, Marie Antoinette.
+
+[[4]] Yet, the gabelle, and the "bread question" remained among the most unsettling social and political issues throughout the Revolutionary and Napoleonic periods (1789-1815) and well beyond.
+@end
+
+= 解題步驟（原書）
+一、文章主題判斷：法國大革命
+二、選項順序判斷：(A) 為革命後狀態，可暫定為結論段落的答案。(B) 此為革命影響變因，但法國大革命之主因為內憂而非外患，可暫訂可能非答案。(C) 此為革命原因，在文意中應屬前方文意內容。(D) 此為革命原因總結，可推斷 (D) 應為 (C) 後方的文意。(E) 此為革命原因，從 Meanwhile 可知為延續同為革命原因的前句語意，可推斷 (E) 應於 (C) 後方。由此暫時判斷選項入答案順序可能為 (C) → (E) → (D) → (A)。
+三、驗答文意（見各題解析）
+
+Q 1 | bank | 107指考
+stem: （第 1 格）請由方框中選出最適合的句子。
+= C
+~ 依空格前後語意，可判斷答案為選項 (C)。
+~文意 然而，1788 年和 1789 年，糧食作物連續兩年歉收，麵包價格飆升至他們收入的 88%。(C) 一般家庭買不起足夠的食物來滿足他們的基本需求。絕大多數法國人都在挨餓。有些人甚至透過偷竊或賣淫來維持生活。
+
+@page 119
+Q 2 | bank | 107指考
+stem: （第 2 格）請由方框中選出最適合的句子。
+= E
+~ 空格為段落首句，後句語意和前段文意為主要判斷關鍵，可推論答案為選項 (E)。
+~文意 (E) 同時，農民對 gabelle 的不滿正在蔓延。從 15 世紀開始，這種鹽消費稅特別適用於窮人，而貴族和特權階級則被豁免。由於稅率高、分配不均，走私鹽非法交易現象普遍存在，導致鹽價飛漲。
+
+Q 3 | bank | 107指考
+stem: （第 3 格）請由方框中選出最適合的句子。
+= D
+~ 依空格前後語意，可判斷答案為選項 (D)。
+~文意 然而，凡爾賽宮的皇廷對不斷升級的危機無動於衷。因此，絕望的人口將饑荒和經濟動亂歸咎於統治階級。(D) 憤怒迅速積聚，最終導致 1789 年法國大革命的大規模騷亂。結果包括襲擊巴士底監獄，這間中古時代的堡壘也是巴黎的監獄，最後還斬首國王路易十六和他的妻子瑪麗・安托瓦內特。
+
+Q 4 | bank | 107指考
+stem: （第 4 格）請由方框中選出最適合的句子。
+= A
+~ 空格為段落首句，後句語意和前段文意為主要判斷關鍵，可推論出答案為選項 (A)。
+~文意 (A) 隨著王室的瓦解，逐漸恢復平靜。然而，在整個革命和拿破崙時期（1789–1815）及以後，gabelle 和「麵包問題」仍是最令人不安的社會和政治問題之一。
+~補充 選項 (B) 外部威脅密切地影響了革命的過程。
+
+@group 類題練習
+@bank
+A: They should be planted in a nutrient-poor medium to mimic their natural habitats.
+B: The Venus Flytrap is one well-known type because of its jaw-like leaves.
+C: Overall, these adaptations not only serve functional purposes but also make carnivorous plants visually striking.
+D: The prices of carnivorous plants are typically higher than those of other plants favored for household decoration.
+E: To attract prey, Venus Flytraps have leaves with sensitive hairs and red interiors, which would snap shut when triggered.
+
+@passage
+Carnivorous plants are fascinating, flora known for their unique adaptation to nutrient-poor environments by capturing and digesting insects and other small organisms. [[5]] Another is the Pitcher Plant, which has deep, pitcher-shaped leaves filled with digestive enzymes. Still another is the Sundew, which is often covered in shiny, sticky tentacles that resemble drops of dew.
+
+Their trapping mechanisms are just as varied as their appearance. [[6]] Pitcher Plants have long, tubular leaves that can range from green to deep red to attract insects. Sundews, on the other hand, attract prey using shining, sticky droplets, sweet scents, and bright colors. [[7]]
+
+Caring for carnivorous plants can be a rewarding but delicate task. They require specific conditions to thrive. Most carnivorous plants prefer a high humidity environment and bright, indirect light. [[8]] Additionally, feeding them live insects occasionally can help them maintain their nutritional needs. With the right care, these intriguing plants can flourish and provide a unique addition to any plant collection.
+@end
+
+Q 5 | bank | 類題 1
+stem: （第 1 格）請由方框中選出最適合的句子。
+= B
+~! 空格後 Another is the Pitcher Plant ...、Still another is the Sundew ...，前面需要先介紹「第一種」食蟲植物：(B) 捕蠅草是有名的一種（one well-known type），形成 one ... another ... still another 的列舉。
+
+Q 6 | bank | 類題 2
+stem: （第 2 格）請由方框中選出最適合的句子。
+= E
+~! 前句說它們的捕獵機制和外觀一樣多樣，接著依序說明：(E) 捕蠅草用敏感的毛與紅色內側吸引獵物並瞬間合起 → Pitcher Plants ... → Sundews ...，與第 1 段介紹的順序一致。
+
+Q 7 | bank | 類題 3
+stem: （第 3 格）請由方框中選出最適合的句子。
+= C
+~! 段落結尾：(C) Overall 總結前述三種植物的捕獵適應方式，說明它們不只有功能，也讓食蟲植物外觀醒目，呼應本段開頭 as varied as their appearance。
+
+Q 8 | bank | 類題 4
+stem: （第 4 格）請由方框中選出最適合的句子。
+= A
+~! 本段談照顧方式：前句說喜歡高濕度與明亮的間接光，(A) 再補充要種在養分貧瘠的介質中以模擬原生環境，空格後 Additionally, feeding them live insects ... 繼續列舉照顧條件。
+~! 選項 (D) 比較食蟲植物與其他居家植物的價格，文中沒有談到價格，為干擾選項。

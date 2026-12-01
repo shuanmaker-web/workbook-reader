@@ -1,0 +1,108 @@
+# Unit 5 · 04 閱讀測驗、混合題 (photos IMG_3936–3937, source pages 78–80)
+# Printed explanations copied for 歷屆範例 1–3; 類題練習 4–8 answers derived by Claude.
+@section u5-reading | 閱讀測驗、混合題 | Word inference (2) | 學測重點：字詞推論（二）詞組推論
+@overview 詞組推論題的考點是一個詞組或小短句，通常不是艱深用字，但無法從字面直譯，要透過前後句、上下文推測它在句中或文中想傳達的意思。歷屆範例 3 題附原書解析；類題練習（混合題）的答案為本 app 推導。
+
+@group 學測重點：字詞推論（二）詞組推論
+@page 78
+= 詞組推論題
+考點為一個詞組或小短句，通常非艱深用字，但無法從字面上直譯得出，要透過前後句、上下文推測考點於該句或內文中欲傳達的意思。
+> What does the author mean by "文章中粗體字" in the ... paragraph?  試題常見敘述
+
+@group 歷屆試題範例
+
+@passage
+One fine morning in 1941, Swiss engineer George de Mestral went for a walk in the woods with his dog. Upon their return home, he found a lot of burrs (from plants) stuck to the dog's fur and his pants. He immediately rushed to his microscope and examined the burrs attached on his pants—feeling a lightbulb moment coming on.
+
+Upon closer examination, de Mestral observed that the burrs, which appeared straight to the naked eye, actually contained many small hooks that clung firmly to the loops in the fabric of his pants. He determined that if he could recreate the same thing, making hooks-and-loops that bind to each other firmly, he could produce a strong fastener with many uses.
+@end
+
+Q 1 | choice | 113學測
+stem: What does the author mean by "a lightbulb moment" in the first paragraph?
+A: A blessing in disguise.
+B: A happy ending.
+C: An unpredictable future.
+D: A sudden inspiration.
+= D
+~ 依考點之前句和下段文意，可判斷答案為選項 (D) A sudden inspiration 突然的靈感。其他選項 (A) 因禍得福、(B) 幸福的結局、(C) 不可預測的未來，接不符合。
+~文意 ……他立刻衝到顯微鏡前，檢查了褲子上的毛邊——感覺靈光一閃。經過仔細檢查，德梅斯特拉爾發現，這些肉眼看似筆直的毛刺實際上包含許多小鉤子，……。他堅信，如果能夠重新創造同樣的東西，使鉤環能夠牢固地相互結合，那麼他就能生產出一種用途廣泛的強力緊固件。
+
+@passage
+Researchers in Japan have installed on a train a speaker that barks like a dog and snorts like a deer in order to prevent collisions with animals on the tracks.
+
+The country has been troubled by a problem with trains colliding with deer on its railways. According to Japan's transport ministry, there were 613 cases of train services suspended or delayed for at least 30 minutes resulting from collisions with deer and other wild animals in 2016-17.
+
+Deer are attracted to railway lines because of a need for iron in their diets. They lick the rails to pick up iron filings caused by the action of wheels against tracks. This dietary need has led to a constant battle to keep the deer separate from the unforgiving nature of tons of onrushing rolling stock. In the past, flashing red lights and even lion faces have been unsuccessfully trialed in an attempt to keep deer off the tracks.
+@end
+
+Q 2 | choice | 109學測
+stem: What does the author mean by "the unforgiving nature of tons of onrushing rolling stock" in the third paragraph?
+A: The heavy weight of iron materials.
+B: The cruelty of a barking hound.
+C: The battle between deer and other animals.
+D: The danger of a fast-moving train.
+= D
+~ 第三段，依考點前後文意可判斷答案為選項 (D)。其他選項 (A) 很重的鐵製材料、(B) 狂吠獵犬的慘忍、(C) 野鹿和其他動物的對決，皆與段落文意無關。
+~文意 鹿被鐵路吸引，因為牠們的飲食中需要攝取鐵質。牠們會舔舐鐵軌，以獲取因車輪與軌道摩擦而產生的鐵屑。這種飲食需求導致人們不斷努力，試圖將鹿與高速駛來、毫不留情的列車隔離開來。過去，人們曾經嘗試使用閃爍的紅燈，甚至獅子的臉來驅趕鹿群，但這些方法都未能成功防止牠們進入鐵道。
+
+@page 79
+@passage
+Tea, the most typical English drink, became established in Britain because of the influence of a foreign princess, Catherine of Braganza, the queen of Charles II. A lover of tea since her childhood in Portugal, she brought tea-drinking to the English royal court and set a trend for the beverage in the seventeenth century. The fashion soon spread beyond the circle of the nobility to the middle classes, and tea became a popular drink at the London coffee houses where people met to do business and discuss events of the day. Many employers served a cup of tea to their workers in the middle of the morning, thus inventing a lasting British institution, the "tea break." However, drinking tea in social settings outside the workplace was beyond the means of the majority of British people. It came with a high price tag and tea was taxed as well.
+
+Around 1800, the seventh Duchess of Bedford, Anne Maria, began the popular practice of "afternoon tea," a ceremony taking place at about four o'clock. Until then, people did not usually eat or drink anything between lunch and dinner. At approximately the same time, the Earl of Sandwich popularized a new way of eating bread—in thin slices, with something (e.g., jam or cucumbers) between them. Before long, a small meal at the end of the afternoon, involving tea and sandwiches, had become part of the British way of life.
+
+As tea became much cheaper during the nineteenth century, its popularity spread right through all corners of the British society. Thus, tea became Britain's favorite drink. In working-class households, it was served with the main meal of the day, eaten when workers returned home after a day's labor. This meal has become known as "high tea."
+
+Today, tea can be drunk at any time of the day, and accounts for over two-fifths of all beverages consumed in Britain—with the exception of water.
+@end
+
+Q 3 | fill | 106學測
+stem: In the article, the author uses the phrase "______" to describe "a long-standing tradition in the UK".
+= a lasting British institution | lasting British institution
+~ 考點詢問作者使用哪個短語來描述「a long-standing tradition in the UK 英國一個長期存在的傳統」。先找到相關文意的第一段，再找出相符合的關鍵文意，可知 tea break 就是那項被創造出來的悠久傳統，可判斷答案為 a lasting British institution。
+~文意 這種風尚很快從貴族階層擴展至中產階級，茶也成為倫敦咖啡館中的熱門飲品，人們在這裡會面、洽談生意並討論當時的時事。許多雇主還會在上午工作間隙為員工提供一杯茶，從而創造了一項持續至今的英國傳統——「茶歇」（tea break）。然而，在職場之外的社交場合飲茶，對大多數英國人而言仍是負擔不起的奢侈享受，因為茶的價格昂貴，且還需繳納稅款。
+
+@group 類題練習
+@page 80
+
+@passage
+The Philippines is known for its linguistic diversity, with over 170 languages spoken across the country. The nation's bilingual and multilingual education policies reflect this rich heritage and its colonial history. Filipino (based on Tagalog) and English are the official languages, with English becoming prominent during the American colonial period. The bilingual education policy was introduced in 1974, dividing the use of English and Filipino as mediums of instruction to balance global competitiveness with national identity. In addition, local languages play a significant role in early education due to the Mother Tongue-Based Multilingual Education (MTB-MLE) policy implemented in 2012.
+
+The bilingual education policy designates English for subjects like mathematics, science, and technology, while Filipino is used for history, social studies, and arts. Meanwhile, MTB-MLE aims to improve foundational learning by using students' mother tongues as the medium of instruction in Grades 1 to 3 before transitioning to bilingual education. This approach helps young learners grasp complex concepts more effectively while fostering cultural pride by preserving native languages. However, the success of these policies has been uneven, as resource gaps in rural areas and a lack of trained teachers often hinder effective implementation.
+
+While these policies have improved students' global competitiveness, particularly in the outsourcing industry, challenges remain. Multilingual education has enhanced early-grade literacy and cognitive skills, as evidenced by improved test results in pilot regions. However, inconsistencies in implementation, such as a lack of learning materials in local languages and limited teacher training, have led to mixed outcomes. In rural or underprivileged areas, the policy's goals are often unmet due to insufficient funding and infrastructure. Despite these setbacks, the potential of the Philippines' multilingual approach remains promising, provided that systemic issues are addressed, to ensure equitable access and quality education for all.
+@end
+
+Q 4 | choice | 類題 1
+stem: What is the main idea of this passage?
+A: The consequence of unequal resources under the language policy.
+B: The contributing factors to the success of the bilingual education policy.
+C: The reasons why the bilingual education policy is favored over others.
+D: The implementation and impacts of the bilingual education policy.
+= D
+~! 第 1 段介紹政策背景與實施（1974 雙語政策、2012 MTB-MLE），第 2 段說明各科使用的語言與執行上的困難，第 3 段談成效與挑戰，故主旨為 (D) 雙語教育政策的實施與影響。(A) 只是第 2、3 段提到的一部分；(B)(C) 文中未討論。
+
+Q 5 | choice | 類題 2
+stem: Which of the following is NOT mentioned in the passage?
+A: The reason for the linguistic diversity of the Philippines.
+B: The importance attached to the use of English.
+C: Why the policy may fall short of its goals in some areas.
+D: Why the general public support this language policy.
+= D
+~! (A) 第 1 段：語言多樣反映豐富的文化遺產與殖民歷史；(B) 第 1、2 段：英語在美國殖民時期變得重要，並用於數學、科學、科技等科目以提升全球競爭力；(C) 第 3 段：偏鄉因經費與基礎建設不足而無法達成目標。文中沒有提到一般大眾為何支持此政策，故選 (D)。
+
+Q 6 | fill | 類題 3
+stem: Which word from the second paragraph means "to limit the development of something"?
+= hinder
+~! 第 2 段最後一句 a lack of trained teachers often hinder effective implementation：缺乏受過訓練的教師常「阻礙」政策有效實施。hinder 阻礙、妨礙，符合「限制某事物的發展」。
+
+Q 7 | fill | 類題 4(1)
+stem: Please fill in the blanks in the following sentences with words or phrases from the passage. Remember to change the form if necessary.
+  (1) Under the bilingual education policy in the Philippines, students are expected to learn different subjects in different languages, which aims to help them acquire knowledge successfully while feeling ______ of being a citizen of the Philippines.
+= proud
+~! 第 2 段 This approach helps young learners grasp complex concepts more effectively while fostering cultural pride ...；空格前為連綴動詞 feeling，需要形容詞，搭配 be/feel proud of N.，故把 pride 變化為 proud。
+
+Q 8 | fill | 類題 4(2)
+stem: (2) The bilingual education policy in the Philippines certainly brings with it certain advantages, yet whether it can be ______ consistently in resource-poor regions has been called into question.
+= implemented
+~! 第 2 段 hinder effective implementation、第 3 段 inconsistencies in implementation：偏鄉資源不足使政策難以一致地「執行」。空格前有 can be，被動語態要用過去分詞，故把 implementation 變化為 implemented。

@@ -1,0 +1,151 @@
+# Unit 7 · 04 閱讀測驗、混合題 (photos IMG_3950–3952, source pages 107–110)
+# Printed explanations copied for 歷屆範例 1–4; 類題練習 5–13 answers derived by Claude.
+@section u7-reading | 閱讀測驗、混合題 | True / false questions | 學測重點：是非論述題
+@overview 是非論述題的判斷點，是透過題目或選項的關鍵字，找到對應段落詳讀內容，以辨別正確與否。歷屆範例附原書解析；類題練習（混合題）的答案為本 app 推導。
+
+@group 學測重點：是非論述題
+@page 107
+= 是非論述題
+1. 是非論述題的判斷點，是透過題目或選項的關鍵字，找到對應段落詳讀內容，以辨別正確與否。
+> According to ..., which of the following (statements) is (NOT) true ...?  試題常見敘述
+
+@group 歷屆試題範例
+
+@passage
+When Dr. David Spiegel emerged from a three-hour shoulder surgery in 1972, he didn't use any pain medication to recover. Instead, he hypnotized himself. It worked—to the surprise of everyone but Spiegel himself, who has studied hypnosis for 45 years.
+
+Hypnosis is often misunderstood as a sleep-like state in which a person is put to sleep and does whatever he is asked to do. But according to Dr. Spiegel, it is a state of highly focused attention and intense concentration. Being hypnotized, you tune out most of the stimuli around you. You focus intently on the subject at hand, to the near exclusion of any other thought. This trance-like state can be an effective tool to control pain, ease anxiety, and deal with stress.
+
+Not all people, however, are equally hypnotizable. In a recent study, Dr. Spiegel and his colleagues found that people who are easily hypnotized tend to be more trusting of others, more intuitive, and more likely to get caught up in a good movie. The research team compared people who were highly hypnotizable with those low in hypnotizability. Both groups were given fMRI scans during several different conditions: at rest, while recalling a memory, and during two sessions of hypnotism. The researchers saw some interesting changes in the brain during hypnosis—but only in the highly hypnotizable group. Specifically, there was a drop in activity in the part of the brain which usually fires up when there is something to worry about.
+
+This helps explain how hypnosis can have powerful effects, including reducing stress, anxiety, pain, and self-consciousness. Spiegel hopes that the practice can be used to replace painkillers. His own previous research has shown that when people in pain were taught self-hypnosis, they needed half the pain medication and suffered half the pain of those who were only given access to painkillers. However, more needs to be learned about hypnosis in order to harness its potential effects.
+@end
+
+Q 1 | choice | 108指考
+stem: According to Dr. Spiegel, which of the following is true when people are hypnotized?
+A: They recall only happy memories.
+B: Their mind is fixed only on what they are doing.
+C: They do whatever they are told to do.
+D: They have greater awareness of things around them.
+= B
+~ 根據 Spiegel 博士說法，當人被催眠時，下列何者正確？由題目搜尋判斷點，在第二段「敘述催眠狀態」中的關鍵句，可知答案為選項 (B) 他們專注於當下所作所為。其他選項 (A) 他們只會回想起快樂回憶、(C) 他們遵從指示、(D) 他們對周圍更有感知。
+~文意 根據 Spiegel 博士的說法，這是個高度集中注意力的狀態。當被催眠時，你會忽略周遭大部分刺激，專注於手邊事務，到幾乎排除任何其他雜念的地步。
+
+@page 108
+@passage
+For more than two hundred years, the White House has stood as a symbol of the United States Presidency, the U.S. government, and the American people. In 1790, President George Washington declared that the federal government would reside in a district "not exceeding ten miles square ... on the river Potomac." As preparations began, a competition was held to find a builder of the "President's House." Nine proposals were submitted, and the Irish-born architect James Hoban won the gold medal for his practical and handsome design. Construction began when the first cornerstone was laid in October of 1792. Although President Washington oversaw the construction of the house, he never lived in it. It was not until 1800, when the White House was nearly completed, that its first residents, President John Adams and his wife Abigail, moved in.
+
+American presidents can express their individual style in how they decorate the house and in how they receive the public. Thomas Jefferson held the first inaugural open house in 1805; many of those who attended the swearing-in ceremony at the U.S. Capitol simply followed him home. President Jefferson also opened the house for public tours, and it has remained open, except during wartime, ever since. In addition, Jefferson welcomed visitors to annual receptions on New Year's Day and on the Fourth of July. Abraham Lincoln did the same, but then the inaugural crowds became far too large for the White House to accommodate comfortably, and this also created a security issue. It was not until Grover Cleveland's first presidency that some effective crowd control measures were implemented to address the problem caused by this practice.
+
+At various times in history, the White House has been known as the "President's Palace," the "President's House," and the "Executive Mansion." President Theodore Roosevelt officially gave the White House its current name in 1901.
+@end
+
+Q 2 | choice | 107學測
+stem: According to the passage, which of the following is NOT true about the White House?
+A: The White House has had several names.
+B: The designer of the White House was an American president.
+C: People were not allowed to visit the White House during wartime.
+D: The White House is located in a district not larger than ten miles square.
+= B
+~ 根據本文，有關白宮的敘述，下列何者有誤？依選項關鍵字和段落敘述比對正確性，可知 (A)、(C)、(D) 皆為正確資訊，故答案為選項 (B) 白宮的設計者是一位前美國總統。
+~(A) 關鍵字 names 名稱 → 對應第三段。歷年來，白宮曾經被稱作「總統宮」、「總統府」以及「行政官邸」。
+~(B) 關鍵字 designer 設計者 → 對應第一段。前後總計有九份提案，最後由愛爾蘭出生的建築師 James Hoban，提出兼具實用以及美觀性的設計雀屏中選。
+~(C) 關鍵字 not allowed to visit the White House 不得參觀白宮 → 對應第二段。傑佛遜總統也開放民眾組團參觀白宮，而自那時起，白宮除了戰爭期間，一律維持開放。
+~(D) 關鍵字 ten miles square 十平方英里 → 對應第一段。1790 年，喬治・華盛頓總統宣布聯邦政府將設立在「波托馬克河畔……十平方英里內的區域」。
+
+Q 3 | fill | 107學測
+stem: As for the CORRECT statement, the designer of the White House was a(n) ______ born in ______. （第一格）
+= architect
+~ 至於正確的說法，白宮的設計師是位______，出生於______。依據第一段關鍵文意，可知白宮設計者是一位愛爾蘭建築師，故答案為 architect、Ireland。
+
+Q 4 | fill | 107學測
+stem: As for the CORRECT statement, the designer of the White House was a(n) ______ born in ______. （第二格）
+= Ireland
+~ 第一段 the Irish-born architect James Hoban：Irish-born 愛爾蘭出生的，故第二格填 Ireland。
+
+@group 類題練習
+@page 109
+
+@passage
+Despite advancements in medicine, childbirth remains risky, especially in low-and-middle-income countries where many women and newborns face life-threatening complications. Skilled birth attendants (SBAs) play a crucial role in reducing these risks, but what qualifies someone as "skilled"? ❶ ______ Our review of studies published between 2000 and 2015 revealed wide variations in how countries define SBAs. Definitions differed not only between countries but even within them, with significant gaps and variations in job titles, education, training, and the specific tasks SBAs could perform. These inconsistencies make it difficult to evaluate the effectiveness of SBAs in improving maternal and newborn survival rates.
+
+Our review analyzed 70 studies across 36 countries, with over half focusing on sub-Saharan Africa. ❷ ______ While SBAs included doctors, nurses, midwives, and assistant nurse-midwives, nearly 40% of SBAs had other job titles, complicating comparisons. Moreover, less than 25% of studies specified required education or training, and the duration of training ranged from a few months to a decade. Fewer than 40% of studies reported whether SBAs could provide basic emergency care during childbirth, with only 18% demonstrating proficiency in all key skills. These findings highlight the urgent need for standardized definitions and qualifications for SBAs to ensure consistent and effective care. ❸ ______
+
+To improve maternal and newborn health outcomes, the definition of SBAs must be clarified and standardized. This includes establishing uniform education, training, and accreditation requirements, as well as conducting large-scale evaluations to assess SBA effectiveness. ❹ ______ Policymakers and researchers must prioritize high-quality studies that identify the essential skills and competencies for SBAs. By standardizing data collection and analysis, we can better understand the role of SBAs and implement targeted programs to enhance maternal and newborn survival rates worldwide.
+@end
+
+@page 110
+Q 5 | choice | 類題 1(A)
+stem: Please mark the following statement as either TRUE, FALSE, or NOT GIVEN.
+  (A) People in the same country may define SBA differently.
+A: TRUE
+B: FALSE
+C: NOT GIVEN
+= A
+~! 第 1 段 Definitions differed not only between countries but even within them：同一個國家內的定義也不同，故為 TRUE。
+
+Q 6 | choice | 類題 1(B)
+stem: (B) The definition of SBA may differ from country to country.
+A: TRUE
+B: FALSE
+C: NOT GIVEN
+= A
+~! 第 1 段 wide variations in how countries define SBAs、Definitions differed ... between countries：各國定義不同，故為 TRUE。
+
+Q 7 | choice | 類題 1(C)
+stem: (C) Experienced SBAs draw a higher salary in developed countries.
+A: TRUE
+B: FALSE
+C: NOT GIVEN
+= C
+~! 文中只談定義、職稱、教育訓練與技能，完全沒有提到薪水，故為 NOT GIVEN。
+
+Q 8 | choice | 類題 1(D)
+stem: (D) Less than half of the research data was collected from Africa.
+A: TRUE
+B: FALSE
+C: NOT GIVEN
+= B
+~! 第 2 段 Our review analyzed 70 studies across 36 countries, with over half focusing on sub-Saharan Africa：超過一半的研究聚焦在撒哈拉以南非洲，與「不到一半」相反，故為 FALSE。
+
+Q 9 | choice | 類題 1(E)
+stem: (E) Midwives account for the greatest percentage of SBAs.
+A: TRUE
+B: FALSE
+C: NOT GIVEN
+= C
+~! 第 2 段只說 SBAs 包含醫生、護理師、助產士與助理護理助產士，且近 40% 有其他職稱，沒有提到哪一類占最大比例，故為 NOT GIVEN。
+
+Q 10 | choice | 類題 1(F)
+stem: (F) This passage aims to discourage setting a common standard for SBAs.
+A: TRUE
+B: FALSE
+C: NOT GIVEN
+= B
+~! 第 2 段末 the urgent need for standardized definitions and qualifications、第 3 段 the definition of SBAs must be clarified and standardized：本文是「呼籲」建立統一標準，與「勸阻」相反，故為 FALSE。
+
+Q 11 | choice | 類題 2
+stem: Where can the following sentence be best put in the passage?
+  "A great deal of research on this topic can be found in scientific literature."
+A: ❶
+B: ❷
+C: ❸
+D: ❹
+= A
+~! 這句話說「科學文獻中有大量關於此主題的研究」，正好銜接 ❶ 後的 Our review of studies published between 2000 and 2015 ...：先說研究很多，再說「我們回顧了這些研究」，故放在 ❶。
+
+Q 12 | choice | 類題 3
+stem: Which of the following writing strategies is NOT used by the author in this passage?
+A: By offering statistics.
+B: By pointing out problems.
+C: By proposing solutions.
+D: By explaining a procedure.
+= D
+~! (A) 第 2 段大量使用數據（70 項研究、36 國、40%、25%、18%）；(B) 第 1、2 段指出定義不一致、難以評估等問題；(C) 第 3 段提出統一定義與訓練、進行大規模評估等解決方法。文中沒有說明任何操作步驟或流程，故選 (D)。
+
+Q 13 | fill | 類題 4
+stem: What is the organization of this passage? Please fill in the blanks below.
+  (A) → ______ → ______ → ______
+  (A) Introduction of the issue.　(B) Interpretation of the results.　(C) View on standardization.　(D) Presentation of the research findings.
+= D→B→C | DBC | D B C | D, B, C | D-B-C | D > B > C
+~! 第 1 段提出問題（A 什麼才算 skilled）→ 第 2 段呈現研究發現（D 70 項研究的各項數據）→ 第 2 段末 These findings highlight ... 解讀結果（B）→ 第 3 段提出對標準化的看法（C），故為 A → D → B → C。

@@ -1,0 +1,109 @@
+# Unit 7 · 01 單字、片語 · 試題演練 (photo IMG_3946, source pages 98–99)
+# No answer key photographed for this page; answers derived from context by Claude.
+@section u7-drill | 試題演練 | Vocabulary practice | 1–14
+@overview 先做文意字彙與詞類變化（看首尾字母拼出單字，必要時變化詞類）、單字配合題，最後是學測詞彙題。本段答案皆為本 app 依語意推導，書中沒有印出解答。
+
+@group 文意字彙與詞類變化（依首尾字母填入單字）
+
+Q 1 | fill | 試題演練
+stem: Eddie had been working in China much longer than me, but we came back to Taiwan at r______hly the same time.
+= roughly
+~! Eddie 在中國工作的時間比我長得多，但我們「大約」同時回到臺灣。副詞修飾 the same time，roughly 大約，故填 roughly。
+
+Q 2 | fill | 試題演練
+stem: It is a well-known fact that glaciers around the world have been s______king significantly due to the effects of climate change.
+= shrinking
+~! 眾所周知，由於氣候變遷，全球冰川一直在大幅「縮小」。have been + V-ing 現在完成進行式，故填 shrinking。
+
+Q 3 | fill | 試題演練
+stem: Doctors have warned that this type of flu is highly c______s and have advised people to avoid close contact with others in crowded places.
+= contagious
+~! 醫生警告這種流感具有高度「傳染性」，建議民眾在擁擠的地方避免與他人近距離接觸。be 動詞 + highly + 形容詞，故填 contagious。
+
+Q 4 | fill | 試題演練
+stem: Several important safety protocols were n______ted during the construction process, resulting in multiple accidents and some severe injuries.
+= neglected
+~! 施工過程中幾項重要的安全規範被「忽視」，導致多起意外與重傷。were + 過去分詞（被動），故填 neglected。
+
+@group 單字配合題
+@bank
+A: infected
+B: innovative
+C: suspension
+D: misled
+E: logical
+F: breed
+G: contempt
+H: extent
+
+Q 5 | bank | 試題演練
+stem: The farmer decided to ______ rare sheep that produce high-quality wool to meet the increasing demand for sustainable fabrics.
+= F
+~! 農夫決定「飼養、繁殖」能生產高品質羊毛的稀有綿羊，以滿足對永續布料日益增加的需求。decide to + 原形動詞，breed 飼養。
+
+Q 6 | bank | 試題演練
+stem: A Japanese girl is known for inventing things that are ______ enough to draw people's attention yet not useful at all, such as a fan that makes the air smell of French fries.
+= B
+~! 一位日本女孩以發明「創新」到足以吸引注意卻一點也不實用的東西而聞名，例如讓空氣聞起來有薯條味的電扇。形容詞 + enough to V.，innovative 創新的。
+
+Q 7 | bank | 試題演練
+stem: When her boss asked her to lie to a customer on the phone to cover up a mistake he made, she couldn't help but look at him with ______.
+= G
+~! 老闆要她在電話中對客戶說謊來掩蓋他的錯誤，她忍不住以「輕蔑」的眼神看著他。with + 名詞，look at sb. with contempt 輕蔑地看著某人。
+
+Q 8 | bank | 試題演練
+stem: The fake online news article has ______ millions of readers, leading to widespread misunderstanding of the current political situation.
+= D
+~! 這則假新聞「誤導」了數百萬讀者，導致大眾普遍誤解當前的政治情勢。has + 過去分詞，mislead 的過去分詞 misled。
+
+Q 9 | bank | 試題演練
+stem: Jack received a three-day ______ for violating the school's code of conduct by having a fistfight with one of his classmates.
+= C
+~! Jack 因和同學打架違反校規，被處以三天的「停學」。a three-day + 名詞，suspension 停學處分。
+
+@group 學測詞彙題
+
+Q 10 | choice | 學測詞彙題
+stem: Pauline was ______ about the terrible mess she found in the toilet this morning when she was cleaning a room at the hotel.
+A: applauding
+B: predicting
+C: grumbling
+D: urging
+= C
+~! Pauline 今早在打掃飯店房間時，對廁所裡的一團髒亂「抱怨連連」。grumble about N. 抱怨某事。(A) 鼓掌 (B) 預測 (C) 抱怨 (D) 催促。
+
+Q 11 | choice | 學測詞彙題
+stem: Edward plans to ______ the old warehouse his grandparents left him into a cozy cafe where he can sell some good-quality coffee.
+A: convert
+B: arouse
+C: connect
+D: oblige
+= A
+~! Edward 計畫把祖父母留給他的舊倉庫「改造」成一間舒適的咖啡館。convert A into B 將 A 轉變成 B。(A) 轉變 (B) 激起 (C) 連接 (D) 迫使。
+
+Q 12 | choice | 學測詞彙題
+stem: There is a(n) ______ need for residents in low-lying areas to be evacuated as soon as possible because a powerful typhoon is about to strike the island.
+A: sympathetic
+B: urgent
+C: infectious
+D: tricky
+= B
+~! 強颱即將侵襲本島，低窪地區的居民「迫切」需要盡快撤離。urgent need 迫切的需要；as soon as possible 也呼應緊急。(A) 有同情心的 (B) 緊急的 (C) 傳染的 (D) 棘手的。
+
+Q 13 | choice | 學測詞彙題
+stem: The company's new strategy has ______ from the original focus on customer satisfaction and prioritizes short-term profit instead.
+A: recognized
+B: represented
+C: departed
+D: stumbled
+= C
+~! 公司的新策略已「偏離」原本以顧客滿意度為重心的方向，轉而優先追求短期利潤。depart from N. 偏離某事。(A) 承認 (B) 代表 (C) 偏離 (D) 絆倒。
+
+Q 14 | choice | 學測詞彙題
+stem: People have been saying that female ______ in the country's parliament is too low and that more women should be elected.
+A: departure
+B: reputation
+C: representation
+D: capacity
+= C
+~! 人們一直說國會中的女性「代表比例」太低，應該選出更多女性。female representation 女性代表（席次比例）。(A) 離開 (B) 名譽 (C) 代表 (D) 容量。

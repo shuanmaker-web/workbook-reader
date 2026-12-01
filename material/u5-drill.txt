@@ -1,0 +1,109 @@
+# Unit 5 · 01 單字、片語 · 試題演練 (photo IMG_3932, source pages 70–71)
+# Answers and translations from the teacher's answer key (解答 p.15).
+@section u5-drill | 試題演練 | Vocabulary practice | 1–14
+@overview 先做文意字彙與詞類變化（看首尾字母拼出單字，必要時變化詞類）、單字配合題，最後是學測詞彙題。答案依解答本核對。
+
+@group 文意字彙與詞類變化（依首尾字母填入單字）
+
+Q 1 | fill | 試題演練
+stem: Birds are thought to have e______ved from dinosaurs. As many people are fascinated by this possibility, it is the most studied transition in the field of paleontology.
+= evolved
+~ 鳥類被認為是從恐龍「演化」而來的。由於許多人都對這個可能性感到很驚奇，因此這是古生物學中最多人研究的一個過渡期。have + 過去分詞，故填 evolved。
+
+Q 2 | fill | 試題演練
+stem: I felt m______le telling the boy what happened to his parents, who were seriously injured in the accident, especially his father, who might not survive.
+= miserable
+~ 我對於要跟這個男孩說他父母發生了甚麼事情感到很「痛苦」，他們在意外中嚴重受傷，尤其是他父親可能無法倖存。feel + 形容詞，故填 miserable。
+
+Q 3 | fill | 試題演練
+stem: The loud thunderstorm in the middle of the night gave the children such a f______t that they couldn't get back to sleep.
+= fright
+~ 半夜轟隆的雷聲巨響讓孩子們受到了極大的「驚嚇」，以至於無法再回去睡覺。such a + 名詞，故填 fright。
+
+Q 4 | fill | 試題演練
+stem: We have an orientation program designed for new employees so that they can a______t themselves with the facilities and rules of the company.
+= acquaint
+~ 我們有針對新進員工設計一個新生訓練課程，好讓他們能夠「熟悉」公司的設施跟政策。acquaint oneself with N. 使自己熟悉……，故填 acquaint。
+
+@group 單字配合題
+@bank
+A: properties
+B: conceived
+C: intensified
+D: rigid
+E: casualties
+F: defended
+G: delicate
+H: aware
+
+Q 5 | bank | 試題演練
+stem: The terrible earthquake resulted in many ______ even though the emergency services were mobilized as soon as possible after the event.
+= E
+~ 那場可怕的地震造成了許多「傷亡」，即使事件一結束就立刻動員緊急服務部門。many 後接複數名詞 casualties。
+
+Q 6 | bank | 試題演練
+stem: The lawyer presented as much evidence as he could to support his case and successfully ______ his client in court.
+= F
+~ 律師在法庭上盡可能地提出了許多證據以支持他的案件，成功地為他的客戶「辯護」。defend 為……辯護。
+
+Q 7 | bank | 試題演練
+stem: The architect who ______ this new type of building design is one of the most creative people working in the industry today.
+= B
+~ 「構思」這種新型建築設計的建築師是在目前業界工作裡面最有創意的人之一。conceive 構思、想出。
+
+Q 8 | bank | 試題演練
+stem: Professor Walker's ______ insistence on following the correct procedures means that the results of his experiments are usually reliable.
+= D
+~ Walker 教授對於遵守正確程序的「嚴格」堅持意味著他的實驗通常都很可靠。rigid 嚴格的，修飾名詞 insistence。
+
+Q 9 | bank | 試題演練
+stem: It took the chef over two hours to prepare the ______ cake, which when completed consisted of intricate layers and flavors.
+= G
+~ 這位廚師花了兩個多鐘頭準備這個「精緻」的蛋糕，當它完工時包含細緻的層級與風味。delicate 精緻的。
+
+@group 學測詞彙題
+
+Q 10 | choice | 學測詞彙題
+stem: Marlene trained rigorously for years to ______ her childhood ambition of winning a gold medal at the Olympic Games.
+A: fulfill
+B: engage
+C: donate
+D: conduct
+= A
+~ Marlene 多年來嚴格的訓練，就是為了要在奧運拿下金牌「實現」兒時的夢想。(A) 實現 (B) 參與；投入 (C) 捐贈 (D) 進行。
+
+Q 11 | choice | 學測詞彙題
+stem: The instructor reminded the students that anyone who failed to present their assignment in the ______ format would automatically get a low grade.
+A: circular
+B: proper
+C: casual
+D: frightened
+= B
+~ 教師提醒學生沒有用「正確的」格式繳交作業會自動得到低的分數。(A) 環狀的 (B) 正確的；適當的 (C) 隨興的 (D) 害怕的。
+
+Q 12 | choice | 學測詞彙題
+stem: My sister complained that whenever her husband is working on a project, he is always fully ______ in it and has little time to spend with his family.
+A: artistic
+B: physical
+C: engaged
+D: solid
+= C
+~ 我姊姊抱怨每當她老公在處理一個專案時，總是全心全意「投入」，幾乎沒有時間與家人相處。(A) 藝術的 (B) 身體的 (C) 投入的 (D) 固體的。
+
+Q 13 | choice | 學測詞彙題
+stem: The burglars left the office in great ______, with upturned desks and chairs and all the papers in the filing cabinets thrown on the floor.
+A: disorder
+B: confession
+C: expectation
+D: acquaintance
+= A
+~ 竊賊離開辦公室時一團「混亂」，桌椅東倒西歪，檔案櫃裡的所有文件都被丟在地上。(A) 混亂 (B) 承認 (C) 期望 (D) 熟悉；相識的人。
+
+Q 14 | choice | 學測詞彙題
+stem: Even though the government urged people not to spread false information about the pandemic to prevent unnecessary confusion and panic, many strange reports were ______ online from time to time.
+A: retiring
+B: accommodating
+C: enduring
+D: circulating
+= D
+~ 即使政府敦促人民不要散布有關疫情的不實資訊，以避免不必要的混亂和恐慌，許多奇怪的報導仍然不時「流傳」在網路上。(A) 退休 (B) 容納 (C) 忍耐 (D) 流傳。

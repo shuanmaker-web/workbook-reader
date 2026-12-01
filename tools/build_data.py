@@ -46,6 +46,11 @@ UNITS = [
     {'id': 'u3', 'book': 'dmg', 'kind': 'unit', 'title': 'Unit 3', 'sub': '單字、片語・綜合測驗・篇章結構・閱讀測驗'},
     {'id': 'u4', 'book': 'dmg', 'kind': 'unit', 'title': 'Unit 4', 'sub': '單字、片語・文意選填・篇章結構・閱讀測驗'},
     {'id': 'gs1', 'book': 'dmg', 'kind': 'unit', 'title': '特訓（一）', 'sub': '大滿貫特訓（一）・詞彙題'},
+    {'id': 'u5', 'book': 'dmg', 'kind': 'unit', 'title': 'Unit 5', 'sub': '單字、片語・綜合測驗・篇章結構・閱讀測驗'},
+    {'id': 'u6', 'book': 'dmg', 'kind': 'unit', 'title': 'Unit 6', 'sub': '單字、片語・文意選填・篇章結構・閱讀測驗'},
+    {'id': 'u7', 'book': 'dmg', 'kind': 'unit', 'title': 'Unit 7', 'sub': '單字、片語・綜合測驗・篇章結構・閱讀測驗'},
+    {'id': 'u8', 'book': 'dmg', 'kind': 'unit', 'title': 'Unit 8', 'sub': '單字、片語・文意選填・篇章結構・閱讀測驗'},
+    {'id': 'gs2', 'book': 'dmg', 'kind': 'unit', 'title': '特訓（二）', 'sub': '大滿貫特訓（二）・綜合演練'},
     {'id': 'tr1', 'book': 'dmg', 'kind': 'trans', 'title': '翻譯（一）', 'sub': '表目的句法'},
     {'id': 'tr2', 'book': 'dmg', 'kind': 'trans', 'title': '翻譯（二）', 'sub': '以動詞開頭'},
     {'id': 'tr3', 'book': 'dmg', 'kind': 'trans', 'title': '翻譯（三）', 'sub': '現在完成式'},
@@ -92,10 +97,18 @@ VOCAB_META = {
                  '學測重點單字與片語（附音標）。點單字旁的 ☆ 可收進「我的單字」；點例句裡的任何英文字可查詞義。'),
     'u4-vocab': ('u4', '單字、片語', 'Key words & phrases', 'A 單字 · B 片語', [],
                  '學測重點單字與片語（附音標）。點單字旁的 ☆ 可收進「我的單字」；點例句裡的任何英文字可查詞義。'),
+    'u5-vocab': ('u5', '單字、片語', 'Key words & phrases', 'A 單字 · B 片語', [],
+                 '學測重點單字與片語（附音標）。點單字旁的 ☆ 可收進「我的單字」；點例句裡的任何英文字可查詞義。'),
+    'u6-vocab': ('u6', '單字、片語', 'Key words & phrases', 'A 單字 · B 片語', [],
+                 '學測重點單字與片語（附音標）。點單字旁的 ☆ 可收進「我的單字」；點例句裡的任何英文字可查詞義。'),
+    'u7-vocab': ('u7', '單字、片語', 'Key words & phrases', 'A 單字 · B 片語', [],
+                 '學測重點單字與片語（附音標）。點單字旁的 ☆ 可收進「我的單字」；點例句裡的任何英文字可查詞義。'),
+    'u8-vocab': ('u8', '單字、片語', 'Key words & phrases', 'A 單字 · B 片語', [],
+                 '學測重點單字與片語（附音標）。點單字旁的 ☆ 可收進「我的單字」；點例句裡的任何英文字可查詞義。'),
 }
 # sections whose id prefix is not the unit id
 UNIT_OF = {'tr-1': 'tr1', 'tr-2': 'tr2', 'tr-3': 'tr3', 'tr-4': 'tr4', 'tr-r1': 'trr1', 'tr-5': 'tr5', 'tr-6': 'tr6', 'tr-7': 'tr7', 'tr-8': 'tr8', 'tr-r2': 'trr2',
-           'wr-1': 'wr1', 'wr-2': 'wr2', 'wr-3': 'wr3', 'wr-4': 'wr4', 'gs1-vocab': 'gs1',
+           'wr-1': 'wr1', 'wr-2': 'wr2', 'wr-3': 'wr3', 'wr-4': 'wr4', 'gs1-vocab': 'gs1', 'gs2-test': 'gs2',
            'gsat-08': 'w8', 'gsat-09': 'w9', 'gsat-10': 'w10', 'gsat-14': 'w14', 'gsat-15': 'w15',
            'cloze-41': 'cz41', 'cloze-42': 'cz42', 'cloze-43': 'cz43', 'cloze-44': 'cz44',
            'cloze-45': 'cz45', 'cloze-46': 'cz46', 'cloze-47': 'cz47', 'cloze-48': 'cz48',
@@ -114,6 +127,7 @@ ORDER = ['u1-vocab', 'u1-drill', 'u1-cloze', 'u1-struct', 'u1-reading',
          'u2-vocab', 'u2-drill', 'u2-cloze', 'u2-struct', 'u2-reading',
          'u3-vocab', 'u3-drill', 'u3-cloze', 'u3-struct', 'u3-reading',
          'u4-vocab', 'u4-drill', 'u4-cloze', 'u4-struct', 'u4-reading', 'gs1-vocab',
+         'u5-vocab', 'u5-drill', 'u5-cloze', 'u5-struct', 'u5-reading', 'u6-vocab', 'u6-drill', 'u6-cloze', 'u6-struct', 'u6-reading', 'u7-vocab', 'u7-drill', 'u7-cloze', 'u7-struct', 'u7-reading', 'u8-vocab', 'u8-drill', 'u8-cloze', 'u8-struct', 'u8-reading', 'gs2-test',
          'tr-1', 'tr-2', 'tr-3', 'tr-4', 'tr-r1', 'tr-5', 'tr-6', 'tr-7', 'tr-8', 'tr-r2', 'wr-1', 'wr-2', 'wr-3', 'wr-4',
          'cloze-41', 'cloze-42', 'cloze-43', 'cloze-44',
          'cloze-45', 'cloze-46', 'cloze-47', 'cloze-48',
@@ -128,6 +142,7 @@ FILES = {'u1-vocab': 'u1-words.txt', 'u1-drill': 'u1-drill.txt', 'u1-cloze': 'u1
          'u3-struct': 'u3-struct.txt', 'u3-reading': 'u3-reading.txt',
          'u4-vocab': 'u4-words.txt', 'u4-drill': 'u4-drill.txt', 'u4-cloze': 'u4-cloze.txt',
          'u4-struct': 'u4-struct.txt', 'u4-reading': 'u4-reading.txt', 'gs1-vocab': 'gs1-vocab.txt',
+         'u5-vocab': 'u5-words.txt', 'u5-drill': 'u5-drill.txt', 'u5-cloze': 'u5-cloze.txt', 'u5-struct': 'u5-struct.txt', 'u5-reading': 'u5-reading.txt', 'u6-vocab': 'u6-words.txt', 'u6-drill': 'u6-drill.txt', 'u6-cloze': 'u6-cloze.txt', 'u6-struct': 'u6-struct.txt', 'u6-reading': 'u6-reading.txt', 'u7-vocab': 'u7-words.txt', 'u7-drill': 'u7-drill.txt', 'u7-cloze': 'u7-cloze.txt', 'u7-struct': 'u7-struct.txt', 'u7-reading': 'u7-reading.txt', 'u8-vocab': 'u8-words.txt', 'u8-drill': 'u8-drill.txt', 'u8-cloze': 'u8-cloze.txt', 'u8-struct': 'u8-struct.txt', 'u8-reading': 'u8-reading.txt', 'gs2-test': 'gs2-test.txt',
          'tr-1': 'trans-1.txt', 'tr-2': 'trans-2.txt', 'tr-3': 'trans-3.txt', 'tr-4': 'trans-4.txt',
          'tr-r1': 'trans-r1.txt', 'tr-5': 'trans-5.txt', 'tr-6': 'trans-6.txt', 'tr-7': 'trans-7.txt', 'tr-8': 'trans-8.txt', 'tr-r2': 'trans-r2.txt', 'wr-1': 'write-1.txt', 'wr-2': 'write-2.txt', 'wr-3': 'write-3.txt', 'wr-4': 'write-4.txt',
          'cloze-41': 'cloze-41.txt', 'cloze-42': 'cloze-42.txt',
@@ -488,6 +503,19 @@ CONTEXT = {
     'utopia': '專有名詞：Utopia《烏托邦》（Thomas More 於 1516 年所著，描述理想社會的著作；亦指書中虛構的島嶼）',
     'xenophobia': 'n. 仇外心理、排外情結', 'xenophobic': 'a. 仇外的、排外的',
     'ageism': 'n. 年齡歧視',
+    # Grand Slam Unit 5–8, 特訓（二）
+    "bara'a": '名詞：bara\'a（巴拉，中世紀伊斯蘭哈里發國的納稅收據，作為通行證件）',
+    'bitcoin': 'n. 比特幣', 'blockchain': 'n. 區塊鏈', 'cryptocurrency': 'n. 加密貨幣', 'cryptocurrencies': 'n. 加密貨幣（cryptocurrency 的複數）',
+    'chiayi': '地名：Chiayi 嘉義', 'hwai': '人名：Lin Hwai-min 林懷民（雲門舞集創辦人）',
+    'coltelli': '人名：Francesco Procopio dei Coltelli（Le Procope 咖啡館創辦人）', 'procopio': '人名：Francesco Procopio dei Coltelli（Le Procope 咖啡館創辦人）',
+    'procope': '店名：Le Procope（巴黎最古老的咖啡館，1686 年開設）', 'condah': '地名：Lake Condah 康達湖（澳洲）',
+    'mestral': '人名：George de Mestral（喬治・德梅斯特拉爾，瑞士工程師，魔鬼氈發明者）',
+    'roly': 'roly-poly 不倒翁', 'sbas': '縮寫：SBAs = skilled birth attendants 專業助產人員', 'sba': '縮寫：SBA = skilled birth attendant 專業助產人員',
+    'shopee': '公司名：Shopee 蝦皮購物', 'thylacoleo': '學名：Thylacoleo carnifex 袋獅（已滅絕的有袋類）',
+    'carnifex': '學名：Thylacoleo carnifex 袋獅（已滅絕的有袋類）', 'gabelle': 'n. 鹽稅（法國大革命前的鹽消費稅）',
+    'zanzibar': '地名：Zanzibar 桑給巴爾（坦尚尼亞外海的群島）', 'hoban': '人名：James Hoban（詹姆斯・霍本，白宮設計者）',
+    'velcro': 'n. 魔鬼氈（商標名）', 'feeney': '人名：Charles Feeney（查爾斯・費尼，慈善家）',
+
 }
 
 def build_dictionary(sections, ecdict_path):
@@ -594,7 +622,7 @@ def main():
     ne = sum(len(i['list']) for s in secs for i in s['items'] if i['t'] == 'entries')
     nd = sum(1 for s in secs for i in s['items'] if i['t'] == 'q' for a in i['an'] if a.get('d'))
     print(f'sections={len(secs)} questions={nq} word-entries={ne} derived-analyses={nd} dict={len(dic)} no-gloss={len(miss)}')
-    if miss: print('no gloss for:', ' '.join(miss[:80]))
+    if miss: print('no gloss for:', ' '.join([m for m in miss if not m.endswith("'s")][:200]))
 
 if __name__ == '__main__':
     main()

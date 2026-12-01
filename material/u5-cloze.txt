@@ -1,0 +1,264 @@
+# Unit 5 · 02 綜合測驗 (photos IMG_3933–3934, source pages 72–75)
+# Printed explanations copied for 歷屆範例 1–8; 類題練習 ① answers + explanations from the teacher's answer key (解答 p.15);
+# 類題練習 ② answers derived by Claude.
+@section u5-cloze | 綜合測驗 | Adjectives & adverbs | 學測重點：形容詞、副詞、形容詞／副詞的級
+@overview 綜合測驗的形容詞、副詞題：先分辨數量形容詞修飾可數或不可數名詞、敘述用法形容詞（alive、asleep、aware…）只能放在動詞後，再看比較級、最高級的慣用句型。歷屆範例 8 題附原書解析；類題練習 ① 依解答本，類題練習 ② 為本 app 推導的答案。
+
+@group 學測重點：形容詞
+@page 72
+= 數量形容詞：只能修飾可數名詞
+few 很少（表否定）、a few 一些、a couple of 幾個、several 一些、not a few 不少、various 各式各樣的、a great number of 大量的
+= 數量形容詞：只能修飾不可數名詞
+little 很少（表否定）、a little 一點、not a little 不只一點點、much 很多、a great deal of 大量的、a large amount of 大量的
+= 數量形容詞：能修飾可數／不可數名詞
+some 一些、no 沒有、all 全部、most 最多、plenty of 大量的、a lot of（= lots of）很多的、enough 足夠的
+= 只能用敘述用法的形容詞
+大部分形容詞是限定用法（位於名詞前，修飾且限定名詞的意義）。
+有些非限定用法形容詞是敘述用法，通常由 a 與另一個單詞組成，只能放置於動詞後方，主要描述主詞在進行動詞時所呈現的狀態或特徵。
+alive 活著的、alike 相似的、asleep 睡著的、alone 孤單的、ashamed 羞愧的、awake 清醒的、afraid 害怕的、aware 察覺的
+
+@group 學測重點：副詞
+@page 72
+= yet
+但是、尚未；再、還
+= have yet to V.
+仍舊尚未……
+= even
+甚至、更加
+= rather
+相當、稍微
+= at all
+(1) not ... at all 一點也不 (2)（if 假設句中）如果真的……的話
+= still
+仍然、還、儘管如此
+= so
+也
+= instead
+取而代之的是……、反而……
+= though
+但、儘管如此
+
+@group 學測重點：形容詞、副詞的「級」及慣用句型
+@page 72
+= 原級
+as adj./adv. as  與……一樣……
+as adj./adv. as possible、as adj./adv. as + S. + can/could  盡可能……
+= 比較級
+比較級 adj./adv. + than  比……更……
+修飾比較級的字彙：even、far、much、still、a lot、a great deal、somewhat
+= The + 比較級 ..., the + 比較級 ...
+越……，就越……
+= more B than A
+less A than B、not so much A as B、B rather than A：與其說是 A，不如說是 B
+= 倍數的比較
+數字 + times + 比較級 + than ...
+數字 + times + as + adj./adv. + as ...
+= 最高級
+the + 最高級 adj./adv. + of/among + 複數 N.  在……之中，最……
+修飾最高級字彙：by far + 最高級、the very + 最高級
+= the last N. + to V. ...
+最不可能……
+= the last N. + that + S. + V. ...
+最不願意……
+
+@group 歷屆試題範例
+@page 73
+
+Q 1 | choice | 109指考
+stem: Chance ______, however, may not be enough to make key discoveries like this. The scientist must have a prepared and open mind to detect the importance of the unforeseen incident and to use it constructively.
+A: alone
+B: alike
+C: above
+D: ahead
+= A
+~ 依文意可知答案為 (A) alone 僅僅；唯獨；選項 (B) 相像的、(C) 上方的、(D) 前方的，皆不合語意。
+~文意 然而，僅僅只靠機運，是不足以做出像這樣的關鍵發現的。科學家必須有隨時做好準備且開放的心態去察覺預料之外的事件的重要性，然後善加利用它。
+
+Q 2 | choice | 108指考
+stem: Today, there are over 420 submarine cables in service, stretching over 700,000 miles around the world. It is not a new phenomenon, ______. The first transcontinental cable—laid in 1854—ran from Ireland to Newfoundland, and made telegraph communication possible between England and Canada.
+A: then
+B: still
+C: instead
+D: though
+= D
+~ 依文意可知答案為 (D) though 然而，還是；(B) still 雖然也可當「儘管如此」解釋，但不會放在句尾，選項 (A) 然後、(C) 反而，皆不合語意。
+~文意 如今，全球有超過 420 條海底電纜在使用，綿延超過 70 萬英里。然而，這並不是新現象。第一條橫貫大陸的電纜於 1854 年鋪設，從愛爾蘭延伸到紐芬蘭，使英格蘭和加拿大之間的電報通訊成為可能。
+
+Q 3 | choice | 107指考
+stem: Generally speaking, the more luxuries people have, the higher their value or social status — or ______ they believe.
+A: still
+B: so
+C: yet
+D: even
+= B
+~ 依文意可知答案為 (B) so 如此；那麼；這裡用了倒裝結構，原句為 or they believe so。
+~文意 一般來說，人們擁有越多奢侈品，他們的價值或社會地位就越高——或者他們是如此相信著。
+
+Q 4 | choice | 107學測
+stem: It has long been assumed that creativity is some unusual trait enjoyed by the few. However, according to a wide array of scientific and sociological research, creativity is ______ a sign of rare genius than a natural human potential. Thus, it can be nurtured and encouraged.
+A: more
+B: less
+C: better
+D: worse
+= B
+~ 從空格後的 than，可得知為 less ... than ... 與其說……不如……的用法，故答案為 (B) less。
+~文意 長期以來，人們一直認為創造力是少數人享有的某種不尋常的特徵。然而，根據廣泛的科學和社會學研究，創造力與其說是稀有天才的標誌，不如說是人類自然潛力的標誌。因此，它可以被培養和鼓勵。
+
+Q 5 | choice | 105指考
+stem: Alan Turing was one of the leading scientific geniuses of the 20th century. His code-breaking turned the tide of World War II and helped save two million lives. Nevertheless, ______ people have even heard his name.
+A: many
+B: some
+C: any
+D: few
+= D
+~ 根據 nevertheless 可判斷前後句文意會有所轉折，依文意可知答案為 (D) few 很少的；幾乎沒有的；(A) 很多、(B) 一些、(C) 任何，皆不合語意。
+~文意 Alan Turing 是 20 世紀最傑出的科學天才之一。他的密碼破解扭轉了第二次世界大戰的局勢，拯救了 200 萬人的生命。然而，很少人聽過他的名字。
+
+@page 74
+Q 6 | choice | 102學測
+stem: For coin collectors who invest money in coins, the value of a coin is determined by various factors. First, scarcity is a major determinant. ______ a coin is, the more it is worth.
+A: Rare as
+B: The rare
+C: Rarest
+D: The rarer
+= D
+~ 依空格後方 the more 可得知是 the + 比較級，the + more ... 的用法，故答案為 (D) The rarer。
+~文意 對於投資錢幣的錢幣收藏家來說，錢幣的價值是由多種因素決定的。首先，稀有性是一個主要決定因素。越稀有的硬幣越值錢。
+
+Q 7 | choice | 101學測
+stem: There was once a time when all human beings were gods. However, they often took their divinity for granted and ______ abused it.
+A: yet
+B: even
+C: never
+D: rather
+= B
+~ 依文意可知答案為 (B) even 甚至；(A) 還沒、(C) 從來沒有、(D) 寧願，皆不合語意。
+~文意 曾經所有的人類都是神。然而，他們卻常將神力視為理所當然，而且甚至濫用它。
+
+Q 8 | choice | 96指考
+stem: Generally, poor people and poor countries are ______ probable to have the money and resources they need to cope with health problems due to climate change.
+A: less
+B: very
+C: most
+D: further
+= A
+~ 依文意可知答案為 (A) less 較少。less 為 little 的比較級，搭配形容詞 probable 表達比較沒有可能。(B) 非常、(C) 最多、(D) 進一步，皆不合語意。
+~文意 一般來說，貧困人口和貧困國家不太可能擁有應對氣候變遷造成的健康問題所需的資金和資源。
+
+@group 類題練習 ①
+@page 74
+
+@passage
+As the sun dipped below the horizon, painting the sky in shades of red and yellow, I strolled along the calm shoreline, captivated by the soothing melody of the gentle waves. [[9]] did I know, a powerful storm brewed beneath the peaceful surface, ready to unleash its anger upon unsuspecting shores.
+
+Suddenly, a loud roar shattered the calmness, as a massive wall of water surged towards the coast, driven by the fury of Mother Nature. [[10]] consumed me, and with adrenaline rushing through my veins, I fled inland, each step filled with fear and doubt.
+
+Seeking safety on a sturdy rooftop, I held on [[11]] when the tsunami destroyed everything in its path, nature's force ripping through buildings and tearing trees from the ground without mercy. I was utterly horrified.
+
+Hours passed quickly as I endured the fierce winds, overwhelmed by the sounds of destruction. When the huge waves finally retreated, leaving behind a landscape marked by devastation, I emerged battered but [[12]], a testament to human resilience in challenging times.
+
+In the aftermath, among the debris and destruction, I found comfort in the kindness of [[13]] strangers and the unity of community, a ray of hope amid the chaos. Although the scars of that terrifying experience may remain, I manage to emerge with a newfound gratitude for life.
+@end
+
+Q 9 | choice | 類題 1
+stem: （第 1 格）
+A: Though
+B: Much
+C: Even
+D: Little
+= D
+~ 這一題要考否定副詞放句首，後面要倒裝的概念，四個選項當中只有 little 是幾乎沒有的意思，屬於否定副詞，故選之（Little did I know 我一點也不知道）。(A) 雖然 (B) 很多 (C) 甚至 (D) 很少，幾乎沒有。
+
+Q 10 | choice | 類題 2
+stem: （第 2 格）
+A: Envy
+B: Panic
+C: Fury
+D: Wonder
+= B
+~ 本篇文章討論海嘯經過，且同一句有出現 fear and doubt，故選與之最相關的 (B) Panic「恐慌」。(A) 羨慕 (B) 恐慌 (C) 憤怒 (D) 驚奇。
+
+Q 11 | choice | 類題 3
+stem: （第 3 格）
+A: tighter and tighter
+B: as tightly as I could
+C: as tight as possible
+D: tightly enough
+= B
+~ 這一個空格要修飾動詞片語 held on「握住；抓住」，所以要選擇副詞，因此只剩下 (B) 和 (D)。加上後文有提到 utterly horrified，故可得知十分恐懼，所以 (B) 較符合情境和邏輯。(A) 越來越緊 (B) 盡可能地緊 (C) 盡可能的緊 (D) 夠緊了。
+
+Q 12 | choice | 類題 4
+stem: （第 4 格）
+A: livelihood
+B: a life
+C: living
+D: alive
+= D
+~ 對等連接詞 but 連接兩個詞性相同但意思相反或對比的字詞，由於前面是 battered，過去分詞當形容詞用，故只有 (C) 跟 (D) 符合；living 是限定形容詞，需置於名詞前面，只有 alive 這種非限定形容詞可以放在 be 動詞／連綴動詞之後，而 emerge 用法類似連綴動詞，故答案選 (D)。(A) 生計 (B) 一條生命 (C) 活的 (D) 活著。
+
+Q 13 | choice | 類題 5
+stem: （第 5 格）
+A: warm-hearted
+B: heart-warmed
+C: heart-warmth
+D: warm-heart
+= A
+~ 這一題考複合形容詞的概念。當要描述人的個性，或是人或物品的外觀時，要用 adj-Ned，例：kind-hearted man（善心的男子）、long-haired girl（長髮女孩）、short-sleeved shirt（短袖襯衫），故選 warm-hearted（熱心的）。
+
+@group 類題練習 ②
+@page 75
+
+@passage
+The bubonic plague was also known as the Black Death. It spread across Europe during the 14th century, causing [[14]] deaths. This deadly illness was caused by the bacterium Yersinia pestis, which was spread through the bites of fleas carried by rats.
+
+People affected by the plague experienced various symptoms, such as painful and swollen lymph nodes, high fever, severe chills, and extreme weakness. In [[15]] cases, the illness could progress to pneumonic or septicemic plague, leading to respiratory or organ failure.
+
+The impact of the Black Death on society, the economy, and culture was profound. It generated widespread fear and panic, resulting in significant loss of life and community disruption. [[16]], the plague caused labor shortages and economic instability, with far-reaching social and economic consequences. Furthermore, it prompted changes in religious beliefs and medical practices as people sought explanations and treatments for the [[17]] epidemic.
+
+Although advances in healthcare and sanitation have decreased the prevalence of the bubonic plague in modern times, [[18]] outbreaks still occur in certain areas. Reflecting on the history of the Black Death serves as a poignant reminder of the importance of vigilance and preparedness in combating infectious diseases in today's society.
+@end
+
+Q 14 | choice | 類題 6
+stem: （第 6 格）
+A: a great deal of
+B: as much as
+C: a large number of
+D: a huge amount of
+= C
+~! deaths 為可數名詞複數，只能用修飾可數名詞的 a large number of「大量的」。a great deal of、a huge amount of 只修飾不可數名詞；as much as 也用於不可數，皆不合。
+
+Q 15 | choice | 類題 7
+stem: （第 7 格）
+A: moderate
+B: severe
+C: hasty
+D: strict
+= B
+~! 病情會惡化成肺鼠疫或敗血性鼠疫、導致呼吸或器官衰竭，是「嚴重的」病例：in severe cases 在嚴重的情況下。moderate 中等的、hasty 匆忙的、strict 嚴格的，皆不合語意。
+
+Q 16 | choice | 類題 8
+stem: （第 8 格）
+A: Additionally
+B: In contrast
+C: And yet
+D: As such
+= A
+~! 前句說造成恐慌與人命損失，本句再補充勞力短缺與經濟不穩，為「附加」關係，故選 Additionally 此外。In contrast 相較之下、And yet 然而、As such 因此，皆不合語意。
+
+Q 17 | choice | 類題 9
+stem: （第 9 格）
+A: absolute
+B: regional
+C: superior
+D: devastating
+= D
+~! 黑死病奪走大量人命，是「毀滅性的」流行病：the devastating epidemic。absolute 絕對的、regional 區域的、superior 較優的，皆不合語意。
+
+Q 18 | choice | 類題 10
+stem: （第 10 格）
+A: physical
+B: fundamental
+C: occasional
+D: realistic
+= C
+~! 雖然醫療與衛生的進步降低了盛行率，某些地區仍有「偶爾的」疫情爆發：occasional outbreaks。由 although 的讓步語氣可知疫情雖少但仍存在。physical 身體的、fundamental 基本的、realistic 實際的，皆不合語意。

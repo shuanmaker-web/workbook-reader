@@ -1,0 +1,99 @@
+# Unit 7 · 03 篇章結構 (photos IMG_3949–3950, source pages 105–106)
+# Printed explanations copied for 歷屆範例 1–4; 類題練習 5–8 answers derived by Claude.
+@section u7-struct | 篇章結構 | Paragraph endings | 學測重點：段落結尾
+@overview 當空格句為段落結尾，前句語意與該段落大意通常為判斷關鍵。當空格句為首段結尾或末段結尾時，判斷點要擴大到整篇文意，藉此掌握該段的主題論述或結論。歷屆範例 4 題附原書解析；類題練習 4 題為本 app 推導的答案。
+
+@group 學測重點：段落結尾
+@page 105
+= 段落結尾
+當空格句為段落結尾，前句語意與該段落大意通常為判斷關鍵。
+當空格句為首段結尾或末段結尾時，判斷點要擴大到整篇文意，藉此掌握該段的主題論述或結論。
+
+@group 歷屆試題範例
+@bank
+A: He lived modestly, and often pondered what to do with all the money he made.
+B: In September 2020, Feeney's go-for-broke mission was completed, and he now lives happily with his wife on a pension in a modest apartment in San Francisco.
+C: This is exactly what happened to "former" American billionaire Charles Feeney.
+D: He lavishly spent his fortune on luxury items, believing he could always earn more.
+E: Such incredible secret generosity won him the title "James Bond of Philanthropy" from Forbes magazine.
+
+@passage
+Generous billionaires are not hard to come by, but it is definitely a challenge to find a billionaire who spends all his fortune on charity just to end up broke. [[1]]
+
+Feeney, who grew up in a poor neighborhood of New Jersey, is a genius at finding business opportunities. Since childhood, he would take any job to make a few cents for his family—jobs like distributing umbrellas in summer and selling Christmas cards in winter. In his college years at Cornell University, he sold home-made sandwiches to other students and is still remembered there as the Sandwich Man. Then, in the 1960s, Feeney established airport retailer Duty Free Shoppers (DFS), which helped him reach his billionaire status by the 1980s. However, Feeney never felt at ease with the lifestyle of the wealthy. [[2]]
+
+Influenced by his upbringing, Feeney decided to give away all his money to those in need in his lifetime. In 1984, the then 53-year-old Feeney signed over everything—his DFS shares and the various businesses and properties he had acquired worldwide—to Atlantic Philanthropies, a charity foundation he established. In the following decades, Feeney donated through the organization more than $8 billion anonymously, to charities, universities, human rights campaigns, and foundations worldwide. [[3]]
+
+Pioneering the idea of "Giving while Living," Feeney is a role model for many famous billionaires today, including Bill Gates and Warren Buffet. He encourages people to donate at least half their fortunes before death. [[4]]
+@end
+
+Q 1 | bank | 110試辦學測改
+stem: （第 1 格）請由方框中選出最適合的句子。
+= C
+~ 依前句語意及文章主旨，可推斷答案為選項 (C)。
+~文章主旨 慈善億萬富翁 Feeney 的介紹。
+~文意 慷慨的億萬富翁並不難找到，但要找到一個將所有財產都花在慈善事業上卻最終破產的億萬富翁絕對是一個挑戰。(C) 這正是「前」美國億萬富翁 Charles Feeney 身上發生的事情。
+
+@page 106
+Q 2 | bank | 110試辦學測改
+stem: （第 2 格）請由方框中選出最適合的句子。
+= A
+~ 對比前句語意和段落前方文意，明顯故事將有轉折，故可推斷答案為選項 (A)。
+~段落大意 Feeney 雖出生貧困社區，但他從小到大都很會尋找商機賺錢和創業。
+~文意 ……在 20 世紀 60 年代，Feeney 創立了機場零售商免稅商店（DFS），這讓他在 1980 年代成為了億萬富翁。然而，Feeney 從未對富人的生活方式感到安心。(A) 他生活簡樸，常常思考該如何處理自己賺到的錢。
+
+Q 3 | bank | 110試辦學測改
+stem: （第 3 格）請由方框中選出最適合的句子。
+= E
+~ 依前句語意和段落大意，可推斷答案為選項 (E)。
+~段落大意 Feeney 將錢及所有資產全簽署給他建立的慈善基金會，且持續向各個機構捐贈。
+~文意 ……在接下來的幾十年裡，Feeney 透過該組織匿名向世界各地的慈善機構、大學、人權運動和基金會捐贈了超過 80 億美元。(E) 如此令人難以置信的秘密慷慨使他贏得了《富比士》雜誌的「慈善界詹姆斯龐德」稱號。
+
+Q 4 | bank | 110試辦學測改
+stem: （第 4 格）請由方框中選出最適合的句子。
+= B
+~ 依前句語意與段落大意判斷，可知答案為選項 (B)。
+~段落大意 Feeney「活著時給予」理念影響許多億萬富翁。
+~文意 Feeney 率先提出了「生前奉獻」的概念，成為當今許多著名億萬富翁的榜樣，包括比爾蓋茲和華倫巴菲特。他鼓勵人們在去世前捐獻至少一半的財產。(B) 2020 年 9 月，Feeney 的孤注一擲的任務完成了，現在他和妻子靠退休金幸福地住在舊金山一套簡樸的公寓裡。
+~補充 選項 (D) 他大手筆地將財富花在奢侈品上，相信自己總是能賺更多錢。
+
+@group 類題練習
+@bank
+A: These fried potatoes, particularly sold on the bridges of its capital, quickly became popular among the locals.
+B: The dish is usually seasoned with salt, or other toppings like gravy or cheese.
+C: Americans first encountered French fries during World War I when American soldiers stationed in Belgium tasted this delicious snack.
+D: Over time, French fries have become one of the world's most popular fast food items, with various versions and cooking methods emerging.
+E: However, the credibility of this story is questionable, as potatoes weren't widely grown and accepted in Europe until the mid-18th century.
+
+@passage
+Although Belgium and France claim to be the birthplace of French fries, it remains uncertain which country first invented this delicious snack.
+
+According to Belgian folklore, as early as 1680, residents of southern Belgium began cutting potatoes into small pieces and frying them. During the winter months, when rivers were frozen, they couldn't fish and thus turned to frying potatoes as a substitute for fish in order to survive. [[5]]
+
+France has another version of the story. It is said that French fries originated along the banks of the Seine River in Paris. By the late 18th century, potatoes were becoming a staple food in France, and street vendors began selling fried potato strips. [[6]]
+
+Regardless of which country is the true birthplace of French fries, they became popular street food in both France and Belgium by the early 19th century. [[7]] After returning home, they brought the food back to the United States and referred to it as "French fries."
+
+[[8]] Whether it's traditional thin fries, thick-cut fries, crinkle-cut fries, or more elaborate versions like cheese fries and spicy fries, French fries have become an indispensable part of global culinary culture.
+@end
+
+Q 5 | bank | 類題 1
+stem: （第 1 格）請由方框中選出最適合的句子。
+= E
+~! 段落結尾：本段講比利時 1680 年就開始炸馬鈴薯的民間傳說；(E) 以 However 轉折，指出馬鈴薯直到 18 世紀中葉才在歐洲普及，質疑「這個故事」的可信度，this story 正指前述比利時傳說。
+
+Q 6 | bank | 類題 2
+stem: （第 2 格）請由方框中選出最適合的句子。
+= A
+~! 段落結尾：前句說 18 世紀末巴黎街頭小販開始販賣炸薯條；(A) These fried potatoes 承接 fried potato strips，its capital 指法國首都巴黎（呼應塞納河畔），說它們很快受到當地人歡迎。
+
+Q 7 | bank | 類題 3
+stem: （第 3 格）請由方框中選出最適合的句子。
+= C
+~! 空格後 After returning home, they brought the food back to the United States，they 必須指美國人；(C) 說一次大戰時駐紮比利時的美國士兵首次嚐到薯條，銜接最順。
+
+Q 8 | bank | 類題 4
+stem: （第 4 格）請由方框中選出最適合的句子。
+= D
+~! 末段（全文結尾）開頭：(D) 說薯條隨時間演變成全球最受歡迎的速食之一、出現各種版本與作法，空格後再列舉細薯、粗薯、波浪薯、起司薯條等版本，呼應 various versions。
+~! 選項 (B) 只講調味方式，與段落的發展脈絡無關，為干擾選項。

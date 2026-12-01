@@ -1,0 +1,119 @@
+# Unit 6 · 04 閱讀測驗、混合題 (photos IMG_3942–3943, source pages 90–93)
+# Printed explanations copied for 歷屆範例 1–3; 類題練習 4–7 answers derived by Claude.
+@section u6-reading | 閱讀測驗、混合題 | Writing strategies | 學測重點：寫作手法題
+@overview 寫作手法題：整體寫作手法看每段支持句／細節句的呈現，特定段落的寫作手法看該整體段落。常見考點有依時間順序、依重要性、作出總結、問題／解決方案、因果、比較與對比、定義與闡述、分類、參考提及。歷屆範例 3 題附原書解析；類題練習 4 題（混合題）的答案為本 app 推導。
+
+@group 學測重點：寫作手法題
+@page 90
+= 判斷關鍵
+1. 整體寫作手法題的判斷關鍵通常為每段支持句／細節句的呈現。
+2. 特定段落寫作手法題的判斷關鍵為該整體段落。
+= 試題常見敘述
+How does the author conclude the passage in the last paragraph?
+How is the information in the passage organized?
+How does the author organize the arguments in the ... paragraph?
+= 常見寫作手法題考點
+> in order of time (= chronologically)  依時間順序
+> in order of importance / priority  依重要性／優先順序
+> to summarize、to conclude  作出總結
+> problem / solution focused  著重於問題／解決方案
+> cause and effect  因與果
+> compare and contrast  比較與對比
+> definition and illustration  定義與闡述
+> classification  分類
+> refer to N.  參考；提及
+
+@group 歷屆試題範例
+
+@passage
+Ships are the lifeline of trade among countries. Almost everything, from food to machinery, comes by way of the sea in huge ships piloted by captains. But the captain of a ship is responsible for guiding the vessel until they hit a port, waiting to enter the harbor. The task of bringing the ship into the harbor and anchoring it is taken up by a different captain. This captain is called a marine pilot.
+
+A marine pilot is a boat pilot with specialized knowledge of a particular port or harbor. The pilot is needed to direct large ships into a port, where there are often deep water channels surrounded by shallower seabeds. Without the services of a marine pilot, docking ships would be hazardous. There would be a real chance of running aground and damaging the ship and the cargo, some of which might be dangerous if released into a water-based ecosystem.
+
+In addition to the shallower seabeds, tide and wind pose further challenges for bringing ships into a port. During different tides, currents may change from one direction to the other. The same strategy for docking a vessel during an incoming tide may not work during an outgoing tide. Also, the wind can significantly alter the direction of the ship and how it reacts, adding to the difficulty of anchoring the ship.
+
+Marine pilotage is a job that requires a high degree of proficiency as well as quick and independent thinking. Above all, it is about risk management. A marine pilot goes on board at a crucial time and controls the vessel based on his or her knowledge of the port and the situation at hand. The pilot is responsible for not only the safety of the ship but also the protection of the port and the marine environment.
+@end
+
+@page 91
+Q 1 | choice | 109學測
+stem: How does the author conclude the passage in the last paragraph?
+A: By adding new details.
+B: By predicting future development.
+C: By summarizing the main points.
+D: By giving advice to the general public.
+= C
+~ 作者在最後一段如何總結這篇文章？此篇文章共四段，依末段文意，及前三段文意判斷，可知答案為選項 (C) 總結重點。其他選項 (A) 加入新的細節、(B) 預測未來發展、(D) 向公眾提出建議。
+~末段文意 海上引航是一項需要高度熟練以及快速和獨立思考的工作。最重要的是，它與風險管理有關。引航員在關鍵時刻登船，根據對港口和當前情況的了解來控制船舶。引航員不僅負責船舶的安全，也負責保護港口和海洋環境。
+~第一段 領航員角色是負責引導船舶入港並下錨。
+~第二段 若沒有領航員帶領，船舶靠港時會充滿危險。
+~第三段 領航員要判斷海床深淺、潮汐和風力等各方條件來進行下錨。
+
+@passage
+The concept of a travel document, which shows a person is under a ruler's protection while in a foreign land, has probably existed since rulers and states were first invented. But the earliest mention of an object which we might recognize as a passport appeared in about 450 B.C. The Hebrew Bible states that Nehemiah, an official serving King Artaxerxes of ancient Persia, asked permission to travel to Judah. The King agreed and gave Nehemiah a letter "to the governors of the province beyond the river," requesting safe passage for him as he travelled through their lands.
+
+Later, in the medieval Islamic Caliphate, a form of passport was the bara'a, a receipt for taxes paid. Only people who paid their taxes were permitted to travel to different regions of the Caliphate. In medieval Europe, on the other hand, travel documents were issued by local authorities, and generally contained a list of towns and cities which the document holder was permitted to enter or pass through. On the whole, documents were not required for travel to seaports, which were considered open trading points, but documents were required to travel inland from seaports.
+
+King Henry V of England is credited with having invented the first true passport, as a way of helping his subjects prove who they were in foreign lands. The earliest reference to these documents is found in a 15th-century Act of Parliament, while the term "passport" came into use about a century later. Nevertheless, passports were not generally required for international travel until the First World War. It was at this time that passports as we would recognize them today began to be used.
+@end
+
+Q 2 | fill | 110學測
+stem: The information in the passage is organized in order of time. Please rearrange the order of the different forms of passport (A–D) from earliest to latest.
+  A. the first true passport
+  B. a receipt and travel document
+  C. the term "passport" coming into use in the ______ century
+  D. a letter
+= D→B→A→C | DBAC | D B A C | D, B, A, C | D-B-A-C | D > B > A > C
+~ 文章中的資訊是按照時間順序排列的。請將各式護照（A–D）從最早到最晚排列順序。根據選項，從三段文意找到與相關關鍵文意，可知答案為 D → B → A → C；16th。
+~第一段 國王同意了，並幫尼希米寫了 (D) 一封信「致河對岸省份的省長」，請求讓他在穿越他們的土地時安全通行。
+~第二段 後來，在中世紀的伊斯蘭哈里發國，護照的一種形式是巴拉（bara'a），即 (B) 納稅收據。另一方面，在中世紀的歐洲，(B) 旅行證件由地方當局簽發，通常包含允許證件持有人進入或通過的城鎮名單。
+~第三段 英國國王亨利五世被認為發明了 (A) 第一本真正的護照，以此幫助他的臣民在異國他鄉證明自己的身分。最早提及這些文件的是 15 世紀的議會法案，而 (C)「護照」一詞在大約一個世紀後開始使用。
+
+Q 3 | fill | 110學測
+stem: (C) the term "passport" coming into use in the ______ century
+= 16th | 16 | sixteenth
+~ 15 世紀的議會法案最早提及護照文件，而「護照」一詞在大約一個世紀後（about a century later）開始使用，故為 16 世紀：16th。
+
+@group 類題練習
+@page 92
+
+@passage
+Of all the fictional creatures, the drop bear is likely one of the most vicious. Native to Australia, or so the rumor goes, this made-up relative of the koala is dangerous, especially to tourists. Sometimes locals like to have a bit of fun with non-residents of Australia by suggesting they should be on alert for a drop bear attack. This carnivorous cousin to the cuddly koala drops out of trees onto tourists. According to locals, there are several ways to prevent a drop bear attack. For example, spreading toothpaste behind the ears may keep drop bears away. Wearing forks on your head or helmets with spikes might prevent you from dying at the paws of a drop bear. Other local traditions suggest peeing on your shoes, before going on a walkabout.
+
+As the legend of the drop bear has evolved, people have even gone to the trouble of creating different types of drop bears, including Alpine, Burrowing and Aquatic types. It's unknown how the legend got started, but there are some plausible explanations. First, telling tales of these vicious beasts may have been a way to keep children away from eucalyptus trees. These particular trees do pose a danger, especially during high winds because they have shallow roots and are prone to falling down. Another possible source for the development of this legend is based on the real existence of an ancient marsupial, now extinct. The marsupial lion or Thylacoleo carnifex was about the size of a lion. Fortunately, these savage lions were completely extinct by about 38,000 BCE.
+
+Nevertheless, if you're visiting Australia, you might just find drop bears mentioned as a possible danger. The best way to avoid being scared is to have a good laugh with the person who mentions them.
+@end
+
+Q 4 | choice | 類題 1
+stem: What can NOT be inferred from the passage?
+A: The story of the drop bear may serve a different purpose.
+B: Even fiction may evolve into different versions over time.
+C: Official records back up stories of the drop bear.
+D: Even fiction may have its roots in reality to some degree.
+= C
+~! (A) 第 2 段：傳說可能是為了讓孩子遠離尤加利樹；(B) 第 2 段：傳說演變出高山、穴居、水棲等不同種類；(D) 第 2 段：可能源自真實存在過的袋獅。文中一再強調 drop bear 是虛構的（fictional、made-up），沒有任何官方紀錄支持，故選 (C)。
+
+Q 5 | choice | 類題 2
+stem: How does the author begin this passage on drop bear?
+A: By raising personal accounts.
+B: By referring to fiction humorously.
+C: By listing incidents related to the bear.
+D: By describing the creature in detail.
+= B
+~! 寫作手法題：第 1 段開頭就說 drop bear 是「虛構生物」中最兇猛的，接著用幽默的口吻介紹當地人如何捉弄觀光客（塗牙膏、頭上插叉子、在鞋子上尿尿），故選 (B) 以幽默的方式提及虛構的事物。文中沒有個人經驗 (A)、真實事件 (C)，也沒有詳細描述外型 (D)。
+
+@page 93
+Q 6 | choice | 類題 3
+stem: What does the author try to convey in the last paragraph?
+A: Coming prepared with safety gear is a piece of sensible advice.
+B: The mention of a bear strikes fear into most people's heart.
+C: Tourists to Australia will be familiar with the bear story.
+D: There's hardly any realistic danger of the drop bear.
+= D
+~! 末段說到澳洲旅遊可能會聽到有人提起 drop bear 的危險，最好的應對方式是和對方一起大笑，暗示這只是玩笑、不存在真正的危險，故選 (D)。
+
+Q 7 | fill | 類題 4
+stem: Which phrase from the passage means "being likely to"?
+= be prone to | prone to | are prone to
+~! 第 2 段 they have shallow roots and are prone to falling down：be prone to N./V-ing 容易……，即「很可能會……」。
