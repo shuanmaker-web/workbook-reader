@@ -80,12 +80,12 @@ function altsHtml(q){const alts=q.an.filter(a=>a.l==='替換'),extra=q.an.filter
  return (alts.length?`<div class="alts-title">可替換的說法</div><ul class="alts">${alts.map(a=>{const i=a.t.indexOf(':');return i<0?`<li>${wordify(a.t)}</li>`:`<li><b>${wordify(a.t.slice(0,i))}</b> → ${wordify(a.t.slice(i+1).trim())}</li>`}).join('')}</ul>`:'')
   +extra.map(a=>`<p class="tn">${a.l?`<span class="exp-tag">${esc(a.l)}</span>`:''}${a.d?'<span class="tag-derived">推導</span>':''}${wordify(a.t)}</p>`).join('')}
 /* shared body/tag markup for a question, used by both the inline qcard and the fixed bottom dock */
-function questionBody(q){const s=section,key=qkey(s,q),revealed=isRevealed(s,q),pick=state.picks[key]??'',draft=state.drafts[key]??'';let body='',tag='';
+function questionBody(q,compact=false){const s=section,key=qkey(s,q),revealed=isRevealed(s,q),pick=state.picks[key]??'',draft=state.drafts[key]??'';let body='',tag='';
  if(q.type==='choice'||q.type==='multi'||q.type==='bank'){
-  const chips=q.type==='bank'&&q.opts.every(o=>o.length<=24);
-  const btn=(o,i)=>{const L=String.fromCharCode(65+i),sel=q.type==='multi'?pick.includes(L):pick===L,ok=revealed&&q.ans.includes(L);return `<button type="button" class="${chips?'chip':'option'} ${sel?'selected':''} ${ok?'correct':''} ${revealed&&sel&&!ok?'wrong':''}" data-choice="${key}" data-letter="${L}" aria-pressed="${sel}"><span class="letter">${L}</span>${chips?`<span>${wordify(o)}</span>`:`<span>${text(o)}</span>`}</button>`};
-  body=`<div class="${chips?'chips':'options'}">${q.opts.map(btn).join('')}</div>`;
-  if(revealed)tag=`答案 ${q.ans.split('').join('、')}`;
+  const chips=q.type==='bank'&&q.opts.every(o=>o.length<=24),letters=compact&&q.type==='bank'&&!chips;
+  const btn=(o,i)=>{const L=String.fromCharCode(65+i),sel=q.type==='multi'?pick.includes(L):pick===L,ok=revealed&&q.ans.includes(L);return `<button type="button" class="${chips||letters?'chip':'option'}${letters?' letter-only':''} ${sel?'selected':''} ${ok?'correct':''} ${revealed&&sel&&!ok?'wrong':''}" data-choice="${key}" data-letter="${L}" aria-pressed="${sel}"${letters?` aria-label="${L}. ${esc(o)}"`:''}><span class="letter">${L}</span>${letters?'':chips?`<span>${wordify(o)}</span>`:`<span>${text(o)}</span>`}</button>`};
+  body=`<div class="${chips||letters?'chips':'options'}">${q.opts.map(btn).join('')}</div>`;
+  if(revealed){tag=`答案 ${q.ans.split('').join('、')}`;if(letters)body+=`<div class="text-answer">${q.ans.split('').map(l=>`${l}. ${wordify(q.opts[l.charCodeAt(0)-65])}`).join('<br>')}</div>`}
  }else if(q.type==='fill'){
   body=`<input class="response" data-draft="${key}" value="${esc(draft)}" placeholder="輸入你的答案…" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="${esc(qLabel(q))} 作答">`;
   if(revealed){tag=fillCorrect(q,draft)?'✓ 答對了':'參考答案';body+=`<div class="text-answer">${altList(q.ans).map(esc).join('　/　')}</div>`}
@@ -94,6 +94,15 @@ function questionBody(q){const s=section,key=qkey(s,q),revealed=isRevealed(s,q),
   if(revealed&&q.ans){tag=isWrite(q)?(q.an.some(x=>x.d)?'範文 · 推導':'範文'):q.an.some(a=>a.d)?'參考答案 · 推導':'參考答案';body+=`<div class="text-answer trans-answer">${wordify(q.ans)}${altsHtml(q)}<p class="tn">${isWrite(q)?'範文僅供參考。':'這題的英文說法不只一種，以上僅供參考。'}</p></div>`}
  }
  return {body,tag}}
+function qActions(q,key,revealed){const showBtn=canSee(q)&&!!q.ans;return `<div class="qactions">${showBtn?`<button class="reveal" data-reveal="${key}">${revealed?'收起答案 ↑':isWrite(q)?'看範文 ↓':isTrans(q)?'看參考答案 ↓':'顯示答案 ↓'}</button>`:`<span class="hint">${!q.ans?'學生在紙上寫作（本題沒有範文）':'參考答案已關閉'}</span>`}${showBtn&&!isTrans(q)?`<a class="to-analysis" href="#analysis/${section.id}/${q.n}">查看解析 ↗</a>`:'<span></span>'}</div>`}
+/* right-hand panel (wide screens, passage mode) — like 段考講評: passage on the left, every question's options + answer on the right */
+function renderPanelQ(q){const s=section,key=qkey(s,q),revealed=isRevealed(s,q),{body,tag}=questionBody(q,true),bare=/^（第\s*\d+\s*格）(請由方框中選出最適合的句子。)?$/.test(q.stem.trim());
+ return `<article class="qcard pcard${key===activeQKey?' cur':''}" id="pq-${key}" data-pq="${key}"><div class="qtop"><span class="qnum">${esc(qLabel(q))}</span>${tag?`<span class="answer-tag">${esc(tag)}</span>`:''}</div>${bare?'':`<div class="qstem">${text(q.stem,s)}</div>`}${q.type==='multi'?'<p class="hint">本題為多選。</p>':''}${body}${qActions(q,key,revealed)}</article>`}
+function renderPanel(){let g=null;return navList().map(q=>{let h='';if(q.group&&q.group!==g){g=q.group;h=`<div class="qpanel-label">${esc(gtabLabel(g))}</div>`}return h+renderPanelQ(q)}).join('')}
+const panelOn=()=>{const p=$('#qPanel');return !!p&&p.offsetWidth>0};
+function markPanel(scroll){const p=$('#qPanel');if(!p)return;p.querySelectorAll('.pcard.cur').forEach(c=>c.classList.remove('cur'));const c=p.querySelector(`.pcard[data-pq="${activeQKey}"]`);if(!c)return;c.classList.add('cur');
+ if(scroll&&panelOn()&&(c.offsetTop<p.scrollTop||c.offsetTop+Math.min(c.offsetHeight,p.clientHeight)>p.scrollTop+p.clientHeight))p.scrollTo({top:Math.max(0,c.offsetTop-(c.previousElementSibling&&c.previousElementSibling.classList.contains('qpanel-label')?40:8)),behavior:'smooth'})}
+function flashEl(el){if(!el)return;el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1400)}
 function renderQuestion(q){const s=section,key=qkey(s,q),revealed=isRevealed(s,q),{body,tag}=questionBody(q);
  const showBtn=canSee(q)&&!!q.ans;
  return `<article class="qcard" id="q-${key}"><div class="qtop"><span class="qnum">${esc(qLabel(q))}</span>${tag?`<span class="answer-tag">${esc(tag)}</span>`:''}</div><div class="qstem">${text(q.stem,s)}</div>${q.type==='multi'?'<p class="hint">本題為多選。</p>':''}${body}<div class="qactions">${showBtn?`<button class="reveal" data-reveal="${key}">${revealed?'收起答案 ↑':isWrite(q)?'看範文 ↓':isTrans(q)?'看參考答案 ↓':'顯示答案 ↓'}</button>`:`<span class="hint">${!q.ans?'學生在紙上寫作（本題沒有範文）':'參考答案已關閉'}</span>`}${showBtn&&!isTrans(q)?`<a class="to-analysis" href="#analysis/${s.id}/${q.n}">查看解析 ↗</a>`:'<span></span>'}</div></article>`}
@@ -130,10 +139,10 @@ function renderRead(){const nq=questions(section).length,done=answeredCount(sect
  const tabbar=hasTabs?`<div class="grouptabs">${[['all','全部'],...segs.map((g,i)=>[i,gtabLabel(g.title)])].map(([v,l])=>`<button class="gtab ${tab===v?'active':''}" data-gtab="${v}">${esc(l)}</button>`).join('')}</div>`:'';
  const solo=isSolo(section),pmode=isPassageMode(section);
  const bodyHtml=solo?items.filter(it=>it.t==='entries').map(renderItem).join('')+renderSolo()
-  :pmode?items.filter(it=>it.t!=='q').map(renderItem).join('')
+  :pmode?`<div class="split"><div class="split-paper">${items.filter(it=>it.t!=='q').map(renderItem).join('')}</div><aside class="qpanel" id="qPanel" aria-label="作答與答案">${renderPanel()}</aside></div>`
   :items.map(renderItem).join('');
  const intro=`${section.overview?`<div class="overview">${esc(section.overview)}</div>`:''}${section.pages&&section.pages.length?`<div class="sectionbar"><span></span><button class="sourcebtn" id="openSource">原書頁面核對 ↗</button></div>`:''}`;
- const hint=solo?'✦ 點單字查義 · 用 ‹ › 換題':pmode?'✦ 點單字查義 · 點空格或在下方作答區作答':'✦ 點單字查義 · 點選項作答';
+ const hint=solo?'✦ 點單字查義 · 用 ‹ › 換題':pmode?'✦ 點單字查義 · 點空格，在作答區作答':'✦ 點單字查義 · 點選項作答';
  return `${hero(false,tabbar)}<div class="toolbar"><span class="hint">${hint}</span>${nq?`<label class="switch"><input type="checkbox" id="showAll" ${showAll?'checked':''}>顯示全部答案</label>`:''}</div>${transSwitch()}${solo?'':intro}${nq?`<div class="progress-label">已作答 ${done} / ${questions(section).filter(q=>!isTrans(q)).length} 題</div>`:''}${bodyHtml}${solo?intro:''}${navrow()}<div class="notebox">${esc(exam.notice||'')}</div>${solo?'':renderQDock()}`}
 
 /* ---------- analysis ---------- */
@@ -165,8 +174,8 @@ function pickActiveKey(){const cards=[...document.querySelectorAll('#main .qcard
  const line=innerHeight*0.38;let best=null,bestDist=Infinity;
  for(const c of cards){const r=c.getBoundingClientRect(),d=Math.abs(r.top-line);if(d<bestDist){bestDist=d;best=c}}
  return best?best.id.slice(2):null}
-function markBlank(){document.querySelectorAll('#main .blank.cur').forEach(b=>b.classList.remove('cur'));const hit=qIndex[activeQKey];if(hit&&hit.s===section)document.querySelector(`#main .blank[data-gap="${hit.q.n}"]`)?.classList.add('cur')}
-function refreshDock(){const body=document.querySelector('#qDock .qdock-body');if(body){body.innerHTML=renderDockQuestion(activeQKey);markBlank();syncDockSpace()}}
+function markBlank(){document.querySelectorAll('#main .blank.cur').forEach(b=>b.classList.remove('cur'));const hit=qIndex[activeQKey];if(hit&&hit.s===section)document.querySelector(`#main .blank[data-gap="${hit.q.n}"]`)?.classList.add('cur');markPanel(false)}
+function refreshDock(){const body=document.querySelector('#qDock .qdock-body');if(body){body.innerHTML=renderDockQuestion(activeQKey);markBlank();syncDockSpace()}markPanel(true)}
 /* passage mode: show question k in the dock; optionally bring its blank / passage into view */
 function setActive(k,scroll){if(!qIndex[k])return;activeQKey=k;if(dockCollapsed){dockCollapsed=false;const d=$('#qDock');if(d){d.classList.remove('collapsed');const t=$('#qDockToggle');t.querySelector('span').textContent='收起作答區 ▾';t.setAttribute('aria-expanded',true)}}refreshDock();
  if(!scroll)return;const q=qIndex[k].q,target=document.querySelector(`#main .blank[data-gap="${q.n}"]`)||document.getElementById(`p-${section.id}-${q.pidx}`);if(!target)return;
@@ -176,8 +185,12 @@ function setActive(k,scroll){if(!qIndex[k])return;activeQKey=k;if(dockCollapsed)
 /* passage mode: when a different passage scrolls into view, the dock jumps to that passage's first question */
 function passageInView(){const cards=[...document.querySelectorAll('#main .reading-card[data-pidx]')];if(!cards.length)return null;const stick=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--stick'))||0,line=stick+innerHeight*0.15;let best=null;
  for(const c of cards){const r=c.getBoundingClientRect();if(r.top<=line)best=c;else break}return best||cards[0]}
+let lastPidx=null;
 function updateDockOnScroll(){if(mode!=='read'||isSolo(section))return;
- if(isPassageMode(section)){if(Date.now()<lockScrollUntil)return;const card=passageInView();if(!card)return;const pidx=+card.dataset.pidx,cur=qIndex[activeQKey];if(cur&&cur.s===section&&cur.q.pidx===pidx)return;
+ if(isPassageMode(section)){if(Date.now()<lockScrollUntil)return;const card=passageInView();if(!card)return;const pidx=+card.dataset.pidx,cur=qIndex[activeQKey];
+  /* with the right-hand panel, only follow the page when a different passage scrolls in, so picking a question in the panel isn't undone */
+  if(panelOn()){if(card.getBoundingClientRect().top>innerHeight)return;if(pidx===lastPidx)return;lastPidx=pidx}
+  if(cur&&cur.s===section&&cur.q.pidx===pidx)return;
   const first=navList().find(q=>q.pidx===pidx);if(first){activeQKey=qkey(section,first);refreshDock()}return}
  const key=pickActiveKey();if(!key||key===activeQKey)return;activeQKey=key;refreshDock()}
 
@@ -195,15 +208,16 @@ function render(){const parts=location.hash.slice(1).split('/');const r=parts[0]
  else if(isLesson()){book=bookById(state.book)||books[0];section=exam.sections.find(s=>s.id===parts[1])||lastSection(book)||exam.sections[0];book=bookOf(section)}
  else{book=bookById(state.book)||books[0];section=lastSection(book)}
  state.book=book.id;if(isLesson()){state.section=section.id;state.bookSection[book.id]=section.id;const u=unitOf(section.unit);if(u){state.unitSection={...(state.unitSection||{}),[u.id]:section.id};state.kindUnit={...(state.kindUnit||{}),[book.id+'/'+kindOf(u)]:u.id}}}persist();
- activeQKey=null;dockCollapsed=false;let deep='';
+ activeQKey=null;dockCollapsed=false;lastPidx=null;let deep='';
  if(mode==='read'&&parts[2]&&qIndex[section.id+'-'+parts[2]]&&(isSolo(section)||isPassageMode(section))){deep=section.id+'-'+parts[2];const q=qIndex[deep].q;if(!tabItems().includes(q)){state.groupTab[section.id]='all'}if(isSolo(section))state.soloQ={...(state.soloQ||{}),[section.id]:deep};else activeQKey=deep;persist()}
  $('#main').innerHTML=mode==='home'?renderHome():mode==='book'?renderBook():mode==='words'?renderWords():mode==='analysis'?renderAnalysis():renderRead();
- $('#chapterList').innerHTML=sidebar();
+ splitClass();$('#chapterList').innerHTML=sidebar();
  document.querySelectorAll('[data-nav]').forEach(a=>{const nav=a.dataset.nav;a.classList.toggle('active',nav===mode||(nav==='home'&&mode==='book'));if(nav==='read'||nav==='analysis')a.href=section?'#'+nav+'/'+section.id:'#book/'+book.id});
  document.title=`${mode==='home'?'首頁':mode==='book'?book.title+' · 目錄':mode==='words'?'我的單字':section.title+' · '+(mode==='analysis'?'解析備課':'題目閱讀')}｜Workbook 隨身讀`;
  syncNavHeight();
  requestAnimationFrame(()=>{syncNavHeight();if(deep){window.scrollTo(0,0);if(isPassageMode(section))setActive(deep,true)}else if(isLesson()&&parts[2]){document.getElementById((mode==='analysis'?'a-':'q-')+section.id+'-'+parts[2])?.scrollIntoView()}else window.scrollTo(0,isLesson()?state.positions[mode+'/'+section.id]||0:0);markBlank();updateDockOnScroll();syncDockSpace()})}
-function rerenderHere(){const y=scrollY;$('#main').innerHTML=mode==='home'?renderHome():mode==='book'?renderBook():mode==='read'?renderRead():mode==='words'?renderWords():renderAnalysis();window.scrollTo(0,y);requestAnimationFrame(()=>{syncNavHeight();markBlank();updateDockOnScroll();syncDockSpace()})}
+function splitClass(){$('#main').classList.toggle('has-split',mode==='read'&&!!section&&isPassageMode(section))}
+function rerenderHere(){const y=scrollY,ps=$('#qPanel')?.scrollTop;$('#main').innerHTML=mode==='home'?renderHome():mode==='book'?renderBook():mode==='read'?renderRead():mode==='words'?renderWords():renderAnalysis();splitClass();const pn=$('#qPanel');if(pn&&ps!=null)pn.scrollTop=ps;window.scrollTo(0,y);requestAnimationFrame(()=>{syncNavHeight();markBlank();updateDockOnScroll();syncDockSpace()})}
 function chooseSection(id){state.section=id;persist();location.hash=mode+'/'+id}
 function setTrans(on){state.transOn=on;persist();applySettings();if(isLesson())rerenderHere()}
 
@@ -215,16 +229,17 @@ document.addEventListener('click',e=>{
   if(mode==='read'&&isPassageMode(section)){setActive(k,true);return}
   document.getElementById('q-'+k)?.scrollIntoView({behavior:'smooth',block:'center'});return}
  const qdt=e.target.closest('#qDockToggle');if(qdt){dockCollapsed=!dockCollapsed;const d=$('#qDock');if(d){d.classList.toggle('collapsed',dockCollapsed);qdt.querySelector('span').textContent=dockCollapsed?'展開作答區 ▴':'收起作答區 ▾';qdt.setAttribute('aria-expanded',!dockCollapsed)}syncDockSpace();return}
- const gap=e.target.closest('[data-gap]');if(gap){e.preventDefault();const k=`${section.id}-${gap.dataset.gap}`;if(mode==='read'&&isPassageMode(section)){setActive(k,false);return}document.getElementById('q-'+k)?.scrollIntoView({behavior:'smooth'});return}
+ const gap=e.target.closest('[data-gap]');if(gap){e.preventDefault();const k=`${section.id}-${gap.dataset.gap}`;if(mode==='read'&&isPassageMode(section)){setActive(k,false);if(panelOn())flashEl($(`#qPanel .pcard[data-pq="${k}"]`));return}document.getElementById('q-'+k)?.scrollIntoView({behavior:'smooth'});return}
  const gtab=e.target.closest('[data-gtab]');if(gtab){const v=gtab.dataset.gtab;if(!state.groupTab)state.groupTab={};state.groupTab[section.id]=v==='all'?'all':+v;persist();activeQKey=null;rerenderHere();window.scrollTo(0,0);return}
  const dockT=e.target.closest('#dockToggle');if(dockT){const d=$('#bankDock');if(d){d.classList.toggle('collapsed');dockT.setAttribute('aria-expanded',d.classList.contains('collapsed')?'false':'true')}return}
- const opt=e.target.closest('[data-choice]');if(opt){const k=opt.dataset.choice,{q}=qIndex[k],l=opt.dataset.letter;if(q.type==='multi'){const val=state.picks[k]??'';state.picks[k]=(val.includes(l)?val.replace(l,''):val+l).split('').sort().join('')}else state.picks[k]=l;persist();rerenderHere();return}
- const reveal=e.target.closest('[data-reveal]');if(reveal){const k=reveal.dataset.reveal;if(showAll){showAll=false;state.revealed[k]=false}else state.revealed[k]=!state.revealed[k];persist();rerenderHere();return}
+ const opt=e.target.closest('[data-choice]');if(opt){const k=opt.dataset.choice;if(opt.closest('#qPanel'))activeQKey=k;const{q}=qIndex[k],l=opt.dataset.letter;if(q.type==='multi'){const val=state.picks[k]??'';state.picks[k]=(val.includes(l)?val.replace(l,''):val+l).split('').sort().join('')}else state.picks[k]=l;persist();rerenderHere();return}
+ const reveal=e.target.closest('[data-reveal]');if(reveal){const k=reveal.dataset.reveal;if(reveal.closest('#qPanel'))activeQKey=k;if(showAll){showAll=false;state.revealed[k]=false}else state.revealed[k]=!state.revealed[k];persist();rerenderHere();return}
  const es=e.target.closest('[data-entry-star]');if(es){const key=es.dataset.entryStar,ent=entryIndex[key],cur=state.words[key];state.words[key]={word:ent.w,meaning:ent.s.join(' ｜ ')||ent.p.map(p=>p[1]).join('；')||ent.n.map(n=>n[1]).join('；'),phonetic:cur?.phonetic||'',star:!cur?.star,time:Date.now()};persist();rerenderHere();return}
  const star=e.target.closest('[data-star]');if(star){const w=state.words[star.dataset.star];if(w){w.star=!w.star;persist();$('#wordList').innerHTML=wordRows()}return}
  const filter=e.target.closest('[data-filter]');if(filter){wordFilter=filter.dataset.filter;rerenderHere();return}
  const close=e.target.closest('[data-close]');if(close){$('#'+close.dataset.close).close();return}
  if(e.target.closest('#openSource')){$('#sourcePages').innerHTML=section.pages.map(n=>{const p=String(n).padStart(2,'0');return `<h3>第 ${n} 頁</h3><img src="assets/page-${n}.jpg" alt="原書第 ${n} 頁掃描" onerror="this.onerror=null;this.src='assets/page-${p}.jpg'">`}).join('');$('#source').showModal()}
+ const pc=e.target.closest('#qPanel .pcard');if(pc&&!e.target.closest('button,a,input')){setActive(pc.dataset.pq,true);const n=qIndex[pc.dataset.pq].q.n;flashEl($(`#main .blank[data-gap="${n}"]`));return}
  if(e.target.closest('#exportWords')){const lines=Object.values(state.words).map(w=>`${w.star?'★ ':''}${w.word}\t${w.meaning}`).join('\n');if(!lines)return toast('先查幾個單字，再匯出吧。');const blob=new Blob(['Workbook 我的單字\n\n'+lines],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Workbook_My_Words.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}});
 document.addEventListener('change',e=>{const id=e.target.id;if(id==='chapterSelect')chooseSection(e.target.value);if(id==='showAll'){showAll=e.target.checked;rerenderHere()}if(id==='darkToggle'){state.dark=e.target.checked;applySettings();persist()}if(id==='transToggle'||id==='transToggle2')setTrans(e.target.checked)});
 document.addEventListener('input',e=>{if(e.target.dataset.draft){state.drafts[e.target.dataset.draft]=e.target.value;persist()}if(e.target.id==='wordSearch'){search=e.target.value;$('#wordList').innerHTML=wordRows()}});
