@@ -1,0 +1,168 @@
+# Level 6 · Unit 3 — imported from Vocaboo (vocab-app data/questions6.json) by tools/import_vocaboo.py
+# Do not edit by hand; re-run the importer instead.
+@section l6-03 | Unit 3 | Vocabulary practice · Unit 3 | 文意字彙・選擇題・配合題
+@overview 字彙王 Level 6 練習題本。答案與中文詞義已與教材官方解答逐題核對；題目文字為照片轉錄。
+
+@group A 文意字彙（1–5）：依提示寫出正確的字
+
+Q 1 | fill | 文意字彙
+stem: The child's recovery after the serious accident was so m______s that even doctors were amazed.
+= miraculous
+~詞義 miraculous（adj.）奇蹟般的
+~原文 The child's recovery after the serious accident was so miraculous that even doctors were amazed.
+
+Q 2 | fill | 文意字彙
+stem: The government tried to s______s the spread of false information on social media by introducing stricter online regulations.
+= suppress
+~詞義 suppress（v.）抑制
+~原文 The government tried to suppress the spread of false information on social media by introducing stricter online regulations.
+
+Q 3 | fill | 文意字彙
+stem: As an a______e, Jenny spent two years learning baking skills from a master pastry chef.
+= apprentice
+~詞義 apprentice（n.）學徒
+~原文 As an apprentice, Jenny spent two years learning baking skills from a master pastry chef.
+
+Q 4 | fill | 文意字彙
+stem: The sudden o______k of the disease caused schools and offices to close temporarily.
+= outbreak
+~詞義 outbreak（n.）(疾病、危險等壞事的)爆發
+~原文 The sudden outbreak of the disease caused schools and offices to close temporarily.
+
+Q 5 | fill | 文意字彙
+stem: Moved by the mountain's morning s______r as the first rays of light touched the peaks, the hikers stood silently and enjoyed this beautiful moment.
+= splendor
+~詞義 splendor（n.）壯麗
+~原文 Moved by the mountain's morning splendor as the first rays of light touched the peaks, the hikers stood silently and enjoyed this beautiful moment.
+
+@group B 選擇題（6–10）
+
+Q 6 | choice | 選擇題
+stem: Organic farmers prefer using natural ______ instead of chemicals, in order to protect the environment.
+A: cucumber
+B: vineyard
+C: treasury
+D: fertilizer
+= D
+~詞義 fertilizer（n.）肥料
+~原文 Organic farmers prefer using natural fertilizer instead of chemicals, in order to protect the environment.
+
+Q 7 | choice | 選擇題
+stem: Reading literature from different cultures is a great way to ______ your perspective on global issues.
+A: dwell
+B: lodge
+C: enrich
+D: groan
+= C
+~詞義 enrich（v.）使豐富
+~原文 Reading literature from different cultures is a great way to enrich your perspective on global issues.
+
+Q 8 | choice | 選擇題
+stem: The elephant ______ in Africa has dropped significantly due to the illegal ivory trade.
+A: population
+B: reliance
+C: beverage
+D: sanitation
+= A
+~詞義 population（n.）族群
+~原文 The elephant population in Africa has dropped significantly due to the illegal ivory trade.
+
+Q 9 | choice | 選擇題
+stem: Proper personal ______ is essential to prevent the spread of germs and keep everyone healthy.
+A: treasure
+B: hygiene
+C: resistance
+D: prosperity
+= B
+~詞義 hygiene（n.）衛生
+~原文 Proper personal hygiene is essential to prevent the spread of germs and keep everyone healthy.
+
+Q 10 | choice | 選擇題
+stem: The new resort is located in a quiet ______ village surrounded by clear blue water.
+A: enormous
+B: glorious
+C: serial
+D: coastal
+= D
+~詞義 coastal（adj.）沿海的
+~原文 The new resort is located in a quiet coastal village surrounded by clear blue water.
+
+@group C 配合題（11–15）：從單字庫選出最適合的字
+
+@bank
+A: inland
+B: captivity
+C: medieval
+D: vine
+E: wag
+F: resist
+
+Q 11 | bank | 配合題
+stem: Wildlife experts are working to release dolphins born in ______ back into the ocean.
+= B
+~詞義 captivity（n.）圈養
+~原文 Wildlife experts are working to release dolphins born in captivity back into the ocean.
+
+Q 12 | bank | 配合題
+stem: The museum features a(n) ______ hall filled with armor, paintings, and books from the 14th century.
+= C
+~詞義 medieval（adj.）中世紀的
+~原文 The museum features a(n) medieval hall filled with armor, paintings, and books from the 14th century.
+
+Q 13 | bank | 配合題
+stem: Since David likes to collect everything luxurious, it was hard for him to ______ the temptation to buy that limited-edition watch.
+= F
+~詞義 resist（v.）抵制
+~原文 Since David likes to collect everything luxurious, it was hard for him to resist the temptation to buy that limited-edition watch.
+
+Q 14 | bank | 配合題
+stem: The explorer traveled to deep ______ areas to document rare plants that grow far from the coast.
+= A
+~詞義 inland（adj.）內陸的
+~原文 The explorer traveled to deep inland areas to document rare plants that grow far from the coast.
+
+Q 15 | bank | 配合題
+stem: The puppy began to ______ its tail wildly the moment its owner walked through the door.
+= E
+~詞義 wag（v.）(尾巴或手指)擺動
+~原文 The puppy began to wag its tail wildly the moment its owner walked through the door.
+
+@group C 配合題（16–20）：從單字庫選出最適合的字
+
+@bank
+A: coral
+B: renowned
+C: rely
+D: lifelong
+E: itch
+F: capture
+
+Q 16 | bank | 配合題
+stem: Forest ecosystems provide many species with the resources they ______ on for survival.
+= C
+~詞義 rely（v.）依賴
+~原文 Forest ecosystems provide many species with the resources they rely on for survival.
+
+Q 17 | bank | 配合題
+stem: Ed made a ______ commitment to promoting music education in local schools.
+= D
+~詞義 lifelong（adj.）終生的
+~原文 Ed made a lifelong commitment to promoting music education in local schools.
+
+Q 18 | bank | 配合題
+stem: The divers were amazed by the colorful ______ reefs near the tropical island.
+= A
+~詞義 coral（n.）珊瑚
+~原文 The divers were amazed by the colorful coral reefs near the tropical island.
+
+Q 19 | bank | 配合題
+stem: After wearing the wool sweater all day, Mia couldn't stop scratching an annoying ______ on her neck.
+= E
+~詞義 itch（n.）癢
+~原文 After wearing the wool sweater all day, Mia couldn't stop scratching an annoying itch on her neck.
+
+Q 20 | bank | 配合題
+stem: The photographer managed to ______ the athlete's determination in a single powerful image.
+= F
+~詞義 capture（v.）捕捉
+~原文 The photographer managed to capture the athlete's determination in a single powerful image.

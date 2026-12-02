@@ -17,7 +17,7 @@
 13. 尚未收:翻譯(三)–(八)、翻譯複習(一)(二),以及寫作(一)–(八)。
 
 ## 書本架構(2026-11-11)
-14. 首頁為四本書入口:**Grand Slam**(大滿貫,目前 Unit 1–3 與翻譯一、二)、**Cloze Power-Up**(克漏字開外掛)、**Beat the GSAT**(戰勝學測)、**Level 3–5**。書名已改為只顯示英文(2026-11-11)。Cloze Power-Up、Beat the GSAT 尚無內容,App 顯示「內容準備中」。書本設定在 `tools/build_data.py` 的 `BOOKS` / `UNITS`(每個 unit 有 `book` 欄位)。
+14. 首頁為四本書入口:**Grand Slam**(大滿貫,目前 Unit 1–3 與翻譯一、二)、**Cloze Power-Up**(克漏字開外掛)、**Beat the GSAT**(戰勝學測)、**Level 3–5**(2026-12-02 起另有第五本 **Level 6**)。書名已改為只顯示英文(2026-11-11)。Cloze Power-Up、Beat the GSAT 尚無內容,App 顯示「內容準備中」。書本設定在 `tools/build_data.py` 的 `BOOKS` / `UNITS`(每個 unit 有 `book` 欄位)。
 15. 翻譯(一)(二)原本來自另一本「翻譯／寫作」書,目前暫放在「Grand Slam」底下,請確認要不要移到別本。
 16. 書名英文副標(Grand Slam、Cloze Power-Up、Beat the GSAT、Vocabulary Level 3–5)為暫訂,可在 `BOOKS` 修改。
 
@@ -94,3 +94,8 @@
 62. 這批沒有加 `@pages`(repo 裡沒有原書掃描圖),和 Unit 3–4 一樣不顯示「原書頁面核對」按鈕;各節內仍以 `@page` 標示原書頁碼。
 63. p.129 是 Unit 9 的開頭(單字表),這次沒有收,等 Unit 9 的照片到齊再一起做。
 64. 新專有名詞(Le Procope、Lin Hwai-min、Chiayi、George de Mestral、Velcro、Zanzibar、James Hoban、Charles Feeney、Thylacoleo carnifex、gabelle、bara'a、SBA、Shopee、cryptocurrency、blockchain 等)已加進 `CONTEXT`;`build_data.py` 的「no gloss」清單不再列出 's 形式。dictionary.js 已用 ECDICT 重新產生。CACHE 更新為 `workbook-reader-v21`。
+
+## Level 6(2026-12-02,來自 Vocaboo)
+65. 首頁新增第五本書 **Level 6**(`l6`)。題目由 `tools/import_vocaboo.py` 從 Vocaboo 的 `data/questions6.json` 匯入，產生 `material/l6-01.txt`–`l6-05.txt`:目前 Unit 1–5,每單元 20 題(文意字彙 1–5、選擇題 6–10、配合題 11–20),共 100 題。格式與 Level 3–5 相同；不要手改 l6-*.txt。
+66. Vocaboo 的 Level 6 是照片轉錄＋官方解答核對，所以沒有「推導」標記。Vocaboo 那邊目前做到 Unit 5,下一個是 Unit 6;之後 Vocaboo 加新單元，在這裡重跑 `python3 tools/import_vocaboo.py …/data/questions6.json` 再 build 即可。
+67. importer 改成依檔名分冊(`questions6.json` = Level 6,其他 = Level 3–5);重跑 Level 3–5 結果與原本完全相同。CACHE 更新為 `workbook-reader-v22`。

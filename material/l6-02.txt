@@ -1,0 +1,168 @@
+# Level 6 · Unit 2 — imported from Vocaboo (vocab-app data/questions6.json) by tools/import_vocaboo.py
+# Do not edit by hand; re-run the importer instead.
+@section l6-02 | Unit 2 | Vocabulary practice · Unit 2 | 文意字彙・選擇題・配合題
+@overview 字彙王 Level 6 練習題本。答案與中文詞義已與教材官方解答逐題核對；題目文字為照片轉錄。
+
+@group A 文意字彙（1–5）：依提示寫出正確的字
+
+Q 1 | fill | 文意字彙
+stem: After years of waiting for justice, the court's final decision brought true c______e to the victim's family.
+= closure
+~詞義 closure（n.）寬慰
+~原文 After years of waiting for justice, the court's final decision brought true closure to the victim's family.
+
+Q 2 | fill | 文意字彙
+stem: The palace looks truly m______c at night when all the lights are on.
+= majestic
+~詞義 majestic（adj.）壯麗的
+~原文 The palace looks truly majestic at night when all the lights are on.
+
+Q 3 | fill | 文意字彙
+stem: The company's sales dropped d______y after the scandal was reported.
+= drastically
+~詞義 drastically（adv.）大幅度地
+~原文 The company's sales dropped drastically after the scandal was reported.
+
+Q 4 | fill | 文意字彙
+stem: The museum works hard to p______e ancient artifacts so that future generations can learn from them.
+= preserve
+~詞義 preserve（v.）保存
+~原文 The museum works hard to preserve ancient artifacts so that future generations can learn from them.
+
+Q 5 | fill | 文意字彙
+stem: The rescue team e______red to save the hikers before nightfall in order to keep them from further danger.
+= endeavored
+~詞義 endeavor（v.）奮力
+~原文 The rescue team endeavored to save the hikers before nightfall in order to keep them from further danger.
+
+@group B 選擇題（6–10）
+
+Q 6 | choice | 選擇題
+stem: The smartphone was recalled after users complained it was ______ and shut down randomly.
+A: aboriginal
+B: outgoing
+C: wholesome
+D: defective
+= D
+~詞義 defective（adj.）有問題的
+~原文 The smartphone was recalled after users complained it was defective and shut down randomly.
+
+Q 7 | choice | 選擇題
+stem: Many office workers take a vitamin ______ to maintain their energy throughout long workdays.
+A: caretaker
+B: anchor
+C: supplement
+D: eyebrow
+= C
+~詞義 supplement（n.）補充(物)
+~原文 Many office workers take a vitamin supplement to maintain their energy throughout long workdays.
+
+Q 8 | choice | 選擇題
+stem: The school added modern equipment to ______ students' learning experience and make classes more interesting.
+A: nurture
+B: graze
+C: enhance
+D: reside
+= C
+~詞義 enhance（v.）提高
+~原文 The school added modern equipment to enhance students' learning experience and make classes more interesting.
+
+Q 9 | choice | 選擇題
+stem: Environmental groups have urged the public to support the ______ of forests so as to protect endangered species.
+A: rehearsal
+B: conservation
+C: aluminum
+D: sociology
+= B
+~詞義 conservation（n.）保護
+~原文 Environmental groups have urged the public to support the conservation of forests so as to protect endangered species.
+
+Q 10 | choice | 選擇題
+stem: From the evidence presented, the jury could reasonably ______ that the suspect was guilty.
+A: infer
+B: reserve
+C: soothe
+D: beep
+= A
+~詞義 infer（v.）推論
+~原文 From the evidence presented, the jury could reasonably infer that the suspect was guilty.
+
+@group C 配合題（11–15）：從單字庫選出最適合的字
+
+@bank
+A: haunted
+B: eyelashes
+C: velvet
+D: socialize
+E: preventive
+F: conserve
+
+Q 11 | bank | 配合題
+stem: Wearing a mask is a ______ measure during flu season; therefore, many schools require students to keep them on indoors.
+= E
+~詞義 preventive（adj.）預防的
+~原文 Wearing a mask is a preventive measure during flu season; therefore, many schools require students to keep them on indoors.
+
+Q 12 | bank | 配合題
+stem: The hotel is believed to be ______, as guests often report hearing strange noises at night and refuse to stay there alone.
+= A
+~詞義 haunted（adj.）鬧鬼的
+~原文 The hotel is believed to be haunted, as guests often report hearing strange noises at night and refuse to stay there alone.
+
+Q 13 | bank | 配合題
+stem: The model put on mascara to make her ______ look longer and thicker.
+= B
+~詞義 eyelash（n.）睫毛
+~原文 The model put on mascara to make her eyelashes look longer and thicker.
+
+Q 14 | bank | 配合題
+stem: Some people attend evening parties to ______ and make new friends, while others prefer spending quiet evenings alone.
+= D
+~詞義 socialize（v.）社交
+~原文 Some people attend evening parties to socialize and make new friends, while others prefer spending quiet evenings alone.
+
+Q 15 | bank | 配合題
+stem: Turning off lights when leaving a room is a simple way to ______ electricity.
+= F
+~詞義 conserve（v.）節約
+~原文 Turning off lights when leaving a room is a simple way to conserve electricity.
+
+@group C 配合題（16–20）：從單字庫選出最適合的字
+
+@bank
+A: defect
+B: textile
+C: mainland
+D: residence
+E: permissible
+F: jade
+
+Q 16 | bank | 配合題
+stem: The engineer spotted a minor ______ in the software that caused the system to crash.
+= A
+~詞義 defect（n.）瑕疵
+~原文 The engineer spotted a minor defect in the software that caused the system to crash.
+
+Q 17 | bank | 配合題
+stem: It is not ______ to enter the lab unless all safety rules are followed.
+= E
+~詞義 permissible（adj.）允許的
+~原文 It is not permissible to enter the lab unless all safety rules are followed.
+
+Q 18 | bank | 配合題
+stem: Sherry bought a bracelet made of pure ______ as a gift for her mother.
+= F
+~詞義 jade（n.）玉
+~原文 Sherry bought a bracelet made of pure jade as a gift for her mother.
+
+Q 19 | bank | 配合題
+stem: Many retired people chose to live in the seaside ______ for its calm and pleasant environment.
+= D
+~詞義 residence（n.）住所
+~原文 Many retired people chose to live in the seaside residence for its calm and pleasant environment.
+
+Q 20 | bank | 配合題
+stem: The city is famous for producing high-quality ______ goods made from locally grown cotton and silk.
+= B
+~詞義 textile（n.）紡織物
+~原文 The city is famous for producing high-quality textile goods made from locally grown cotton and silk.

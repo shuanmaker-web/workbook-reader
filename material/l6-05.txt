@@ -1,0 +1,168 @@
+# Level 6 · Unit 5 — imported from Vocaboo (vocab-app data/questions6.json) by tools/import_vocaboo.py
+# Do not edit by hand; re-run the importer instead.
+@section l6-05 | Unit 5 | Vocabulary practice · Unit 5 | 文意字彙・選擇題・配合題
+@overview 字彙王 Level 6 練習題本。答案與中文詞義已與教材官方解答逐題核對；題目文字為照片轉錄。
+
+@group A 文意字彙（1–5）：依提示寫出正確的字
+
+Q 1 | fill | 文意字彙
+stem: Waiting for the delayed flight felt like an e______y to the tired passengers.
+= eternity
+~詞義 eternity（n.）永恆
+~原文 Waiting for the delayed flight felt like an eternity to the tired passengers.
+
+Q 2 | fill | 文意字彙
+stem: The survival guide provides a clear list of e______e wild berries to help hikers avoid eating poisonous ones.
+= edible
+~詞義 edible（adj.）可食用的
+~原文 The survival guide provides a clear list of edible wild berries to help hikers avoid eating poisonous ones.
+
+Q 3 | fill | 文意字彙
+stem: Despite everyone's advice, the o______e child refused to change his mind.
+= obstinate
+~詞義 obstinate（adj.）固執的
+~原文 Despite everyone's advice, the obstinate child refused to change his mind.
+
+Q 4 | fill | 文意字彙
+stem: The new course gives students a remarkable b______h of knowledge across different fields.
+= breadth
+~詞義 breadth（n.）廣度
+~原文 The new course gives students a remarkable breadth of knowledge across different fields.
+
+Q 5 | fill | 文意字彙
+stem: The medicine may i______e sleep, so patients are advised not to drive after taking it.
+= induce
+~詞義 induce（v.）導致
+~原文 The medicine may induce sleep, so patients are advised not to drive after taking it.
+
+@group B 選擇題（6–10）
+
+Q 6 | choice | 選擇題
+stem: This piece of furniture is made from ______ materials that look like wood but cost less.
+A: airtight
+B: synthetic
+C: reproductive
+D: comparative
+= B
+~詞義 synthetic（adj.）(人工)合成的
+~原文 This piece of furniture is made from synthetic materials that look like wood but cost less.
+
+Q 7 | choice | 選擇題
+stem: To reduce waste, people are encouraged to ______ old clothes responsibly by donating or recycling them.
+A: compare
+B: discard
+C: suspend
+D: rotate
+= B
+~詞義 discard（v.）丟棄
+~原文 To reduce waste, people are encouraged to discard old clothes responsibly by donating or recycling them.
+
+Q 8 | choice | 選擇題
+stem: Yesterday, the Japanese prime minister met with her British ______ to discuss trade agreements.
+A: parliament
+B: airway
+C: counterpart
+D: hemisphere
+= C
+~詞義 counterpart（n.）相對應的人或事物
+~原文 Yesterday, the Japanese prime minister met with her British counterpart to discuss trade agreements.
+
+Q 9 | choice | 選擇題
+stem: In ancient times, the stars served as a guide for sailors to ______ through the open ocean.
+A: navigate
+B: wander
+C: revolve
+D: persuade
+= A
+~詞義 navigate（v.）航行
+~原文 In ancient times, the stars served as a guide for sailors to navigate through the open ocean.
+
+Q 10 | choice | 選擇題
+stem: The mother hummed a soft ______ to calm her crying baby at bedtime.
+A: acre
+B: flake
+C: jingle
+D: lullaby
+= D
+~詞義 lullaby（n.）搖籃曲
+~原文 The mother hummed a soft lullaby to calm her crying baby at bedtime.
+
+@group C 配合題（11–15）：從單字庫選出最適合的字
+
+@bank
+A: comparable
+B: spectacular
+C: vanilla
+D: accumulate
+E: flawed
+F: polar
+
+Q 11 | bank | 配合題
+stem: The quality of this handmade bag is ______ to that of expensive designer brands.
+= A
+~詞義 comparable（adj.）可相比的
+~原文 The quality of this handmade bag is comparable to that of expensive designer brands.
+
+Q 12 | bank | 配合題
+stem: If you use a magnifying glass to take a closer look at this antique vase, you'll see tiny chips that show it is slightly ______.
+= E
+~詞義 flawed（adj.）有瑕疵的
+~原文 If you use a magnifying glass to take a closer look at this antique vase, you'll see tiny chips that show it is slightly flawed.
+
+Q 13 | bank | 配合題
+stem: The sunset over the ocean was absolutely ______, especially with the surface reflecting golden light.
+= B
+~詞義 spectacular（adj.）壯觀的
+~原文 The sunset over the ocean was absolutely spectacular, especially with the surface reflecting golden light.
+
+Q 14 | bank | 配合題
+stem: Many individuals ______ wealth by saving money regularly over many years.
+= D
+~詞義 accumulate（v.）累積
+~原文 Many individuals accumulate wealth by saving money regularly over many years.
+
+Q 15 | bank | 配合題
+stem: Emperor penguins have adapted to survive in the harsh ______ climate of Antarctica.
+= F
+~詞義 polar（adj.）極地的
+~原文 Emperor penguins have adapted to survive in the harsh polar climate of Antarctica.
+
+@group C 配合題（16–20）：從單字庫選出最適合的字
+
+@bank
+A: chirp
+B: reef
+C: rotation
+D: excel
+E: lull
+F: suspense
+
+Q 16 | bank | 配合題
+stem: The gentle sound of rain can easily ______ me into a peaceful sleep.
+= E
+~詞義 lull（v.）使放鬆
+~原文 The gentle sound of rain can easily lull me into a peaceful sleep.
+
+Q 17 | bank | 配合題
+stem: The detective movie kept the audience in ______ and didn't reveal the murderer's identity until the last minute.
+= F
+~詞義 suspense（n.）懸念
+~原文 The detective movie kept the audience in suspense and didn't reveal the murderer's identity until the last minute.
+
+Q 18 | bank | 配合題
+stem: The work schedule of this company includes a weekly ______ system so everyone gets a chance to work different shifts.
+= C
+~詞義 rotation（n.）輪流
+~原文 The work schedule of this company includes a weekly rotation system so everyone gets a chance to work different shifts.
+
+Q 19 | bank | 配合題
+stem: The experienced scuba divers discovered a beautiful coral ______ full of colorful marine life.
+= B
+~詞義 reef（n.）礁
+~原文 The experienced scuba divers discovered a beautiful coral reef full of colorful marine life.
+
+Q 20 | bank | 配合題
+stem: With regular practice and a strong interest in numbers, the student was able to ______ in math.
+= D
+~詞義 excel（v.）擅長
+~原文 With regular practice and a strong interest in numbers, the student was able to excel in math.

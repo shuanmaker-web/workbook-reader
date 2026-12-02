@@ -38,6 +38,7 @@ BOOKS = [
     {'id': 'cloze', 'title': 'Cloze Power-Up', 'english': '', 'sub': '克漏字', 'plan': []},
     {'id': 'win', 'title': 'Beat the GSAT', 'english': '', 'sub': '綜合測驗・文意選填・篇章結構・閱讀測驗・混合題', 'plan': []},
     {'id': 'l35', 'title': 'Level 3–5', 'english': '', 'sub': '字彙王練習題本・文意字彙・選擇題・配合題', 'plan': []},
+    {'id': 'l6', 'title': 'Level 6', 'english': '', 'sub': '字彙王練習題本・文意字彙・選擇題・配合題', 'plan': []},
 ]
 UNITS = [
     # kind: 'unit' (regular units), 'trans' (translation) or 'write' (writing) — the app's quick-switch bar has one tab per kind.
@@ -115,14 +116,16 @@ UNIT_OF = {'tr-1': 'tr1', 'tr-2': 'tr2', 'tr-3': 'tr3', 'tr-4': 'tr4', 'tr-r1': 
            'cloze-49': 'cz49', 'cloze-50': 'cz50', 'cloze-51': 'cz51', 'cloze-52': 'cz52',
            'cloze-53': 'cz53', 'cloze-54': 'cz54'}
 
-# Level 3–5 (imported from Vocaboo by tools/import_vocaboo.py): one section per workbook unit,
-# material/l35-NN.txt, grouped ten units per sidebar group.
-L35_UNITS = sorted(int(f[4:6]) for f in os.listdir(MAT) if f.startswith('l35-') and f.endswith('.txt'))
-for g in range(0, max(L35_UNITS or [0]), 10):
-    lo, hi = g + 1, min(g + 10, max(L35_UNITS))
-    UNITS.append({'id': f'l35g{g // 10 + 1}', 'book': 'l35', 'kind': 'unit', 'title': f'Unit {lo}–{hi}', 'sub': '文意字彙・選擇題・配合題'})
-for n in L35_UNITS:
-    UNIT_OF[f'l35-{n:02d}'] = f'l35g{(n - 1) // 10 + 1}'
+# Level 3–5 and Level 6 (imported from Vocaboo by tools/import_vocaboo.py): one section per workbook unit,
+# material/l35-NN.txt / material/l6-NN.txt, grouped ten units per sidebar group.
+VOCABOO_BOOKS = ['l35', 'l6']
+VOCABOO_UNITS = {b: sorted(int(f[len(b) + 1:-4]) for f in os.listdir(MAT) if re.fullmatch(rf'{b}-\d+\.txt', f)) for b in VOCABOO_BOOKS}
+for b, nums in VOCABOO_UNITS.items():
+    for g in range(0, max(nums or [0]), 10):
+        lo, hi = g + 1, min(g + 10, max(nums))
+        UNITS.append({'id': f'{b}g{g // 10 + 1}', 'book': b, 'kind': 'unit', 'title': f'Unit {lo}–{hi}', 'sub': '文意字彙・選擇題・配合題'})
+    for n in nums:
+        UNIT_OF[f'{b}-{n:02d}'] = f'{b}g{(n - 1) // 10 + 1}'
 ORDER = ['u1-vocab', 'u1-drill', 'u1-cloze', 'u1-struct', 'u1-reading',
          'u2-vocab', 'u2-drill', 'u2-cloze', 'u2-struct', 'u2-reading',
          'u3-vocab', 'u3-drill', 'u3-cloze', 'u3-struct', 'u3-reading',
@@ -154,8 +157,9 @@ FILES = {'u1-vocab': 'u1-words.txt', 'u1-drill': 'u1-drill.txt', 'u1-cloze': 'u1
          'cloze-53': 'cloze-53.txt', 'cloze-54': 'cloze-54.txt',
          'gsat-08': 'gsat-08.txt', 'gsat-09': 'gsat-09.txt', 'gsat-10': 'gsat-10.txt',
          'gsat-14': 'gsat-14.txt', 'gsat-15': 'gsat-15.txt'}
-ORDER += [f'l35-{n:02d}' for n in L35_UNITS]
-FILES.update({f'l35-{n:02d}': f'l35-{n:02d}.txt' for n in L35_UNITS})
+for b, nums in VOCABOO_UNITS.items():
+    ORDER += [f'{b}-{n:02d}' for n in nums]
+    FILES.update({f'{b}-{n:02d}': f'{b}-{n:02d}.txt' for n in nums})
 
 errors = []
 def err(f, ln, msg):

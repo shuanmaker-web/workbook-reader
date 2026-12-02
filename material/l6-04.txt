@@ -1,0 +1,168 @@
+# Level 6 · Unit 4 — imported from Vocaboo (vocab-app data/questions6.json) by tools/import_vocaboo.py
+# Do not edit by hand; re-run the importer instead.
+@section l6-04 | Unit 4 | Vocabulary practice · Unit 4 | 文意字彙・選擇題・配合題
+@overview 字彙王 Level 6 練習題本。答案與中文詞義已與教材官方解答逐題核對；題目文字為照片轉錄。
+
+@group A 文意字彙（1–5）：依提示寫出正確的字
+
+Q 1 | fill | 文意字彙
+stem: The artist's e______c style includes painting with unusual materials like coffee and sand.
+= eccentric
+~詞義 eccentric（adj.）怪異的
+~原文 The artist's eccentric style includes painting with unusual materials like coffee and sand.
+
+Q 2 | fill | 文意字彙
+stem: The customers frequently complained about the food quality; a______y, the manager replaced the old chef with a new one.
+= accordingly
+~詞義 accordingly（adv.）因此
+~原文 The customers frequently complained about the food quality; accordingly, the manager replaced the old chef with a new one.
+
+Q 3 | fill | 文意字彙
+stem: Workers on the coffee p______n harvest beans by hand during the busy season.
+= plantation
+~詞義 plantation（n.）(熱帶地區的)種植地
+~原文 Workers on the coffee plantation harvest beans by hand during the busy season.
+
+Q 4 | fill | 文意字彙
+stem: After recovering from illness, Grandma returned to gardening with v______r.
+= vigor
+~詞義 vigor（n.）活力
+~原文 After recovering from illness, Grandma returned to gardening with vigor.
+
+Q 5 | fill | 文意字彙
+stem: The m______s children drew funny pictures with markers on their sleeping father's face.
+= mischievous
+~詞義 mischievous（adj.）(人、行為等)愛惡作劇的
+~原文 The mischievous children drew funny pictures with markers on their sleeping father's face.
+
+@group B 選擇題（6–10）
+
+Q 6 | choice | 選擇題
+stem: Modern ______ has made it possible for people to travel across the ocean in just a few hours.
+A: aviation
+B: certificate
+C: renovation
+D: efficiency
+= A
+~詞義 aviation（n.）航空(學)
+~原文 Modern aviation has made it possible for people to travel across the ocean in just a few hours.
+
+Q 7 | choice | 選擇題
+stem: John was asked to remain ______ while the artist painted his portrait.
+A: disabled
+B: naughty
+C: avian
+D: stationary
+= D
+~詞義 stationary（adj.）靜止的
+~原文 John was asked to remain stationary while the artist painted his portrait.
+
+Q 8 | choice | 選擇題
+stem: With hard work and determination, Sarah managed to overcome every ______ in her career.
+A: lotion
+B: booklet
+C: hurdle
+D: virgin
+= C
+~詞義 hurdle（n.）障礙
+~原文 With hard work and determination, Sarah managed to overcome every hurdle in her career.
+
+Q 9 | choice | 選擇題
+stem: During the soccer match, players sometimes accidentally ______ while trying to reach the ball.
+A: enabled
+B: collided
+C: flourished
+D: tucked
+= B
+~詞義 collide（v.）相撞
+~原文 During the soccer match, players sometimes accidentally collided while trying to reach the ball.
+
+Q 10 | choice | 選擇題
+stem: The documentary ______ three generations, showing how the family business developed.
+A: restored
+B: thrived
+C: spanned
+D: roamed
+= C
+~詞義 span（v.）(時間)持續
+~原文 The documentary spanned three generations, showing how the family business developed.
+
+@group C 配合題（11–15）：從單字庫選出最適合的字
+
+@bank
+A: intellect
+B: rash
+C: credible
+D: stunned
+E: intruded
+F: examinee
+
+Q 11 | bank | 配合題
+stem: Regretting her ______ purchase, Sally realized she should have thought twice before buying the expensive bag.
+= B
+~詞義 rash（adj.）輕率的
+~原文 Regretting her rash purchase, Sally realized she should have thought twice before buying the expensive bag.
+
+Q 12 | bank | 配合題
+stem: News reporters must check information with ______ sources before publishing any story.
+= C
+~詞義 credible（adj.）可信的
+~原文 News reporters must check information with credible sources before publishing any story.
+
+Q 13 | bank | 配合題
+stem: The teacher reminded each ______ to double-check their answers before handing in the test paper.
+= F
+~詞義 examinee（n.）考生
+~原文 The teacher reminded each examinee to double-check their answers before handing in the test paper.
+
+Q 14 | bank | 配合題
+stem: The thieves ______ into the museum in broad daylight and stole many priceless jewels.
+= E
+~詞義 intrude（v.）闖入
+~原文 The thieves intruded into the museum in broad daylight and stole many priceless jewels.
+
+Q 15 | bank | 配合題
+stem: The athlete's sudden retirement announcement ______ fans around the world.
+= D
+~詞義 stun（v.）使震驚
+~原文 The athlete's sudden retirement announcement stunned fans around the world.
+
+@group C 配合題（16–20）：從單字庫選出最適合的字
+
+@bank
+A: certify
+B: altitude
+C: encyclopedia
+D: firecrackers
+E: orphan
+F: linger
+
+Q 16 | bank | 配合題
+stem: Airplane cabins must maintain proper air pressure when flying at a high ______.
+= B
+~詞義 altitude（n.）海拔高度
+~原文 Airplane cabins must maintain proper air pressure when flying at a high altitude.
+
+Q 17 | bank | 配合題
+stem: The charitable organization provides shelter and education for every ______ in the city.
+= E
+~詞義 orphan（n.）孤兒
+~原文 The charitable organization provides shelter and education for every orphan in the city.
+
+Q 18 | bank | 配合題
+stem: After the party ended, some guests continued to ______ in the garden and chat.
+= F
+~詞義 linger（v.）徘徊
+~原文 After the party ended, some guests continued to linger in the garden and chat.
+
+Q 19 | bank | 配合題
+stem: The noise from the ______ during New Year celebrations can frighten pets and small animals.
+= D
+~詞義 firecracker（n.）鞭炮
+~原文 The noise from the firecrackers during New Year celebrations can frighten pets and small animals.
+
+Q 20 | bank | 配合題
+stem: The student used an online ______ to look up information for her science project.
+= C
+~詞義 encyclopedia（n.）百科全書
+~原文 The student used an online encyclopedia to look up information for her science project.

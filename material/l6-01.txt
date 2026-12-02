@@ -1,0 +1,168 @@
+# Level 6 · Unit 1 — imported from Vocaboo (vocab-app data/questions6.json) by tools/import_vocaboo.py
+# Do not edit by hand; re-run the importer instead.
+@section l6-01 | Unit 1 | Vocabulary practice · Unit 1 | 文意字彙・選擇題・配合題
+@overview 字彙王 Level 6 練習題本。答案與中文詞義已與教材官方解答逐題核對；題目文字為照片轉錄。
+
+@group A 文意字彙（1–5）：依提示寫出正確的字
+
+Q 1 | fill | 文意字彙
+stem: The audience stood to a______d loudly after the magician's amazing trick.
+= applaud
+~詞義 applaud（v.）鼓掌
+~原文 The audience stood to applaud loudly after the magician's amazing trick.
+
+Q 2 | fill | 文意字彙
+stem: Students should prepare their materials b______d to save time during the experiment.
+= beforehand
+~詞義 beforehand（adv.）事先
+~原文 Students should prepare their materials beforehand to save time during the experiment.
+
+Q 3 | fill | 文意字彙
+stem: Nina decided to file a police report regarding the neighbor's constant noise and verbal h______t, hoping to stop the problem legally.
+= harassment
+~詞義 harassment（n.）騷擾行為
+~原文 Nina decided to file a police report regarding the neighbor's constant noise and verbal harassment, hoping to stop the problem legally.
+
+Q 4 | fill | 文意字彙
+stem: Scientists are trying to t______t lab-grown tissues into patients to repair damaged organs.
+= transplant
+~詞義 transplant（v.）移植
+~原文 Scientists are trying to transplant lab-grown tissues into patients to repair damaged organs.
+
+Q 5 | fill | 文意字彙
+stem: The roots of many modern sports o______e in ancient Greece, dating back thousands of years.
+= originate
+~詞義 originate（v.）起源
+~原文 The roots of many modern sports originate in ancient Greece, dating back thousands of years.
+
+@group B 選擇題（6–10）
+
+Q 6 | choice | 選擇題
+stem: The wine's rich flavor perfectly ______ the grilled fish dish, making the entire meal taste even better than each item alone.
+A: perches
+B: implants
+C: complements
+D: transmits
+= C
+~詞義 complement（v.）為…增色
+~原文 The wine's rich flavor perfectly complements the grilled fish dish, making the entire meal taste even better than each item alone.
+
+Q 7 | choice | 選擇題
+stem: Most health experts ______ it necessary to exercise at least thirty minutes daily and maintain a balanced diet for good health.
+A: deem
+B: sharpen
+C: deepen
+D: evoke
+= A
+~詞義 deem（v.）認為
+~原文 Most health experts deem it necessary to exercise at least thirty minutes daily and maintain a balanced diet for good health.
+
+Q 8 | choice | 選擇題
+stem: Sense of humor is ______, which means a joke that one person enjoys may confuse another.
+A: excessive
+B: mournful
+C: proficient
+D: subjective
+= D
+~詞義 subjective（adj.）主觀的
+~原文 Sense of humor is subjective, which means a joke that one person enjoys may confuse another.
+
+Q 9 | choice | 選擇題
+stem: Hank couldn't sleep well because of the ______ caused by the party next door.
+A: comfort
+B: reign
+C: evocation
+D: disturbance
+= D
+~詞義 disturbance（n.）干擾
+~原文 Hank couldn't sleep well because of the disturbance caused by the party next door.
+
+Q 10 | choice | 選擇題
+stem: Doctors warn that eating a(n) ______ of sugar and fatty foods can lead to serious health problems, such as heart disease and diabetes.
+A: astronaut
+B: excess
+C: capsule
+D: glacier
+= B
+~詞義 excess（n.）過量
+~原文 Doctors warn that eating a(n) excess of sugar and fatty foods can lead to serious health problems, such as heart disease and diabetes.
+
+@group C 配合題（11–15）：從單字庫選出最適合的字
+
+@bank
+A: abide
+B: cavity
+C: magnify
+D: intersection
+E: hospitable
+F: latitude
+
+Q 11 | bank | 配合題
+stem: The dentist found a(n) ______ in the patient's tooth that was causing him pain, and filled it immediately.
+= B
+~詞義 cavity（n.）蛀牙洞
+~原文 The dentist found a(n) cavity in the patient's tooth that was causing him pain, and filled it immediately.
+
+Q 12 | bank | 配合題
+stem: All drivers must ______ by traffic rules to ensure safety on the road.
+= A
+~詞義 abide（v.）遵守
+~原文 All drivers must abide by traffic rules to ensure safety on the road.
+
+Q 13 | bank | 配合題
+stem: The family living next door is very ______ and often invites us for dinner.
+= E
+~詞義 hospitable（adj.）好客的
+~原文 The family living next door is very hospitable and often invites us for dinner.
+
+Q 14 | bank | 配合題
+stem: Please be careful when you cross the busy ______ near the train station.
+= D
+~詞義 intersection（n.）十字路口
+~原文 Please be careful when you cross the busy intersection near the train station.
+
+Q 15 | bank | 配合題
+stem: Microscopes are used to ______ objects that are too small to be seen by the human eye.
+= C
+~詞義 magnify（v.）放大
+~原文 Microscopes are used to magnify objects that are too small to be seen by the human eye.
+
+@group C 配合題（16–20）：從單字庫選出最適合的字
+
+@bank
+A: martial
+B: mourn
+C: snore
+D: refine
+E: disturbing
+F: sneeze
+
+Q 16 | bank | 配合題
+stem: The company aims to ______ its product design to make it more user-friendly.
+= D
+~詞義 refine（v.）改善
+~原文 The company aims to refine its product design to make it more user-friendly.
+
+Q 17 | bank | 配合題
+stem: People gathered at the park to ______ those lost in the plane crash.
+= B
+~詞義 mourn（v.）哀悼
+~原文 People gathered at the park to mourn those lost in the plane crash.
+
+Q 18 | bank | 配合題
+stem: The museum displays ancient weapons and other ______ items from past wars.
+= A
+~詞義 martial（adj.）軍事的
+~原文 The museum displays ancient weapons and other martial items from past wars.
+
+Q 19 | bank | 配合題
+stem: It is ______ that some people don't believe in climate change despite the evidence.
+= E
+~詞義 disturbing（adj.）引起恐慌的
+~原文 It is disturbing that some people don't believe in climate change despite the evidence.
+
+Q 20 | bank | 配合題
+stem: Covering your mouth and nose when you ______ is important for hygiene.
+= F
+~詞義 sneeze（v.）打噴嚏
+~原文 Covering your mouth and nose when you sneeze is important for hygiene.

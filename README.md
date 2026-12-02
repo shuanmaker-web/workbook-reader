@@ -9,10 +9,12 @@
 - `tools/build_data.py`:讀 `material/*.txt` 產生 `data.js`(window.EXAM)與 `dictionary.js`(window.DICTIONARY)。
 - `STATUS.md`:待老師確認事項。
 
-## Level 3–5(來自 Vocaboo)
+## Level 3–5、Level 6(來自 Vocaboo)
 ```bash
-python3 tools/import_vocaboo.py /path/to/vocab-app/data/questions.json   # 產生 material/l35-*.txt
+python3 tools/import_vocaboo.py /path/to/vocab-app/data/questions.json    # Level 3–5 → material/l35-*.txt
+python3 tools/import_vocaboo.py /path/to/vocab-app/data/questions6.json   # Level 6   → material/l6-*.txt
 ```
+Vocaboo 加了新單元後，重跑對應的 importer 與 build 即可(側欄每 10 個單元一組，會自動長出新的組)。
 
 ## 重新產生資料
 ```bash
@@ -34,7 +36,7 @@ python3 -m http.server 8801   # 開 http://localhost:8801
 - 網站存取用 Cloudflare Access 限定 email。
 
 ## 改版
-同步更新 `sw.js` 與 `app.js` 的 `CACHE` 版本字串(目前 `workbook-reader-v21`)。
+同步更新 `sw.js` 與 `app.js` 的 `CACHE` 版本字串(目前 `workbook-reader-v22`)。
 localStorage key 為 `workbook-reader-v1`(不要改,以免學生紀錄消失)。
 
 ## 注意
