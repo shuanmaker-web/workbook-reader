@@ -3,7 +3,7 @@
    items: group | entries | bank | passage | q   (q.type: choice | multi | bank | fill | trans)
    Translation (trans) questions: students answer on paper; the app only offers a "看參考答案" button,
    controlled by a teacher switch (state.transOn, remembered in localStorage). */
-const CACHE='workbook-reader-v22'; // keep in sync with sw.js
+const CACHE='workbook-reader-v23'; // keep in sync with sw.js
 const STORE='workbook-reader-v1';
 const exam=window.EXAM,dict=window.DICTIONARY||{};
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -12,7 +12,7 @@ const writeStore=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{toa
 let state={section:'',book:'',bookSection:{},picks:{},drafts:{},revealed:{},positions:{},font:18,dark:false,words:{},transOn:true,groupTab:{},...readStore(STORE,{})};
 if(!state.groupTab)state.groupTab={};
 let mode='home',section,book,showAll=false,wordFilter='all',search='',tipTimer,toastTimer,scrollTimer,installPrompt;
-let activeQKey=null,dockCollapsed=false;
+let activeQKey=null,dockCollapsed=false,showOverview=false;
 function persist(){writeStore(STORE,state)}
 function toast(t){const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.hidden=true,2400)}
 
@@ -64,7 +64,7 @@ const chipLabel=u=>{const m=u.title.match(/^Unit\s+(.+)$/);return m?m[1]:u.title
 
 /* ---------- section chrome ---------- */
 function chapterSelect(){const opts=bookUnits(book).map(u=>{const secs=exam.sections.filter(s=>s.unit===u.id);if(!secs.length)return '';return `<optgroup label="${esc(u.title)}">${secs.map(s=>`<option value="${s.id}" ${s.id===section.id?'selected':''}>${esc(s.title)}　${esc(s.range)}</option>`).join('')}</optgroup>`}).join('');return `<select class="mobile-chapters" id="chapterSelect" aria-label="選擇單元">${opts}</select>`}
-function hero(analysis=false,tabs=''){const u=unitOf(section.unit);return `<section class="hero lesson" id="lessonHero"><div class="eyebrow">${esc(book.title)} · ${esc((u||{}).title||'WORKBOOK').toUpperCase()} · ${esc(section.title)}${analysis?' · 解析備課':''}</div><h1>${esc(section.english)}</h1>${tabs}</section>${unitSwitch('mobile-switch')}${chapterSelect()}`}
+function hero(analysis=false,tabs='',tools=''){const u=unitOf(section.unit);return `<section class="hero lesson" id="lessonHero"><div class="lesson-head"><div class="lesson-title"><div class="eyebrow">${esc(book.title)} · ${esc((u||{}).title||'WORKBOOK').toUpperCase()} · ${esc(section.title)}${analysis?' · 解析備課':''}</div><h1>${esc(section.english)}</h1></div>${tools}</div>${tabs}</section>${unitSwitch('mobile-switch')}${chapterSelect()}`}
 function navrow(){const secs=bookSections(book),i=secs.indexOf(section),prev=secs[i-1],next=secs[i+1];return `<div class="navrow">${prev?`<a href="#${mode}/${prev.id}">← ${esc(prev.title)}</a>`:`<a href="#book/${book.id}">← ${esc(book.title)} 目錄</a>`}${next?`<a href="#${mode}/${next.id}">${esc(next.title)} →</a>`:'<a href="#home">回到首頁，換一本書 →</a>'}</div>`}
 function transSwitch(){return hasTrans(section)?`<div class="trans-switch"><span class="hint">老師可在這裡決定要不要顯示翻譯參考答案與範文。</span><label class="switch"><input type="checkbox" id="transToggle" ${state.transOn?'checked':''}>顯示參考答案</label></div>`:''}
 
@@ -141,9 +141,10 @@ function renderRead(){const nq=questions(section).length,done=answeredCount(sect
  const bodyHtml=solo?items.filter(it=>it.t==='entries').map(renderItem).join('')+renderSolo()
   :pmode?`<div class="split"><div class="split-paper">${items.filter(it=>it.t!=='q').map(renderItem).join('')}</div><aside class="qpanel" id="qPanel" aria-label="作答與答案">${renderPanel()}</aside></div>`
   :items.map(renderItem).join('');
- const intro=`${section.overview?`<div class="overview">${esc(section.overview)}</div>`:''}${section.pages&&section.pages.length?`<div class="sectionbar"><span></span><button class="sourcebtn" id="openSource">原書頁面核對 ↗</button></div>`:''}`;
- const hint=solo?'✦ 點單字查義 · 用 ‹ › 換題':pmode?'✦ 點單字查義 · 點空格，在作答區作答':'✦ 點單字查義 · 點選項作答';
- return `${hero(false,tabbar)}<div class="toolbar"><span class="hint">${hint}</span>${nq?`<label class="switch"><input type="checkbox" id="showAll" ${showAll?'checked':''}>顯示全部答案</label>`:''}</div>${transSwitch()}${solo?'':intro}${nq?`<div class="progress-label">已作答 ${done} / ${questions(section).filter(q=>!isTrans(q)).length} 題</div>`:''}${bodyHtml}${solo?intro:''}${navrow()}<div class="notebox">${esc(exam.notice||'')}</div>${solo?'':renderQDock()}`}
+ const total=questions(section).filter(q=>!isTrans(q)).length;
+ const tools=`<div class="lesson-tools">${nq&&total?`<span class="lt-count" title="已作答">${done}<small>/${total}</small></span>`:''}${section.overview?`<button class="lt-btn${showOverview?' on':''}" id="overviewBtn" aria-expanded="${showOverview}">導讀</button>`:''}${section.pages&&section.pages.length?`<button class="lt-btn" id="openSource">原書 ↗</button>`:''}${nq?`<label class="lt-btn lt-switch${showAll?' on':''}"><input type="checkbox" id="showAll" ${showAll?'checked':''}>全部答案</label>`:''}</div>`;
+ const intro=showOverview&&section.overview?`<div class="overview lesson-overview">${esc(section.overview)}</div>`:'';
+ return `${hero(false,tabbar,tools)}${intro}${transSwitch()}${bodyHtml}${navrow()}<div class="notebox">${esc(exam.notice||'')}</div>${solo?'':renderQDock()}`}
 
 /* ---------- analysis ---------- */
 function renderAnalysisQ(q){const s=section,key=qkey(s,q),hide=isTrans(q)&&!state.transOn;let ctx=q.type==='bank'||/^（第/.test(q.stem)?blankContext(s,q):'';const excerpt=ctx?wordify(ctx):text(q.stem,s);
@@ -228,6 +229,7 @@ document.addEventListener('click',e=>{
   if(mode==='read'&&isSolo(section)){state.soloQ={...(state.soloQ||{}),[section.id]:k};persist();const box=$('#qSolo');if(box){box.outerHTML=renderSolo()}return}
   if(mode==='read'&&isPassageMode(section)){setActive(k,true);return}
   document.getElementById('q-'+k)?.scrollIntoView({behavior:'smooth',block:'center'});return}
+ if(e.target.closest('#overviewBtn')){showOverview=!showOverview;rerenderHere();return}
  const qdt=e.target.closest('#qDockToggle');if(qdt){dockCollapsed=!dockCollapsed;const d=$('#qDock');if(d){d.classList.toggle('collapsed',dockCollapsed);qdt.querySelector('span').textContent=dockCollapsed?'展開作答區 ▴':'收起作答區 ▾';qdt.setAttribute('aria-expanded',!dockCollapsed)}syncDockSpace();return}
  const gap=e.target.closest('[data-gap]');if(gap){e.preventDefault();const k=`${section.id}-${gap.dataset.gap}`;if(mode==='read'&&isPassageMode(section)){setActive(k,false);if(panelOn())flashEl($(`#qPanel .pcard[data-pq="${k}"]`));return}document.getElementById('q-'+k)?.scrollIntoView({behavior:'smooth'});return}
  const gtab=e.target.closest('[data-gtab]');if(gtab){const v=gtab.dataset.gtab;if(!state.groupTab)state.groupTab={};state.groupTab[section.id]=v==='all'?'all':+v;persist();activeQKey=null;rerenderHere();window.scrollTo(0,0);return}
