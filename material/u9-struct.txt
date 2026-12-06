@@ -1,0 +1,88 @@
+# Unit 9 · 03 篇章結構 (photos IMG_4109–4110, source pages 139–140)
+# Printed explanations copied for 歷屆範例 1–4; 類題練習 5–8 answers derived by Claude.
+@section u9-struct | 篇章結構 | Business & economy | 學測重點：常考主題—商業經濟
+@overview 常考主題：商業經濟。綜合運用前幾單元的判斷重點：重複字詞、轉承語詞、段落結尾、連貫性與一致性。歷屆範例附原書解析；類題練習為本 app 推導的答案。
+
+@group 歷屆試題範例
+@page 139
+@bank
+A: Research has shown that customers tend to choose a brand they recognize over one they don't.
+B: Moreover, the franchisee is given no right to renew or extend the franchise after the term of the contract.
+C: The most famous example was Isaac Singer, who created franchises to distribute his sewing machines to larger areas.
+D: Whether a franchise is profitable or not depends largely on the nature of the business.
+E: A franchise is a license issued by a large, usually well-known, company to an individual or a small business owner.
+
+@passage
+Starting a business on one's own can be quite challenging and costly. To reduce the risks involved in starting a business from scratch, many people buy a franchise instead. [[1]] Under the license, the individual acquires the right to use the big company's brand name and agrees to sell its products.
+
+The concept of the franchise dates back to the 19th century in the U.S. [[2]] Then, in the 1930s, Howard Johnson restaurants skyrocketed in popularity, paving the way for restaurant chains and the subsequent franchises that would define the unprecedented rise of the American fast-food industry.
+
+There are many advantages to investing in a franchise. One of the benefits is the ready-made business operation. A franchise comes with a built-in business formula including products, services, and even employee uniforms. Depending on the franchise, the franchisor company may offer support in training and financial planning. Some even provide assistance with approved suppliers. To new business owners, the most recognized advantage of a franchise is perhaps the well-established brand name of the franchisor such as that of McDonald's. [[3]]
+
+Disadvantages include heavy start-up costs as well as ongoing royalty costs on the part of the franchisee. To take the McDonald's example further, the estimated minimum cost for a franchisee to start a McDonald's is US$500,000. And it has to pay an annual fee equivalent to 12% of its sales to McDonald's. [[4]] Other disadvantages include lack of territory control or creativity with one's own business.
+@end
+
+Q 1 | bank | 105指考
+stem: （第 1 格）請由方框中選出最適合的句子。
+= E
+~ 判斷重點：重複字詞。承接前句的 franchise「經銷權」進行解釋，選項 (E) 提及的 license「許可證」，則在後句另外延伸說明。依前後文意可判斷答案應為選項 (E)。
+~文意 獨自創業可能非常具有挑戰性且成本高昂。為了降低從頭開始創業的風險，許多人轉而購買經銷權。(E) 經銷權是由大型（通常很知名）公司向個人或小型企業主頒發的許可證。根據許可，個人獲得了使用大公司品牌名稱的權利並同意銷售其產品。
+
+@page 140
+Q 2 | bank | 105指考
+stem: （第 2 格）請由方框中選出最適合的句子。
+= C
+~ 判斷重點：轉承語詞。空格後句用 Then 開頭，承接前面做舉例，可推測答案同為佐證經銷權概念的例子，故答案應為選項 (C)。
+~文意 經銷的概念可以追溯到 19 世紀的美國。(C) 最著名的例子是 Isaac Singer，他創建了經銷權，將他的縫紉機分銷到更大的區域。隨後，在 1930 年代，Howard Johnson 餐廳人氣飆升，為連鎖餐廳和隨後的經銷鋪平了道路，從而定義了美國速食業前所未有的崛起。
+
+Q 3 | bank | 105指考
+stem: （第 3 格）請由方框中選出最適合的句子。
+= A
+~ 判斷重點：段落結尾。空格為第三段結尾句，判斷線索為前句經銷最大優勢為知名名牌與段落文意經銷權優點，故可判斷答案為選項 (A)。
+~文意 對於新企業主來說，經銷權最明顯的好處或許是授權公司完善的知名品牌，例如麥當勞。(A) 研究表明，顧客傾向於選擇他們認可的品牌，而不是他們不認可的品牌。
+
+Q 4 | bank | 105指考
+stem: （第 4 格）請由方框中選出最適合的句子。
+= B
+~ 判斷重點：連貫性與一致性。從空格前後可知本段描述經銷權缺點，故空格應也是缺點說明，判斷答案為選項 (B)。
+~文意 進一步以麥當勞為例，加盟商開設麥當勞的估計最低成本為 50 萬美元。且必須向麥當勞繳納相當於其銷售額 12% 的年費。(B) 此外，經銷商無權在合約期間到期後續簽或延長經銷權。其他缺點包括缺乏地域性的控制或在自己業務上的創造力。
+~補充 選項 (D) 特許經營是否有利可圖很大程度上取決於生意的性質。
+
+@group 類題練習
+@page 140
+@bank
+A: Their drive can be attributed to customer psychology to a great extent.
+B: Fair Trade labels can often be found on not only fresh produce but daily necessities.
+C: All in all, promoting Fair Trade also requires overcoming cultural and institutional barriers.
+D: It is thus believed to hurt their competitiveness when compared with cheaper brands.
+E: Recently, controversies concerning Fair Trade have been dying down.
+
+@passage
+Fair Trade is a trade model aimed at promoting fair wages and better working conditions for workers and farmers in developing countries. [[5]] These products mostly come from developing countries, where producers can receive more reasonable prices and improved working conditions under the Fair Trade framework.
+
+These days, not only governments but also multinational corporations have been supportive of Fair Trade. [[6]] By supporting Fair Trade products, one feels a sense of responsibility and satisfaction from contributing to ethical and sustainable practices.
+
+However, despite the widespread support and promotion of the Fair Trade concept, there are significant challenges in its implementation. A major one is that Fair Trade products are usually less affordable for many consumers. Additionally, for some businesses, meeting Fair Trade standards can increase production costs. [[7]] Moreover, the certification process for Fair Trade is complex, making it difficult for some small farmers and producers to obtain certification.
+
+[[8]] These challenges need to be addressed through international cooperation, educational campaigns, and policy support to achieve a truly fair and sustainable global trade system.
+@end
+
+Q 5 | bank | 類題 1
+stem: （第 1 格）請由方框中選出最適合的句子。
+= B
+~! 重複字詞：空格後 These products 需要前句先提到產品，(B) 公平貿易標章不只出現在生鮮農產品，也出現在日常必需品上，正好提供 These products 的指涉對象。
+
+Q 6 | bank | 類題 2
+stem: （第 2 格）請由方框中選出最適合的句子。
+= A
+~! 連貫性：前句說政府與跨國企業都支持公平貿易，(A) 他們的動力很大程度可歸因於顧客心理，Their 指政府與企業；後句「支持公平貿易產品會讓人有責任感與滿足感」正是在解釋顧客心理。
+
+Q 7 | bank | 類題 3
+stem: （第 3 格）請由方框中選出最適合的句子。
+= D
+~! 轉承語詞：前句說符合公平貿易標準會增加生產成本，(D) thus「因此」被認為會損害它們與較便宜品牌相比的競爭力，承接因果；their 指 some businesses。
+
+Q 8 | bank | 類題 4
+stem: （第 4 格）請由方框中選出最適合的句子。
+= C
+~! 段落開頭／總結：(C) All in all 總結前段的種種挑戰，並帶出「還需克服文化與制度障礙」；後句 These challenges need to be addressed 承接。(E) 說爭議逐漸平息，與第三段大談挑戰的文意矛盾，為干擾選項。

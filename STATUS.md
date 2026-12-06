@@ -99,3 +99,9 @@
 65. 首頁新增第五本書 **Level 6**(`l6`)。題目由 `tools/import_vocaboo.py` 從 Vocaboo 的 `data/questions6.json` 匯入，產生 `material/l6-01.txt`–`l6-05.txt`:目前 Unit 1–5,每單元 20 題(文意字彙 1–5、選擇題 6–10、配合題 11–20),共 100 題。格式與 Level 3–5 相同；不要手改 l6-*.txt。
 66. Vocaboo 的 Level 6 是照片轉錄＋官方解答核對，所以沒有「推導」標記。Vocaboo 那邊目前做到 Unit 5,下一個是 Unit 6;之後 Vocaboo 加新單元，在這裡重跑 `python3 tools/import_vocaboo.py …/data/questions6.json` 再 build 即可。
 67. importer 改成依檔名分冊(`questions6.json` = Level 6,其他 = Level 3–5);重跑 Level 3–5 結果與原本完全相同。CACHE 更新為 `workbook-reader-v22`。
+
+## Grand Slam Unit 9(2026-12-06,來自老師資料夾 `承紘\9` 的照片 IMG_4104–4112,原書 p.129–144)
+68. 新增 Unit 9(單字 + 片語 92 條附音標・試題演練 14 題・綜合測驗〈動詞變化、分詞〉歷屆 9 題 + 類題 10 題・篇章結構〈常考主題：商業經濟〉歷屆 4 題 + 類題 4 題・閱讀測驗、混合題〈資訊辨意〉歷屆 3 題 + 類題 7 題)。側欄順序:Unit 8 → 特訓（二）→ Unit 9(依原書頁序)。
+69. 歷屆試題範例照抄書上解析;試題演練、類題練習的答案與解析都是 Claude 推導(標「推導」)。需要老師特別確認:篇章結構類題(Fair Trade)我排 B / A / D / C,(E) 為干擾選項;閱讀類題 2 多選給 ABC、類題 3 給 ABCF;綜合測驗類題第 10 格(researchers involved in)給 (C) involved。
+70. 閱讀類題 1 的表格改成 4 題填空(anthropology / mummies / civilization / 380,000)。歷屆 107學測改(搖籃曲)兩格拆成兩題(soothing、healing)。
+71. 照片上學生的鉛筆／原子筆筆記沒有收錄。p.145 起是 Unit 10,這次沒有收。新增專有名詞(Ximending、Goodall、Papua、Vanderbilt、Louvre、franchisee 等)到 `CONTEXT`。CACHE 更新為 `workbook-reader-v24`。尚未 commit / push。

@@ -1,0 +1,130 @@
+# Unit 9 · 04 閱讀測驗、混合題 (photos IMG_4110–4112, source pages 141–144)
+# Printed explanations copied for 歷屆範例 1–3; 類題練習 4–10 answers derived by Claude.
+# The table in 類題 1 is given in words; each blank is its own fill question.
+@section u9-reading | 閱讀測驗、混合題 | Fact vs. opinion | 學測重點：資訊辨意
+@overview 資訊辨意題要分辨 Fact（事實）與 Opinion（觀點）：Fact 通常具有數據、研究結果、觀察過後的客觀論述；Opinion 為一個人想法或意見、主觀評論或分析猜測。歷屆範例附原書解析；類題練習為本 app 推導的答案。
+
+@group 學測重點：資訊辨意
+@page 141
+= 分辨 Fact 事實與 Opinion 觀點
+Fact：通常具有數據、研究結果、觀察過後的客觀論述。
+Opinion：為一個人想法或意見、主觀評論或分析猜測。
+
+@group 歷屆試題範例
+
+@passage
+Zebrafish, named for their characteristic stripes, have been a popular test subject for researchers. Only a few centimeters in length, the fish breed easily in captivity, grow quickly, and their transparent body makes it easy to study their organs. Above all, they possess some amazing "self-healing" power. When part of their heart is removed, they can grow it back in a matter of weeks. When blinded, they can quickly regain the ability to see.
+
+Recent studies show that humans and zebrafish have the same major organs and share 70 percent of the genes. Moreover, 84 percent of human genes associated with disease find a counterpart in zebrafish. Scientists thus hope that understanding the self-healing mystery of the fish may one day allow humans to regenerate such organs as eyes, hearts, and spines.
+
+Researchers at Vanderbilt University are particularly interested in zebrafish retina regeneration. They have learned that damage of retina can cause blindness in zebrafish, yet it only takes about three to four weeks before vision is restored. The structure and cell types of zebrafish retinas are almost identical to those of humans. If the process can be replicated in humans, it may give rise to new treatments for blindness caused by retinal damage.
+
+In order to know exactly how zebrafish retina is regenerated, the team looked at the neurotransmitter gamma-aminobutyric acid (GABA), a chemical messenger in the brain that reduces the activity of neurons. They found that lowering GABA levels in zebrafish can trigger retina regeneration, while a high level of GABA concentration will suppress the regeneration process. This suggested that GABA plays an important role in the fish's ability to regain their sight.
+
+The team is beginning to test the GABA theory on mice. If that works, human trials will be next on the agenda. If the research proves successful in humans, some of the nearly 40 million blind people worldwide may one day have a tiny, striped fish to thank.
+@end
+
+Q 1 | choice | 111學測
+stem: According to the passage, which of the following is an opinion, but NOT a fact?
+A: Humans and zebrafish have 70 percent of genes in common.
+B: Zebrafish can quickly recover vision after damage to the retina.
+C: Scientists are testing if the GABA theory works on mice as it does on zebrafish.
+D: Understanding regeneration in zebrafish may allow humans to regrow their organs.
+= D
+~ 哪個選項是意見，而不是事實？對應各選項與文章中資訊，可知答案為選項 (D) 了解斑馬魚的再生或許能使人類的器官再生。
+~ 選項 (A) 人類和斑馬魚有 70% 的基因是相同的。→ 事實（第二段：最近的研究表明，人類和斑馬魚具有相同的主要器官，並且有七成相同的基因。）
+~ 選項 (B) 斑馬魚在視網膜受損後可以迅速恢復視力。→ 事實（第三段：他們已知斑馬魚視網膜受損會導致失明，但大約只需要三到四週視力就可以恢復。）
+~ 選項 (C) 科學家們正在測試 GABA 理論是否適用於老鼠，就像適用於斑馬魚一樣。→ 事實（第四～五段：這指出 GABA 在恢復魚眼視力所扮演的重要角色。該團隊開始在老鼠身上測試 GABA 理論。）
+~ 選項 (D) 了解斑馬魚的再生或許能使人類的器官再生。→ 意見（最後一段：如果這項研究在人類身上取得成功，那麼全球近 4000 萬盲人中的一些人有一天可能會感謝這條小小的條紋魚。）
+
+@page 142
+@passage
+Four millennia ago, an ancient Babylonian wrote down what is possibly the first lullaby. It is a rather threatening lullaby, in which the baby is scolded for disturbing the house god with its crying and warned of terrifying consequences. It may have got the baby to sleep, but its message is far from comforting: If he / she does not stop crying, the demon will eat him / her. This lullaby may sound more scary than sleep-inducing, yet it is true that many lullabies—including those sung today—have dark undertones.
+
+Research has shown that lullabies, when used correctly, can soothe and possibly even help to heal an infant; but it is the caretaker's voice and the rhythm and melody of the music that babies respond to, not the content of the song. Then, what is the function of the content? According to studies, some lullabies provide advice, like the Babylonian lullaby, and quite a few others offer the space to sing the unsung, say the unsayable. Lyrics to those lullabies can indeed be interpreted as a reflection of the caregiver's emotions.
+
+Researchers believe that a large part of the function of lullabies is to help a mother vocalize her worries and concerns. The mother's fear of loss especially makes sense since the infant / toddler years of life are fragile ones. Since there is a special physical bond between mother and child during this period, mothers feel they can sing to their child about their own fears and anxieties. Lullabies, therefore, serve as therapy for the mother. In addition, the songs are seemingly trying to work some magic—as if, by singing, the mother is saying, "Sadness has already touched this house; no need to come by again."
+@end
+
+Q 2 | fill | 107學測改
+stem: 請從文章中找出最適當的單詞（word）填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞（word）。
+  The author uses research reports to support the idea that lullabies can have a ______ and ______ effect.（第一格）
+= soothing
+~ 作者使用研究報告來支持搖籃曲可以產生______和______效果的論點。第二段首句提及研究搖籃曲的功效：soothe 安撫、heal 療癒。從考題句構可得知兩個答案應為形容詞，將 soothe 和 heal 做詞性轉換，答案為 soothing、healing。
+~文意 Research has shown that lullabies, when used correctly, can soothe and possibly even help to heal an infant.（研究指出，搖籃曲如果運用得宜，可以安撫，甚至可能有助於療癒嬰兒。）
+
+Q 3 | fill | 107學測改
+stem: The author uses research reports to support the idea that lullabies can have a soothing and ______ effect.（第二格）
+= healing
+~ 第二段首句 can soothe and possibly even help to heal an infant；a ______ effect 需要形容詞，將 heal 轉為 healing。
+
+@group 類題練習
+@page 142
+
+@passage
+Museums serve as gateways to history, art, and culture, offering invaluable insights into the human experience. Among the world's most iconic institutions, the British Museum in London and the Louvre in Paris stand as paragons of global heritage preservation and education. Both museums boast extraordinary collections and rich histories, but they differ significantly in their focus, visitor experience, and cultural impact. By examining their collections, accessibility, and controversies, we can better understand what makes each museum unique and vital to the world.
+
+The British Museum is renowned for its vast and diverse collection of artifacts, with over eight million objects representing two million years of human history. Its focus on archaeology and anthropology showcases treasures like the Rosetta Stone and Egyptian mummies. In contrast, the Louvre houses approximately 380,000 works, primarily centered on art and sculpture, including masterpieces such as the Mona Lisa and the Venus de Milo. While the British Museum emphasizes a global narrative of history and civilization, the Louvre predominantly highlights European artistic achievements, reflecting different cultural priorities in their collections.
+
+Accessibility further distinguishes these institutions. The British Museum offers free admission, welcoming visitors from all walks of life, while the Louvre charges an entrance fee, though it provides free entry on certain days. Despite the cost, the Louvre remains the most visited museum globally, attracting over nine million visitors annually compared to the British Museum's six million. However, both face controversies regarding artifact ownership. The British Museum has been criticized for holding items acquired during colonial times, while the Louvre has also faced scrutiny over its acquisitions, particularly during Napoleon's conquests. These debates underscore the complex ethical questions tied to preserving and showcasing humanity's shared heritage at its prime.
+@end
+
+@page 143
+Q 4 | fill | 類題 1(1)
+stem: Please fill in the table with information from the passage.
+  （原書為表格，以文字呈現）
+  Location：The British Museum — London, United Kingdom；The Louvre — Paris, France
+  Primary Focus：The British Museum — Archaeology and (1) ______；The Louvre — Art and sculpture (primarily European)
+  Collection Size：The British Museum — Over 8 million artifacts；The Louvre — Approximately (4) ______ works
+  Notable Treasures：The British Museum — Rosetta Stone, Egyptian (2) ______；The Louvre — Mona Lisa, Venus de Milo
+  Narrative Emphasis：The British Museum — Global history and human (3) ______；The Louvre — European artistic achievements
+  Admission Policy：The British Museum — Free general admission；The Louvre — Paid entry (with some free admission days)
+  Cultural Impact：The British Museum — Highlights a broad spectrum of world cultures；The Louvre — Showcases the peak of European art and heritage
+  （1）Primary Focus：Archaeology and ______
+= anthropology
+~! 第 2 段 Its focus on archaeology and anthropology showcases treasures like ...，故填 anthropology。
+
+Q 5 | fill | 類題 1(2)
+stem: （2）Notable Treasures：Rosetta Stone, Egyptian ______
+= mummies
+~! 第 2 段 showcases treasures like the Rosetta Stone and Egyptian mummies，故填 mummies。
+
+Q 6 | fill | 類題 1(3)
+stem: （3）Narrative Emphasis：Global history and human ______
+= civilization
+~! 第 2 段 the British Museum emphasizes a global narrative of history and civilization，故填 civilization。
+
+Q 7 | fill | 類題 1(4)
+stem: （4）Collection Size（The Louvre）：Approximately ______ works
+= 380,000 | 380000
+~! 第 2 段 the Louvre houses approximately 380,000 works，故填 380,000。
+
+Q 8 | multi | 類題 2
+stem: Please choose the CORRECT statements according to the passage.（多選題）
+A: The British Museum houses over eight million artifacts spanning two million years of human history.
+B: The Louvre primarily focuses on European art and sculpture, including masterpieces like the Mona Lisa.
+C: The British Museum is free to enter, while the Louvre generally charges an admission fee.
+D: The British Museum's main emphasis is on contemporary European art.
+E: The Louvre attracts fewer visitors annually than the British Museum.
+F: The controversies mentioned relate solely to modern-day art acquisitions.
+= ABC
+~! (A) 第 2 段 over eight million objects representing two million years of human history。(B) 第 2 段 the Louvre ... primarily centered on art and sculpture, including ... the Mona Lisa，且 predominantly highlights European artistic achievements。(C) 第 3 段 The British Museum offers free admission ... while the Louvre charges an entrance fee。
+~! (D) 大英博物館重點是考古與人類學、全球歷史，不是當代歐洲藝術。(E) 羅浮宮每年超過九百萬人次，多於大英博物館的六百萬。(F) 爭議涉及殖民時期與拿破崙征戰期間取得的文物，並非只關於現代藝術收購。
+
+@page 144
+Q 9 | multi | 類題 3
+stem: Please choose the issues or topics mentioned in this passage.（多選題）
+A: That some people are upset about how certain artifacts were acquired.
+B: Differences in the cultural and historical scope of their collections.
+C: Visitor statistics and admission policies.
+D: Detailed architectural blueprints of both museums' buildings.
+E: A focus on the cafeteria options and restaurant reviews within the museums.
+F: Ethical debates related to preserving humanity's shared heritage.
+= ABCF
+~! (A) 第 3 段文物取得方式的爭議（殖民時期、拿破崙征戰）。(B) 第 2 段兩館館藏的焦點與文化重點不同。(C) 第 3 段免費／收費入場與每年參觀人次。(F) 第 3 段末 complex ethical questions tied to preserving and showcasing humanity's shared heritage。
+~! (D) 建築藍圖、(E) 餐廳與評價，文中都沒有提到。
+
+Q 10 | fill | 類題 4
+stem: Which word from the passage means "the careful examination of something, which aims to find information, especially mistakes, about it"?
+= scrutiny
+~! 第 3 段 the Louvre has also faced scrutiny over its acquisitions：scrutiny 仔細檢查、審查，符合「為找出資訊（尤其是錯誤）而仔細檢視」的定義。

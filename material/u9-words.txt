@@ -1,0 +1,335 @@
+# Unit 9 · 01 單字、片語 (photos IMG_4104–4106, source pages 129–132)
+# Phonetic line: "[...]" right after "= word".
+@section u9-vocab
+@group A 學測重點單字
+
+@page 129
+= organic
+[ɔrˈgænɪk]
+a. 有機的；有機體的
+= queer
+[kwɪr]
+a. 奇怪的；古怪的
+= stiff
+[stɪf]
+a. 僵硬的；堅硬的
+= reliable
+[rɪˈlaɪəbl̩]
+a. 可靠的；可信賴的
+= tide
+[taɪd]
+n. 潮汐；潮流
+= cease
+[sis]
+vt./vi. 停止；終止
+= survey
+[sɚˈve] [ˈsɝve]
+vt./n. 調查；測量
+= capture
+[ˈkæptʃɚ]
+vt./n. 捕捉；俘獲
+= twist
+[twɪst]
+vt./vi./n. 旋轉；扭曲；（劇情）轉折
+= swear
+[swɛr]
+vt./vi. 發誓；詛咒
+= adore
+[əˈdor]
+vt. 愛慕；崇拜
+= routine
+[ruˈtin]
+n. 例行公事
+a. 例行的
+= translate
+[trænsˈlet]
+vt. 翻譯；解釋
+vi. 翻譯
+= monument
+[ˈmɑnjəmənt]
+n. 紀念碑；歷史遺跡
+= numerous
+[ˈnjumərəs]
+a. 許多的；大量的
+= fundamental
+[ˌfʌndəˈmɛntl̩]
+a. 基本的；根本的
+= assist
+[əˈsɪst]
+vt./vi. 協助
+vt. 促進
+> assist + in/with N.  協助某人在某事上
+= issue
+[ˈɪʃu]
+n. 問題；發行
+vt. 發行；核發
+= margin
+[ˈmɑrdʒɪn]
+n. 邊緣；利潤
+= convey
+[kənˈve]
+vt. 傳達；表達
+= moisture
+[ˈmɔɪstʃɚ]
+n. 水分；溼氣
+= diploma
+[dɪˈplomə]
+n. 畢業證書；文憑
+= insert
+[ɪnˈsɝt]
+vt. 插入；嵌入
+= behalf
+[bɪˈhæf]
+n. 代表；為了……的利益
+= scandal
+[ˈskændl̩]
+n. 醜聞；誹聞
+= commute
+[kəˈmjut]
+vi. 通勤
+= convict
+[kənˈvɪkt] [ˈkɑnvɪkt]
+vt. 宣判有罪
+n. 罪犯
+= blush
+[blʌʃ]
+vi./n. 臉紅；羞愧
+= realistic
+[ˌriəˈlɪstɪk]
+a. 現實的；實際的
+= estimate
+[ˈɛstəˌmet]
+vt./n. 估計；評價
+= substantial
+[səbˈstænʃəl]
+a. 實質的；大量的
+= dynamic
+[daɪˈnæmɪk]
+a. 動態的；有活力的
+= luxurious
+[lʌgˈʒʊrɪəs]
+a. 奢侈的；豪華的
+
+@page 130
+= assistant
+[əˈsɪstənt]
+n. 助手
+> personal assistant  個人助理
+* 111學測 | Jane is the best assistant I have ever had. I cannot imagine running my business without her help. | Jane 是我遇到過最好的助手。我無法想像沒有她的幫助我的辦公室會怎麼樣。
+= assistance
+[əˈsɪstəns]
+n. 協助
+> need assistance with N.  在某事上需要協助
+= react
+[rɪˈækt]
+vi. 做出反應
+> react against sth.  抗拒；反對
+> react to N.  對……有反應
+= reaction
+[rɪˈækʃən]
+n. 反應
+> reaction to N.  對……的反應
+= permit
+[pɚˈmɪt] [ˈpɝmɪt]
+vt. 允許
+n. 許可證
+> permit sb. to V./Ving  允許……做……
+> parking permit  停車許可證
+= permission
+[pɚˈmɪʃən]
+n. 允許
+> with/without permission  經過／未經許可
+= permissible
+[pɚˈmɪsəbl̩]
+a. 允許的
+> it is permissible to V.  允許做
+* 109學測 | The candy can no longer be sold because it was found to contain artificial ingredients far beyond the permissible levels. | 該糖果已不能再銷售，因為發現它含有的人工成分遠遠超出標準允許的程度。
+= appeal
+[əˈpil]
+n. 吸引力
+n./vi. 呼籲；懇求
+n. 上訴；申訴
+vi. 吸引
+> have an appeal to sb.  對某人有吸引力
+> make an appeal to sb.  向某人提出呼籲
+> appeal for assistance  呼籲協助
+> appeal to sb. for sth.  向某人求取某物
+> file an appeal  提出上訴
+> appeal to N.  對……有吸引力
+= appealing
+[əˈpilɪŋ]
+a. 吸引人的
+> be appealing to N.  對……有吸引力
++同義 attractive、charming
+= volunteer
+[ˌvɑlənˈtɪr]
+vi. 自願去……
+n. 志工
+> volunteer for N.  自願參加某事／服務
+> hospital volunteer  醫院志工
+= voluntary
+[ˈvɑlənˌtɛrɪ]
+a. 自願的；公益的
+> on a voluntary basis  以自願方式
+> voluntary work  志願工作
+= tragic
+[ˈtrædʒɪk]
+a. 悲劇性的
+> a tragic incident  悲劇性的事件
++反義 comic 喜劇的
+= tragedy
+[ˈtrædʒədɪ]
+n. 悲劇
+> end in tragedy  以悲劇收場
++反義 comedy 喜劇
+
+@page 131
+= classify
+[ˈklæsəˌfaɪ]
+vt. 分類
+> classify A into B  將 A 分類為 B
+= classification
+[ˌklæsəfəˈkeʃən]
+n. 分類；類別
+> make a classification of ...  對……進行分類
+= endanger
+[ɪnˈdendʒɚ]
+vt. 危害
+> endanger the life  危害生命
+= endangered
+[ɪnˈdendʒɚd]
+a. 瀕臨絕種的
+> endangered species  瀕臨絕種的物種
+= analyze
+[ˈænl̩ˌaɪz]
+vt. 分析；研究
+> analyze A for B  分析 A 以尋找 B
+= analyst
+[ˈænl̩ɪst]
+n. 分析師；研究員
+> data analyst  數據分析師
+= analysis
+[əˈnæləsɪs]
+n. 分析；解析
+> conduct an analysis of N.  對某事進行分析
+= analytical
+[ˌænl̩ˈɪtɪkl̩]
+a. 分析的
+> analytical skills  分析能力
+= relax
+[rɪˈlæks]
+vt.（使）放鬆
+> get sb. to relax  讓某人放鬆
+= relaxation
+[ˌrilæksˈeʃən]
+n. 放鬆
+> mental relaxation  精神放鬆
+= publish
+[ˈpʌblɪʃ]
+vt./vi. 出版；發行
+vt. 公布；發表
+> be published by ...  由……出版
+> publish A in B  在 B 中發表 A
+> publish A as B  以 B 的形式發表 A
++同義 announce、release
+= publication
+[ˌpʌblɪˈkeʃən]
+n. 出版；發行；出版物；刊物
+= phenomenon
+[fəˈnɑməˌnɑn]
+n. 現象
+> rare phenomenon  罕見的現象
+> social phenomenon  社會現象
+= phenomenal
+[fəˈnɑmənl̩]
+a. 非凡的；傑出的
+> be phenomenal at/in  在……方面表現非凡
+= apology
+[əˈpɑlədʒɪ]
+n. 道歉；認錯
+> owe sb. an apology  欠某人一個道歉
+= apologize
+[əˈpɑləˌdʒaɪz]
+vi. 道歉；認錯
+> apologize for N./Ving  為某事道歉
+> apologize to sb.  向某人道歉
+= sculpt
+[skʌlpt]
+vt./vi. 雕刻；塑造
+> sculpt sth. out of/from ...  用……材料雕刻
+> sculpt sth. into ...  將某物雕刻成……
+= sculptor
+[ˈskʌlptɚ]
+n. 雕塑家；雕刻家
+= sculpture
+[ˈskʌlptʃɚ]
+n. 雕塑；雕刻品
+* 106學測 | With its continuous 3 km stretch of golden sand, the beach attracts artists around the world each summer to create amazing sand sculptures. | 海灘擁有綿延 3 公里的金色沙灘，每年夏天都會吸引世界各地的藝術家用細軟的沙子創作令人驚嘆的雕塑。
+
+@page 132
+= passion
+[ˈpæʃən]
+n. 熱情；激情
+= passionate
+[ˈpæʃənɪt]
+a. 熱情的；強烈的
+> passionate about N./Ving  對……充滿熱情
+> passionate desire  強烈的渴望
+= pirate
+[ˈpaɪrət]
+n. 海盜；盜版者
+vt. 盜版；掠奪
+= pirated
+[ˈpaɪrətɪd]
+a. 盜版的
+> pirated edition  翻印版本
+= piracy
+[ˈpaɪrəsɪ]
+n. 盜版行為
+
+@group B 學測重點片語
+@page 132
+= from head to toe
+從頭到腳
+= get off ...
+出發；離開；下交通工具
+= get on ...
+搭乘（交通工具）
+= get over ...
+從（疾病／壞事）恢復過來
+= get away with ...
+做錯事而不受責罰
+= get rid of ...
+擺脫
+= give away ...
+捐贈……；洩漏……（＝leak）
+= give in
+屈服（＋to N）；倒塌（＝collapse）
+= give off ...
+散發（＝emit）
+= give up V-ing
+放棄（＝quit）
+= give way to N.
+被……取代
+= go after ...
+追求（＝pursue）
+= going forward
+（商務活動中）未來
+= go off
+爆炸；響起
+= go through ...
+經歷；仔細審查
+= go to great lengths to V.
+竭盡全力去……
+= hand out ...
+分發（＝distribute）
+= hang on (to N.)
+緊抓著；堅持
+= hang out with ...
+與……外頭鬼混
+= hang up
+掛斷；懸掛
+= happen to V.
+碰巧……
+= have a way of ...
+總是……；常常……

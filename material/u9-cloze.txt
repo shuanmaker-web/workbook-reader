@@ -1,0 +1,270 @@
+# Unit 9 · 02 綜合測驗 (photos IMG_4107–4109, source pages 134–138)
+# Printed explanations copied for 歷屆範例 1–9; 類題練習 10–19 answers derived by Claude.
+@section u9-cloze | 綜合測驗 | Verb forms & participles | 學測重點：動詞變化、分詞
+@overview 動詞變化與分詞題：先找出句子的真正動詞（V）以及是否有連接詞；若沒有連接詞，就依語意與句構把另一個動詞變成動狀詞（動名詞 Ving、現在分詞 Ving、過去分詞 Vpp、不定詞 to V），再判斷主動或被動。歷屆範例附原書解析；類題練習為本 app 推導的答案。
+
+@group 學測重點：動詞變化、分詞
+@page 134
+= 判斷句子的真正動詞
+1. 判斷句子時，要先找出句子的真正動詞（V）以及是否有連接詞。
+2. 若沒有連接詞，則須依語意和句子結構將另一個動詞衍生變化成帶有動作狀態的詞（動狀詞），像是動名詞 Ving、現在分詞 Ving、過去分詞 Vpp、不定詞 to V。
+= 觀念釐清：什麼是動詞？
+動詞（實際占據動詞位置）：V原、Vs、V過
+動狀詞（由動詞衍生帶有動作狀態的詞，但不占據動詞位置）：Ving（動名詞／現在分詞）、Vpp（過去分詞）、to V（不定詞）
+= 動詞結構：常見的結構分析（特別注意真正動詞位置）
+① S + V..., Ving/Vpp... 或 Ving/Vpp..., S + V...（純粹分詞構句）
+② S, Ving/Vpp..., V...（用分詞補充說明前方主詞，主動詞在後方）
+③ To V..., S + V...（表目的）
+④ Ving/To V... + V...（動名詞／不定詞作主詞）
+⑤ V原 + 連接詞 + S + V...（祈使句）
+= 動名詞／不定詞為主詞
+Ving/To V ... + Vs：Ving/To V 當主詞視為第三人稱單數
++例 Drinking too much coffee affects sleep quality. | 喝太多咖啡會影響睡眠品質。
++例 To see is to believe. | 眼見為真。
+= 不定詞放句首（表目的）
+To V. ..., S. + V
++例 To catch the bus, Joe left home early today. | 為了趕上公車，Joe 今天很早就出門了。
+= 分詞構句（省略的主詞需一致）
+(Not) Ving / Vpp, S. + V ／ S. + V, (not) Ving / Vpp
++例 Not knowing the answer, Jack remains silent. | 不知道答案時，Jack 保持沉默。
++例 Exhausted from work, I fell asleep on the sofa. | 工作太累了，我倒在沙發上睡著了。
++例 The girl fell asleep, holding her doll tightly. | 女孩緊緊抱著娃娃睡著了。
+= 注意事項
+① 分詞構句的否定，將否定詞擺在分詞前方，即：Not + Ving/Vpp..., S + V...
+② 完成式分詞構句：(Not) Having + Vpp., S + V.
+③ be + Adj. 的分詞構句：(Being) + Adj., S + V.
+= 分詞做形容詞：Ving/Vpp + N（前位修飾）
+將分詞置於前方，修飾後方名詞。Ving（表主動、進行、令人感到…的）／Vpp（表被動、完成、人感到…的）+ N
++例 To our amazement, the survey revealed a surprising result. | 令我們驚訝的是，調查揭露了令人意外的結果。
++例 She struggled with a forbidden secret that she had wanted to bury forever. | 她為一個想永遠埋藏的禁忌祕密所苦。
+@page 135
+= 分詞做形容詞：N + Ving/Vpp（後位修飾）
+將分詞置於後方，修飾前方名詞。N + Ving（表主動、進行、令人感到…的）／Vpp（表被動、完成、人感到…的）
++例 Who is the man sitting next to Lisa? / Cars parked here will be towed. | 後位修飾
+= 分詞片語
+即是後位修飾的形容詞，由關係子句簡化而來：(1) 省略作主詞的關代　(2) 將動詞改為分詞（主動 Ving／被動 Vpp）
++例 Who is the man (that is) sitting next to Lisa? / Cars (which are) parked here will be towed. | 由關係子句簡化
+= 動狀詞做補語：感官動詞
+see, watch, look at, hear, listen to, feel, smell, notice
+主動：感官動詞 + O. + V原 / Ving　被動：感官動詞 + O. + Vpp
+= 動狀詞做補語：使役動詞
+make, have, let
+主動：使役動詞 + O. + V原　被動：make / have + O. + Vpp、let + O. + be Vpp
+= 動狀詞做補語：使之處於……狀態
+find、keep、leave
+主動：find / keep / leave + O. + Ving　被動：find / keep / leave + O. + Vpp
+= 動狀詞做補語：附帶、伴隨
+with
+主動：with + O. + Ving　被動：with + O. + Vpp
+= 動狀詞做補語：意志動詞（要求、命令、建議、堅持）
+require、request、demand、order、command、suggest、recommend、propose、insist、persist
+主動：S. + 意志動詞 + that + S. + (should) V原　被動：S. + 意志動詞 + that + S. + (should) be Vpp
+= 動狀詞做補語：come、go、stand、sit、lie（躺）
+主動：come / go / stand / sit / lie + Ving　被動：come / go / stand / sit / lie + Vpp
+
+@group 歷屆試題範例
+@page 135
+
+Q 1 | choice | 110學測
+stem: ______ already shrunk by 85% to a mere 0.5 square kilometers, Papua's glaciers will completely disappear within a decade, researchers have predicted.
+A: Have
+B: Had
+C: Having
+D: Having been
+= C
+~ 本題考「分詞構句」與「主被動語態」的判斷。因句子缺乏連接詞，故應將動詞改為分詞構句，文意為冰川已經縮小 85%，且縮小為主動，故使用完成式的分詞構句主動語態寫法 Having + Vpp...，故答案為選項 (C) Having。
+~文意 研究人員預測，巴布亞冰川已經縮小 85%，只剩下 0.5 平方公里，將在十年內完全消失。
+
+Q 2 | choice | 110指考
+stem: The key to a healthy lifestyle is to keep our stress level ______.
+A: balanced
+B: balancing
+C: balances
+D: to balance
+= A
+~ 此句為 keep + 受詞（stress level）+ 受詞補語（balance）用法。受詞補語可為現在分詞 Ving（主動）、過去分詞 Vpp（被動）、形容詞；依文意，壓力程度是被平衡的，故答案為選項 (A) balanced。
+~文意 健康生活方式的關鍵是保持壓力程度平衡。
+
+@page 136
+Q 3 | choice | 110學測
+stem: In 2016, the city council decided to put its 85,000 pigeon population on a birth control pill to block the formation of eggs in birds. Starting from April 2017, the pills were placed in 40 bird feeders ______ throughout the city.
+A: installing
+B: installed
+C: to install
+D: having installed
+= B
+~ 空格句是「分詞片語」，將句子還原為 40 bird feeders which/that were installed throughout the city，後方動作（install）為被動，將關代與 be 動詞省略，保留過去分詞 installed，故答案為選項 (B) installed。
+~文意 2016 年，市議會決定對其 85,000 隻鴿子投放避孕藥，以阻止鳥類產卵。從 2017 年 4 月開始，這些藥丸被放在 40 個設置在整個城市的鳥類餵食器中。
+
+Q 4 | choice | 108學測
+stem: Ancient cultures celebrated New Year's Day on or around April 1, which roughly coincides with the beginning of spring. In 1582, Pope Gregory XIII ordered a new calendar, which called for New Year's Day to be celebrated on January 1. However, many people, either refusing to accept the new date or not having heard about it, ______ to celebrate New Year's Day on April 1.
+A: continue
+B: continuing
+C: to continue
+D: continued
+= D
+~ 空格句中由 either ... or 連接兩個分詞 refusing 與 not having heard，可判斷空格為本句的真正動詞；依文意時態為過去式，故答案為選項 (D) continued。
+~文意 古代文化在 4 月 1 日或前後慶祝元旦，大致與春天的開始一致。1582 年，教宗 Gregory 十三世下令訂定新曆，要求在 1 月 1 日慶祝元旦。然而，許多人不是拒絕接受這個新日期，就是根本沒有聽說過，繼續在 4 月 1 日慶祝元旦。
+
+Q 5 | choice | 107學測
+stem: Since its founding in 1998, Matter of Trust, a nonprofit organization, has collected donations of human hair and animal fur to clean up after the thousands of oil spills that happen each year. The hair and fur are made into mats and brooms and sent to ______ waters to absorb the oil.
+A: pollute
+B: polluting
+C: polluted
+D: pollution
+= C
+~ 從句子結構可判斷空格應為形容詞，修飾後方名詞 waters；依文意，水域是被汙染的，故答案為選項 (C) polluted（過去分詞做形容詞）。
+~文意 從 1998 年成立以來，非營利組織 Matter of Trust 就收集了人類頭髮和動物毛皮的捐贈，用於清理每年發生的數千起石油洩漏事件。頭髮和毛皮被製成墊子和掃帚，然後送到被汙染的水域吸收油。
+
+Q 6 | choice | 104學測
+stem: In places like India, the peacock is considered lucky because the great many "eyes" on its feathers are said to alert it to ______ evil.
+A: approach
+B: approaching
+C: approached
+D: be approaching
+= B
+~ 從句子結構可判斷空格應為形容詞，修飾後方名詞 evil；依文意，邪靈（evil）是主動靠近的，故答案為選項 (B) approaching（現在分詞當形容詞）。
+~文意 在印度等地，孔雀被認為是幸運的，因為據說孔雀羽毛上的許多「眼睛」，能警告它靠近中的邪靈。
+
+@page 137
+Q 7 | choice | 104學測
+stem: Tree products have been an important part of diets for thousands of years, from early humans ______ fruits and nuts to the first cultivation of important trees, such as mango and apple.
+A: to gather
+B: gather
+C: gathered
+D: gathering
+= D
+~ 此句真正動詞為 have been，選項 gather 應改為動狀詞；依文意，人類是主動採集水果，故答案為選項 (D) gathering。
+~文意 數千年來，樹木產品一直是飲食的重要組成部分，從早期人類採集水果和堅果到首次種植重要樹木，如芒果和蘋果。
+
+Q 8 | choice | 102學測
+stem: The IQ is the ratio of "mental age" to chronological age times 100, with 100 ______ the average.
+A: is
+B: are
+C: been
+D: being
+= D
+~ 空格句為 with + O. + Ving 用法，be 得改為現在分詞，故答案為選項 (D) being。
+~文意 智商是「心理年齡」與實際年齡的比率乘以 100，其中 100 為平均值。
+
+Q 9 | choice | 102學測
+stem: The U.S. Postal Service has been struggling financially for some time. It plans to stop delivering mail on Saturdays, ______ Aug.
+A: starts
+B: started
+C: starting
+D: to start
+= C
+~ 還原句子判斷動詞狀態：It plans to stop delivering mail on Saturdays, which starts Aug.；試題句中，省略了還原句的關代 which，故動詞 starts 要變化成現在分詞，故答案為選項 (C) starting。
+~文意 美國郵政局陷入財務困境一段時間了。該公司計劃從八月開始停止週六投遞郵件。
+
+@group 類題練習 ①
+@page 137
+
+@passage
+Ximending, located in Taipei, boasts a rich history dating back to the Japanese colonial period. Originally [[10]] as a residential area for Japanese immigrants, it later transformed into a bustling commercial and entertainment district. Over the years, Ximending has evolved into a cultural hub, attracting locals and tourists alike with its vibrant atmosphere and diverse offerings.
+
+Throughout its history, Ximending has witnessed numerous transformations, from its early days as an area [[11]] cultural events to its present-day status as a mecca for shopping, dining, and entertainment. Its iconic red-brick buildings, narrow alleys, and bustling streets tell the story of its past, [[12]] modern amenities and attractions cater to the needs and interests of modern visitors.
+
+Today, Ximending continues to thrive as a vibrant and dynamic destination, with tradition and modernity [[13]] side by side. In any case, Ximending is unlikely to disappoint [[14]] its historic landmarks, local delicacies, and places for retail therapy. Ximending will always remain an integral part of Taipei's cultural landscape, offering a glimpse into the city's past while embracing the spirit of innovation and change.
+@end
+
+Q 10 | choice | 類題 1
+stem: （第 1 格）
+A: develop
+B: developing
+C: developed
+D: to develop
+= C
+~! 句子的真正動詞是 transformed，空格前沒有連接詞，故用分詞構句；西門町是「被開發」為日本移民的住宅區，被動用過去分詞，故選 (C) developed。
+
+Q 11 | choice | 類題 2
+stem: （第 2 格）
+A: allergic to
+B: dedicated to
+C: unique to
+D: vulnerable to
+= B
+~! 西門町早期是一個「專門用於」文化活動的地區。an area (which was) dedicated to N. 致力於、專用於……（過去分詞片語後位修飾 area）。(A) 對……過敏 (C) ……獨有的 (D) 易受……傷害的。
+
+Q 12 | choice | 類題 3
+stem: （第 3 格）
+A: while
+B: when
+C: only if
+D: as if
+= A
+~! 空格前後是兩個完整子句（紅磚建築訴說過去；現代設施滿足現代遊客），需要連接詞，且兩者為對比關係，故選 (A) while「而；然而」。
+
+Q 13 | choice | 類題 4
+stem: （第 4 格）
+A: exist
+B: existing
+C: existed
+D: to exist
+= B
+~! with + O. + Ving 表附帶、伴隨的主動狀態：傳統與現代「並存」，故選 (B) existing。
+
+Q 14 | choice | 類題 5
+stem: （第 5 格）
+A: no less than
+B: with an eye to
+C: as well as
+D: when it comes to
+= D
+~! 「說到」它的歷史地標、在地美食和購物場所，西門町不太可能讓人失望，故選 (D) when it comes to。(A) 不少於 (B) 著眼於 (C) 以及。
+
+@group 類題練習 ②
+@page 138
+
+@passage
+Jane Goodall, a renowned primatologist, has made significant contributions through her groundbreaking research on chimpanzees. Her pioneering studies, conducted in Tanzania, [[15]] light on the complex social behaviors and cognitive abilities of chimpanzees. Goodall's discoveries challenge traditional views of animal intelligence and communication, hence [[16]] the way for further research in the field.
+
+Despite her many contributions, Goodall's work has not been without [[17]]. Some argue that her close interactions with chimpanzees may have influenced their behavior and compromised the validity of her findings. [[18]], her study subjects may have picked up human-like behavior from her, not from their parents or their genes. Moreover, Goodall's advocacy for animal rights and environmental conservation has raised concerns about researchers [[19]] in shaping public opinion and policy.
+
+Nevertheless, despite the debate surrounding her work, Goodall has left an indelible mark on the field of primatology and the broader scientific community through her dedication and passion.
+@end
+
+Q 15 | choice | 類題 6
+stem: （第 6 格）
+A: shedding
+B: shed
+C: were shed
+D: being shed
+= B
+~! 主詞 Her pioneering studies 後的 conducted in Tanzania 是分詞片語，句子還缺真正動詞；shed light on 闡明，研究主動闡明，故選 (B) shed（現在式）。
+
+Q 16 | choice | 類題 7
+stem: （第 7 格）
+A: paving
+B: pave
+C: were paved
+D: being paved
+= A
+~! 前句已有真正動詞 challenge，hence 後接分詞表結果；pave the way for 為……鋪路，為主動，故選 (A) paving。
+
+Q 17 | choice | 類題 8
+stem: （第 8 格）
+A: diversity
+B: persuasion
+C: proponent
+D: controversy
+= D
+~! 下文說有人認為她的研究影響了黑猩猩的行為、損及研究效度，可知她的研究並非沒有「爭議」，not without controversy，故選 (D)。(A) 多樣性 (B) 說服 (C) 支持者。
+
+Q 18 | choice | 類題 9
+stem: （第 9 格）
+A: Instead
+B: That is
+C: And yet
+D: Nevertheless
+= B
+~! 空格後的句子進一步解釋前句「她的互動可能影響了黑猩猩的行為」：牠們可能是從她身上學到類人行為，故選 (B) That is「也就是說」。
+
+Q 19 | choice | 類題 10
+stem: （第 10 格）
+A: to involve
+B: involving
+C: involved
+D: are involved
+= C
+~! researchers (who are) involved in shaping public opinion，be involved in 參與……，省略關代與 be 動詞後保留過去分詞，故選 (C) involved。

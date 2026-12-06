@@ -1,0 +1,109 @@
+# Unit 9 · 01 單字、片語 · 試題演練 (photo IMG_4106, source pages 132–133)
+# No answer key photographed for this page; answers derived from context by Claude.
+@section u9-drill | 試題演練 | Vocabulary practice | 1–14
+@overview 先做文意字彙與詞類變化（看首尾字母拼出單字，必要時變化詞類）、單字配合題，最後是學測詞彙題。本段答案皆為本 app 依語意推導，書中沒有印出解答。
+
+@group 文意字彙與詞類變化（依首尾字母填入單字）
+
+Q 1 | fill | 試題演練
+stem: After a car accident on the highway, someone called 911 and paramedics arrived promptly to a______t the injured drivers and passengers.
+= assist
+~! 高速公路車禍後，有人打了 911，醫護人員迅速趕到「協助」受傷的駕駛和乘客。to + 原形動詞，故填 assist。
+
+Q 2 | fill | 試題演練
+stem: The athlete was banned from competition after a doping s______l revealed his use of illegal performance-enhancing drugs.
+= scandal
+~! 一樁禁藥「醜聞」揭露他使用非法提升表現的藥物後，這名運動員被禁賽。a doping + 單數名詞，故填 scandal。
+
+Q 3 | fill | 試題演練
+stem: Jennifer is very p______te about running, and she can be seen outside in all weathers, training for the marathon she plans to run soon.
+= passionate
+~! Jennifer 對跑步非常「熱衷」，無論什麼天氣都能看到她在外面為馬拉松練習。be passionate about N. 對……充滿熱情。
+
+Q 4 | fill | 試題演練
+stem: Before every flight, pilots and crew members conduct a thorough pre-departure inspection as part of their regular r______ne.
+= routine
+~! 每次飛行前，機師和機組員都會進行徹底的起飛前檢查，這是他們「例行公事」的一部分。their regular + 名詞，故填 routine。
+
+@group 單字配合題
+@bank
+A: convey
+B: captured
+C: behalf
+D: convicted
+E: appeal
+F: fundamental
+G: permission
+H: tragic
+
+Q 5 | bank | 試題演練
+stem: This influencer makes short videos and creative visuals to ______ her personal brand message effectively to her audience.
+= A
+~! 這位網紅製作短影音和創意圖像，把個人品牌訊息有效「傳達」給觀眾。to + 原形動詞，convey A to B 把 A 傳達給 B。
+
+Q 6 | bank | 試題演練
+stem: There are several ______ laws of physics that everyone should learn, such as Newton's three Laws of Motions and Einstein's Theory of Relativity.
+= F
+~! 有幾條每個人都該學的「基本」物理定律，例如牛頓三大運動定律和愛因斯坦的相對論。形容詞修飾 laws，fundamental 基本的。
+
+Q 7 | bank | 試題演練
+stem: The attorney has submitted the required legal documents on ______ of her client, ensuring the case is progressing smoothly.
+= C
+~! 律師已「代表」她的委託人提交了必要的法律文件。on behalf of sb. 代表某人。
+
+Q 8 | bank | 試題演練
+stem: During the expedition, the team of explorers ______ a stunning image of a rare animal which had not been seen in the wild for decades.
+= B
+~! 探險期間，探險隊「捕捉到」一張數十年未在野外出現的稀有動物的驚人影像。句子需要過去式動詞，capture an image 拍下影像。
+
+Q 9 | bank | 試題演練
+stem: The company has applied to the local authorities for ______ to construct a new office building on the land adjacent to its old one.
+= G
+~! 公司已向地方政府申請「許可」，要在舊辦公大樓旁的土地上興建新大樓。apply for permission to V. 申請許可做……。
+
+@group 學測詞彙題
+
+Q 10 | choice | 學測詞彙題
+stem: The Department of Education is conducting a nationwide ______ to determine whether rural schools have adequate resources to support technology-based learning programs.
+A: permit
+B: margin
+C: survey
+D: diploma
+= C
+~! 教育部正在進行全國性「調查」，以確定偏鄉學校是否有足夠資源支持科技學習課程。conduct a survey 進行調查。(A) 許可證 (B) 邊緣；利潤 (C) 調查 (D) 文憑。
+
+Q 11 | choice | 學測詞彙題
+stem: Dumping industrial waste into the river will undoubtedly ______ the aquatic ecosystem and could result in long-term damage due to pollution of the water.
+A: endanger
+B: publish
+C: volunteer
+D: translate
+= A
+~! 把工業廢棄物倒進河裡無疑會「危害」水中生態系，並可能因水汙染造成長期損害。(A) 危害 (B) 出版 (C) 自願 (D) 翻譯。
+
+Q 12 | choice | 學測詞彙題
+stem: This new GPS device proved to be ______ during a recent rescue mission, as it accurately guided the team through a dense forest.
+A: queer
+B: reliable
+C: dynamic
+D: luxurious
+= B
+~! 這台新的 GPS 裝置在最近的救援任務中證明是「可靠的」，因為它準確引導隊伍穿越茂密森林。(A) 古怪的 (B) 可靠的 (C) 有活力的 (D) 奢侈的。
+
+Q 13 | choice | 學測詞彙題
+stem: It is not ______ to expect every witness to tell the truth in court even though they are under oath.
+A: substantial
+B: realistic
+C: numerous
+D: appealing
+= B
+~! 即使證人都已宣誓，期待每位證人都在法庭上說實話也是不「切實際」的。(A) 大量的 (B) 現實的；實際的 (C) 許多的 (D) 吸引人的。
+
+Q 14 | choice | 學測詞彙題
+stem: Using electronic devices during exams is usually not ______ unless explicitly approved by the invigilator.
+A: twisted
+B: sworn
+C: blushed
+D: permitted
+= D
+~! 考試時使用電子裝置通常是不「被允許」的，除非監考人員明確同意。be permitted 被允許。(A) 扭曲 (B) 發誓 (C) 臉紅 (D) 允許。
