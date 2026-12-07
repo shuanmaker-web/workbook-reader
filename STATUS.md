@@ -105,3 +105,10 @@
 69. 歷屆試題範例照抄書上解析;試題演練、類題練習的答案與解析都是 Claude 推導(標「推導」)。需要老師特別確認:篇章結構類題(Fair Trade)我排 B / A / D / C,(E) 為干擾選項;閱讀類題 2 多選給 ABC、類題 3 給 ABCF;綜合測驗類題第 10 格(researchers involved in)給 (C) involved。
 70. 閱讀類題 1 的表格改成 4 題填空(anthropology / mummies / civilization / 380,000)。歷屆 107學測改(搖籃曲)兩格拆成兩題(soothing、healing)。
 71. 照片上學生的鉛筆／原子筆筆記沒有收錄。p.145 起是 Unit 10,這次沒有收。新增專有名詞(Ximending、Goodall、Papua、Vanderbilt、Louvre、franchisee 等)到 `CONTEXT`。CACHE 更新為 `workbook-reader-v24`。尚未 commit / push。
+
+## Beat the GSAT Unit 16–18(2026-12-07,來自老師拍的課本 p.130–153)
+72. 新增 Beat the GSAT Unit 16、17、18(`material/gsat-16.txt`–`gsat-18.txt`),結構同 Unit 8–15,共 83 題。Unit 16:跨文化溝通、環保時尚、Douglas Tompkins、智慧刺青 DuoSkin、流行歌和弦研究。Unit 17:愛因斯坦冰箱、網路對大腦的影響、tDCS 經顱直流電刺激、臺灣黑熊、血型飲食法。Unit 18:藝術與娛樂、各國學校生活、聖母峰垃圾、BTS 的社群媒體策略、Etches 海龍化石。
+73. **書中沒有附解答,全部答案與解析是 Claude 推導**(標「推導」)。需要特別確認:Unit 16 第 24 題多選(我給 AD;E「Therapies for sadness」文中只說聽音樂可能讓心情變好,沒有討論療法,所以沒選);Unit 17 第 27 題表格填空(a. exercise、b. meat、c. dairy;表格把 A 型寫成 moderate、B 型寫成 light,和原文 gentle / moderate 對不上,但不影響填空);Unit 18 第 27 題(地質年代表,我給「最早的鳥類與恐龍」,填 birds 或 dinosaurs 也算對)。
+74. 原書誤印照抄並在解析註明:Unit 17 第 24 題 D'Amano(應為 D'Adamo);Unit 18 第 26 題 Thalassodraco etches(內文為 etchesi)。
+75. 圖片題用文字描述:Unit 17 第 21 題(山豬／魚／堅果／螞蟻)、第 26 題(四種減重計畫照片)、第 27 題(血型飲食表格);Unit 18 第 25 題(四種海洋生物圖)、第 27 題(地質年代表)。照片上沒有學生筆跡。
+76. 新專有名詞(Tompkins、Esprit、DuoSkin、Szilard、Will Broadway、tDCS、Foc.us、Yushan、D'Adamo、Zuckertüte、randoseru、Hillary、Tenzing Norgay、BTS 成員、AfreecaTV、Etches、Thalassodraco etchesi、Dorset 等)已加進 `CONTEXT`;已用 ECDICT 重新產生 data.js 與 dictionary.js。CACHE 更新為 `workbook-reader-v25`。

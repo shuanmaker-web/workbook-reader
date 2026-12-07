@@ -1,0 +1,271 @@
+# Beat the GSAT · Unit 17 (book p.138–145) — photographed by the teacher.
+# No printed answer key: all answers and analyses derived by Claude (~!). Student marks are NOT transcribed.
+# Sub-items of a question (27a, 27b …) are separate Q numbers whose src is "27a" etc.
+@section gsat-17 | Unit 17 | Unit 17 | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
+@overview Beat the GSAT Unit 17。一、綜合測驗（1–5）；二、文意選填（6–15）；三、篇章結構（16–19）；四、閱讀測驗（20–23）；五、混合題（24–27）。書中沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、綜合測驗
+
+@passage
+Albert Einstein was a genius who had the ability to see how technology could benefit society. These days, we use technology for amusement and stimulation. But technology also has the power to elevate the way we think, [[1]] transform things like transportation, communication, and food. One day, Einstein and his former student, Leo Szilard, heard about a German family who had died [[2]] a faulty refrigerator accidentally released harmful gases. Always hopeful of creating a better future, Einstein and his student invented a refrigerator without moving parts that needed no electricity and maintained a constant pressure, [[3]] the risk of harmful gases. The refrigerator just required a way to heat liquid. This idea of using heat to create cold may sound strange to some, but Einstein was able to understand things in ways that few could—another example of the man's brilliantly analytical mind.
+
+In recent years, a number of people have [[4]] bringing Einstein's refrigerator back, because its environmentally-friendly nature could help to prolong our planet's lifespan. In fact, it has already contributed to the promise of a brighter future. In 2016, inventor Will Broadway won an award for creating a device [[5]] Einstein's technology. It refrigerates vaccines (drugs which stop people from catching diseases) and will be particularly important in poorer countries that have a lack of electrical supplies.
+@end
+
+Q 1 | choice | Unit 17
+stem: （第 1 格）
+A: as well as
+B: out of
+C: in case of
+D: due to
+= A
+~! 科技能提升我們思考的方式，「也能」改變交通、通訊、食物等事物；as well as 連接兩個並列的原形動詞 elevate 與 transform。out of、in case of、due to 是介系詞片語，後面不接原形動詞。
+
+Q 2 | choice | Unit 17
+stem: （第 2 格）
+A: what
+B: when
+C: where
+D: how
+= B
+~! 一個德國家庭「在」一台故障冰箱意外釋放有害氣體「時」喪命；空格後是完整子句，表時間用連接詞 when。
+
+Q 3 | choice | Unit 17
+stem: （第 3 格）
+A: to eliminating
+B: who eliminated
+C: eliminating
+D: eliminated
+= C
+~! 分詞構句：這台冰箱不需電力、維持恆定壓力，「因而消除了」有害氣體的風險；主動意義用現在分詞 eliminating。(B) who 指人，不能修飾冰箱或前面整件事；(D) 過去分詞表被動，不合。
+
+Q 4 | choice | Unit 17
+stem: （第 4 格）
+A: oppressed
+B: processed
+C: opposed
+D: proposed
+= D
+~! propose + V-ing 提議做…；近年有不少人「提議」讓愛因斯坦的冰箱重新問世，理由是它對環境友善。(C) opposed 反對，與後面 because 說的好處矛盾；oppressed 壓迫、processed 加工，皆不合。
+
+Q 5 | choice | Unit 17
+stem: （第 5 格）
+A: composed of
+B: resulting in
+C: fighting against
+D: based on
+= D
+~! a device based on Einstein's technology 一個「以」愛因斯坦的技術「為基礎」的裝置；based on 為省略 which is 的分詞片語。composed of 由…組成、resulting in 導致、fighting against 對抗，皆不合語意。
+
+@group 二、文意選填
+@bank
+A: recall
+B: wondered
+C: boost
+D: caution
+E: conducted
+F: excessive
+G: span
+H: addiction
+I: indispensable
+J: enormous
+
+@passage
+The Internet has revolutionized the way we communicate, and it has made it extraordinarily easy for people to find and share information. In fact, it has become so [[6]] that many of our daily work tasks couldn't be completed without it. Furthermore, it supplies a(n) [[7]] amount of entertainment. But have you ever [[8]] if your Internet usage affects you positively or negatively?
+
+As we age, the brain's capabilities gradually decline. Scientists have [[9]] studies on the effects of the Internet on older brains. They found that Internet use provides a(n) [[10]] to brain activity. Browsing the Internet could be one way for older people to exercise their brains so they remain functional later in life. In another study, researchers found that using social media can improve our working memory, which enables us to [[11]] and use information.
+
+Although the Internet does provide some beneficial effects, scientists still [[12]] that not all Internet use is helpful. The same study on social media found that it can also weaken working memory by reducing attention [[13]] and making it harder for us to concentrate. Another study found that [[14]] use of the Internet diminishes our ability to filter out useless information and can make it difficult to develop traditional social skills.
+
+The Internet can be a fantastic tool, but it can also be an unhealthy [[15]]. It's great in moderation, but dangerous when overused.
+@end
+
+Q 6 | bank | Unit 17
+stem: （第 6 格）
+= I
+~! so + adj. + that …；網路變得如此「不可或缺」，以致於許多日常工作沒有它就無法完成，故選 indispensable。
+
+Q 7 | bank | Unit 17
+stem: （第 7 格）
+= J
+~! a(n) ___ amount of entertainment：an enormous amount of 大量的…；冠詞 a(n) 提示母音開頭，enormous 正好符合。
+
+Q 8 | bank | Unit 17
+stem: （第 8 格）
+= B
+~! have you ever ___ if …：現在完成式接過去分詞；你是否曾「想過」網路對你的影響是正面還是負面，wonder if 想知道是否…。
+
+Q 9 | bank | Unit 17
+stem: （第 9 格）
+= E
+~! Scientists have ___ studies：conduct a study 進行研究，現在完成式用過去分詞 conducted。
+
+Q 10 | bank | Unit 17
+stem: （第 10 格）
+= C
+~! provides a(n) ___ to brain activity：冠詞後接名詞；網路使用能「提升」腦部活動，a boost to 對…的提升。後句說上網能讓年長者鍛鍊大腦。
+
+Q 11 | bank | Unit 17
+stem: （第 11 格）
+= A
+~! enables us to ___ and use information：to 後接原形動詞；工作記憶讓我們能「回想」並使用資訊，recall。
+
+Q 12 | bank | Unit 17
+stem: （第 12 格）
+= D
+~! scientists still ___ that …：主詞後接動詞；Although 帶出轉折，科學家仍「提醒、告誡」並非所有網路使用都有益，caution that …。
+
+Q 13 | bank | Unit 17
+stem: （第 13 格）
+= G
+~! attention span 注意力持續的時間；縮短注意力時間，使我們更難專心。
+
+Q 14 | bank | Unit 17
+stem: （第 14 格）
+= F
+~! ___ use of the Internet：名詞前放形容詞；「過度」使用網路會削弱過濾無用資訊的能力，呼應末段 dangerous when overused，故選 excessive。
+
+Q 15 | bank | Unit 17
+stem: （第 15 格）
+= H
+~! an unhealthy ___：形容詞後接名詞；網路可以是很棒的工具，也可能成為不健康的「癮」，addiction；後句 dangerous when overused 呼應。
+
+@group 三、篇章結構
+@bank
+A: Our brains send electric signals along cells called neurons.
+B: Some researchers suggest that tDCS can reduce physical pain and treat conditions such as depression and anxiety.
+C: Using tDCS to boost brain function raises ethical considerations and potential dangers.
+D: This notion has led to the development of wearable devices that zap the brain.
+E: In one experiment, tDCS helped people improve their achievement on difficult math tests.
+
+@passage
+Would you like to make yourself smarter in a matter of minutes? This may sound odd, but it's no longer a fantasy thanks to Transcranial Direct Current Stimulation (tDCS).
+
+The concept is surprisingly simple. [[16]] Passing a slight electric current through specified points on your skull may assist the brain in dispatching these signals. In theory, this could elevate your analytical, concentration, or memorizing capabilities, depending on which part of the brain you stimulate. [[17]]
+
+Scientists studying the effects of tDCS devices have reported some very hopeful results. [[18]] Another study showed that tDCS is more beneficial than caffeine when it comes to prolonged concentration. These results have led several companies to begin manufacture of tDCS devices. A company called Foc.us sells a headset which supposedly amplifies concentration and reaction speeds as you play video games.
+
+However, this technology may be useful for more than simply improving our thought processes. [[19]] It is also hoped that it could accelerate recovery from brain injury and stroke.
+
+With all of the positive publicity, some people have even started to construct their own devices, although experts warn that this could be dangerous. While further research is certainly needed, one thing is for sure: the technology is here, and the potential is remarkable.
+@end
+
+Q 16 | bank | Unit 17
+stem: （第 16 格）請由方框中選出最適合的句子。
+= A
+~! 前句：這個概念出奇地簡單；(A) 大腦沿著神經元傳送電訊號；後句 these signals 指的就是 (A) 的 electric signals。
+
+Q 17 | bank | Unit 17
+stem: （第 17 格）請由方框中選出最適合的句子。
+= D
+~! 前句：理論上，刺激大腦不同部位能提升分析、專注或記憶能力；(D) This notion「這個概念」已促成可電擊大腦的穿戴式裝置問世，作為段落結尾。
+
+Q 18 | bank | Unit 17
+stem: （第 18 格）請由方框中選出最適合的句子。
+= E
+~! 前句：研究 tDCS 的科學家報告了很有希望的結果；(E) In one experiment 舉第一個實驗（幫助人們在困難的數學測驗中進步）；後句 Another study 接第二個研究。
+
+Q 19 | bank | Unit 17
+stem: （第 19 格）請由方框中選出最適合的句子。
+= B
+~! 前句：這項科技不只能改善思考；(B) 有研究者認為 tDCS 能減輕身體疼痛、治療憂鬱與焦慮；後句 It is also hoped … 用 also 再補充另一個醫療用途（中風、腦傷復原）。(C) 倫理與危險的考量為多餘選項。
+
+@group 四、閱讀測驗
+
+@passage
+The Formosan black bear, a large omnivore native to the high, clouded mountains that run down the spine of Taiwan, is in deep trouble. Classified as "endangered" by the Taiwan government, the species is being pushed almost to the point of extinction by illegal hunting and land clearing. It is estimated there are between just 200 and 600 black bears over the entire island. People have to travel hours up into the hills, far from Taiwan's towns and cities, to access the areas still inhabited by bears.
+
+The bears are primarily omnivorous, with their diet consisting mainly of fruits, nuts and berries. They cover a habitat measuring hundreds of square kilometers in search of this food. Unlike other large bears, they don't hibernate. While habitat loss has been hard on the bears, the biggest threat to Taiwan's largest mammal is illegal hunting. Over recent decades, there's been a growing, lucrative trade in bear parts—bear meat for the black market and bones, gallbladders and paws for traditional Chinese medicine. In the past, there were strict taboos among indigenous Taiwanese about hunting bears. If you killed one, some tribes even isolated you out of fear that you would bring bad luck back to the village. But now, a black bear can be worth as much as $5,000 to a hunter. Studies around Yushan National Park prior to the 1980s found 22 percent of the area's bears were killed for their meat and body parts. By the 1990s, this had soared to 59 percent.
+
+Experts say the solution lies in education. If the market for bear parts and meat can be ended by raising consumer awareness, the animals can be saved. Because of how rare they are, the only place anyone is likely to see a black bear nowadays is behind wire and glass at the Taipei Zoo.
+@end
+
+Q 20 | choice | Unit 17
+stem: What is this passage mainly about?
+A: The living habits of Taiwan's black bear
+B: How Taiwan's black bear is under threat
+C: Solutions for keeping black bears alive
+D: What black bears can teach us about ourselves
+= B
+~! 首句 is in deep trouble 點出主旨，全文說明非法狩獵與棲地破壞讓臺灣黑熊瀕臨絕種。(A) 只是第 2 段開頭的細節；(C) 只有末段提到教育；(D) 文中沒提。
+
+Q 21 | choice | Unit 17
+stem: Which of the following does the Formosan black bear most commonly eat?
+  （附圖：(A) 一頭山豬　(B) 一條魚　(C) 幾顆堅果　(D) 幾隻螞蟻）
+A: A wild boar
+B: A fish
+C: Nuts
+D: Ants
+= C
+~! 第 2 段 their diet consisting mainly of fruits, nuts and berries：主要吃水果、堅果和莓果，四張圖中只有 (C) 堅果符合。
+
+Q 22 | choice | Unit 17
+stem: According to the passage, which of the following is NOT true about the Formosan black bear?
+A: They live in an area which covers hundreds of square kilometers.
+B: Some tribes thought killing black bears would bring bad luck.
+C: The biggest threat to black bears in Taiwan is habitat loss.
+D: The bears are killed by hunters who trade them illegally.
+= C
+~! 第 2 段 While habitat loss has been hard on the bears, the biggest threat … is illegal hunting：最大威脅是非法狩獵，不是棲地喪失，故 (C) 錯誤。(A)(B)(D) 文中都有提到。
+
+Q 23 | choice | Unit 17
+stem: How should we try to solve the problem of black bear extinction, according to experts?
+A: By introducing stricter penalties for illegal hunting
+B: By blocking construction projects in the bears' habitat
+C: By keeping more black bears safe in zoos
+D: By using education to reduce consumer demand
+= D
+~! 末段 Experts say the solution lies in education. If the market for bear parts and meat can be ended by raising consumer awareness, the animals can be saved：用教育提高消費者意識、減少需求。
+
+@group 五、混合題
+
+@passage
+These days, it seems like everyone wants to shed a few unwanted pounds. But have you ever tried a diet that simply refused to work? No matter how closely you followed it, the extra pounds just wouldn't come off. And to make matters worse, your friends are slimming down and looking fabulous. According to Dr. Peter D'Adamo, a naturopathic physician, the problem isn't you, but rather impersonal diets aimed at entire populations.
+
+D'Adamo believes that a person's blood type is an important factor in determining what diet will be most effective. For example, people with type-O blood should eat more red meat and fewer grains, and get more vigorous exercise. Those with type-A blood, on the other hand, should cut out meat and adopt more gentle workouts. People with type-B blood benefit from moderate exercise and a varied diet with plenty of dairy, but no chicken. Finally, those with type-AB blood can follow either the A or B diet.
+
+It is important to consider that D'Adamo's Blood Type Diet has not been proven by scientific studies. However, human evolution does suggest why it might work. Blood types have developed over time in response to different stages of human development, lifestyle, and diet. For example, hunters and meat-eaters were type-Os. Type-A blood came about as a result of farming, and type-B sprang up around ten thousand years ago in the high Himalayas. As its name suggests, type-AB resulted in the mingling of As and Bs in the sixteenth century. However, fans of the Blood Type Diet won't care about all this so much as long as it works.
+
+Of course you cannot change your blood type, but, according to D'Adamo, you can use knowledge of it to craft a diet plan that is biologically suited to your makeup. So, if regular diets haven't worked for you, why not give this one a try?
+@end
+
+Q 24 | choice | Unit 17
+stem: What is the author's attitude toward D'Amano's weight loss method?
+A: Supportive
+B: Dismissive
+C: Fearful
+D: Inspired
+= A
+~! 作者雖提醒血型飲食法未經科學證實，但隨即用 However, human evolution does suggest why it might work 替它找理由，結尾還說 why not give this one a try?，態度是支持的。Dismissive 不屑一顧、Fearful 害怕、Inspired 受到啟發，皆不合。（題目原書印作 D'Amano，應為 D'Adamo。）
+
+Q 25 | fill | 25
+stem: A YouTuber wants to shoot a video about D'Adamo's diet. She wants to provide a warning message in case the diet doesn't work for some people. Copy a sentence from the passage which acts as a suitable warning message to viewers.
+= It is important to consider that D'Adamo's Blood Type Diet has not been proven by scientific studies. | It is important to consider that D’Adamo’s Blood Type Diet has not been proven by scientific studies.
+~! 第 3 段第一句：要考慮到血型飲食法並未經過科學研究證實——最適合當作「這個方法不一定對每個人有效」的警語。
+
+Q 26 | choice | Unit 17
+stem: Which of the following four weight loss plans is the method mentioned in the passage?
+  （附圖：(A) 生酮飲食圓餅圖　(B) 代餐奶昔　(C) 一碗蔬食沙拉　(D) 有人在看寫著個人資料的飲食計畫表）
+A: Ketogenic Plan
+B: Meal Replacement
+C: Vegan Plan
+D: Personalized Plan
+= D
+~! 首段批評 impersonal diets aimed at entire populations；末段說可依血型 craft a diet plan that is biologically suited to your makeup——是依個人量身打造的飲食計畫。
+
+Q 27 | fill | 27a
+stem: Fill in the blanks to complete the following sentences about blood type diet plans.
+  （表格｜Type O：Eat more red meat and less bread/rice/pasta; do intense __a__.｜Type A：Avoid __b__ and only engage in moderate fitness training.｜Type B：Do light exercise and have a varied diet with a lot of __c__, but no chicken.｜Type AB：Engage in gentle workouts; eat a variety of foods except meat.）
+  a. Type O: do intense ______.
+= exercise | exercises | workouts | workout
+~! 第 2 段 type-O … get more vigorous exercise；vigorous = intense，故填 exercise（workouts 亦可）。
+
+Q 28 | fill | 27b
+stem: b. Type A: Avoid ______ and only engage in moderate fitness training.
+= meat | red meat
+~! 第 2 段 type-A blood … should cut out meat；cut out = avoid，故填 meat。（表格把 A 型寫成 moderate fitness training，原文是 gentle workouts，屬改寫，不影響填空。）
+
+Q 29 | fill | 27c
+stem: c. Type B: Do light exercise and have a varied diet with a lot of ______, but no chicken.
+= dairy | dairy products
+~! 第 2 段 type-B … a varied diet with plenty of dairy, but no chicken；plenty of = a lot of，故填 dairy。

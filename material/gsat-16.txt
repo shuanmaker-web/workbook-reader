@@ -1,0 +1,263 @@
+# Beat the GSAT · Unit 16 (book p.130–137) — photographed by the teacher.
+# No printed answer key: all answers and analyses derived by Claude (~!). Student marks are NOT transcribed.
+@section gsat-16 | Unit 16 | Unit 16 | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
+@overview Beat the GSAT Unit 16。一、綜合測驗（1–5）；二、文意選填（6–15）；三、篇章結構（16–19）；四、閱讀測驗（20–23）；五、混合題（24–27）。書中沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、綜合測驗
+
+@passage
+In the 21st century, relationships between people from different countries are becoming more common. Yet, we still crave a deeper understanding of one another. Cultures have contrasting ideas and behaviors when it comes to communication, and it is important to consider these variables more carefully. Failure to do so could mean that we [[1]] upon people's beliefs or insult somebody. However, when we become more aware of other people's expectations, we can avoid misunderstanding and make our true feelings known.
+
+Individuals in western countries like the USA [[2]] speak directly and openly, whereas in "high-context" cultures such as Asia and the Middle East, people act more cautiously. This is done to avoid disagreement, which could lead to more trouble. Similarly, making too much eye [[3]] in Japan or Iran is interpreted as lacking respect. [[4]], in western societies, looking people in the eye is considered an important part of communication. A great number of cultural expressions [[5]] achieved through touch. In America, for example, individuals are used to greeting a stranger or business professional with a strong handshake, but this could make someone in Asia feel uncomfortable. So always consider the setting you are in and do your research if you wish to communicate more effectively in an increasingly connected world. Good luck!
+@end
+
+Q 1 | choice | Unit 16
+stem: （第 1 格）
+A: inform
+B: intrude
+C: install
+D: increase
+= B
+~! intrude upon/on sth 侵犯、冒犯；不注意文化差異，可能會「冒犯」別人的信仰或侮辱他人，與後面 insult somebody 並列。inform 通知、install 安裝、increase 增加，都不和 upon 連用，語意也不合。
+
+Q 2 | choice | Unit 16
+stem: （第 2 格）
+A: consist of
+B: used to
+C: fight for
+D: tend to
+= D
+~! tend to + V 傾向於…；西方人「傾向」直接、坦率地說話，對比 high-context 文化的人說話較謹慎。(B) used to 表「過去習慣」，與全文現在式描述的文化特色不合；(A)(C) 後面不接原形動詞。
+
+Q 3 | choice | Unit 16
+stem: （第 3 格）
+A: benefit
+B: favor
+C: gesture
+D: contact
+= D
+~! eye contact 眼神接觸；在日本或伊朗，眼神接觸太多會被視為不尊重，下一句 looking people in the eye 呼應。
+
+Q 4 | choice | Unit 16
+stem: （第 4 格）
+A: However
+B: Otherwise
+C: Therefore
+D: Altogether
+= A
+~! 前句：在日本、伊朗，直視對方被認為不禮貌；本句：在西方社會，直視對方卻是溝通的重要部分——前後對比，用 However。Otherwise 否則、Therefore 因此、Altogether 總之，皆不合。
+
+Q 5 | choice | Unit 16
+stem: （第 5 格）
+A: was
+B: is
+C: are
+D: were
+= C
+~! 主詞 A great number of cultural expressions 為複數，且全文用現在式描述文化現象，故用 are（被動語態 are achieved）。
+
+@group 二、文意選填
+@bank
+A: constantly
+B: merely
+C: resources
+D: sustainable
+E: made from
+F: whereas
+G: harmful
+H: throughout
+I: garments
+J: known as
+
+@passage
+The world of fashion is unpredictable. It is [[6]] evolving, as styles and trends can be in fashion one day and gone the next. One recent trend, [[7]] "eco-fashion," has quickly worked its way into clothing stores and fashion shows around the world.
+
+Eco-fashion comes in many forms. In general, though, it means safeguarding the environment and insuring its welfare as best as possible [[8]] the design and production process. In a bid to reduce waste, eco-fashion companies might use recycled materials to make their products. Eco-companies turn these scraps into fabrics for their designs, [[9]] other companies simply discard them. Some designers also incorporate recycled rubber and recycled plastic into their [[10]].
+
+The realm of eco-fashion is not limited [[11]] to the use of recycled materials. Some companies excel at using original materials to design natural and [[12]] clothes. These products include underwear and dresses [[13]] bamboo and banana leaves respectively. They contain no [[14]] dyes and bleaches that harm the environment.
+
+Eco-fashion is growing within the fashion industry because the conservation of the Earth's [[15]] is an increasingly prominent issue for consumers. People are becoming more aware of their environmental footprint, and eco-fashion companies help provide a solution by producing clothes that are not only fashionable but good for the environment. That's great news for the planet and everyone on it.
+@end
+
+Q 6 | bank | Unit 16
+stem: （第 6 格）
+= A
+~! It is ___ evolving：be 動詞與現在分詞之間放副詞；時尚「不斷」演變，後面說潮流今天流行、明天就消失，故選 constantly。
+
+Q 7 | bank | Unit 16
+stem: （第 7 格）
+= J
+~! One recent trend, ___ "eco-fashion,"：同位語，一種「被稱為」環保時尚的新潮流，known as 名為…。
+
+Q 8 | bank | Unit 16
+stem: （第 8 格）
+= H
+~! ___ the design and production process：在設計與生產的「整個」過程中都盡力保護環境，throughout 為介系詞，後接名詞。
+
+Q 9 | bank | Unit 16
+stem: （第 9 格）
+= F
+~! 前後對比：環保公司把碎布變成布料，「而」其他公司只是把它們丟掉；whereas 連接兩個對比的子句。
+
+Q 10 | bank | Unit 16
+stem: （第 10 格）
+= I
+~! their ___：所有格後接名詞；設計師把回收橡膠和塑膠融入他們的「服裝」，garments。
+
+Q 11 | bank | Unit 16
+stem: （第 11 格）
+= B
+~! is not limited merely to … 不只限於…；環保時尚不「僅」限於使用回收材料，下一句再介紹使用天然原料的公司。
+
+Q 12 | bank | Unit 16
+stem: （第 12 格）
+= D
+~! natural and ___ clothes：and 連接兩個形容詞修飾 clothes；天然且「永續的」衣服，sustainable。
+
+Q 13 | bank | Unit 16
+stem: （第 13 格）
+= E
+~! underwear and dresses ___ bamboo and banana leaves respectively：內衣和洋裝分別「由」竹子與香蕉葉「製成」，made from（看不出原料原貌時用 from）。
+
+Q 14 | bank | Unit 16
+stem: （第 14 格）
+= G
+~! no ___ dyes and bleaches that harm the environment：名詞前放形容詞；不含危害環境的「有害」染料與漂白劑，harmful。
+
+Q 15 | bank | Unit 16
+stem: （第 15 格）
+= C
+~! the conservation of the Earth's ___：保護地球的「資源」，resources；與前段減少浪費、使用回收材料呼應。
+
+@group 三、篇章結構
+@bank
+A: He decided to quit the business world and turn to environmental conservationism.
+B: Many didn't deem him to be trustworthy, and rumors abounded.
+C: You may know his products, but you might not have heard of the man himself.
+D: Therefore, he started to design and sell good-quality sleeping bags, backpacks, and tents.
+E: Nevertheless, he was able to establish a safe environment for many endangered animals.
+
+@passage
+Not everyone who achieves great things is famous. Take Douglas Tompkins, for example. [[16]] Yet this American businessman struggled for years to safeguard the South American wilderness.
+
+Born in 1943, Tompkins quickly developed a love for nature. This passion, along with his interest in commerce, led him to launch the outdoor equipment company, The North Face, and fashion company Esprit. Although these companies were incredibly successful, the consumer culture they endorsed and their evident indifference towards the environment began to distress Tompkins. [[17]] In the late 1980s, Tompkins decided to buy large tracts of land in Chile and Argentina. His scheme was to protect these areas and build hiking paths and campgrounds before donating the land to the respective governments to create national parks.
+
+When he started buying land, though, the inhabitants of the area became wary. [[18]] Some thought he was a spy. Others believed he was selling their water for profit. Another issue was that Tompkins was extremely strict in his conservationism, and local ranchers were furious that the fertile land was no longer available. Some people declined to be cooperative because they simply didn't agree with him, even though they could comprehend his motives. [[19]] Thanks to one man's devotion to the wild, more of the great outdoors has thus remained unspoiled.
+@end
+
+Q 16 | bank | Unit 16
+stem: （第 16 格）請由方框中選出最適合的句子。
+= C
+~! 前句：有成就的人不一定有名，以 Tompkins 為例；(C)「你可能知道他的產品，卻沒聽過他本人」，正好呼應「不有名」；後句 Yet 再轉折說這位商人多年來努力保護南美荒野。
+
+Q 17 | bank | Unit 16
+stem: （第 17 格）請由方框中選出最適合的句子。
+= A
+~! 前句：公司宣揚的消費文化與對環境的漠不關心讓他苦惱；(A) 於是他決定離開商界、轉向環境保育；後句接著說他在智利與阿根廷買地保護。(D) 設計販售睡袋帳篷是創立 The North Face 的事，放在這裡時間順序不對，且 Therefore 因果不通。
+
+Q 18 | bank | Unit 16
+stem: （第 18 格）請由方框中選出最適合的句子。
+= B
+~! 前句：當地居民開始提防他；(B) 許多人不信任他，謠言四起；後句 Some thought he was a spy. Others believed … 就是謠言的具體內容。
+
+Q 19 | bank | Unit 16
+stem: （第 19 格）請由方框中選出最適合的句子。
+= E
+~! 前面列舉種種阻力（被懷疑、牧場主人憤怒、有人不合作）；(E) Nevertheless 轉折：儘管如此，他還是為許多瀕危動物建立了安全的環境；後句 Thanks to one man's devotion to the wild 作結。(D) 為多餘選項。
+
+@group 四、閱讀測驗
+
+@passage
+Tattoos, while holding a fascination for some, certainly aren't for everybody. But what if a tattoo was more than a trend? Researchers at Harvard and MIT have swapped everyday tattoo inks with special liquid biosensors whose colors alter, enabling you to keep track of your well-being.
+
+So far, three types have been produced. One changes color to measure your blood sugar levels. Another fluctuates between shades depending on your body's pH levels. The third has a sensor that gleams under UV light to verify whether your exercise routine is too intense.
+
+These tattoos are still in the experimental phase. However, they could ultimately become invaluable for those who need to closely monitor their health. For example, people with diabetes wouldn't need to prick their finger to test their blood sugar level; the hue of their smart tattoo would signify whether the level was healthy.
+
+DuoSkin is a smart tattoo that can be shaped into any design. DuoSkin is stylish and has been featured on the catwalk of a fashion show. DuoSkin comes in a number of varieties. Input tattoos turn your skin into a trackpad. Color-changing display tattoos indicate your mood or body temperature. Perhaps the most exciting application is the wireless communication function, which allows you to relay information to your devices right from your skin. The tattoos are also temporary, so you won't be stuck with them for eternity.
+
+These inventive tattoos take beauty, health, and technology to the next level. Only time will tell if they will be the next big craze.
+@end
+
+Q 20 | choice | Unit 16
+stem: What is this passage mainly about?
+A: The history of tattoos in western culture
+B: The decreasing interest in traditional tattoos
+C: Tattoos which use modern technology
+D: Tattoos' impact on the fashion industry
+= C
+~! 全文介紹哈佛與 MIT 研發、含生物感測墨水的智慧刺青，以及可當觸控板、無線傳輸的 DuoSkin，主旨是結合現代科技的刺青。(A)(B) 文中沒提；(D) 只是 DuoSkin 上過時裝秀的細節。
+
+Q 21 | choice | Unit 16
+stem: Which of the following is NOT mentioned as a function of DuoSkin tattoos?
+A: Their designs can take any kind of shape.
+B: They can measure your blood sugar levels.
+C: They've been displayed at a fashion show.
+D: They don't stay on your skin forever.
+= B
+~! 第 4 段：DuoSkin can be shaped into any design (A)、featured on the catwalk of a fashion show (C)、The tattoos are also temporary (D)。測量血糖 (B) 是第 2 段哈佛與 MIT 生物感測刺青的功能，不是 DuoSkin 的。
+
+Q 22 | choice | Unit 16
+stem: According to the passage, how would a person with diabetes be able to check blood sugar levels with a smart tattoo?
+A: By pricking their finger
+B: By inputting the tattoo into a trackpad
+C: By checking if a sensor is gleaming
+D: By looking at the hue of his/her tattoo
+= D
+~! 第 3 段 the hue of their smart tattoo would signify whether the level was healthy：看刺青的顏色就知道血糖是否正常。(A) 正是糖尿病患「不再需要」做的事；(C) UV 光下發亮的感測器是用來判斷運動是否過度。
+
+Q 23 | choice | Unit 16
+stem: Which of the following best describes the author's attitude toward DuoSkin tattoos?
+A: Enthusiastic
+B: Indifferent
+C: Proud
+D: Surprised
+= A
+~! 作者用 stylish、Perhaps the most exciting application、take beauty, health, and technology to the next level 等正面字眼，語氣熱切，故選 Enthusiastic。Indifferent 漠不關心；Proud 驕傲（作者不是研發者）；Surprised 驚訝，文中沒有表現。
+
+@group 五、混合題
+
+@passage
+Have you ever wondered why certain pop songs just make you feel so good? Ever tried to figure out what all of those songs have in common? A major study into the subject of why certain pop songs make us happy was carried out to try and find the answer.
+
+The study involved an analysis of 80,000 chords in 745 pop songs from the U.S. Billboard "Hot 100" chart between 1958 and 1991. Researchers used a machine-learning model to quantify the level of uncertainty and surprise of these chords, and then asked 39 adult volunteers to rate how pleasurable they found each series of chords. Each song was stripped of its melody and lyrics so that only chord progressions were left and the results couldn't be influenced by other associations to the songs that listeners might have had.
+
+They found two things. Firstly, they found that participants derived greater pleasure when they were relatively certain what would happen next but then were surprised by an unexpected chord progression. However, the same number of participants found it pleasant when they were uncertain as to what would follow, and then the subsequent chords were more familiar to them.
+
+"It is fascinating that humans can derive pleasure from a piece of music just by how sounds are ordered over time," Vincent Cheung, the lead researcher said in a statement. "Songs that we find pleasant are likely those which strike a good balance between knowing what is going to happen next and surprising us with something we did not expect. Understanding how music activates our pleasure system in the brain could explain why listening to music might help us feel better when we are feeling blue."
+
+The findings may help improve artificial musical algorithms and could help composers write music or predict musical trends.
+@end
+
+Q 24 | multi | Unit 16
+stem: Which of the following subjects were discussed in the passage? (More than one answer is possible.)
+A: The advancement of AI
+B: Ways to create more chords
+C: Major changes in music history
+D: Prediction of music trends
+E: Therapies for sadness
+= AD
+~! 研究用 machine-learning model 分析和弦，末段說結果可改進 artificial musical algorithms（人工智慧的進展，A），並幫助作曲家 predict musical trends（D）。(B) 文中沒有談如何創造更多和弦；(C) 1958–1991 只是取樣範圍，沒討論音樂史變遷；(E) 研究者只說「可能解釋」為何聽音樂讓人心情變好，並沒有討論治療方法。E 是否算「有討論」可能有爭議，請老師確認。
+
+Q 25 | choice | Unit 16
+stem: Which speaker's comment is about the study mentioned in the passage?
+A: Speaker A: "Some of the song felt familiar and comforting, but other parts I didn't see coming."
+B: Speaker B: "I bought my first ever CD when I was twelve years old."
+C: Speaker C: "The highest selling U.S. single between 1958 and 1991 sold 80,000 copies."
+D: Speaker D: "When I'm feeling down, I like to listen to songs with cheerful chord progressions."
+= A
+~! 研究發現：熟悉、可預期之後再出現意外的和弦，或先不確定、之後的和弦變熟悉，都讓人愉悅。Speaker A 說歌曲有些部分熟悉舒服、有些部分出乎意料，正是研究談的內容。(C) 把 80,000（和弦數）誤當成銷售量；(B)(D) 與研究無關。
+
+Q 26 | fill | 26
+stem: Choose a sentence from the passage that indicates why people like some pop songs more than others. Copy the sentence down.
+= Songs that we find pleasant are likely those which strike a good balance between knowing what is going to happen next and surprising us with something we did not expect. | "Songs that we find pleasant are likely those which strike a good balance between knowing what is going to happen next and surprising us with something we did not expect."
+~! 第 4 段 Vincent Cheung 的話：讓人覺得好聽的歌，是在「知道接下來會發生什麼」與「給我們意料之外的驚喜」之間取得良好平衡的歌——這句直接說明人們為什麼比較喜歡某些流行歌。
+
+Q 27 | choice | Unit 16
+stem: Which of the following most accurately outlines the structure of the passage?
+A: Introduction ⇨ Background ⇨ Theory ⇨ Conclusion ⇨ Summary
+B: Introduction ⇨ Research ⇨ Findings ⇨ Comments ⇨ Prediction
+C: Background ⇨ Hypothesis ⇨ Examples ⇨ Comparison ⇨ Conclusion
+D: Background ⇨ Problem ⇨ Data Analysis ⇨ Solution ⇨ Comments
+= B
+~! 第 1 段用問句引入主題（Introduction）；第 2 段說明研究方法（Research）；第 3 段 They found two things（Findings）；第 4 段研究者 Vincent Cheung 的評論（Comments）；第 5 段結果未來可能的應用（Prediction）。

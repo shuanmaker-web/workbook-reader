@@ -1,0 +1,263 @@
+# Beat the GSAT · Unit 18 (book p.146–153) — photographed by the teacher.
+# No printed answer key: all answers and analyses derived by Claude (~!). Student marks are NOT transcribed.
+@section gsat-18 | Unit 18 | Unit 18 | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
+@overview Beat the GSAT Unit 18。一、綜合測驗（1–5）；二、文意選填（6–15）；三、篇章結構（16–19）；四、閱讀測驗（20–23）；五、混合題（24–27）。書中沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、綜合測驗
+
+@passage
+What is art? What is entertainment? It can be hard [[1]] the difference between the two. It could be argued that manufactured pop music is not art if it is a(n) [[2]] effort to make money. This means that a group of businessmen gather in a room and use market research to decide what kind of product to create based on customer tastes. Pop music can sound tedious to an experienced listener because it tends to follow a formula.
+
+While entertainment is carefully constructed to comfort you, art is more challenging. Some artists are [[3]] people who may find it difficult to fit in to daily life. Many artists, and [[4]] particularly sensitive to art, can be irritated by the connection between business and art. Another point of controversy is the line between inspiration and imitation. Does [[5]] another person's art make you an artist? In the end, it comes down to each individual's opinion.
+@end
+
+Q 1 | choice | Unit 18
+stem: （第 1 格）
+A: identifying
+B: terrifying
+C: glorifying
+D: signifying
+= A
+~! 要「辨別」藝術與娛樂的差異可能很難，identify the difference between A and B。terrifying 使驚恐、glorifying 美化、signifying 表示，皆不能接 the difference between。（四個選項都是 V-ing，語法上同為 It can be hard (in) V-ing 的用法，這題考的是字義。）
+
+Q 2 | choice | Unit 18
+stem: （第 2 格）
+A: progressive
+B: ignorant
+C: noble
+D: corporate
+= D
+~! 後句說一群商人在會議室裡用市場調查決定要做什麼產品——這是「企業的」賺錢行為，a corporate effort to make money。progressive 進步的、ignorant 無知的、noble 高尚的，皆不合。
+
+Q 3 | choice | Unit 18
+stem: （第 3 格）
+A: prosperous
+B: eccentric
+C: concrete
+D: organic
+= B
+~! 有些藝術家是「古怪的」人，可能很難融入日常生活，eccentric 古怪的、異於常人的。prosperous 富裕的、concrete 具體的、organic 有機的，皆不合。
+
+Q 4 | choice | Unit 18
+stem: （第 4 格）
+A: those
+B: these
+C: them
+D: they
+= A
+~! those (who are) particularly sensitive to art 那些對藝術特別敏感的人；those 可直接接形容詞片語修飾，指「…的人」。these、them、they 不能這樣用。
+
+Q 5 | choice | Unit 18
+stem: （第 5 格）
+A: imitation
+B: imitated
+C: imitating
+D: to imitate
+= C
+~! Does ___ another person's art make you an artist?：空格當主詞，且後面接受詞 another person's art，需用動名詞 imitating。(A) 名詞後不能直接接受詞；(D) 不定詞當主詞放在疑問句助動詞後不合慣用。
+
+@group 二、文意選填
+@bank
+A: subsequent
+B: specialized
+C: anxiously
+D: ranked
+E: featuring
+F: privilege
+G: policies
+H: variations
+I: considerably
+J: demanding
+
+@passage
+Attending school is crucial for all children. Nonetheless, the school experience can vary [[6]].
+
+Do you remember waiting [[7]] in the days before starting school for the first time? Despite the nerves, this is often a memorable event for children. Parents around the world undertake distraction tactics, so that their children won't be so tense. In Russia, kids give flowers to the faculty and usually receive a balloon in return. In Germany, new students are given a "Zuckertute," a large cardboard cone which contains stationery, toys, and candy. In India, where school begins during the rainy season, umbrellas are often given as gifts. Japanese children are given backpacks called "randoseru," often by their grandparents. Traditionally, boys carried black ones, while girls carried red ones. Today, randoseru come in many styles and colors, some even [[8]] well-known characters like Hello Kitty.
+
+Almost all students have to endure homework and tests, but [[9]] can vary greatly. In Iran, students are compelled to pass an exam annually to move up to the [[10]] grade. Meanwhile, Finland is less [[11]]. Students there don't have exams until the 12th grade. They also receive comparatively little homework. This approach may be beneficial—Finland's education system is consistently [[12]] the best in the world.
+
+Daily schedules vary, too. The school day in Brazil usually ends at noon, but it can extend until 6:00 p.m. at some schools. In France, the lunch break is often two hours long and involves a three-course meal prepared by [[13]] chefs. In Switzerland, children commonly attend school only four days a week.
+
+School life across the globe certainly has many [[14]]. Regardless, the opportunity to receive an education is a(n) [[15]], wherever you live.
+@end
+
+Q 6 | bank | Unit 18
+stem: （第 6 格）
+= I
+~! vary ___：動詞後放副詞；上學的經驗可能「相當」不同，vary considerably 差異很大。
+
+Q 7 | bank | Unit 18
+stem: （第 7 格）
+= C
+~! waiting ___：修飾動詞的副詞；第一次上學前那幾天「焦慮地」等待，後句 Despite the nerves 呼應，故選 anxiously。
+
+Q 8 | bank | Unit 18
+stem: （第 8 格）
+= E
+~! some even ___ well-known characters like Hello Kitty：獨立分詞構句（some (of them) even featuring …），有些書包甚至「以」Hello Kitty 等知名角色「為特色」。
+
+Q 9 | bank | Unit 18
+stem: （第 9 格）
+= G
+~! but ___ can vary greatly：空格為複數名詞主詞；幾乎所有學生都要寫作業、考試，但各國的「政策」差異很大，後面舉伊朗與芬蘭的考試制度為例。
+
+Q 10 | bank | Unit 18
+stem: （第 10 格）
+= A
+~! move up to the ___ grade：the 與名詞 grade 之間放形容詞；每年要通過考試才能升上「下一個」年級，subsequent 隨後的。
+
+Q 11 | bank | Unit 18
+stem: （第 11 格）
+= J
+~! Finland is less ___：less 後接形容詞；芬蘭的要求「沒那麼嚴格」——直到 12 年級才考試、作業也比較少，demanding 要求高的。
+
+Q 12 | bank | Unit 18
+stem: （第 12 格）
+= D
+~! is consistently ___ the best in the world：被動語態，芬蘭的教育體系一直「被評為」世界最好的之一，be ranked (as) … 被排名為…。
+
+Q 13 | bank | Unit 18
+stem: （第 13 格）
+= B
+~! a three-course meal prepared by ___ chefs：形容詞修飾 chefs；由「專業的」廚師準備的三道菜午餐，specialized。
+
+Q 14 | bank | Unit 18
+stem: （第 14 格）
+= H
+~! has many ___：many 後接複數名詞；世界各地的學校生活確實有許多「差異」，variations，總結前面各段。
+
+Q 15 | bank | Unit 18
+stem: （第 15 格）
+= F
+~! a(n) ___：單數可數名詞；無論住在哪裡，受教育的機會都是一種「特權、恩典」，privilege。
+
+@group 三、篇章結構
+@bank
+A: Of even greater concern, however, is the effect that human waste has had on the area.
+B: Meanwhile, private enterprises are looking to build biogas plants that will convert human waste into renewable fuel.
+C: It is a vital water source for people living in communities surrounding Mount Everest.
+D: Climbers often get rid of dispensable supplies to save energy for the descent.
+E: As memorable as the venture is, many of these brave climbers are leaving a legacy that threatens to overshadow their tremendous accomplishments.
+
+@passage
+Since 1953, when Edmund Hillary and Tenzing Norgay became the first mountaineers to reach the summit of Mount Everest, over 4,000 adventure-seekers have attempted the feat. [[16]] Whilst newcomers to the Himalayas imagine gazing upon spectacular snow-covered peaks, most are horrified by the extreme pollution they encounter there.
+
+In the 1990s, commercial climbing of Mount Everest took off. The invasion of unprecedented numbers of climbers has led to the accumulation of around 150 tons of waste, including empty oxygen tanks, food packets, and ragged tents. [[17]] Human excrement is polluting the local water reservoirs and threatening to spread disease.
+
+Even under the most favorable conditions, climbing Everest is exhausting. [[18]] The errand of cleaning up the discarded trash is difficult, as it requires hacking through frozen mounds of rubbish with an ice axe and hauling it down the nearly 9,000-meter-high mountain.
+
+Thankfully, measures are being taken to solve the problem. The Nepalese government has introduced an obligation for climbers to bring back 8 kilograms of litter or surrender their $4,000 deposit. Unfortunately, the government rarely checks if people do this. [[19]]
+
+With more than 1,000 climbers trekking to Everest each year, it is hoped that they will start to be more mindful of their actions, so that the mountain can be returned to her majestic past.
+@end
+
+Q 16 | bank | Unit 18
+stem: （第 16 格）請由方框中選出最適合的句子。
+= E
+~! 前句：自 1953 年以來已有四千多人挑戰登頂；(E) 這趟冒險雖然難忘，許多登山客卻留下可能掩蓋其成就的「遺產」；後句說新來的人被嚴重汙染嚇到——legacy 指的就是垃圾汙染。
+
+Q 17 | bank | Unit 18
+stem: （第 17 格）請由方框中選出最適合的句子。
+= A
+~! 前句：累積約 150 噸垃圾（氧氣瓶、食物包裝、破帳篷）；(A) 更令人擔憂的是人類排泄物對當地的影響；後句 Human excrement is polluting the local water reservoirs 接著說明。
+
+Q 18 | bank | Unit 18
+stem: （第 18 格）請由方框中選出最適合的句子。
+= D
+~! 前句：攀登聖母峰即使在最好的條件下都很累人；(D) 所以登山客常丟掉非必要的物資，好保留體力下山；後句 the discarded trash 指的就是這些被丟棄的物資。
+
+Q 19 | bank | Unit 18
+stem: （第 19 格）請由方框中選出最適合的句子。
+= B
+~! 本段談解決方法：尼泊爾政府規定登山客帶回 8 公斤垃圾，但很少檢查；(B) Meanwhile 帶出另一個做法：民間企業打算建沼氣廠，把人類排泄物轉成再生燃料。(C) It 無明確指涉對象，為多餘選項。
+
+@group 四、閱讀測驗
+
+@passage
+When BTS released their music video debut No More Dream in 2013, it wasn't obvious that they would be K-pop's breakout success story in America. Like other idol groups, BTS was manufactured, but its label Big Hit Entertainment had to do something different to break through. Lacking industry connections and big money, the label relied heavily on social media to promote the group.
+
+BTS was one of the first K-pop groups on Twitter. The band also posted vlogs on YouTube and shared the small, simple moments of their lives on Korean live-streaming platforms AfreecaTV and V Live. The Internet is full of videos of unexciting BTS moments, such as clips of them eating meals, or sitting in taxis. Slightly more entertaining is when they pull pranks on each other, such as imitating another member's behavior, or putting objects on them while they snooze. BTS's online posts take a variety of forms—casual posts, live-streamed video diaries, or produced episodes of their web show "Run BTS!" The videos build up seemingly authentic characters for the members: V is the quirky one, Jimin the flirty one, Jungkook the supernaturally talented youngest member. J-Hope is high-energy, Suga the moody musician, Jin the handsome one, who often reveals himself as a pun-loving nerd. And RM, the mature group leader. Of course, it's easy to be cynical about the authenticity of the image they present online. BTS are closely managed and never mention their romantic lives. But the clips have created a kind of intimacy between BTS and their fans that other K-pop groups have since tried to imitate.
+
+The personal connection with their fan base established through social media gave them an advantage in breaking the overseas market. The BTS A.R.M.Y began to act as a network of unpaid translators, producing English subtitles and texts of the band's content, connecting BTS with their non-Korean speaking audience.
+@end
+
+Q 20 | choice | Unit 18
+stem: Which of the following is a strategy used by Big Hit Entertainment to promote BTS?
+A: Spending large amounts of money on online advertising
+B: Using social media to connect with their audience
+C: Creating a cartoon to promote members of BTS
+D: Partnering with big names in the entertainment industry
+= B
+~! 第 1 段 the label relied heavily on social media to promote the group。(A)(D) 正好相反——經紀公司 Lacking industry connections and big money；(C) 文中沒提卡通。
+
+Q 21 | choice | Unit 18
+stem: Which of the following is closest in meaning to "pull pranks on each other" in the second paragraph?
+A: Record videos of each other
+B: Change roles with each other
+C: Play jokes on each other
+D: Fight with each other
+= C
+~! pull pranks on sb 對某人惡作劇；後面舉例 imitating another member's behavior, or putting objects on them while they snooze（模仿別人、趁人打瞌睡在他身上放東西），都是開玩笑，故選 play jokes on。
+
+Q 22 | choice | Unit 18
+stem: What is the purpose of the third paragraph?
+A: To show how BTS gained popularity abroad
+B: To show how liking BTS can improve your English
+C: To show that BTS has the most devoted fans
+D: To show how BTS fans can earn money
+= A
+~! 第 3 段：透過社群媒體建立的粉絲連結，讓他們在打進海外市場時占優勢；A.R.M.Y 自發翻譯英文字幕，把 BTS 和不說韓語的觀眾連起來——說明 BTS 如何在海外走紅。(D) 粉絲是 unpaid translators，沒有賺錢。
+
+Q 23 | choice | Unit 18
+stem: According to the passage, which of the following is NOT true?
+A: People didn't originally think BTS would be big in America.
+B: A music label hired BTS after watching their online videos.
+C: Each BTS member presents their own unique image.
+D: It is difficult to find out about BTS members' private lives.
+= B
+~! 第 1 段 BTS was manufactured：BTS 是經紀公司 Big Hit 打造的團體，先成團才在網路上宣傳，文中沒有「唱片公司看了他們的網路影片才簽下他們」。(A) it wasn't obvious that they would be … success story in America；(C) 每個成員有各自的形象；(D) never mention their romantic lives。
+
+@group 五、混合題
+
+@passage
+A British fossil hunter has found a previously unidentified "sea dragon" on the southern English coast. Steve Etches came across the well-preserved ichthyosaur fossil in limestone on the Jurassic Coast in Dorset. He thought the fossil was so unusual that he gave it to experts at the University of Portsmouth to study. It was identified as a new species.
+
+The two-meter long ichthyosaurus, which lived 150 million years ago, has been named the "Etches sea dragon" (Thalassodraco etchesi). Etches said that he was honored the discovery had been named after him. "It's excellent that new species of ichthyosaurs are still being discovered, which shows just how diverse these incredible animals were in the Late Jurassic seas," he added.
+
+Scientists have now identified five species of ichthyosaur from the Late Jurassic period in the U.K. They are known as sea dragons because of their unusually large teeth and eyes. Fossils of ichthyosaurs from this period are rare, but this one was well-preserved because it settled in a very soft seafloor when it died. This meant the front part of its body sunk into the mud—protecting it from hunters that ate the tail end.
+
+Ichthyosaurs were highly adapted marine predators with big eyes, streamlined bodies and lots of cone-shaped teeth for catching fish. The newly identified species has a deep rib cage which means it would have had a large stomach. It also has a long mouth that sticks out, similar to a dolphin's, as well as a fairly large tail. Its small flippers on either side, and smooth teeth, mark it out from other ichthyosaurs.
+
+The newly discovered species has even larger eyes than other ichthyosaurs, covering almost a quarter of its whole skull, which would have allowed it to see in low-light conditions deep underwater. This is the smallest ichthyosaur found so far. The largest known ichthyosaur lived in North America during the Triassic period and had skulls measuring almost five meters in length—10 times larger than the Thalassodraco etchesi.
+@end
+
+Q 24 | choice | Unit 18
+stem: Which of the following does the Etches Sea Dragon take its name from?
+A: The place where it was found
+B: A university professor
+C: The era that it lived in
+D: The person who found it
+= D
+~! 第 2 段 Etches said that he was honored the discovery had been named after him：以發現者化石獵人 Steve Etches 命名。
+
+Q 25 | choice | Unit 18
+stem: According to the description in the passage, which of the following images best represents the newly-discovered sea dragon?
+  （附圖：(A) 一隻嘴巴細長突出、像海豚、眼睛大、鰭小、尾巴大的海中爬蟲，周圍有小魚　(B) 一隻鬼蝠魟　(C) 一隻張著大嘴、滿口利牙的巨大海中爬蟲（類似滄龍）　(D) 一隻帶觸手的菊石）
+A: A dolphin-like marine reptile with a long, pointed snout
+B: A manta ray
+C: A large marine reptile with huge jaws
+D: An ammonite with tentacles
+= A
+~! 第 4、5 段：嘴巴細長突出像海豚 a long mouth that sticks out, similar to a dolphin's、尾巴相當大、兩側鰭小、眼睛特別大，且體型很小（兩公尺）。只有 (A) 符合；(C) 大嘴利牙不符 smooth teeth 與體型；(B) 魟魚、(D) 菊石都不是魚龍。
+
+Q 26 | fill | 26
+stem: Why were scientists able to find such a complete fossil of Thalassodraco etches? Copy information from the passage to support your position.
+  It is because ______.
+= it settled in a very soft seafloor when it died | it settled in a very soft seafloor when it died. This meant the front part of its body sunk into the mud—protecting it from hunters that ate the tail end | the front part of its body sunk into the mud
+~! 第 3 段 this one was well-preserved because it settled in a very soft seafloor when it died：牠死後沉在非常柔軟的海床上，身體前半部陷入泥中，因此不會被吃掉尾端的掠食者吃掉，化石才得以完整保存。
+
+Q 27 | fill | 27
+stem: Below is the geologic timeline. Which creatures are of a similar geological dating to Thalassodraco etches?
+  （附圖：地質年代表。中生代 MESOZOIC：三疊紀 TRIASSIC 約 250–200 百萬年前，標註 Cycads, first dinosaurs；侏羅紀 JURASSIC 約 200–145 百萬年前，標註 First birds，旁邊畫著始祖鳥般的鳥與長頸恐龍；白堊紀 CRETACEOUS，標註 Modern seed bearing plants, dinosaurs。新生代 CENOZOIC：哺乳類、乳齒象、人類。）
+= birds and dinosaurs | dinosaurs and birds | the first birds and dinosaurs | first birds and dinosaurs | the first birds | first birds | birds | dinosaurs
+~! 文中說牠生活在 150 million years ago（Late Jurassic seas），對照年代表 150 百萬年前是侏羅紀 JURASSIC，標註 First birds，圖上也畫著最早的鳥類與恐龍；所以同一時期的生物是最早的鳥類（以及恐龍）。標準答案寫「鳥類」或「鳥類與恐龍」，請老師決定。
