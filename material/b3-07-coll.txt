@@ -1,0 +1,145 @@
+# Book 3 (龍騰) Lesson 7 · 搭配詞
+# 一、課本：搭配詞與例句照抄課本 Part A 解析（p.284–290 照片看得到的部分）。
+# 二、補充：課本沒有的，由 Claude 依每個單字整理常用搭配詞並自寫例句（請老師審閱）。
+@section b3-07-coll | 搭配詞 | Collocations | 課本・補充
+@overview 本課單字的常用搭配詞。「課本」分頁照抄課本 Part A 解析裡的搭配詞與例句；「補充」分頁是 Claude 依每個單字整理的常用搭配詞，例句也是 Claude 寫的，請老師審閱後再給學生使用。
+
+@group 一、課本
+= account for
+> account for + 數量／比例  （數量上）占……
++例 The theory that spoken words account for only about seven percent of communication involving emotions may surprise many people. | 口說語言只占涉及情緒的溝通大約百分之七的理論可能會使許多人驚訝。
+= percentage
+> a large percentage of + N  很高比例的……
++例 A large percentage of the country's population lives in poverty. | 那國家的人口中有很高比例生活窮困。
+= achieve
+> achieve + N  達成……（同 attain）
++例 With determination and perseverance, you can achieve success even in the face of adversity. | 有了決心和毅力，即使面對逆境，你也能獲得成功。
+= with
+> with + N  用……
++例 We achieve about 55% of our emotional communication with our bodies. | 我們用身體達成大約百分之五十五的情感交流。
+= be able to
+> be able to + VR  能夠……（同 be capable of + V-ing）
++例 It was amazing that the five-year-old girl was able to put / capable of putting the machine together. | 令人訝異的是，這位五歲小女孩能夠組裝這機器。
+= whether or not
+> whether or not … / whether … (or not)  是否……
++例 I'm not sure whether Julie will go to the zoo with us or not. | 我不確定 Julie 是否要跟我們一起去動物園。
+= be connected to
+> be connected to …  和……有關（同 be related to、have something to do with）
++例 The research indicates that drug abuse is connected to a lot of social problems. | 研究指出毒品濫用跟許多社會問題有關。
+= be attracted to
+> be attracted to sb.  對某人有好感；被某人吸引
++例 People's bodies subconsciously provide an indication for someone to whom they are attracted. | 人的身體會潛意識地給他們所喜歡的人暗示。
+= one of the
+> one of the + adj.-est + Ns  最……之一
++例 Bill Gates is considered one of the most successful businessmen in the world. | 比爾・蓋茲被認為是世上最成功的商人之一。
+= in a … way
+> in a(n) + adj. + way  以……方式
++例 Mrs. Hanks often treats others in a friendly way. | Hanks 太太經常待人友善。
+
+@group 二、補充
+= theory
+> propose a theory  提出理論
+> support a theory  支持某理論
++例 Scientists have found new evidence to support the theory. | 科學家找到了支持這項理論的新證據。
+= psychology
+> child psychology  兒童心理學
+> major in psychology  主修心理學
++例 She majored in psychology in college. | 她大學主修心理學。
+= demonstrate
+> demonstrate one's feelings  表達感受
+> demonstrate how to + VR  示範如何……
++例 The teacher demonstrated how to use the machine. | 老師示範如何使用這台機器。
+= interpret
+> interpret a message  理解訊息
+> interpret A as B  把 A 理解為 B
++例 He interpreted her silence as anger. | 他把她的沉默解讀成生氣。
+= telltale
+> a telltale sign (of …)  （……的）明顯跡象
++例 Yawning is a telltale sign of tiredness. | 打哈欠是疲倦的明顯跡象。
+= stiff
+> a stiff neck  脖子僵硬
+> stiff movements  僵硬的動作
++例 I woke up with a stiff neck this morning. | 我今天早上醒來脖子很僵硬。
+= scratch
+> scratch one's head  抓頭（表示困惑）
+> scratch an itch  抓癢
++例 He scratched his head, unsure of the answer. | 他抓抓頭，不確定答案是什麼。
+= exhibit
+> exhibit signs of …  表現出……的跡象
+> exhibit (works) at …  在……展出（作品）
++例 The patient exhibited signs of a fever. | 病人出現發燒的跡象。
+= gesture
+> make a gesture  做手勢
+> a gesture of thanks / goodwill  表示感謝／善意的舉動
++例 He made a gesture for me to sit down. | 他做手勢要我坐下。
+= moreover
+> 句首 Moreover, + 句子  此外（同 furthermore、in addition）
++例 The plan is too expensive. Moreover, it will take too long. | 這計畫太貴了。此外，也太花時間。
+= conscious
+> be conscious of + N  意識到……
+> be conscious that + 子句  意識到……
++例 She was conscious of everyone looking at her. | 她意識到大家都在看她。
+= as well
+> 句尾 …, as well  也（= too）
+> A as well as B  不但 B 而且 A
++例 He speaks Japanese as well as English. | 他不只會說英文，也會說日文。
+= observe
+> observe how / what …  觀察……
+> observe the rules  遵守規則
++例 All students must observe the school rules. | 所有學生都必須遵守校規。
+= reverse
+> the reverse is true  情況正好相反
+> in reverse  反過來；倒著
++例 Many people think the test was easy, but the reverse is true. | 很多人以為那次考試很簡單，但事實正好相反。
+= significant
+> a significant difference  顯著的差異
+> play a significant role in …  在……扮演重要角色
++例 Exercise plays a significant role in staying healthy. | 運動在保持健康上扮演重要角色。
+= in the case of
+> in the case of + N  就……而言；在……的情況下
+> 易混：in case of + N  萬一發生……
++例 In case of fire, use the stairs, not the elevator. | 萬一發生火災，請走樓梯，不要搭電梯。
+= circumstance
+> under the circumstances  在這種情況下
+> under no circumstances  絕不（放句首要倒裝）
++例 Under no circumstances should you open this door. | 你絕對不可以打開這扇門。
+= initially
+> Initially, … but later …  起初……，後來……
++例 Initially, I disliked the city, but later I fell in love with it. | 起初我不喜歡這座城市，後來卻愛上了它。
+= glance
+> glance at …  瞥一眼……
+> at a glance  一眼就……
++例 She glanced at her watch and hurried out. | 她瞥了一眼手錶就匆匆出門。
+= track
+> keep track of …  掌握……的狀況；記錄……
+> lose track of time  忘了時間
++例 I lost track of time while reading the novel. | 我看那本小說看到忘了時間。
+= automatically
+> automatically + V  不自覺地／自動地……
++例 The door opens automatically when you walk toward it. | 你朝門走過去時，門會自動打開。
+= follow suit
+> follow suit  跟著做；照著做
++例 When one student stood up, the others followed suit. | 一個學生站起來，其他人也跟著站起來。
+= aside from
+> aside from + N / V-ing  除了……之外（同 apart from、besides）
++例 Aside from English, she also studies Japanese. | 除了英文，她也學日文。
+= adore
+> adore + N / V-ing  非常喜愛……
++例 My little sister adores playing with puppies. | 我妹妹超愛跟小狗玩。
+= affection
+> show affection for …  對……表現喜愛
+> the object of one's affection  某人愛慕的對象
++例 Grandparents often show affection for their grandchildren with hugs. | 祖父母常用擁抱表達對孫子女的疼愛。
+= interact
+> interact with …  與……互動
++例 Good teachers interact with their students in class. | 好老師在課堂上會和學生互動。
+= meaningful
+> a meaningful life / relationship  有意義的人生／關係
++例 Volunteering made her life more meaningful. | 當志工讓她的人生更有意義。
+= fellow
+> fellow students / classmates  同學
+> fellow human beings  人類同胞
++例 He was respected by his fellow students. | 他受到同學們的尊敬。
+= best of all
+> 句首 Best of all, + 句子  最棒的是……
++例 The hotel was clean and quiet. Best of all, it was cheap. | 這間飯店乾淨又安靜。最棒的是，它很便宜。

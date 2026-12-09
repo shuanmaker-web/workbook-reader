@@ -1,0 +1,108 @@
+# Book 3 (龍騰) Lesson 7 · 課文 + 單字 (teacher's photos IMG_4233–4237, source pages 284–290)
+# Passage: **word** = vocabulary word (highlighted; tap the word in the right column to jump to it).
+# Vocabulary = the bold words/phrases in the passage, glosses + phonetics copied from the book.
+# telltale: underlined, not bold, no printed gloss → 中文 written by Claude (teacher asked to include it).
+@section b3-07-text | 課文・單字 | Bodies Speak Louder Than Words | Part A 課文
+@overview 龍騰 Book 3 Lesson 7 課文。右欄是課文的粗體單字與片語（中文、音標照抄課本）；點右欄單字會跳到課文裡的位置，課文裡標色的字就是這些單字。telltale 課本沒有印中文，中文由 Claude 補寫，請老師審閱。
+
+@passage
+The **theory** that spoken words **account for** only about seven percent of communication involving emotions may surprise many people. This was first proposed by Dr. Albert Mehrabian, a famous **psychology** professor. According to his studies, we achieve about 55% of our emotional communication with our bodies, for they typically **demonstrate** our true feelings and what we're actually thinking. Therefore, understanding people's body language is an important ability to help us better **interpret** others' messages.
+
+Being able to read body language well is helpful in determining whether or not someone is telling the truth. When people are lying, there are usually three **telltale** signs: making **stiff** body movements, touching or **scratching** themselves, and making eye movements. Typically, liars **exhibit** fewer arm and hand **gestures**. When they do make such gestures, their movements are usually stiff, and their hands tend to stay close to the body rather than move in an outward direction. **Moreover**, liars often can't help but touch or scratch their faces, their necks, or behind their ears. They sometimes rub their eyes without being **conscious** of it **as well**. Whether people are telling falsehoods or not can also be detected by **observing** how their eyes move as they speak. When right-handed people say true things, their eyes move to their left. In contrast, when they are lying or being "creative" with the truth, their eyes tend to drift toward their right. The **reverse** is true for left-handed people.
+
+Another **significant** type of telling body language is connected to love. **In the case of** romantic feelings, people's bodies subconsciously provide an indication for someone to whom they are attracted. **Under the circumstances**, their eyes do most of the "talking." **Initially**, they may **glance** at a person from a distance and for just slightly longer than normal. Afterward, they may look away and finally rest their eyes on him or her again for an even longer period. Furthermore, they **automatically** **track** or repeat his or her actions without even knowing it. If he or she sits back, they will **follow suit**. If that person takes a sip of water, they will probably do the same. **Aside from** copying behavior, they often can't help pointing their feet and shoulders toward the one they **adore** or standing closer to the object of their **affection** than to others.
+
+All of the previously mentioned points reveal the idea that one of the best methods for interpreting people's thoughts and emotions is to pay attention to their body language. By understanding the signals that people send out with their body language, we may **interact** in a more **meaningful** way with our **fellow** human beings. **Best of all**, we can do it without even saying a single word!
+@end
+
+@page 284
+= theory
+[ˈθiərɪ]
+n. 學說；理論
+= account for
+v. phr. （數量上）占……
+= psychology
+[saɪˈkɑlədʒɪ]
+n. 心理學
+= demonstrate
+[ˈdɛmənˌstret]
+v. 表達
+= interpret
+[ɪnˈtɝprɪt]
+v. 理解；詮釋
+@page 285
+= telltale
+adj. 洩露內情的；暴露真相的
++補充 課本沒有印中文，由 Claude 補寫，請老師審閱。
+= stiff
+[stɪf]
+adj. 僵硬的
+@page 286
+= scratching
+[ˈskrætʃɪŋ]
+v. 搔抓（原形 scratch）
+= exhibit
+[ɪɡˈzɪbɪt]
+v. 表現；表露
+= gestures
+[ˈdʒɛstʃɚz]
+n. 手勢；姿勢（單數 gesture）
+= moreover
+[morˈovɚ]
+adv. 此外
+= conscious
+[ˈkɑnʃəs]
+adj. 意識到；注意到
+= as well
+adv. phr. 此外；也
+= observing
+[əbˈzɝvɪŋ]
+v. 觀察（原形 observe）
+= reverse
+[rɪˈvɝs]
+n. 相反的情況或事物
+@page 288
+= significant
+[sɪɡˈnɪfəkənt]
+adj. 重要的；顯著的
+= in the case of
+prep. phr. 關於；在……的情況下
+= circumstances
+[ˈsɝkəmˌstænsɪz]
+n. 條件；狀況（單數 circumstance）
+= under the circumstances
+adv. phr. 在這種情況下
+= initially
+[ɪˈnɪʃəlɪ]
+adv. 起初
+= glance
+[ɡlæns]
+v. 匆匆一瞥
+= automatically
+[ˌɔtəˈmætɪklɪ]
+adv. 無意識地；不假思索地
+= track
+[træk]
+v. 追蹤
+= follow suit
+v. phr. 照著做
+= aside from
+prep. phr. 除了……之外
+= adore
+[əˈdor]
+v. 愛慕；熱愛
+= affection
+[əˈfɛkʃən]
+n. 喜愛
+@page 290
+= interact
+[ˌɪntɚˈækt]
+v. 互動；交流
+= meaningful
+[ˈminɪŋfəl]
+adj. 有意義的；重要的
+= fellow
+[ˈfɛlo]
+adj. 同伴的；同事的
+= best of all
+adv. phr. 最棒地

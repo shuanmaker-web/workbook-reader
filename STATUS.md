@@ -112,3 +112,9 @@
 74. 原書誤印照抄並在解析註明:Unit 17 第 24 題 D'Amano(應為 D'Adamo);Unit 18 第 26 題 Thalassodraco etches(內文為 etchesi)。
 75. 圖片題用文字描述:Unit 17 第 21 題(山豬／魚／堅果／螞蟻)、第 26 題(四種減重計畫照片)、第 27 題(血型飲食表格);Unit 18 第 25 題(四種海洋生物圖)、第 27 題(地質年代表)。照片上沒有學生筆跡。
 76. 新專有名詞(Tompkins、Esprit、DuoSkin、Szilard、Will Broadway、tDCS、Foc.us、Yushan、D'Adamo、Zuckertüte、randoseru、Hillary、Tenzing Norgay、BTS 成員、AfreecaTV、Etches、Thalassodraco etchesi、Dorset 等)已加進 `CONTEXT`;已用 ECDICT 重新產生 data.js 與 dictionary.js。CACHE 更新為 `workbook-reader-v25`。
+
+## Book 3（龍騰）Lesson 7（2026-12-09，來自老師拍的課本 p.284–290，IMG_4233–4237）
+77. 首頁新增第六本書 **Book 3**（`b3`），目前有 Lesson 7「Bodies Speak Louder Than Words」兩節：`b3-07-text`「課文・單字」、`b3-07-coll`「搭配詞」（`material/b3-07-text.txt`、`b3-07-coll.txt`）。
+78. **課文・單字**：新版面（`isVocabSplit`）——主畫面是課文（4 段，照抄課本），右欄是單字；課文裡用 `**word**` 標示的字會上色，點右欄單字會捲到課文位置，點課文裡的單字會在右欄標出。iPad／電腦（寬 ≥ 760px）右欄固定在旁邊、可獨立捲動；手機版單字列在課文下方。單字 = 課文粗體字與片語 30 個 + telltale（有底線、沒印中文，老師要求收錄；中文由 Claude 補寫，請審閱）。中文與音標照抄課本（音標改成與其他單元一致的 IPA 重音符號）；課本沒印詞性，詞性是 Claude 加的。
+79. **搭配詞**：分「課本」「補充」兩個分頁。課本 = Part A 解析裡看得到的搭配詞與例句（照抄）；補充 = Claude 依每個單字整理的常用搭配詞，例句與中文都是 Claude 寫的，請審閱。
+80. Book 3 的單字中文是「本課語境」的意思（例如 track = 追蹤、demonstrate = 表達），所以 `build_data.py` 不讓 Book 3 的釋義覆蓋全 App 的點字查詢字典（`no_gloss_books`）；dictionary.js 原有字義完全不變，只新增 23 個字。CACHE 更新為 `workbook-reader-v26`。尚未 push。
