@@ -1,0 +1,251 @@
+# Cloze Power-Up · Unit 55 — Society
+# Transcribed from the teacher's photos of the textbook (IMG_4292–4293, book p.180–182) and the
+# answer key (配合解答本 p.145–147, IMG_4303–4304). Answers and 解析 are copied from the printed key.
+@section cloze-55 | Unit 55 | Society | 綜合測驗・文意選填・篇章結構
+@overview Cloze Power-Up Unit 55（Society）。一、綜合測驗（1–10，選擇題）；二、文意選填（11–20，A–J 選項）；三、篇章結構（21–24，A–E 選項）。答案與解析照抄配合解答本。
+
+@group 一、綜合測驗
+
+@passage
+If asked how sports benefit society, researchers at Western Australia's Department of Local Government, Sport and Cultural Industries, could hit this question out of the park.
+
+To get the ball rolling, they might argue that sport has the power to bring together diverse groups within a community. This leads to greater cultural [[1]] and appreciation.
+
+They might also add that physical activity improves both physical and mental health. As a result, the burden on local and national healthcare systems is [[2]]. A society freer of diabetes, heart disease, and depression, after all, is itself far healthier.
+
+Then, there's also the employment and tourism opportunities generated through sporting competitions and events. And, even for [[3]] don't make a career out of sport, it can still do wonders for their work/life balance.
+
+Children, too, stand to gain tremendously from participation in sports. Active kids are proven to generally perform better in school, and this excellent form of exercise ensures more time away from high-tech screens. It's also a pastime that's [[4]] less healthy habits.
+
+At the end of the day, a sporting community is even better for the environment. Sporting fields provide precious natural spaces in towns and cities, and sporty pedestrians and cyclists help to [[5]].
+
+When this game changer features in society, it seems everybody wins!
+@end
+
+Q 1 | choice | Unit 55
+stem: （第 1 格）
+A: magnitude
+B: integration
+C: narrative
+D: originality
+= B
+~ 本題測驗能否選出符合上下文文意的單字。根據空格前一句的 bring together diverse groups within a community，可以知道運動可以將社會中的不同群體聚集在一起，故可以推知運動有助於不同文化之間的「融合」，故選 (B) integration（融合）。(A) magnitude（巨大；重大）(C) narrative（敘述；故事）(D) originality（原創性；創造性）。
+
+Q 2 | choice | Unit 55
+stem: （第 2 格）
+A: diminished
+B: humiliated
+C: irritated
+D: prosecuted
+= A
+~ 本題測驗能否選出符合上下文文意的單字。根據空格前一句的內容，運動對於身心健康都有助益，故可以推知因此醫療系統的負擔會「減輕」，因此本題的答案為 (A) diminished（減少；減小）。(B) humiliated（羞辱）(C) irritated (1) 使惱怒 (2) 使發炎；使疼痛 (D) prosecuted（起訴；檢舉）。
+
+Q 3 | choice | Unit 55
+stem: （第 3 格）
+A: anyone who
+B: any person
+C: people who
+D: those
+= C
+~ 本題的考點是 those who 的用法。those who... 為一常見用法，表示「那些……的人」，此時等於 people who，兩者皆視為複數主詞，故後方要加複數動詞。anyone who 以及 any person 同樣表示「那些……的人」，但是這兩個表達方式為單數主詞，故後方接單數動詞。本題中空格後為 don't make，可以知道是複數動詞，因此答案為 (C) people who。而 (D) 因為缺乏關係代名詞，故不是正確答案。
+
+Q 4 | choice | Unit 55
+stem: （第 4 格）
+A: suitable for
+B: unique to
+C: consistent with
+D: preferable to
+= D
+~ 本題測驗能否選出符合上下文文意的片語。根據空格前的文意，小孩子也因為運動而受益，因為他們的課業表現較好，而且有更多時間遠離螢幕。而空格該句提到另一個運動對於小孩子的好處，就是他們比較不會有不健康的習慣，故可以推知答案為 (D) preferable to（比……更好）。(A) 適合…… (B) 是……獨有的 (C) 和……一致。
+
+Q 5 | choice | Unit 55
+stem: （第 5 格）
+A: watch out for traffic
+B: get down to business
+C: get rid of corruption
+D: cut down on pollution
+= D
+~ 本題測驗能否選出符合上下文文意的詞組。根據該段的主題句，可以知道運動對於環境也有好處，故可以推知空格此處的意思應該是運動的行人或腳踏車的人可以幫助「減少汙染」，故選 (D) 減少汙染。(A) 留意交通 (B) 開始做正事；言歸正傳 (C) 去除貪汙。
+
+@passage
+Rwanda, the continent of Africa's most densely populated country, is famous for its hundreds of breathtaking hills. Then there's also its outstanding gorilla conservation efforts. And, let's not forget its complete ban on plastic bags since 2008.
+
+In recent years, the southeastern African state has furthermore [[6]] championing women's rights. It's currently rated as one of the top-ten gender equality countries worldwide.
+
+In no section of local society is this more evident than in politics. Rwanda, in fact, was the first nation in the world [[7]] the majority of seats in its parliament filled by female politicians.
+
+Today, this refreshingly feminine majority [[8]] at an awe-inspiring 61%. Female representation at the highest legislative level has thus doubled in the last twenty years. This suggests that Rwanda's women empowerment practices aren't just being embraced. They're actually going from strength to strength.
+
+Even more impressively, its woman leaders are steering the administrative ship most admirably. [[9]] introducing numerous environmentally beneficial policies, Rwanda's mostly female government is also looking after its female citizens far better than before.
+
+It now offers much improved schooling for female learners, and maternal mortality rates have declined sharply. Gender-based violence, too, is being systematically [[10]] as its government has recognized that a multi-sectorial approach is necessary to end it.
+
+There's thus no question that its wholly unique Ministry of Gender & Family Promotion is doing a fine job!
+@end
+
+Q 6 | choice | Unit 55
+stem: （第 6 格）
+A: advised against
+B: inquired about
+C: excelled at
+D: dwelled on
+= C
+~ 本題測驗能否選出符合上下文文意的片語。根據空格下一句，可以知道盧安達是目前世界上前十名性別平等的國家之一，故可以推知該國政府在捍衛女權這方面「表現十分出色」，因此最適合的答案為 (C) excelled at（在……表現出色）。(A) 建議不要做 (B) 詢問 (D) 老是想著（過去的事情）。
+
+Q 7 | choice | Unit 55
+stem: （第 7 格）
+A: to have
+B: having
+C: who has
+D: and had
+= A
+~ 本題的考點是與序數 first 和 last 的句型。當句子中出現 first 或 last 時，後方必須使用不定詞或是 that 引導的子句，表示「最先／不可能去做……」的意思，句型整理如下：the first/last + N... + to VR/that S + V，例：Ann is the last person to tell a lie.（Ann 是絕對不會說謊的人。）；例：Ted is the last man that I will marry.（我絕不可能嫁給 Ted。）根據以上句型與例句，可以知道答案應該為 (A) to have。
+
+Q 8 | choice | Unit 55
+stem: （第 8 格）
+A: stands
+B: comes
+C: reaches
+D: perches
+= A
+~ 本題測驗能否選出符合上下文文意的單字。根據空格前後文意，可以知道此處的意思是議會中女性比例「達到了」令人驚歎的 61%，而 stand 除了解釋為「站立」之外，也可以表示「（身高、分數、比例）是……」，因此本題答案為 (A) stands。而 (C) 選項雖然也有「到達」的意思，但是 reach 為及物動詞，故不是答案。(D) 選項 perches 的意思是「棲息；（在較高處）坐落」。
+
+Q 9 | choice | Unit 55
+stem: （第 9 格）
+A: Other than
+B: Apart from
+C: Regardless of
+D: Depending on
+= B
+~ 本題測驗能否選出符合上下文文意的片語。根據空格前後文意，可以知道盧安達的女性領導人在行政方面有相當出色的作為，故可以推知「除了」推行環保的政策「之外」，「還」想辦法照顧女性公民，因此答案為 (B) Apart from（除了……之外）。請注意 apart from 可以表示「除了……之外還有……」或是「除了……之外不包含」，須視上下文決定文意，而 (A) 選項 Other than 則是只能表達「除了……之外不包含」的意思。(C) 不論；不管 (D) 視……而定；取決於。
+
+Q 10 | choice | Unit 55
+stem: （第 10 格）
+A: carried away
+B: taken over
+C: set aside
+D: rooted out
+= D
+~ 本題測驗能否選出符合上下文文意的片語。根據空格前後文意，可以知道盧安達政府意識到性別暴力是需要被制止的，故可以推知該國制定政策來「根除」基於性別的暴力，因此答案為 (D) rooted out（根除）。(A) 使……得意忘形；使……興奮地失去控制 (B) 接管 (C) 撥出；將……放到一旁。
+
+@group 二、文意選填
+@bank
+A: social
+B: guarantee
+C: caring for
+D: bring up
+E: add to
+F: dispute
+G: prominent
+H: realize
+I: subscribe to
+J: contributing to
+
+@passage
+There are many who hold the firm belief that "it takes a whole village to raise a child." Though we are still yet to determine the precise origins of this famous proverb, few would [[11]] its inherent wisdom.
+
+As anyone who has ever attempted to [[12]] a young human will tell you, it is hardly a job for a single family, let alone a single parent. Nurturing and developing a little one is, most exhausted parents would admit, very much a team effort. A vast deal of support, truth be told, is needed if one is to [[13]] success.
+
+Relatives, siblings, educators, medical professionals, neighbors, media producers, authors, spiritual leaders, and, of course, peers, can thus all play a(n) [[14]] role in the raising process.
+
+Some will offer important moral or philosophical guidance, while others will help the child to [[15]] its academic potential. Still others will help develop their sporting or musical abilities and interests. By the same token, there will also be those who empower them with the [[16]] skills needed to succeed in dealing with people in this world.
+
+In short, many hands will make light work of this heavy nurturing responsibility. Many distinct guides with different knowledge and views to share will [[17]] producing a well-rounded addition to the community.
+
+No wonder then that the spirit of [[18]] all children in one's immediate surroundings as if they were one's own is still alive and well in many cultures around the globe.
+
+In certain societies, many of its members even [[19]] the philosophy that everyone is responsible for how every child turns out. In these communities, therefore, [[20]] the education and social development of the youth in a meaningful way isn't just urged and encouraged. It usually also wins the praise and esteem of the entire "village."
+@end
+
+Q 11 | bank | Unit 55
+stem: （第 11 格）
+= F
+~ 由於空格前出現助動詞 would，可以知道空格要填入一個原形動詞。根據空格後的內容，可以知道一個孩子的教育和養成是需要許多專業人士的付出和努力，故表示空格前提到的 it takes a whole village to raise a child 這個諺語是有道理的，因此表示很少有人會「質疑」這句話的智慧，故選 (F) dispute（有異議；不贊同）。
+
+Q 12 | bank | Unit 55
+stem: （第 12 格）
+= D
+~ 由於空格前出現 to，可以知道空格要填入一個原形動詞（或片語）。根據空格前後文意，以及 raise 和 nurturing 等等關鍵字，可以知道本文在討論「撫養」孩子的主題，故選 (D) bring up（撫養；養育）。
+
+Q 13 | bank | Unit 55
+stem: （第 13 格）
+= B
+~ 由於空格前出現 to，可以知道空格要填入一個原形動詞。根據空格前的文意，可以知道要「確保」成功養育一個孩子，需要專業人士相當大量的支持，因此最適合的答案為 (B) guarantee（保證；擔保）。
+
+Q 14 | bank | Unit 55
+stem: （第 14 格）
+= G
+~ 根據句子結構，可以知道空格要填入一個形容詞，來修飾後方的名詞 role。根據空格前的文意，成功養育一個小孩涉及許多專業人士和團隊的努力，故可以知道在養育的過程中，這些人都扮演著「重要的」角色，故選 (G) prominent（重要的）。
+
+Q 15 | bank | Unit 55
+stem: （第 15 格）
+= H
+~ 由於空格前出現 to，可以知道空格要填入一個原形動詞。本段在討論不同專業人士可以給予小孩子不同的協助。根據空格上一段提到的 educators，以及空格後出現的 academic potential，可以聯想到部分專業人士專精於「實現」小孩子的學業潛力，故選 (H) realize（實現）。
+
+Q 16 | bank | Unit 55
+stem: （第 16 格）
+= A
+~ 根據句子結構，可以知道空格要填入一個形容詞。根據空格後 succeed in dealing with people 的文意，此處在討論與他人應對進退的能力，故可以知道這邊指的是「社交」能力，因此答案為 (A) social（社交的；社會的）。
+
+Q 17 | bank | Unit 55
+stem: （第 17 格）
+= E
+~ 由於空格前出現助動詞 will，可以知道空格要填入一個原形動詞（或片語）。根據空格前一句的文意，因為許多人的參與，使得照顧小孩子這件大事情變得容易許多，故可以知道這些有著不同知識和想法的人「有助於」培養全方位的社會新成員，因此答案為 (E) add to（增加；有助於）。
+
+Q 18 | bank | Unit 55
+stem: （第 18 格）
+= C
+~ 由於空格前出現介系詞 of，可以知道空格應該填入一個動名詞或名詞。根據空格前的文意，文章旨在討論照顧小孩的議題，故可以推知此處指的是像照顧自己的孩子一樣「照顧」周遭所有兒童的精神，在全球許多文化中仍然存在，因此答案為 (C) caring for（照顧）。
+
+Q 19 | bank | Unit 55
+stem: （第 19 格）
+= I
+~ 根據句子結構，可以知道空格應該要填入一個動詞（或片語）。根據前文，小孩子的成長與許多人的專業相關，故可以知道在某些社會中，許多人「同意」這種觀點，因此最適合的答案為 (I) subscribe to（贊同；支持）。請注意，subscribe to 的另一個常見字義為「訂閱」。
+
+Q 20 | bank | Unit 55
+stem: （第 20 格）
+= J
+~ 根據句子結構，可以知道空格要填入一個動名詞。根據前文，許多專業人士都為小孩子的成長盡一份心力，故可以知道「對」孩子的教育和社會發展「作出貢獻」不但會受到鼓勵，更會贏得整個社區的敬重，因此答案為 (J) contributing to（對……做出貢獻）。請注意，contribute to 的另一個常見字義為「導致」。
+
+@group 三、篇章結構
+@bank
+A: In the end, the motion picture itself was not welcomed by all film boards either.
+B: An example of this was a 2005 Ang Lee-directed box office hit, based on a short story.
+C: What follows is a passionate love affair during which the two colleagues form a very strong, complex emotional bond.
+D: In certain cases, this medium of art can even stimulate public debate and ensure that even the most unpopular voices are heard and respected.
+E: The film received critical acclaim, with particular praise for the performances of the main characters, and was a commercial success, grossing over $178 million worldwide against its $14 million budget.
+
+@passage
+Thought-provoking films have the power to bring about lasting, meaningful change. Quite often, they force entire societies to take a long, hard look at themselves and to rethink what they value and what they outlaw. [[21]]
+
+Despite this, not all societies are always so quick to embrace cinema productions telling less orthodox tales. [[22]] Its two main characters are Ennis Del Mar and Jack Twist, two cowboys who meet while under the employ of a livestock farm.
+
+Their job for the summer is to herd a large flock of sheep to various wild grazing fields spread across the sides of a local mountain. Though a simple task for these two skilled young horsemen, matters become quite complicated when, while camping out on the mountainous terrain at night, the two realize that they are unavoidably attracted to each other.
+
+[[23]] However, trapped in a society laced with masculine stereotypes and which frowns on openly homosexual relationships, Jack and Ennis are eventually driven apart and both marry their girlfriends.
+
+Over the years that follow, they suppress their love for each other. Bound by family ties and social conventions, they can only meet in secret, knowing their love is not welcomed everywhere.
+
+[[24]] It was banned in China, the UAE, and The Bahamas. Someone in charge in those societies, sadly, felt they just weren't ready to see Brokeback Mountain yet.
+@end
+
+Q 21 | bank | Unit 55
+stem: （第 21 格）請由方框中選出最適合的句子。
+= D
+~ 本題測驗能否掌握段落文意的連貫性。根據空格前的文意，電影可以為社會帶來改變並引導觀影者去思考，而 (D) 選項提到電影還可以促進社會辯論，以及確保某些人的聲音被聽到，此選項進一步說明了電影的功用和力量，和前文形成連貫的文意，因此 (D) 為最佳答案。
+
+Q 22 | bank | Unit 55
+stem: （第 22 格）請由方框中選出最適合的句子。
+= B
+~ 本題測驗能否掌握段落文意的連貫性。根據空格前的內容，可以知道不是所有社會都能接受電影討論某些較為特殊的故事，而 (B) 選項進一步舉了李安導演的作品作為例子，形成連貫的文意。此外，(B) 選項的 a box office hit 就是空格下一句 Its 代指的對象，空格下一句說明了該電影的主要角色，故選 (B)。
+
+Q 23 | bank | Unit 55
+stem: （第 23 格）請由方框中選出最適合的句子。
+= C
+~ 本題測驗能否掌握篇章內容文意的連貫性。根據空格前一段的內容，電影中的兩位主角發現他們喜歡上了彼此，而 (C) 選項接著提到了接下來兩個人之間的情感發展，與前一段形成連貫的文意。此外，由空格後的內容可以得知，雖然兩人之間有著強烈的情感，卻不被當時社會所允許（However 帶出轉折的文意）。綜合以上所述，空格最適合的答案為 (C)。
+
+Q 24 | bank | Unit 55
+stem: （第 24 格）請由方框中選出最適合的句子。
+= A
+~ 本題測驗能否掌握篇章內容的連貫性。根據空格前一段的內容，可以知道電影中兩人的情感在當時社會不受到歡迎，而 (A) 選項則提到在現實社會中，該電影也沒有受到所有人的認可，此處呼應前文第二段的文意，兩者之間文意有所關聯。此外，空格下一句提到《斷背山》在中國、阿拉伯聯合大公國和巴哈馬被禁止上映，進一步補充說明 (A) 選項提到的內容，故選 (A)。
+~補充 未使用的選項 (E)：該片廣受好評，尤其是主角的表演受到特別的讚賞，也取得了商業上的成功，全球票房收入超過 1.78 億美元而其預算為 1,400 萬美元。

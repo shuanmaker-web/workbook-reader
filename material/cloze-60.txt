@@ -1,0 +1,241 @@
+# Cloze Power-Up · Unit 60 — Law
+# Transcribed from the teacher's photos of the textbook (IMG_4299–4300, book p.195–197) and the
+# answer key (配合解答本 p.157–159, IMG_4309–4310). Answers and 解析 are copied from the printed key.
+# Q2 is a two-part blank ("to __2__ the judge's __2__"); the second part is shown as ______.
+# Print errors corrected: "consisting a 3.9-km swim" → "consisting of"; "you could face to a fine" → "face a fine".
+@section cloze-60 | Unit 60 | Law | 綜合測驗・文意選填・篇章結構
+@overview Cloze Power-Up Unit 60（Law）。一、綜合測驗（1–10，選擇題）；二、文意選填（11–20，A–J 選項）；三、篇章結構（21–24，A–E 選項）。答案與解析照抄配合解答本。
+
+@group 一、綜合測驗
+
+@passage
+With all formal opening procedures out of the way, court was finally in session. However, just as the gray-haired judge was about to invite the counsel for the prosecution to call its first witness, an unusual [[1]] interrupted things.
+
+One of the members of the jury had risen in her seat and was frantically motioning with a raised arm in an attempt to [[2]] the judge's ______. Peering over her glasses in annoyance, the judicial authority icily inquired what the matter was.
+
+The juror glanced around nervously and then requested permission to approach the bench. With this reluctantly [[3]], she made her way to where the judge was seated and addressed Her Honor in an animated whisper.
+
+"Your Honor, I simply cannot take further part in these proceedings [[4]], for my judgment has been horribly clouded!" the juror explained dramatically.
+
+"Explain yourself, madam," retorted the judge skeptically.
+
+"Well, Your Honor," the juror began, leaning in confidentially, "the moment I laid eyes on that woman in the brown dress with her sly, scheming eyes and dishonesty written all over her face, my mind was made up. Guilty as sin, I said to myself, a deceiving thief if ever I saw one!"
+
+"Madam," hissed the judge through her teeth, almost [[5]]. "The lady in brown is not the defendant. That's her lawyer."
+@end
+
+Q 1 | choice | Unit 60
+stem: （第 1 格）
+A: successor
+B: specialty
+C: disturbance
+D: recession
+= C
+~ 本題測驗能否選出符合文意的名詞。下一段第一句提到其中一位陪審團的成員突然站起來，試圖吸引法官的注意，可推論這對庭審過程是一種干擾，故選 (C) disturbance（干擾；騷亂）。(A) successor（繼任者）(B) specialty（特產；專長）(D) recession（衰退）。
+
+Q 2 | choice | Unit 60
+stem: （第 2 格，兩個空格：to ___ the judge's ___）
+A: fulfill...wishes
+B: relieve...agony
+C: secure...attention
+D: satisfy...appetite
+= C
+~ 本題測驗能否選出符合文意的詞組。先釐清四個詞組的意思：(A) 實現某人的心願 (B) 舒緩某人的痛苦 (C) 獲得某人的注意 (D) 滿足某人的胃口。空格前該位陪審員起身並揮舞著高舉的手臂，可推斷她是想引起法官的注意，故選 (C)。
+
+Q 3 | choice | Unit 60
+stem: （第 3 格）
+A: granting
+B: granted
+C: is granted
+D: to grant
+= B
+~ 本題考的是 with 引導出附帶的動作、狀態或原因的句型：S + V + with + O + V-ing/p.p.，若受詞的狀態是主動或持續進行的動作，則用 V-ing，若為被動或已經完成的動作，則用 p.p.。因陪審員的請求是「被允許」的，故選 (B) granted。
+
+Q 4 | choice | Unit 60
+stem: （第 4 格）
+A: with respect to the age
+B: by means of hard work
+C: in terms of penalties
+D: under any circumstances
+= D
+~ 本題測驗能否選出符合文意的片語。先釐清四個片語的意思：(A) 就年齡而言 (B) 藉由努力工作 (C) 就懲罰而言 (D) 在任何情況下。根據空格前後語意，這名陪審員的判斷力已嚴重受影響，無論如何都無法公正地參與整場審訊過程，故選 (D)。
+
+Q 5 | choice | Unit 60
+stem: （第 5 格）
+A: losing her patience
+B: changing the subject
+C: finding her balance
+D: embracing the challenge
+= A
+~ 本題測驗能否選出符合文意的詞組。先釐清四個詞組的意思：(A) 失去耐心 (B) 改變主題 (C) 找到平衡 (D) 欣然接受挑戰。從空格前的動詞 hissed（帶著怒氣低聲地說）可知，法官此時已經不耐煩了，故選 (A)。
+
+@passage
+In the United Kingdom, "barristers" are legal professionals qualified to practice as advocates. Their formal court dress code still mandates that barristers wear various gowns and robes when [[6]] at judicial hearings.
+
+[[7]] these stately garments, barristers participating in criminal trials are also required to cover their heads with formal white wigs. These traditional headpieces have been worn since the 1600s when wig-wearing King Charles II was on the throne.
+
+Though these hairy symbols of authority and justice remain an important aspect of standard courtroom "uniform," legal wigs have undergone some changes over the years. [[8]], they're no longer as lengthy as before. While 18th-century barrister wigs, or "perukes," reached down to the shoulders, modern versions are much shorter. Nowadays, they typically end well above the ears and display only a small tail at the back.
+
+Additionally, although they were traditionally made from horsehair, there are now alternative head ornament options for more [[9]] advocates. For instance, one barrister slash entrepreneur sells exclusively plant-based legal wigs. What's more, all proceeds from this business are donated to animal protection.
+
+[[10]] make or style of wig is preferred, the debate continues over how long courtroom perukes will remain in use. The burden of proving their necessity likely falls on the barristers themselves.
+@end
+
+Q 6 | choice | Unit 60
+stem: （第 6 格）
+A: appears
+B: appeared
+C: appearing
+D: being appeared
+= C
+~ 本題由副詞子句簡化而成的分詞構句。原句為 ...barristers wear various gowns and robes when they appear at judicial hearings，為避免語意不清，保留連接詞，省略主詞 they，並將動詞改為現在分詞 appearing，故選 (C)。
+
+Q 7 | choice | Unit 60
+stem: （第 7 格）
+A: Similar to
+B: Apart from
+C: Contrary to
+D: Depending on
+= B
+~ 本題測驗能否選出符合文意的片語。先釐清四個片語的意思：(A) 類似於 (B) 除了……之外 (C) 與……相反 (D) 取決於。根據空格前後語意，有關大律師在法庭上的服儀規定，除了須穿著罩衫和長袍以外，在刑事審判庭上還需要戴白色假髮，故選 (B)。
+
+Q 8 | choice | Unit 60
+stem: （第 8 格）
+A: For one
+B: Worse yet
+C: Likewise
+D: Nevertheless
+= A
+~ 本題測驗能否選出符合文意的轉承詞。根據主題句，此段介紹法庭假髮在近年的改變，空格此句提到現代假髮的長度變短，下一段以 Additionally（此外）開頭，介紹第二個不同之處，可知空格應該介紹第一個不同之處，故選 (A) 首先；其一。(B) 更糟的是 (C) 同樣地 (D) 儘管如此。
+
+Q 9 | choice | Unit 60
+stem: （第 9 格）
+A: theoretically practical
+B: universally widespread
+C: scientifically proving
+D: environmentally conscious
+= D
+~ 本題測驗能否選出符合文意的詞組。先釐清四個詞組的意思：(A) 理論上可行的 (B) 全球普及的 (C) 科學證明的 (D) 有環保意識的。根據空格前後語意可知，假髮傳統上由馬毛製成的，但近年有植物性假髮問世，是比較環保的選擇，故選 (D)。
+
+Q 10 | choice | Unit 60
+stem: （第 10 格）
+A: Whether
+B: Even though
+C: Whichever
+D: No matter how
+= C
+~ 本題測驗能否選出符合文意的字詞。根據空格後的語意，本題應選 (C) 無論哪一個，也可改寫為 No matter which。Whichever 在此用來表示選擇的開放性，不論選擇是什麼，後面的說法仍然成立。(A) 是否 (B) 即使 (D) 無論如何。
+
+@group 二、文意選填
+@bank
+A: degrees
+B: copyright
+C: issues
+D: relevant
+E: deploy
+F: experience
+G: solution
+H: remarkable
+I: navigate
+J: opportunity
+
+@passage
+Directly after graduating from Fordham University School of Law, Jack Chen joined Google's New York offices as an associate patent counsel. Before that, he had spent a total of five years as a patent and trademark attorney at two major New York firms, gaining significant [[11]] in the field. In addition, he holds two computer science [[12]] from both Harvard and Berkeley, further enhancing his value to a high-tech giant like Google.
+
+Now Jack serves as the general counsel in the branch office's legal department. His current job is to sort out any [[13]] that may arise with users or developers of specific products. What he finds most rewarding about this challenging role is that it often necessitates a thorough understanding of numerous [[14]] legal fields. For example, a query or lawsuit regarding a single computer app or part might involve a tricky tangle of [[15]] and privacy concerns. Only experts in various aspects of law and technology, like Jack, therefore, possess the knowledge and skills required to [[16]] such complex webs and provide sound legal advice.
+
+In the most complicated cases, Jack also has the authority to [[17]] several specialized teams to work side by side on different aspects of a legal case. He then coordinates the efforts of these groups to ultimately come up with the best overall [[18]].
+
+Needless to say, with such a heavy legal workload and responsibility, Jack cherishes any [[19]] to blow off some steam. He has completed an Ironman triathlon—consisting of a 3.9-km swim, 180.2-km bike ride, and a full 42.2-km marathon—on two occasions. He has also conquered Kilimanjaro, Africa's highest peak at 5,895 meters, on foot.
+
+These achievements, along with his highly impressive legal career, are even more [[20]] if one considers one last thing about Jack Chen. He's completely blind.
+@end
+
+Q 11 | bank | Unit 60
+stem: （第 11 格）
+= F
+~ 本題要填名詞，因為前有形容詞 significant。前面提及他曾任職於紐約兩大律師事務所，有五年的工作資歷，可推斷他在工作崗位上累積了不少寶貴經驗，故選 (F) experience（經驗）。
+
+Q 12 | bank | Unit 60
+stem: （第 12 格）
+= A
+~ 本題要填複數名詞，因為前有 two。根據前後語意，本題應選 (A) degrees（學位）。degree 有另一義：「程度」，如：increase to a terrifying degree（增加到駭人的程度）。
+
+Q 13 | bank | Unit 60
+stem: （第 13 格）
+= C
+~ 本題要填名詞。根據前後語意可知，他的工作內容是協助解決任何可能發生的狀況，故選 (C) issues（問題）。
+
+Q 14 | bank | Unit 60
+stem: （第 14 格）
+= D
+~ 本題要填形容詞。根據前後語意可知，要能勝任傑克的工作，通常需要十分熟悉許多相關的法律領域，故選 (D) relevant（相關的）。
+
+Q 15 | bank | Unit 60
+stem: （第 15 格）
+= B
+~ 本題要填名詞。本段第一句提到傑克任職於分公司的法務部門，可知他的工作範疇主要與法律有關，故選 (B) copyright（版權），版權和隱私是法務部門常接觸的議題。
+
+Q 16 | bank | Unit 60
+stem: （第 16 格）
+= I
+~ 本題要填原形動詞。根據前後語意，傑克有能力在困難複雜的情況中，找出問題所在，並提供建議，故本題選 (I) navigate（找到方向）。
+
+Q 17 | bank | Unit 60
+stem: （第 17 格）
+= E
+~ 本題要填原形動詞。根據前後語意，傑克還有調度多個專業團隊的權力，故選 (E) deploy（部署）。
+
+Q 18 | bank | Unit 60
+stem: （第 18 格）
+= G
+~ 本題要填名詞。上一段提及傑克的主要工作內容為問題解決與處理；根據前後語意，他與團隊的工作目標是找到解決方法，故選 (G) solution（解決方案）。
+
+Q 19 | bank | Unit 60
+stem: （第 19 格）
+= J
+~ 本題要填名詞。空格前面提到傑克的工作量很大，故推測他會找時間宣洩情緒和壓力，故選 (J) opportunity（機會）。
+
+Q 20 | bank | Unit 60
+stem: （第 20 格）
+= H
+~ 本題要填形容詞。根據前後語意，本文作者對傑克的評價是正面的，例如他用 highly impressive legal career 來形容他的法律職涯，故可推斷空格也應填入正面的形容詞來描述他的成就，故選 (H) remarkable（了不起的）。
+
+@group 三、篇章結構
+@bank
+A: Now, all that's left to do is some homework to ensure you stay on the right side of the law.
+B: Heavy fines, believe it or not, are also imposed on anyone building sandcastles on certain Spanish beaches.
+C: The Colosseum in Rome prohibits visitors from wearing open-toed shoes while touring the ancient amphitheater.
+D: While we're at the seaside, we might add that in any public bathing areas in France, male visitors are not allowed to wear long, baggy swim trunks or shorts.
+E: Even deeds that may seem quite innocent in the majority of other global regions might just land you in some hot water in a specific city or area of Europe.
+
+@passage
+Your tour of Europe is all booked, and you gathered every relevant map and average daily temperature records. You've packed accordingly and have even memorized some foreign phrases to help get you by. [[21]]
+
+The reason such research might be required is that visitors, unaware of local laws, are caught off guard by some of the European continent's more peculiar legal restrictions. [[22]]
+
+A case in point is the ban that's been imposed on feeding pigeons in Venice. Since these "rats of the skies" are considered pests in this famous Italian port, you could face a fine of up to 700 euros for scattering crumbs on pigeon-packed pavements. [[23]] At popular holiday hotspots like Levante Beach, your sandy structure might cost you as much as 150 euros. If you dare to erect one on select shores of Galicia, you could be forking out ten times as much!
+
+[[24]] Instead, they must at all times sport what's commonly referred to as a "Speedo," i.e., tight-fitting, T-shaped swimming briefs. Finally, for all the lady travelers, bear in mind that should you be planning a sightseeing trip to Athens, it's your footwear that could get you a slap on the wrist. Visiting some of the city's famous ancient Greek ruins in high heels is, take our word for it, overstepping the legal line.
+@end
+
+Q 21 | bank | Unit 60
+stem: （第 21 格）請由方框中選出最適合的句子。
+= A
+~ 本題測驗能否掌握段落內容的連貫性。第一段說明旅行前的準備工作，而下一段則提及 such research，可知空格內容與做研究有關，故選 (A)，選項中的 some homework 與前面內容相呼應。
+
+Q 22 | bank | Unit 60
+stem: （第 22 格）請由方框中選出最適合的句子。
+= E
+~ 本題測驗能否掌握段落內容的連貫性。前一句提到遊客對當地法規不熟悉，容易因為違反法令而陷入困境，為延續此主題，選 (E)。
+
+Q 23 | bank | Unit 60
+stem: （第 23 格）請由方框中選出最適合的句子。
+= B
+~ 本題測驗能否掌握段落內容的連貫性。空格前以在威尼斯餵鴿子為例，空格後則以蓋沙堡為例，故選 (B)，選項中的 building sandcastles 和空格後的 sandy structure 相呼應。
+
+Q 24 | bank | Unit 60
+stem: （第 24 格）請由方框中選出最適合的句子。
+= D
+~ 本題測驗能否掌握段落的主題句。空格後的句子說明這些人僅能穿著某種服裝，可推論空格內容應提及某種不能穿的衣服，故選 (D)。
+~補充 未使用的選項 (C)：羅馬競技場禁止遊客在參觀這座古老的圓形露天劇場時穿著露趾鞋。

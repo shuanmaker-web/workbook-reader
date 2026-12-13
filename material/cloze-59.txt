@@ -1,0 +1,235 @@
+# Cloze Power-Up · Unit 59 — Law
+# Transcribed from the teacher's photos of the textbook (IMG_4298–4299, book p.192–194) and the
+# answer key (配合解答本 p.155–157, IMG_4308–4309). Answers and 解析 are copied from the printed key.
+@section cloze-59 | Unit 59 | Law | 綜合測驗・文意選填・篇章結構
+@overview Cloze Power-Up Unit 59（Law）。一、綜合測驗（1–10，選擇題）；二、文意選填（11–20，A–J 選項）；三、篇章結構（21–24，A–E 選項）。答案與解析照抄配合解答本。
+
+@group 一、綜合測驗
+
+@passage
+Let the record show that P. Balasubramanian Menon is no ordinary lawyer. At the remarkable age of 97, this Indian legal expert continues his more than 70-year law career by actively practicing law, [[1]] clients, appearing in court, and fulfilling work obligations daily at his law firm.
+
+Menon, a native of a large coastal city in southwest India, was officially declared the world's longest-serving attorney in September 2023. [[2]] nearing a century in age, he showed no signs of slowing down. In fact, Menon stated he would remain active practicing law for as long as his health and eyesight [[3]].
+
+When [[4]] about his professional philosophy, Menon expressed that the best way to repay clients' trust in seeking his services is to assist them to the best of his abilities. His other golden rule is to keep his opening statements, questioning, cross-examinations, and closing remarks in court brief, concise, and to the point.
+
+With over seven decades of legal experience, Menon's knowledge and expertise are unparalleled. He continues to be [[5]] his clients and profession at an age when most would have long since retired. This living legend of the legal world may now be in his late nineties, but shows no sign of stopping anytime soon.
+@end
+
+Q 1 | choice | Unit 59
+stem: （第 1 格）
+A: accounting for
+B: abiding by
+C: warding off
+D: consulting with
+= D
+~ 本題測驗能否選出符合文意的片語。先釐清四個片語的意思：(A) 占（……比例）(B) 遵守 (C) 避開 (D) 與……諮商。本句說明他從事法律工作的面向有哪些，根據前後文語意，本題應選 (D)。
+
+Q 2 | choice | Unit 59
+stem: （第 2 格）
+A: Despite
+B: Except
+C: Because of
+D: Instead of
+= A
+~ 本題測驗能否選出符合文意的介系詞。前半句和後半句的內容有著鮮明的對比，故選 (A) 儘管。(B) 除了……之外 (C) 因為 (D) 反而；而不是。
+
+Q 3 | choice | Unit 59
+stem: （第 3 格）
+A: restricted
+B: permitted
+C: consumed
+D: declared
+= B
+~ 本題測驗能否選出符合文意的動詞。as long as 用來帶出「達成某個結果所需的條件或限制」，可推測 Menon 可以繼續工作的前提，就是健康和視力不受影響，故選 (B) permitted（允許）。(A) restricted（限制）(C) consumed（消耗）(D) declared（宣布）。
+
+Q 4 | choice | Unit 59
+stem: （第 4 格）
+A: asking
+B: asked
+C: to ask
+D: having asked
+= B
+~ 本題測驗副詞子句簡化而成的分詞構句。原句可寫為 When he was asked about his professional philosophy, Menon...，為避免語意不清，保留連接詞，was 改成 being 之後也可省略，只留下過去分詞，故本題應選 (B)。
+
+Q 5 | choice | Unit 59
+stem: （第 5 格）
+A: deprived of
+B: referred to as
+C: devoted to
+D: compared with
+= C
+~ 本題測驗能否選出符合文意的片語。先釐清四個片語的意思：(A) 被剝奪 (B) 被稱為 (C) 致力於 (D) 相較於。根據本文內容，可知 Menon 即使年近百歲，他仍認真執業，為客戶服務，故最合理的答案為 (C)。
+
+@passage
+She cuts a familiar figure in front of courthouses. Whether she takes the form of a marble statue, or whether her portrait adorns a court's inner chambers, she's a(n) [[6]] at all legal proceedings.
+
+The original inspiration for this personification (a human form given to something non-human) of justice is thought to be the Roman goddess, Justitia. [[7]] to the divine Greek being Dike, she became a broader symbol of legal integrity during the reign of Emperor Augustus.
+
+The first characteristic accessory with which to identify our lady of the law is the blindfold obscuring her vision. This represents freedom from bias. It thus reminds judges, juries, and attorneys to always remain neutral [[8]] a fair and impartial judgment has been reached, regardless of who the parties involved may be.
+
+[[9]], Lady Justice's set of scales symbolizes her willingness to "weigh up" all the various considerations in a particular case. In forming her balanced verdict, she compares all the circumstances surrounding an act with the consequences it has led to.
+
+Lastly, this [[10]] figure's weapon of choice, the sword, is a mark of a legal body's authority and might. The decisions it makes must thus be accepted as the last legal word on any matter. Like a decisive sword slashing down with great force, the law's ultimate verdict is both swift and final.
+@end
+
+Q 6 | choice | Unit 59
+stem: （第 6 格）
+A: awkward silence
+B: striking presence
+C: tremendous wealth
+D: bountiful harvest
+= B
+~ 本題測驗能否選出符合文意的搭配詞。根據空格前的資訊，她的身影在法院中隨處可見，故選 (B) 引人注目的存在。(A) 尷尬的沉默 (C) 巨大的財富 (D) 豐碩的收成。
+
+Q 7 | choice | Unit 59
+stem: （第 7 格）
+A: Attachment
+B: Opposite
+C: Supplement
+D: Counterpart
+= D
+~ 本題測驗能否選出符合文意的名詞。空格前提到 Justitia 是羅馬女神，而空格所在句子則提到 Dike 是希臘神話的神祇，可推測兩位神祇在各自的文化中扮演類似的角色，都是正義的象徵，故選 (D) Counterpart（相對應的人事物）。(A) Attachment（附件）(B) Opposite（對立的人事物）(C) Supplement（補充）。
+
+Q 8 | choice | Unit 59
+stem: （第 8 格）
+A: until
+B: whereas
+C: once
+D: as soon as
+= A
+~ 本題測驗能否選出符合文意的連接詞。根據空格前後語意，可知答案選 (A) 直到，說明在公平公正的判決出爐之前，都要保持中立。(B) 然而 (C) 一旦 (D) 一……就……。
+
+Q 9 | choice | Unit 59
+stem: （第 9 格）
+A: Similarly
+B: Instead
+C: Originally
+D: As usual
+= A
+~ 本題測驗能否選出符合文意的轉承詞。先釐清四個選項的意思：(A) Similarly（同樣地）(B) Instead（作為替代）(C) Originally（原本）(D) As usual（一如往常）。前一段說明眼罩所代表的意義，而此段說明天平的意義，兩段主題接近，故選 (A)。
+
+Q 10 | choice | Unit 59
+stem: （第 10 格）
+A: considerable
+B: frustrating
+C: mythological
+D: luxurious
+= C
+~ 本題測驗能否選出符合文意的形容詞。文章第二段提到正義女神的形象起源於羅馬神話，故答案選 (C) mythological（神話的）。(A) considerable（相當大的）(B) frustrating（令人沮喪的）(D) luxurious（奢華的）。
+
+@group 二、文意選填
+@bank
+A: advantage
+B: represent
+C: discrimination
+D: lawsuit
+E: moderate
+F: hurdle
+G: prohibit
+H: judicial
+I: promising
+J: conservative
+
+@passage
+A rare genetic condition was to blame for Casey Martin's disability. Walking even [[11]] distances caused him great pain. This issue had been a significant obstacle to his athletic performance since his youth.
+
+However, this [[12]] did not prevent the young man from becoming an accomplished golfer. He soon began to [[13]] his college at national tournaments and even qualified to join the PGA (Professional Golfers' Association) circuit in the late 1990s.
+
+Of course, it's not every day that a person with a disability is able to drive a golf ball 300 yards. Therefore, it caused quite a stir when the [[14]] young player eventually ran into some red tape. The authorities at the PGA Tour wanted to [[15]] Martin from using a golf cart during tournaments. They felt this gave him an unfair [[16]] over his competitors. They insisted that walking was a "fundamental aspect" of the sport.
+
+Martin promptly took legal action against the sporting body, accusing it of illegitimate [[17]] against a disabled member. He evidently had a firm leg to stand on, because two minor courts eventually ruled in his favor.
+
+Despite these verdicts being based on medical evidence, the notoriously [[18]] PGA bosses weren't ready to throw in the towel so easily. Their appeal to the Supreme Court was successful, and before long, Martin, who had in the meantime successfully qualified for the US Open, found himself testifying before the nation's highest [[19]] authority.
+
+Months of legal battling followed. Fortunately, the case was finally closed with Martin prevailing once again. Since his successful [[20]] in 2001, one or two other top players with a legal right to do so, have also requested and been granted permission to use golf carts during competitions.
+@end
+
+Q 11 | bank | Unit 59
+stem: （第 11 格）
+= E
+~ 本題要填形容詞，因為後有名詞 distance。前一句提及馬丁身體有殘疾，故可推斷即便步行距離不遠，也會讓他疼痛難耐，故選 (E) moderate（適度的；中等的）。
+
+Q 12 | bank | Unit 59
+stem: （第 12 格）
+= F
+~ 本題要填單數名詞，因為前有 this。答題關鍵是第一段最後一句的 a significant obstacle（一大障礙），由此判斷空格這句延續第一段內容，說明這個「障礙」並未阻礙馬丁的運動表現，故選 (F) hurdle（障礙）。hurdle 原本是指運動場上的跨欄架，此處為延伸語意，指「難關；障礙」。
+
+Q 13 | bank | Unit 59
+stem: （第 13 格）
+= B
+~ 本題要填原形動詞，因為前面為 began to。根據前後語意，此題應選 (B) represent（代表），他很快就代表就讀的大學去參加全國錦標賽。
+
+Q 14 | bank | Unit 59
+stem: （第 14 格）
+= I
+~ 本題要填形容詞。第二段提到馬丁在高爾夫球界的優異表現，可推斷他前景看好，故選 (I) promising（有前途的）。
+
+Q 15 | bank | Unit 59
+stem: （第 15 格）
+= G
+~ 本題要填原形動詞，因為前有 want to。空格後提到 unfair（不公平的）以及「堅稱步行是這項運動的基本原則」，可推論出掌權者不贊成馬丁搭車，故選 (G) prohibit（禁止）。prohibit sb. from N/V-ing 意為「禁止某人做某事」。
+
+Q 16 | bank | Unit 59
+stem: （第 16 格）
+= A
+~ 本題要填名詞，因為前有形容詞 unfair。根據前後語意，馬丁在比賽中使用高爾夫球車，協會掌權者認為這會給他一定的比賽優勢，故選 (A) advantage（優勢）。
+
+Q 17 | bank | Unit 59
+stem: （第 17 格）
+= C
+~ 本題要填名詞。根據前後語意，馬丁認為協會的說法具有針對性，歧視身障人士，故本題選 (C) discrimination（歧視）。
+
+Q 18 | bank | Unit 59
+stem: （第 18 格）
+= J
+~ 本題要填形容詞，因為前有副詞後有名詞。根據第三段，PGA 掌權者們認為步行是該項運動的「基本原則」，故想要禁止馬丁在比賽中搭高爾夫球車，推測他們的觀念較為守舊，故選 (J) conservative（保守的）。
+
+Q 19 | bank | Unit 59
+stem: （第 19 格）
+= H
+~ 本題要填形容詞，因為後面是名詞 authority。由上一段與本段可知，此起事件已進入法庭攻防戰，加上本段第二句提及 the Supreme Court（最高法院），可推測空格用字與法院相關，故選 (H) judicial（司法的）。
+
+Q 20 | bank | Unit 59
+stem: （第 20 格）
+= D
+~ 本題要填名詞，因為前有形容詞。前文提到 legal battling（法律戰）及 testifying（作證），可推斷雙方正對簿公堂，進行法庭攻防戰，故選 (D) lawsuit（訴訟）。
+
+@group 三、篇章結構
+@bank
+A: It's called a gavel, and judges have been tapping and rapping these courtroom accessories ever since the 19th century.
+B: For centuries, skilled workers have used a selection of hammer-like tools to tap their building blocks into place.
+C: The courtroom tension escalated as the head juror stood to announce whether the person was guilty or not guilty.
+D: Most gavels are manufactured or carved from strong and durable hardwood.
+E: Should they fail to instantly cease their inappropriate behavior, there could be serious legal consequences.
+
+@passage
+As any admirer of courtroom dramas will testify, several sharp, loud taps are usually all that's needed to restore order to a noisy court. Down comes the little instrument with a crack, bangs on the surface of the judge's bench, and all raised voices subside. [[21]] That's how powerful that tiny little hammer is.
+
+To be precise, it's not a hammer. [[22]] A symbol of justice, authority, and order, gavels are found in modern courtrooms all over the world and are particularly popular in North American courthouses. In addition, they're also a frequent feature of national assemblies, formal or ceremonial meetings, and auction houses.
+
+[[23]] Traditionally, they may also come with a matching "sound block" or "striking board," a small surface fashioned from the same wood. This accompanying object not only enhances the sound that a descending gavel makes, but also preserves the external layer of the bench or table on which it rests.
+
+Despite their widespread use, the origins of the name for this judicial instrument and the associated legal customs remain uncertain. All that is known for certain is that evidence suggests the building industry might be the source. [[24]] They've also employed such instruments to trim their rougher corners. When a gavel crashes down at the pronouncement of a sentence, it is thought that the judge can also be seen as smoothing out a criminal's rough edges.
+@end
+
+Q 21 | bank | Unit 59
+stem: （第 21 格）請由方框中選出最適合的句子。
+= E
+~ 本題測驗能否掌握段落內容的連貫性。空格前提及木槌落下後，原本鬧哄哄的法庭會立刻靜下來，可推測空格此句應提及若持續吵鬧的話，會面臨法律後果，故答案選 (E)。
+
+Q 22 | bank | Unit 59
+stem: （第 22 格）請由方框中選出最適合的句子。
+= A
+~ 本題測驗能否掌握段落內容的連貫性。空格前一句提及它不是鎚子，而空格後兩句則說明它在現今社會中，被廣泛使用在不同場合，可推斷空格此句應提及這個器具的歷史用途，故選 (A)。
+
+Q 23 | bank | Unit 59
+stem: （第 23 格）請由方框中選出最適合的句子。
+= D
+~ 本題測驗能否掌握段落主題句。空格後提及木槌的配件是由同樣的木材（from the same wood）所製成的，可知主題句應有提及木槌是由何種木材製成，故選 (D)，選項中的 carved from strong and durable hardwood 即為關鍵訊息。
+
+Q 24 | bank | Unit 59
+stem: （第 24 格）請由方框中選出最適合的句子。
+= B
+~ 本題測驗能否掌握段落內容的連貫性。空格前提及木槌的由來不明，但有一明確說法是源自於 building industry（建築業）。而空格後則說 They've also employed such instruments（他們還使用此類工具），可推論出空格應有提到複數形的人物，故選 (B)，They 指的就是選項中的 skilled workers。
+~補充 未使用的選項 (C)：當首席陪審員起身宣布被告是否有罪時，法庭的緊張氣氛瞬間加劇。

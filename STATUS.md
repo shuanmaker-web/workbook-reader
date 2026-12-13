@@ -124,3 +124,9 @@
 82. **推導答案共 68 題**（標「推導」）：兩個 Unit 的試題演練、文意選填／綜合測驗類題、篇章結構類題、閱讀類題。值得特別確認：Unit 10 閱讀類題 3（填 temperature）、Unit 11 綜合測驗類題 8（選 has been featured）。
 83. **已更正的原書錯誤**（各檔開頭有註記）：hippi → hippie（U10 試題演練 2）、spirit 的 [pl.] 釋義「潮流，風氣」→「情緒；心情」（App 註明原書寫法）、pursing → pursuing（U11 篇章結構類題選項 D）、make full of → make full use of（U11 閱讀範例 Q2–3）。
 84. U11 亂流類題原書空格標 (A)(B)(C)，App 改為第 4–6 題；選句與段落大意題改為填數字（1–4，也接受 ❶–❹）。CONTEXT 新增 14 個專有名詞（Maasai、hordearii、De Revolutionibus、Tadao、IceDream 等）。CACHE 更新為 `workbook-reader-v27`。
+
+## Cloze Power-Up Unit 55–60（2026-12-13，老師拍的課本 p.180–197 與配合解答本 p.145–159，IMG_4292–4310）
+85. 新增 `material/cloze-55.txt`–`cloze-60.txt`，結構與 Unit 41–54 相同（一、綜合測驗 1–10；二、文意選填 11–20；三、篇章結構 21–24），共 144 題。主題：Unit 55–56 Society（運動與社會、盧安達女權、「養育孩子需要全村的力量」、《斷背山》；音樂、兒童虐待、海德公園演說者之角、《銀翼殺手》原著 Do Androids Dream of Electric Sheep?），Unit 57–60 Law（魯汶大學法學院、聽古典音樂減罰款的饒舌樂迷、《威尼斯商人》、Charlotte E. Ray；法國法院罷工、逃漏稅、《卡拉馬佐夫兄弟》、ACLU；97 歲律師 Menon、正義女神、Casey Martin 高爾夫球車訴訟、法槌 gavel；陪審員鬧場、英國大律師假髮、盲人律師 Jack Chen、歐洲奇特法規）。
+86. **答案與解析全部照抄配合解答本**（不是推導），144 題答案已逐題與「解答篇」核對，全部相符。中譯段落與「重要字詞補充」沒有收錄；篇章結構未使用的選項，附上解答本的中譯作為「補充」。
+87. **已更正的原書印刷錯誤**：Unit 57「KC Leuven」→ KU Leuven；Unit 60「consisting a 3.9-km swim」→ consisting of；「you could face to a fine」→ face a fine。照原書保留未改：Unit 56 第 16 格所在句「This made themselves being deprived of...」（文法怪但不影響作答）、Unit 58 第 8 題選項 (C)「to involved」。
+88. Unit 60 第 2 題是一題兩格（to ___ the judge's ___），App 中第二格以 ______ 顯示。CONTEXT 新增 7 個專有名詞。CACHE 更新為 `workbook-reader-v28`。

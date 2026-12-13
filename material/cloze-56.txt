@@ -1,0 +1,230 @@
+# Cloze Power-Up · Unit 56 — Society
+# Transcribed from the teacher's photos of the textbook (IMG_4293–4294, book p.183–185) and the
+# answer key (配合解答本 p.148–150, IMG_4305–4306). Answers and 解析 are copied from the printed key.
+# The passage sentence "This made themselves being deprived of..." (Q16) is kept exactly as printed.
+@section cloze-56 | Unit 56 | Society | 綜合測驗・文意選填・篇章結構
+@overview Cloze Power-Up Unit 56（Society）。一、綜合測驗（1–10，選擇題）；二、文意選填（11–20，A–J 選項）；三、篇章結構（21–24，A–E 選項）。答案與解析照抄配合解答本。
+
+@group 一、綜合測驗
+
+@passage
+Music is a universal language that transcends boundaries and touches the core of our humanity. Attempting to measure or [[1]] its impact on our lives would be a near-impossible task. However, it is clear that few art forms over the centuries have influenced our emotions, cultures, relationships, and societies as deeply as music.
+
+One primary reason music is so vital to the human experience is its unmatched power to alter one's state of mind and mood. Just listening to a few bars of a favorite melody can instantly transport you back through memory, [[2]] recollections of specific places, events, trips, or even entire eras in your life. The nostalgia and emotions evoked by a song can make you feel as if you are vividly reliving a moment from the past. [[3]], music has the capacity to change our mood, outlook, and mindset in the present. A few notes of an empowering or motivating song can get you energized and ready to take on the world.
+
+When familiar music affects the emotions of more than one person at the same time, the impact is even more pronounced. This explains why shared musical experiences can suddenly reunite [[4]]. It's also why crowds of spectators are swept along a tide of solidarity and pride, merely through the singing of a [[5]]. Whether we're soul-searching, celebrating, or shaping cultures, it is music that beats the drum!
+@end
+
+Q 1 | choice | Unit 56
+stem: （第 1 格）
+A: evaluate
+B: flourish
+C: interfere
+D: persuade
+= A
+~ 本題測驗能否選出符合上下文文意的動詞。根據空格前一句提到音樂是 universal language（通用的語言），可推論出其影響深遠，不易計算，故選 (A) evaluate（評估）。(B) flourish（蓬勃發展）(C) interfere（干擾；干涉）(D) persuade（說服）。
+
+Q 2 | choice | Unit 56
+stem: （第 2 格）
+A: sparked
+B: sparking
+C: is sparking
+D: will spark
+= B
+~ 本題考的是省略對等連接詞的分詞構句。原句為 Just listening to a few bars of a favorite melody can instantly transport you back through memory, and spark recollections of...，省略 and 之後，將主動語意的動詞改為現在分詞，故選 (B) sparking。
+
+Q 3 | choice | Unit 56
+stem: （第 3 格）
+A: Worse yet
+B: Conversely
+C: Nonetheless
+D: Additionally
+= D
+~ 本題測驗能否選出符合上下文文意的轉承詞。空格前主要內容為音樂可以帶你回到記憶中（transport you back through memory），而空格後則是說到音樂能夠改變我們當下的心情、觀點和心態（music has the capacity to change our mood, outlook, and mindset in the present），可推論出空格後為補充另一件事，故選 (D) Additionally（此外）。(A) 更糟的是 (B) 相反地 (C) 儘管如此。
+
+Q 4 | choice | Unit 56
+stem: （第 4 格）
+A: dazzling lights
+B: best-selling albums
+C: quarreling lovers
+D: embarrassing moments
+= C
+~ 本題測驗能否選出符合上下文文意的詞組。先釐清四個詞組的語意：(A) 耀眼的燈光 (B) 暢銷的專輯 (C) 吵架的情侶 (D) 尷尬的時刻。根據空格該句語意，「這解釋了為什麼共享的音樂體驗可以突然使……重聚」，故最適合的答案為 (C)。
+
+Q 5 | choice | Unit 56
+stem: （第 5 格）
+A: cultural ruin
+B: national anthem
+C: controversial issue
+D: financial crisis
+= B
+~ 本題測驗能否選出符合上下文文意的詞組。先釐清四個詞組的語意：(A) 文化遺跡 (B) 國歌 (C) 有爭議的問題 (D) 金融危機。作答線索為空格前的 the singing of，故可推論最適合的答案為 (B)。
+
+@passage
+Of all the horrifying social crimes that humans are guilty of, child abuse is arguably the most heartbreaking. [[6]], a large number of underage persons around the world suffer this terrible treatment every single day.
+
+Even at home, where children are supposed to enjoy shelter, support, and protection, abuse can occur. This might not just be in the form of excessive physical punishment or even torture either. Abusive behavior often manifests itself in [[7]] such as when a child is severely criticized or verbally threatened.
+
+[[8]] form child abuse may take, the negative impact on the victim is vast. Beatings and threats can lead to children living in constant fear, and withdrawing from social interactions of any kind. They can also cause a child's inherent optimism and playful nature to be shattered. In consequence, their natural, fun-loving character and curiosity [[9]] a wary mistrust of others, and to a reluctance to participate or express themselves.
+
+In the worst cases, victims will furthermore blame themselves for any injuries or mental scars they might sustain. Only by [[10]] young people to the dangers of abuse, and by educating them about their rights should such a cruel state of affairs arise, can such destructive self-accusation be avoided. Only by empowering them with the knowledge to fight abuse can this awful crime be conquered.
+@end
+
+Q 6 | choice | Unit 56
+stem: （第 6 格）
+A: If necessary
+B: In any case
+C: Despite this
+D: As a result
+= C
+~ 本題測驗能否選出符合上下文文意的連接詞。根據空格前一句提到虐待兒童是人類罪行中最令人心碎的，而空格該句卻提到全球還是有大量的兒童被虐待，可知空格有轉折之意，故選 (C) 儘管如此。(A) 如果有必要 (B) 無論如何 (D) 因此。
+
+Q 7 | choice | Unit 56
+stem: （第 7 格）
+A: significant looks
+B: agricultural practices
+C: residential areas
+D: psychological attacks
+= D
+~ 本題測驗能否選出符合上下文文意的詞組。先釐清四個詞組的語意：(A) 顯著的外觀 (B) 農業的做法 (C) 住宅區 (D) 心理上的攻擊。空格前提到虐待形式不僅有體罰甚至還有酷刑，可推論出空格該句在繼續說明虐待應該還有其他的形式，故選 (D)。
+
+Q 8 | choice | Unit 56
+stem: （第 8 格）
+A: Whatever
+B: Whether
+C: However
+D: Since
+= A
+~ 本題考的是 whatever 的用法。根據空格該句語意，「兒童虐待採取……的形式，對受害者的負面影響都是巨大的」，故選 (A) Whatever，此處可改為 No matter what。(B) Whether（是否），whether 的用法通常是 whether...or not 或者 whether A or B (C) However（不論多麼），後面會接形容詞或是副詞 (D) Since 表「自從」，常與完成式連用，或者有「因為」的意思。
+
+Q 9 | choice | Unit 56
+stem: （第 9 格）
+A: put up with
+B: give way to
+C: boil down to
+D: take part in
+= B
+~ 本題測驗能否選出符合上下文文意的片語。先釐清四個片語的語意：(A) 忍受 (B) 被……取代 (C) 可歸結為；可簡化為 (D) 參與。根據空格前一句提到兒童固有的樂觀和好奇心被摧毀（a child's inherent optimism and playful nature to be shattered），且空格提到兒童的天生個性也被不信任他人等等行為取而代之，故選 (B)。
+
+Q 10 | choice | Unit 56
+stem: （第 10 格）
+A: witnessing
+B: acquiring
+C: exhausting
+D: alerting
+= D
+~ 本題測驗能否選出符合上下文文意的動詞。此段主要說明防範虐待兒童的方法，根據空格前後語意，只有年輕人「警覺到」虐待的危險，並教育他們了解自己的權利，才能做出應對，故選 (D)，alert sb. to sth. 使某人警覺到……。(A) 目睹 (B) 獲得 (C) 使疲憊不堪。
+
+@group 二、文意選填
+@bank
+A: roots
+B: campaigns
+C: deprived
+D: venue
+E: erupted
+F: attempted
+G: necessities
+H: assembled
+I: airing
+J: prohibiting
+
+@passage
+If there's something on your mind that you feel is worth stating publicly, or that you feel should be brought to everyone's attention, Hyde Park's Speakers' Corner might be just the [[11]] for you. In this northeastern section of London's most famous park, public speeches, complaints, and [[12]] have been welcomed for well over a century now.
+
+Speakers' Corner has its [[13]] in public riots that broke out in the city in the mid-1850s. On that occasion, local residents were dissatisfied with government regulations [[14]] the trade of goods on Sundays. This was, after all, the only day of the week that most of the working class had to themselves. When else, they protested, could they thus visit local markets to enjoy themselves and bargain over [[15]] and merchandise? What angered them even more, was that the rich were often seen parading about and picnicking in Hyde Park on Sundays. This made themselves being [[16]] of such recreational opportunities elsewhere, an even more bitter pill to swallow.
+
+As a result, thousands of Londoners [[17]] for a mass demonstration in the park towards the end of June in 1855. Though the police [[18]] to suppress the march and public meetings, another was arranged for the following week. Violent clashes between the law and the public [[19]] at this latter gathering, but the turmoil didn't stop ordinary people from voicing their opinions.
+
+From then on, Hyde Park has often been seen as lying at the heart of public debate and protest. To this day, speakers from all over the city, the country, and indeed the world, make their voices heard here by publicly [[20]] their views and speaking out against oppression. Speakers' Corner thus remains as a proud reminder that democracy and social liberty begin with freedom of speech.
+@end
+
+Q 11 | bank | Unit 56
+stem: （第 11 格）
+= D
+~ 本題要填名詞。根據前後語意，可知如果你想公開表達想法，或者想引起所有人的注意，海德公園的演說者之角可能是個好「地方」，故選 (D) venue（地點；會場）。
+
+Q 12 | bank | Unit 56
+stem: （第 12 格）
+= B
+~ 本題要填複數名詞，因為和前面兩個名詞一起作為此句的主詞。根據前後語意，在演說者之角，有許多公開演講、投訴等活動一直受到歡迎，可推論答案為 (B) campaigns（尤指政治、商業和社會的）活動。
+
+Q 13 | bank | Unit 56
+stem: （第 13 格）
+= A
+~ 本題要填名詞，因為前有 its。根據空格後提到的 1850 年代中期，可推論演說者之角的根源於此開始，故選 (A) roots，has its roots in... 表示「起源於……」。
+
+Q 14 | bank | Unit 56
+stem: （第 14 格）
+= J
+~ 本題要填現在分詞。根據此句的結構 local residents were dissatisfied with government regulations（當地居民對政府的規定表示不滿），已經有清楚的主詞和動詞，可推論出空格後應為修飾 regulations 的形容詞子句，關係代名詞 which 或 that 省略之後，動詞會改為 V-ing 或是 p.p.，根據空格後的內容判斷，政府不允許週日的交易，故選 (J) prohibiting（禁止），原為 regulations which/that prohibited the trade...。
+
+Q 15 | bank | Unit 56
+stem: （第 15 格）
+= G
+~ 本題要填名詞。根據前後語意，他們抗議說，政府禁止他們在週日進行貨物貿易，讓他們無法去逛市場且購買商品及必需品，故可推論答案為 (G) necessities（生活必需品）。
+
+Q 16 | bank | Unit 56
+stem: （第 16 格）
+= C
+~ 本題要填過去分詞，因為前有 being。根據前後語意，這使得他們的娛樂機會被富人剝奪了，故選 (C) deprived，be deprived of 表示「被剝奪……」。
+
+Q 17 | bank | Unit 56
+stem: （第 17 格）
+= H
+~ 本題要填過去式動詞，因為後有 in 1855。根據前後語意，數千名倫敦人在公園舉行大規模示威活動，可推論人群是聚集來的，故選 (H) assembled（聚集）。
+
+Q 18 | bank | Unit 56
+stem: （第 18 格）
+= F
+~ 本題要填過去式動詞。根據前後語意「儘管警方……鎮壓遊行和公眾集會」，故選 (F) attempted（試圖要……）。
+
+Q 19 | bank | Unit 56
+stem: （第 19 格）
+= E
+~ 本題要填過去式動詞，因為後一句有 didn't，可知為過去式。根據前後語意，這場集會造成了暴力衝突，但騷亂並沒有阻止一般民眾發表意見，故可推論答案為 (E) erupted（爆發）。
+
+Q 20 | bank | Unit 56
+stem: （第 20 格）
+= I
+~ 本題要填動名詞，因為 by + V-ing 表示「藉由……」。根據空格該段在說明海德公園的演說者之角被視為公眾辯論和抗議的中心，且至今全世界的人都會利用這個地方發表自己的意見，並且線索還有後面的 speak out（公開表達意見），故選 (I) airing。同學要注意，air 當動詞時，意思是「說出；亮出觀點」，例：air his view on the war（發表他對戰爭的看法）。第三段的 voice their opinions 也是類似語意。
+
+@group 三、篇章結構
+@bank
+A: As a result, living pets of any size and description have become an important status symbol.
+B: The novel was adapted into a science-fiction film starring Harrison Ford as the android hunter Rick Deckard.
+C: One such tracker is Rick Deckard, an expert android hunter in the employ of the San Francisco Police Department.
+D: Sometimes, however, these sophisticated robots become aware that they are being enslaved and desire a more meaningful existence.
+E: Thus, despite initially only fantasizing about the real-life livestock he'll be able to purchase with his rewards, he starts to see the world quite differently.
+
+@passage
+It was roughly six decades ago when science-fiction writer Philip K. Dick sat down to pen a tale of a future society. The fictional landscape and community he created remain a startling reminder to us all that the human race is undoubtedly its own worst enemy.
+
+In Dick's world of tomorrow, nuclear warfare has all but wiped out most of the planet's animal and insect species, large and small. [[21]] Even a simple but ridiculously expensive farm animal is shown off with provoking pride, while the poorer classes must make do with robot imitations.
+
+Other realistic electrical copies that abound in this futuristic setting are "androids." These are human-like robots that are manufactured and programmed on Mars in order to serve as high-tech servants and laborers for mankind. [[22]]
+
+The braver and more capable among these then rebel and flee to Earth, where they conceal themselves in the biological crowd. Since they often blend in so well with real flesh-and-blood folk, only highly trained and skilled professional hunters can track them down. [[23]] While on the trail of six advanced Nexus-6 model machines, Deckard experiences a series of life-changing and eye-opening adventures.
+
+[[24]] His encounters with his robotic prey force him to question many fundamental aspects of what it means to be human, and to live and function in human circles. They also prompt him to ask a fascinating question: Do Androids Dream of Electric Sheep?
+@end
+
+Q 21 | bank | Unit 56
+stem: （第 21 格）請由方框中選出最適合的句子。
+= A
+~ 本題測驗能否掌握段落內容的因果關係。根據空格前後文意，可推論出因為核戰消滅了動物和昆蟲，使動物變得稀少且珍貴，故選 (A)，呼應了擁有活體的寵物成為了重要的身分象徵。
+
+Q 22 | bank | Unit 56
+stem: （第 22 格）請由方框中選出最適合的句子。
+= D
+~ 本題測驗能否掌握段落內容的連貫性及語氣轉折。根據空格前語意，這些機器人 serve as high-tech servants and laborers for mankind（擔任人類的高科技僕人和勞動者），而下一段出現 The braver and more capable among these，可推論出空格應提到複數名詞，these 才有明確的指稱對象，故選 (D)，these 指的就是選項中的 sophisticated robots。
+
+Q 23 | bank | Unit 56
+stem: （第 23 格）請由方框中選出最適合的句子。
+= C
+~ 本題測驗能否掌握段落內容的連貫性。空格前提到 only highly trained and skilled professional hunters can track them down（只有訓練有素、技術精湛的專業獵人才能追蹤它們），而空格後就出現戴克經歷了令人大開眼界的冒險，可推論出空格要先提到戴克，故選 (C)，講述了其中一個這樣的機器人獵人就是瑞克‧戴克。
+
+Q 24 | bank | Unit 56
+stem: （第 24 格）請由方框中選出最適合的句子。
+= E
+~ 本題測驗能否掌握段落主題句。此段主要內容是關於他與機器人獵物的遭遇迫使他質疑人類的許多基本面，以及在人類圈子中生活和運作的意義，他也開始思考一個有趣的問題，故選 (E)，he starts to see the world quite differently（他開始以完全不同的方式看待世界）與此段內容相呼應。
+~補充 未使用的選項 (B)：這部小說被改編成了一部科幻電影，由哈里遜‧福特飾演機器人獵人瑞克‧戴克。

@@ -1,0 +1,238 @@
+# Cloze Power-Up · Unit 58 — Law
+# Transcribed from the teacher's photos of the textbook (IMG_4296–4297, book p.189–191) and the
+# answer key (配合解答本 p.152–154, IMG_4307–4308). Answers and 解析 are copied from the printed key.
+# Q8 option (C) "to involved" is kept exactly as printed.
+@section cloze-58 | Unit 58 | Law | 綜合測驗・文意選填・篇章結構
+@overview Cloze Power-Up Unit 58（Law）。一、綜合測驗（1–10，選擇題）；二、文意選填（11–20，A–J 選項）；三、篇章結構（21–24，A–E 選項）。答案與解析照抄配合解答本。
+
+@group 一、綜合測驗
+
+@passage
+On December 15, 2021, something very odd happened in French legal circles. Nationwide, thousands of judges, legal clerks, lawyers, and magistrates, many still wearing their black-and-red robes, simply stood up and walked out of court. The lunch hour hadn't arrived, nor was this close of day. [[1]], it was the country's first-ever courthouse strike.
+
+Prior to this historic mass action, [[2]] in France had made several earnest appeals to the government to reform the nation's judicial system. At the core of their dissatisfaction [[3]] the complaint that French courthouses were badly understaffed. This meant not only excessively long working hours for its current employees but also the constant pressure of having to process cases and suits within very limited time frames.
+
+As a result, the vast majority of French legal professionals were severely overworked. One young magistrate had even committed suicide not long before this, directly [[4]] work-related stress. Unions had voiced these concerns to the relevant ministries, but their repeated pleas continued to [[5]].
+
+It was then that the country's attorneys, judges, magistrates, and clerks took the law into their own very capable hands and dismissed all courts for the day!
+@end
+
+Q 1 | choice | Unit 58
+stem: （第 1 格）
+A: Meanwhile
+B: Instead
+C: Consequently
+D: Otherwise
+= B
+~ 本題測驗能否選出符合文意的轉承詞。先釐清四個轉承詞的意思：(A) Meanwhile（同時）(B) Instead（反之）(C) Consequently（因此）(D) Otherwise（否則）。答題線索為前一句「午餐時間還沒到，也沒到下班的時候」，空格此句說明實際狀況，故答案選 (B)，說明不是前面提到的兩種情況，而是發生罷工。
+
+Q 2 | choice | Unit 58
+stem: （第 2 格）
+A: selfish individuals
+B: credible witnesses
+C: legal professionals
+D: generous investors
+= C
+~ 本題測驗能否選出符合文意的詞組。第一段提及這場歷史性的罷工是由法界人士發起的，故此處應選 (C) legal professionals（法律專業人士）。(A) selfish individuals（自私的個人）(B) credible witnesses（可靠的證人）(D) generous investors（慷慨的投資者）。
+
+Q 3 | choice | Unit 58
+stem: （第 3 格）
+A: being
+B: having
+C: was
+D: had
+= C
+~ 本題測驗倒裝句的用法。原句為 The complaint that French courthouses were badly understaffed was at the core of their dissatisfaction.，The complaint that French courthouses were badly understaffed 為此句的主詞，故選 (C) was 作為動詞。同學要注意，面對倒裝句時，要先找出句子的主詞，才能順利選出適當的動詞。
+
+Q 4 | choice | Unit 58
+stem: （第 4 格）
+A: due to
+B: despite
+C: by means of
+D: with regard to
+= A
+~ 本題測驗能否選出符合文意的片語。先釐清四個片語的意思：(A) due to（由於）(B) despite（儘管）(C) by means of（藉由）(D) with regard to（關於）。空格前提及一名年輕的地方法官輕生，空格後說明他輕生的原因，前後為因果關係，故答案應選 (A)。
+
+Q 5 | choice | Unit 58
+stem: （第 5 格）
+A: cost an arm and a leg
+B: work shoulder to shoulder
+C: fall on deaf ears
+D: turn a blind eye
+= C
+~ 本題測驗能否選出符合文意的慣用語。先釐清四個慣用語的意思：(A) 極為昂貴 (B) 並肩工作 (C) 置若罔聞 (D) 對……視而不見。根據空格前後語意，可知法界人士不斷呼籲，希望政府正視法界中工作過勞的問題，但始終沒有得到改善，而且前一句中有提到 voiced，可以聯想到 deaf ears，故選 (C)。
+
+@passage
+In most countries, local law requires any person who works for an income to pay tax on those earnings. Tax bureaus are established to calculate and process these compulsory contributions to state revenue, and there are certain legal implications for anyone failing to [[6]].
+
+Despite the imposition of penalties, fines, and even prison sentences on citizens that violate tax laws, such [[7]] remain fairly common. For example, many people often fail to report money earned through informal, non-corporate arrangements.
+
+Consider, for the sake of argument, a music tutor receiving cash for teaching piano lessons, or a babysitter collecting similar, undocumented payments for services rendered. Though both of these activities are perfectly legal in themselves, the earners [[8]] do need to declare this source of revenue to the authorities so that they can be taxed accordingly.
+
+[[9]], criminals also choose not to disclose financial figures related to illegal transactions. Profits that they might enjoy as a result of selling stolen goods, for instance, will not be reported. Nor will winnings obtained at illegal gambling houses.
+
+In both cases, nonetheless, the offending parties are [[10]] "tax evasion." In other words, they are deliberately using unlawful means to deprive the state of taxes it is legally entitled to.
+@end
+
+Q 6 | choice | Unit 58
+stem: （第 6 格）
+A: forbid
+B: diminish
+C: comply
+D: assemble
+= C
+~ 本題測驗能否選出符合文意的動詞。由前半句的 compulsory（強制性的）一字可知，納稅是國民應盡之義務並且具有強制性，故後半句說明若未能「遵守」規定，則可能會面臨法律後果，故選 (C) comply（遵守）。(A) forbid（禁止）(B) diminish（減少）(D) assemble（組裝）。
+
+Q 7 | choice | Unit 58
+stem: （第 7 格）
+A: legal documents
+B: dreadful consequences
+C: accessible facilities
+D: unlawful practices
+= D
+~ 本題測驗能否選出符合文意的詞組。先釐清四個詞組的意思：(A) 法律文件 (B) 可怕的後果 (C) 無障礙設施 (D) 違法行為。作答關鍵為空格前的 violate tax laws（違反稅法）以及空格後的 fail to report money earned（沒有申報收入），可知答案應選 (D)。
+
+Q 8 | choice | Unit 58
+stem: （第 8 格）
+A: involving
+B: involved
+C: to involved
+D: to be involved
+= B
+~ 本題測驗形容詞子句的簡化用法。原句可寫為 ...the earners who are involved...，省略關代和 are 之後，僅保留過去分詞 involved，故答案選 (B)。
+
+Q 9 | choice | Unit 58
+stem: （第 9 格）
+A: Fortunately
+B: For the time being
+C: On the contrary
+D: Needless to say
+= D
+~ 本題測驗能否選出符合文意的轉承詞。先釐清四個轉承詞的意思：(A) 所幸 (B) 暫時 (C) 相反地 (D) 不用說。依第三段和第四段的內容來看，對一般人而言，合法所得都可能未如實申報，更何況是犯罪分子，他們的非法所得更不能如實申報，故本題應選 (D)，來承接這兩段的文意。
+
+Q 10 | choice | Unit 58
+stem: （第 10 格）
+A: guilty of
+B: referred to as
+C: addicted to
+D: compatible with
+= A
+~ 本題測驗能否選出符合文意的片語。先釐清四個片語的意思：(A) 犯了……罪 (B) 被稱為 (C) 沉迷於 (D) 與……相容。本句的主詞是 the offending party，解釋為「違反規定、法律的一方」，在此處是指逃漏稅，故答案選 (A)。
+
+@group 二、文意選填
+@bank
+A: gripping
+B: set aside
+C: guilty
+D: speculating
+E: character
+F: witness
+G: revenge
+H: defend
+I: unfold
+J: suspect
+
+@passage
+When a landowner and father of three—perhaps four—is found murdered in his own home, theories abound as to who the killer might be. The prime [[11]] in the case is his oldest child, Dmitri, against whom the evidence is heavily stacked. On the night of the murder, he was arrested in a drunken rage, wearing a bloody shirt and [[12]] a large stash of banknotes.
+
+The amount of money in his possession at the time, moreover, exactly matches the sum that his father was reported to have [[13]] for a lover. Then, there's also Dmitri's probable motive for the murder. Like his brothers, he'd always been largely neglected and maltreated by the victim. That the young man might seek [[14]] for being abandoned and displaced as his father's rightful heir by an illegitimate mistress, therefore, was quite likely.
+
+Regardless of everyone's [[15]], Dmitri maintains his innocence. A renowned criminal lawyer has even been secured to [[16]] him during the trial. This begins with a jury mostly made up of peasants, and a gallery stacked with curious members of the local community desperate to see how the legal proceedings will [[17]].
+
+Servants, medical experts, and Dmitri's own brothers and lovers are then called in to testify to his [[18]] and, if possible, shed light on the crime. Alyosha, the third brother, greatly strengthens the accused's case by bearing [[19]] to the fact that Dmitri actually had a large sum of money on him before the murder. Their ill second brother, Ivan, then claims that he knows his father's servant, Smerdyakov—rumored to also be his master's fourth, illegitimate son—to be the actual murderer.
+
+But, just what conclusion will the peasant jury come to, and who is really [[20]]? To find out, be sure to get a copy of Russian author Fyodor Dostoevsky's classic novel, The Brothers Karamazov.
+@end
+
+Q 11 | bank | Unit 58
+stem: （第 11 格）
+= J
+~ 本題要填單數名詞，因為前有形容詞，後有 is。前面提及對於兇手是誰，眾說紛紜，合理推斷空格這句討論嫌疑最大的人，故選 (J) suspect（嫌疑犯）。注意 suspect 也可作為動詞，意為「懷疑；猜想」。
+
+Q 12 | bank | Unit 58
+stem: （第 12 格）
+= A
+~ 本題要填現在分詞，因為 and 前面的結構是 wearing...，此處應使用平行結構。根據前後語意，本題要選 (A) gripping（緊握著）。
+
+Q 13 | bank | Unit 58
+stem: （第 13 格）
+= B
+~ 本題要填過去分詞，因為前有 have。根據前後語意，他當時手邊有的那筆錢，剛好跟父親「要留給」一位情人的金額一致，故選 (B) set aside（留給；挪出）。
+
+Q 14 | bank | Unit 58
+stem: （第 14 格）
+= G
+~ 本題要填單數名詞。空格前提到這名年輕人長期被父親忽視與虐待，可能心懷怨恨，合理推斷他可能會伺機報復，故選 (G) revenge（報復）。
+
+Q 15 | bank | Unit 58
+stem: （第 15 格）
+= D
+~ 本題要填名詞，因為前有所有格 everyone's。根據前文，迪米特里身為頭號嫌疑犯，每個人都在猜測他是不是兇手，故選 (D) speculating（猜測）。須留意 speculating 在這裡是動名詞，作為名詞使用，指猜測的行為。
+
+Q 16 | bank | Unit 58
+stem: （第 16 格）
+= H
+~ 本題要填原形動詞。根據前後語意，可推測這位律師是被請來為迪米特里打官司，故選 (H) defend（辯護）。
+
+Q 17 | bank | Unit 58
+stem: （第 17 格）
+= I
+~ 本題要填原形動詞，因為前面有助動詞 will。根據前後語意，當地民眾擠滿旁聽席，合理推測他們想知道審訊的過程與結果，故選 (I) unfold（展開）。
+
+Q 18 | bank | Unit 58
+stem: （第 18 格）
+= E
+~ 本題要填名詞，因為前有 his。本段說明審訊過程，多位證人被傳喚作證，根據前後語意，應選 (E) character（品格），針對迪米特里提供證詞。
+
+Q 19 | bank | Unit 58
+stem: （第 19 格）
+= F
+~ 本題要填名詞。本段描述證人的證詞內容，故根據前後語意，本題選 (F) witness（作證），構成搭配語 bear witness to（證明；為……作證）。
+
+Q 20 | bank | Unit 58
+stem: （第 20 格）
+= C
+~ 本題要填形容詞，因為前有 is 和副詞 really。本段來到情節發展結尾，讀者們除了會想知道陪審團會下什麼結論，也會想知道兇手到底是誰，故選 (C) guilty（有罪的）。
+
+@group 三、篇章結構
+@bank
+A: If freedom is to survive the test of time, it requires tireless effort by courageous people willing to fight for it.
+B: As one might expect, they do everything in their power to guarantee that justice always remains impartial.
+C: It enjoys a presence in all fifty states, and also has offices in Puerto Rico.
+D: This is done completely free of charge, and without any financial or political incentives.
+E: A significant portion of their $300-million annual budget is devoted to empowering women, prisoners, war veterans, and LGBT community members.
+
+@passage
+In the first month of 1920, a committee of like-minded people got together to establish a special non-profit organization. Through this charity, the American Civil Liberties Union (ACLU), they hoped to promote and protect the rights of all American citizens. In particular, they aimed to ensure that freedom of speech was never inhibited, regardless of the cause. They believed the constitution granted everyone the right to be heard. They would thus do all they could to defend this precious right.
+
+Today, the ACLU has nearly two million members nationwide. [[21]] Almost three hundred full-time attorneys are on its books, and thousands more legal professionals volunteer every year to assist those they believe the law has failed.
+
+This invaluable support usually comes in the form of drafting formal legal documents on behalf of a party or parties involved in a lawsuit. On occasion, ACLU lawyers also represent clients throughout the entire legal process. [[22]]
+
+In addition, ACLU members and employees campaign for regional or federal policies and laws to be amended. By doing so, they continuously fight to protect the rights of frequently oppressed groups or minorities. [[23]]
+
+At the same time, they also use funding and donations to support various causes. ACLU representatives, for instance, constantly campaign to have the death penalty abolished. They also strive to have torture in all forms eliminated, and for same-sex marriage to be allowed across the country.
+
+[[24]] The best way to do that, the ACLU feels, is to see to it that the violation of basic human rights is never overlooked.
+@end
+
+Q 21 | bank | Unit 58
+stem: （第 21 格）請由方框中選出最適合的句子。
+= C
+~ 本題測驗能否掌握段落內容的連貫性。根據前後文可知，本段旨在介紹這個非營利組織的成員人數與成員專長，合理推斷本題答案應選 (C)，說明這個組織的規模與據點狀況。選項中的代名詞 It 指的就是前一句的主詞 the ACLU。
+
+Q 22 | bank | Unit 58
+stem: （第 22 格）請由方框中選出最適合的句子。
+= D
+~ 本題測驗能否掌握段落內容的連貫性。本段提供實例說明該聯盟如何提供法律協助，可推論空格應與法律協助有關，故選 (D)，選項中的 This 指的就是此段提及的各種服務。
+
+Q 23 | bank | Unit 58
+stem: （第 23 格）請由方框中選出最適合的句子。
+= E
+~ 本題測驗能否掌握段落內容的連貫性。空格前提及 frequently oppressed groups or minorities（經常受壓迫的群體或少數群體），可知空格應與此主題有關，故選 (E)，選項中提到的婦女、囚犯、退伍軍人和 LGBT 群體成員正好呼應空格前的內容。
+
+Q 24 | bank | Unit 58
+stem: （第 24 格）請由方框中選出最適合的句子。
+= B
+~ 本題測驗能否掌握段落主題句。根據空格後內容：「做到這一點的最佳方法是……」，可推論空格應提及某個目標，故選 (B)，選項中的 guarantee that justice always remains impartial（確保正義永遠公正）呼應空格後內容。
+~補充 未使用的選項 (A)：如果自由要經得起時間的考驗，就需要勇者們努力不懈來捍衛它。

@@ -93,6 +93,12 @@ UNITS = [
     {'id': 'cz53', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 53', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
     {'id': 'b3l7', 'book': 'b3', 'kind': 'unit', 'title': 'Lesson 7', 'sub': 'Bodies Speak Louder Than Words・課文・單字・搭配詞'},
     {'id': 'cz54', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 54', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
+    {'id': 'cz55', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 55', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
+    {'id': 'cz56', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 56', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
+    {'id': 'cz57', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 57', 'sub': 'Law・綜合測驗・文意選填・篇章結構'},
+    {'id': 'cz58', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 58', 'sub': 'Law・綜合測驗・文意選填・篇章結構'},
+    {'id': 'cz59', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 59', 'sub': 'Law・綜合測驗・文意選填・篇章結構'},
+    {'id': 'cz60', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 60', 'sub': 'Law・綜合測驗・文意選填・篇章結構'},
 ]
 assert all(u['book'] in {b['id'] for b in BOOKS} for u in UNITS), 'unit with unknown book'
 assert all(u.get('kind') in ('unit', 'trans', 'write') for u in UNITS), 'unit without kind'
@@ -129,7 +135,7 @@ UNIT_OF = {'tr-1': 'tr1', 'tr-2': 'tr2', 'tr-3': 'tr3', 'tr-4': 'tr4', 'tr-r1': 
            'cloze-41': 'cz41', 'cloze-42': 'cz42', 'cloze-43': 'cz43', 'cloze-44': 'cz44',
            'cloze-45': 'cz45', 'cloze-46': 'cz46', 'cloze-47': 'cz47', 'cloze-48': 'cz48',
            'cloze-49': 'cz49', 'cloze-50': 'cz50', 'cloze-51': 'cz51', 'cloze-52': 'cz52',
-           'cloze-53': 'cz53', 'cloze-54': 'cz54',
+           'cloze-53': 'cz53', 'cloze-54': 'cz54', 'cloze-55': 'cz55', 'cloze-56': 'cz56', 'cloze-57': 'cz57', 'cloze-58': 'cz58', 'cloze-59': 'cz59', 'cloze-60': 'cz60',
            'b3-07-text': 'b3l7', 'b3-07-coll': 'b3l7'}
 
 # Level 3–5 and Level 6 (imported from Vocaboo by tools/import_vocaboo.py): one section per workbook unit,
@@ -151,7 +157,7 @@ ORDER = ['u1-vocab', 'u1-drill', 'u1-cloze', 'u1-struct', 'u1-reading',
          'cloze-41', 'cloze-42', 'cloze-43', 'cloze-44',
          'cloze-45', 'cloze-46', 'cloze-47', 'cloze-48',
          'cloze-49', 'cloze-50', 'cloze-51', 'cloze-52',
-         'cloze-53', 'cloze-54',
+         'cloze-53', 'cloze-54', 'cloze-55', 'cloze-56', 'cloze-57', 'cloze-58', 'cloze-59', 'cloze-60',
          'gsat-08', 'gsat-09', 'gsat-10', 'gsat-14', 'gsat-15', 'gsat-16', 'gsat-17', 'gsat-18',
          'b3-07-text', 'b3-07-coll']
 FILES = {'u1-vocab': 'u1-words.txt', 'u1-drill': 'u1-drill.txt', 'u1-cloze': 'u1-cloze.txt',
@@ -171,7 +177,7 @@ FILES = {'u1-vocab': 'u1-words.txt', 'u1-drill': 'u1-drill.txt', 'u1-cloze': 'u1
          'cloze-47': 'cloze-47.txt', 'cloze-48': 'cloze-48.txt',
          'cloze-49': 'cloze-49.txt', 'cloze-50': 'cloze-50.txt',
          'cloze-51': 'cloze-51.txt', 'cloze-52': 'cloze-52.txt',
-         'cloze-53': 'cloze-53.txt', 'cloze-54': 'cloze-54.txt',
+         'cloze-53': 'cloze-53.txt', 'cloze-54': 'cloze-54.txt', 'cloze-55': 'cloze-55.txt', 'cloze-56': 'cloze-56.txt', 'cloze-57': 'cloze-57.txt', 'cloze-58': 'cloze-58.txt', 'cloze-59': 'cloze-59.txt', 'cloze-60': 'cloze-60.txt',
          'gsat-08': 'gsat-08.txt', 'gsat-09': 'gsat-09.txt', 'gsat-10': 'gsat-10.txt',
          'gsat-14': 'gsat-14.txt', 'gsat-15': 'gsat-15.txt',
          'gsat-16': 'gsat-16.txt', 'gsat-17': 'gsat-17.txt', 'gsat-18': 'gsat-18.txt',
@@ -541,6 +547,10 @@ CONTEXT = {
     'icedream': '計畫名：IceDream（把冰山拖到缺水地區的計畫）', 'mougin': '人名：Georges Mougin（法國工程師，IceDream 計畫發起人）',
     'nclb': '縮寫：No Child Left Behind《有教無類法案》（美國，2001）', 'aryabhatta': '衛星名：Aryabhatta 阿耶波多號（印度第一顆人造衛星，1975）',
     'gogoro': '品牌名：Gogoro（臺灣電動機車品牌）', 'handedly': 'single-handedly adv. 單槍匹馬地；獨力地',
+    'balasubramanian': '人名：P. Balasubramanian Menon（印度律師，世界執業最久的律師）', 'vactor': '人名：Andrew Vactor（美國俄亥俄州的饒舌樂迷駕駛）',
+    'fornof': '人名：Judge Susan Fornof-Lippencott（美國俄亥俄州法官）', 'lippencott': '人名：Judge Susan Fornof-Lippencott（美國俄亥俄州法官）',
+    'karamazov': '書名：The Brothers Karamazov《卡拉馬佐夫兄弟》（杜思妥耶夫斯基）', 'smerdyakov': '人名：Smerdyakov 斯麥爾加科夫（《卡拉馬佐夫兄弟》中的僕人）',
+    'lgbt': '縮寫：LGBT 女同性戀、男同性戀、雙性戀與跨性別者',
     'ximending': '地名：西門町（臺北）', 'goodall': '人名：Jane Goodall 珍古德（英國靈長類學家）', 'primatologist': 'n. 靈長類動物學家', 'primatology': 'n. 靈長類動物學',
     'papua': '地名：巴布亞（新幾內亞島）', 'vanderbilt': '校名：Vanderbilt University 范德堡大學', 'babylonian': 'a./n. 巴比倫的；巴比倫人',
     'louvre': '博物館名：the Louvre 羅浮宮（巴黎）', 'rosetta': 'the Rosetta Stone 羅塞塔石碑', 'napoleon': '人名：拿破崙',

@@ -1,0 +1,238 @@
+# Cloze Power-Up · Unit 57 — Law
+# Transcribed from the teacher's photos of the textbook (IMG_4295–4296, book p.186–188) and the
+# answer key (配合解答本 p.150–152, IMG_4306–4307). Answers and 解析 are copied from the printed key.
+# Print error corrected: passage 1 "many KC Leuven alumni" → "KU Leuven" (the school is KU Leuven everywhere else).
+@section cloze-57 | Unit 57 | Law | 綜合測驗・文意選填・篇章結構
+@overview Cloze Power-Up Unit 57（Law）。一、綜合測驗（1–10，選擇題）；二、文意選填（11–20，A–J 選項）；三、篇章結構（21–24，A–E 選項）。答案與解析照抄配合解答本。
+
+@group 一、綜合測驗
+
+@passage
+For more or less six centuries, KU Leuven has been one of Belgium's most highly respected educational facilities. The university currently has around 60,000 full-time students, around a fifth of [[1]] hail from abroad, and the student-to-staff ratio stands at approximately 37 to 1.
+
+Though KU Leuven offers courses in a wide range of different disciplines, many students come from far and wide to [[2]] its outstanding law school. The latter is presently ranked an impressive 14th on the 2023 global rankings. It's thus not far off the pace compared to the prestigious law schools found at universities such as Oxford, Harvard, Stanford, Cambridge, and Yale.
+
+The school offers courses in both international and European law, and currently around five thousand students are on its books. This makes it the country's largest [[3]]. Graduates are also in popular demand, with many of these former students [[4]] prominent administrative posts either nationally or regionally.
+
+Of course, many KU Leuven alumni also join private consulting practices and firms after [[5]] their master's or doctorate programs. In producing formidable future lawyers and judges, this fine European law school is indeed doing everything by the book!
+@end
+
+Q 1 | choice | Unit 57
+stem: （第 1 格）
+A: them
+B: whom
+C: those
+D: what
+= B
+~ 本題的考點為「不定量詞 + 關係代名詞」的用法。空格該句可表示魯汶天主教大學目前擁有約 6 萬名全職學生，而其中約五分之一來自國外。原句為 ...full-time students, and around a fifth of them hail from...，此處若要改寫為關係子句，則刪除連接詞 and，並將代名詞 them 改為關係代名詞 whom，故答案選 (B)。
+
+Q 2 | choice | Unit 57
+stem: （第 2 格）
+A: serve as
+B: seek out
+C: enroll at
+D: engage in
+= C
+~ 本題測驗能否選出符合文意的片語。空格這句說明魯汶天主教大學提供多元學科課程，其中又以法學院吸引各地的學生來就讀，故答案選 (C) 就讀於。(A) 擔任 (B) 尋找 (D) 從事。
+
+Q 3 | choice | Unit 57
+stem: （第 3 格）
+A: legal faculty
+B: global variation
+C: digital equipment
+D: natural vegetation
+= A
+~ 本題測驗能否選出符合文意的詞組。先釐清四個片語的意思：(A) 法學院 (B) 全球的變化 (C) 數位設備 (D) 自然的植被。本段第一行的 The school 指的就是魯汶天主教大學的法學院（law school），就前後文語意來判斷，此題應選 (A)。
+
+Q 4 | choice | Unit 57
+stem: （第 4 格）
+A: hold
+B: held
+C: holding
+D: being held
+= C
+~ 本題測驗「with + O + OC」用於引導出附帶動作或狀態。在此句中，擔任職位（hold a...post）為主動意思，故受詞補語（OC）應為現在分詞，故答案選 (C)。
+
+Q 5 | choice | Unit 57
+stem: （第 5 格）
+A: cherishing
+B: deceiving
+C: infecting
+D: completing
+= D
+~ 本題測驗能否選出符合文意的名詞。根據空格前後語意，合理推測這些校友要先「完成」碩士或博士課程後，才加入私人諮詢機構或公司，故選 (D) completing（完成）。(A) cherishing（珍惜）(B) deceiving（欺騙）(C) infecting（感染）。
+
+@passage
+One summer, a 24-year-old motorist named Andrew Vactor was driving around in his native Urbana, Ohio. While doing so, he played rap music at a loud volume on his car stereo, much to the [[6]] of his fellow road users and nearby pedestrians. Due to committing an offense against the local noise rules, Vactor was subsequently brought to justice. He appeared in court before Judge Susan Fornof-Lippencott just a few days later.
+
+After hearing the case, the judge found that Mr. Vactor had indeed been guilty of disturbing the peace. Her [[7]] decision was that he would have to pay a fine in order to make amends for his misconduct. This verdict was formally announced, and the amount was set at $150.
+
+However, Judge Fornof-Lippencott, hoping to broaden the young man's horizons a little, then added a rather [[8]]. She would consent to having the fine [[9]] to just $35, if Vactor agreed to listen to twenty hours of classical music. This would have to include works by renowned musical masters like Beethoven, Bach, and Chopin.
+
+With such a substantial reduction [[10]], the young rap fan would have been foolish not to accept such an arrangement. Sadly, Vactor was able to endure only fifteen minutes of this rather cultured punishment before interrupting proceedings to pay the full amount.
+@end
+
+Q 6 | choice | Unit 57
+stem: （第 6 格）
+A: exposure
+B: inspiration
+C: counterpart
+D: annoyance
+= D
+~ 本題測驗能否選出符合文意的名詞。空格前提到這名駕駛車上正在播放饒舌音樂，音量很大，根據前後文語意，推測這樣的行為會讓週遭的人感到心煩氣躁，故選 (D) annoyance（氣惱；惱怒）。(A) exposure（接觸；暴露）(B) inspiration（啟發）(C) counterpart（相對應的人事物）。
+
+Q 7 | choice | Unit 57
+stem: （第 7 格）
+A: fascinating
+B: superior
+C: ultimate
+D: flexible
+= C
+~ 本題測驗能否選出符合文意的形容詞。空格前一句提到法官聽完案情後，確定維克特違反法規，故空格此句應說明她的判決結果，故選 (C) ultimate（最終的）。(A) fascinating（迷人的）(B) superior（優越的）(D) flexible（有彈性的）。
+
+Q 8 | choice | Unit 57
+stem: （第 8 格）
+A: profound wisdom
+B: resilient spirit
+C: enchanting melody
+D: peculiar condition
+= D
+~ 本題測驗能否選出符合文意的詞組。先釐清四個詞組的語意：(A) 深奧的智慧 (B) 堅韌的精神 (C) 迷人的旋律 (D) 奇特的條件。空格後一句提到法官願意大幅減少罰款，但前提是維克特要聽 20 小時的古典音樂，這是一項特殊的附帶條件，故選 (D)。
+
+Q 9 | choice | Unit 57
+stem: （第 9 格）
+A: reduce
+B: reduces
+C: reducing
+D: reduced
+= D
+~ 本題的考點是 have + O + p.p. 的用法。have 在此處是使役動詞，由於罰款（the fine）是「被減少」的，故應使用過去分詞 reduced，答案選 (D)。
+
+Q 10 | choice | Unit 57
+stem: （第 10 格）
+A: on offer
+B: beyond doubt
+C: on average
+D: in general
+= A
+~ 本題測驗能否選出符合文意的片語。先釐清四個片語的意思：(A) 提議 (B) 毫無疑問 (C) 平均 (D) 一般而言。根據上一段的內容，罰款可以大幅減少是由法官所提議的，故依文意應選 (A)。
+
+@group 二、文意選填
+@bank
+A: loan
+B: disguised
+C: impression
+D: climax
+E: overlooked
+F: interest
+G: agreement
+H: extraordinary
+I: rejected
+J: bankrupt
+
+@passage
+William Shakespeare's 1598 play The Merchant of Venice falls in the comedy genre. In spite of this, the [[11]] of its plot is undoubtedly the dramatic trial scene in the fourth act.
+
+Prior to that, Antonio, a well-off local trader, borrows three thousand gold coins from a Jewish moneylender named Shylock. This [[12]] has been made on behalf of his close friend, Bassanio, who hopes to win the heart of the fair and noble Portia.
+
+A contract is drawn up between Antonio and Shylock for the said amount, and the Jew promises not to charge any [[13]]. He even jokes that, should the merchant fail to meet his obligations, he will only demand a "pound of flesh."
+
+Despite Bassanio's objections to such a(n) [[14]] agreement, Antonio signs on the dotted line. Bassanio then puts the money to good use and makes a favorable [[15]] on Portia.
+
+When a number of Antonio's trading ships are wrecked at sea, however, Bassanio's backer suddenly finds himself [[16]]. Unable to pay off his debt, he appears in court so that Shylock can indeed take that very "pound of flesh" as clearly stated in the bond. Scales and a knife are even prepared, and it's certainly no longer a laughing matter.
+
+Just then, Portia, [[17]] as a young male lawyer, enters to make a plea on behalf of the defense. Her numerous appeals for mercy are [[18]] by the stubborn Shylock, and not even offering six thousand coins in compensation can change the moneylender's mind.
+
+Thankfully, just as Shylock is about to cut his pound of flesh from Antonio's bare breast, Portia points out that everyone has [[19]] a crucial contractual detail. The [[20]] might entitle Shylock to a pound of human flesh, but it does not, by the letter of the law, allow him a single drop of blood.
+@end
+
+Q 11 | bank | Unit 57
+stem: （第 11 格）
+= D
+~ 本題要填名詞，因為前面有定冠詞 the。根據空格後的資訊，第四幕的審判場景頗具戲劇性（dramatic），可推測出此為劇情中的最精彩的橋段，故答案選 (D) climax（高潮）。
+
+Q 12 | bank | Unit 57
+stem: （第 12 格）
+= A
+~ 本題要填單數名詞，因為前有 This。作答關鍵為空格前一句，安東尼奧向夏洛克借了三千金幣，故空格應選 (A) loan（借款）。
+
+Q 13 | bank | Unit 57
+stem: （第 13 格）
+= F
+~ 本題要填名詞。根據空格後一句，若安東尼奧還不出錢，夏洛克只會從對方身上取下一磅肉，可推斷夏洛克不另收取利息，故選 (F) interest（利息）。interest 有三個常見字義：(1) 興趣 (2) 利息 (3) 利益，例：conflict of interests（利益衝突）。
+
+Q 14 | bank | Unit 57
+stem: （第 14 格）
+= H
+~ 本題要填形容詞，因為後接名詞。上一段的最後一句提到夏洛克雖不收利息，但若安東尼奧還不出錢，夏洛克會從對方身上取下一磅肉。這是很特殊的協議，故選 (H) extraordinary（特別的）。
+
+Q 15 | bank | Unit 57
+stem: （第 15 格）
+= C
+~ 本題要填單數名詞，因前面有不定冠詞 a。根據第二段最後一句，巴薩尼奧希望能贏得波西亞的芳心，故由此推測，他想善用這筆錢，並讓波西亞對他另眼相看，故選 (C) impression（印象）。
+
+Q 16 | bank | Unit 57
+stem: （第 16 格）
+= J
+~ 本題要填形容詞。作答關鍵為空格後的 Unable to pay off his debt，可知他無法償還借款，故選 (J) bankrupt（破產的）。
+
+Q 17 | bank | Unit 57
+stem: （第 17 格）
+= B
+~ 本題要填過去分詞。空格後提到 young male lawyer（年輕的男性律師），可知波西亞是靠偽裝來達成此事，故答案選 (B) disguised（偽裝）。
+
+Q 18 | bank | Unit 57
+stem: （第 18 格）
+= I
+~ 本題要填過去分詞，構成被動語態「be + p.p. + by」。答題關鍵為空格後的 stubborn（固執的），以及下一句提到六千金幣的賠償金也無法動搖夏洛克的決定，可推測波西亞屢次請求對方高抬貴手，都被回絕了，故選 (I) rejected（拒絕）。
+
+Q 19 | bank | Unit 57
+stem: （第 19 格）
+= E
+~ 本題要填過去分詞，因為前有 has。波西亞在關鍵時刻點出一個關鍵的合約細節，這個論點先前都沒有人想到，故選 (E) overlooked（忽略）。
+
+Q 20 | bank | Unit 57
+stem: （第 20 格）
+= G
+~ 本題要填名詞，因為前有 The。空格前一句提到關鍵的合約細節，故空格填入的名詞應與合約有關，故選 (G) agreement（協議）。
+
+@group 三、篇章結構
+@bank
+A: Although she was appointed to teach at Howard University's prep school at the time, she quietly also enrolled in the college's law department.
+B: Despite the obstacles she faced, Charlotte's achievements inspired future generations of women to pursue their dreams.
+C: From a tender age, therefore, Charlotte and her six siblings were likely instilled with a distinct sense of justice.
+D: She did so by becoming the first American woman admitted to the District of Columbia Bar.
+E: After arguing just a handful of cases, she was forced to return to teaching to make ends meet.
+
+@passage
+The daughter of a church leader who stressed the importance of education, the bright young Charlotte E. Ray was always destined to attend college. When her father wasn't preaching, he edited a nineteenth-century New York newspaper that held strong views on abolishing slavery and protecting the rights of people of color. [[21]]
+
+This evidence materialized when the young lady graduated from the Institution for the Education of Colored Youth in 1869. [[22]] Following a three-year course, during which she reportedly specialized in corporate law, Miss Ray became the first woman to obtain a law degree from Howard University.
+
+She then proceeded to surpass her own remarkable achievement. [[23]] This made her the first local female attorney to be fully qualified to practice law.
+
+By all accounts, she was a highly competent and eloquent lawyer when she entered private practice shortly afterward. Yet, it was society's unwritten laws that eventually held her back. Sadly, public prejudice dictated that too few clients were willing to pay for the services of a woman lawyer at the time, let alone one who was not white. [[24]]
+
+Despite justice not being truly blind on this occasion, Charlotte E. Ray nevertheless saw to it that the future would be much fairer and brighter. Both in and out of court, she paved the way for all subsequent female legal practitioners in her country.
+@end
+
+Q 21 | bank | Unit 57
+stem: （第 21 格）請由方框中選出最適合的句子。
+= C
+~ 本題測驗能否掌握段落內容的連貫性。第一段旨在說明夏洛特父親對她的影響，空格前提及夏洛特的父親為一家報紙擔任編輯，該份報紙關注有色人種的權利，由前後文語意，本題應選 (C)，說明她和兄弟姊妹也都耳濡目染，培養強烈的正義感。
+
+Q 22 | bank | Unit 57
+stem: （第 22 格）請由方框中選出最適合的句子。
+= A
+~ 本題測驗能否掌握段落內容的連貫性及語氣轉折。第二段介紹夏洛特的就學生涯，故本題應選 (A)，說明她從教育學院畢業後，繼續利用時間進修法律課程。
+
+Q 23 | bank | Unit 57
+stem: （第 23 格）請由方框中選出最適合的句子。
+= D
+~ 本題測驗能否掌握段落內容的連貫性。由空格前的 remarkable achievement（傑出的成就）可知，後面的句子應舉實例說明她的重要成就是什麼，故本題應選 (D)。
+
+Q 24 | bank | Unit 57
+stem: （第 24 格）請由方框中選出最適合的句子。
+= E
+~ 本題測驗能否掌握段落內容的連貫性及因果關係。根據空格前語意，當時很少有客戶願意花錢委任女律師，若是非白人的女性律師，案件數量更是少之又少。故合理判斷此題選 (E)，說明最後為了生計，她不得不重返教學崗位。
+~補充 未使用的選項 (B)：儘管遇到許多困難，夏洛特的成就啟發了未來世代的女性追求自己的夢想。
