@@ -3,9 +3,12 @@
    items: group | entries | bank | passage | q   (q.type: choice | multi | bank | fill | trans)
    Translation (trans) questions: students answer on paper; the app only offers a "看參考答案" button,
    controlled by a teacher switch (state.transOn, remembered in localStorage). */
-const CACHE='workbook-reader-v28'; // keep in sync with sw.js
+const CACHE='workbook-reader-v29'; // keep in sync with sw.js
 const STORE='workbook-reader-v1';
 const exam=window.EXAM,dict=window.DICTIONARY||{};
+/* multi-word phrases from material/phrases.txt (dictionary keys with a space/hyphen and phrase:1). Longest first.
+   No lookbehind (older iPad Safari can't parse it): a leading group captures the preceding non-letter. */
+const PHRASE_RE=(()=>{const ks=Object.keys(dict).filter(k=>dict[k]&&dict[k].phrase).sort((a,b)=>b.length-a.length);if(!ks.length)return null;const pat=k=>k.split(/( |-)/).map(x=>x===' '?'\\s+':x==='-'?'-':x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/'/g,"['’]")).join('');return new RegExp("(^|[^A-Za-z'’-])("+ks.map(pat).join('|')+")(?![A-Za-z'’-])","gi")})();
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const readStore=(k,def)=>{try{return JSON.parse(localStorage.getItem(k))??def}catch{return def}};
 const writeStore=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{toast('儲存空間不足，這次閱讀仍可繼續。')}};
@@ -33,7 +36,7 @@ const numSet=s=>(String(s).match(/\d+/g)||[]).map(Number).sort((a,b)=>a-b).join(
 function fillCorrect(q,val){if(!String(val||'').trim())return false;if(/^[\d\s,，、]+$/.test(q.ans))return numSet(val)===numSet(q.ans);return altList(q.ans).some(a=>normFill(a)===normFill(val))}
 function answerText(q){if(q.type==='choice'||q.type==='bank')return q.opts[q.ans.charCodeAt(0)-65];if(q.type==='multi')return q.ans.split('').map(l=>q.opts[l.charCodeAt(0)-65]).join(' / ');return altList(q.ans)[0]}
 function lookup(word){const k=word.toLowerCase().replaceAll('’',"'");let d=dict[k];if(!d&&k.endsWith("'s"))d=dict[k.slice(0,-2)];return d??{meaning:'專有名稱或外語詞，請參照原文語境。',phonetic:''}}
-function wordify(t){return String(t).replace(/([A-Za-z]+(?:['’][A-Za-z]+)?)|([^A-Za-z]+)/g,(m,w,o)=>w?`<span class="word" data-word="${esc(w)}">${esc(w)}</span>`:esc(o))}
+function wordTok(t){return String(t).replace(/([A-Za-z]+(?:['’][A-Za-z]+)?)|([^A-Za-z]+)/g,(m,w,o)=>w?`<span class="word" data-word="${esc(w)}">${esc(w)}</span>`:esc(o))} function wordify(t){t=String(t);if(!PHRASE_RE)return wordTok(t);let out='',i=0;for(const m of t.matchAll(PHRASE_RE)){const st=m.index+m[1].length;out+=wordTok(t.slice(i,st));out+=`<span class="word phrase" data-word="${esc(m[2].replace(/\s+/g,' '))}">${esc(m[2])}</span>`;i=st+m[2].length}return out+wordTok(t.slice(i))}
 function text(t,s=null,fill=false){return String(t).split(/(\[\[\d+\]\])/).map(ch=>{const m=ch.match(/^\[\[(\d+)\]\]$/);if(!m)return wordify(ch);const q=s&&questions(s).find(x=>x.n===+m[1]);if(!q)return esc(ch);if(fill&&isRevealed(s,q))return `<span class="gap-answer">${wordify(answerText(q))}</span>`;return `<a class="blank" href="#q-${s.id}-${q.n}" data-gap="${q.n}" aria-label="前往第 ${q.show} 題">${q.show}</a>`}).join('')}
 function blankContext(s,q){for(const it of s.items){if(it.t!=='passage')continue;for(const p of it.paras){if(!p.includes(`[[${q.n}]]`))continue;const sent=p.split(/(?<=[.!?。])\s+/).find(x=>x.includes(`[[${q.n}]]`))||p;return sent.replace(/\[\[(\d+)\]\]/g,(m,n)=>+n===q.n?'______':'___')}}return ''}
 const unitOf=id=>exam.units.find(u=>u.id===id);

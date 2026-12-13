@@ -1,0 +1,290 @@
+# Phrase dictionary for tap-to-define.
+# One phrase per line:  phrase | 中文
+# Matching is case-insensitive, whole words only, and uses the exact surface form written here
+# (so inflected forms are listed separately, e.g. "set aside" / "rooted out").
+# Tapping any word inside a listed phrase shows the phrase's meaning instead of the single word's.
+# Longer phrases win over shorter ones ("in addition to" over "in addition").
+# Scope (2026-12-13): Grand Slam Unit 10–11 and Cloze Power-Up Unit 55–60.
+# B 學測重點片語 entries use the book's own glosses; the rest are written for their sense in these passages.
+
+## Grand Slam Unit 10 · B 學測重點片語（書中釋義）
+hold on | 等一下；堅持；緊抓
+hold on to | 緊抓；堅持
+identify with | 認同
+in accordance with | 根據；與……一致
+in addition | 此外
+in addition to | 除了……之外還有
+in advance | 事先（＝beforehand）
+in conjunction with | 聯合……
+in contrast | 對比之下
+in due course | 在將來適當的時候
+in due time | 在將來適當的時候
+in fact | 事實上
+in reality | 事實上
+in effect | 事實上；（法規）生效、實施中
+in general | 一般來說
+in light of | 因為；有鑒於
+in view of | 因為；有鑒於
+in no time | 馬上；立刻（＝instantly）
+in order | 按照順序（＋of ...）；為了……（＋to V.）
+in order to | 為了……
+in order that | 以便；為了
+in other words | 換句話說
+in particular | 特別是
+in place of | 取代……
+in regard to | 關於……
+in return | 作為回報
+in store | 即將發生
+
+## Grand Slam Unit 11 · B 學測重點片語（書中釋義）
+in service | 使用中；在職；服務中
+in short | 總之
+in short supply | 短缺；供不應求
+in spite of | 儘管……（＝despite）
+in terms of | 就……方面來說
+in the event of | 如果發生……
+in the long run | 最終；長久下來
+in the mood to | 有意要做……
+in the presence of | 在……的面前
+in turn | 依次；因而……
+in vain | 徒勞無功
+instead of | 而非……（＝rather than）
+jump on the bandwagon | 跟風；順應潮流
+keep an eye on | 注意；留神
+keep pace with | 跟上；齊步並進
+in the dark | 在黑暗中；不知情（keep sb. in the dark 隱瞞某人）
+keep up with | 跟上；保持聯繫
+leap in the dark | 輕舉妄動
+let alone | 更別提（＝not to mention）
+let go of | 鬆開；釋懷
+little by little | 逐漸（＝bit by bit）
+
+## Grand Slam Unit 10–11 · 文章與題目中的片語
+went too far | 做得太過分
+making fun of | 取笑；嘲弄
+on a tight budget | 預算很緊
+is about to | 即將；快要
+coral bleaching | 珊瑚白化
+break coral off | 把珊瑚折下來
+breaking off | 折斷；斷裂
+live on | 靠……維生；在……上生活
+raise awareness of | 提高對……的意識
+native to | 原產於……的
+accounted for | 占（……比例）
+looked after | 照顧
+turning point | 轉捩點
+watershed moment | 分水嶺；轉折點
+turn the tide | 扭轉局勢
+in favor of | 有利於……
+awakened us to | 使我們意識到
+stood strong against | 堅決抵抗
+opt for | 選擇
+coming of age | 成年
+gave birth to | 創造出；誕生出
+taken their toll on | 對……造成損害
+ushering in | 引領；揭開序幕
+popped up | 突然出現
+came into its own | 真正嶄露頭角；獨樹一幟
+to some degree | 在某種程度上
+conspire against | 密謀反對
+prone to | 容易……的；有……傾向的
+fighting off | 擊退；抵抗
+bind to | 與……結合
+make it on time | 及時趕到
+turn the tables | 扭轉局勢；轉敗為勝
+just in case | 以防萬一
+owe him a favor | 欠他人情
+when it comes to | 說到；談到
+take pride in | 以……自豪
+come up with | 想出；提出
+no more than | 只不過；不超過
+in existence | 現存的
+drop off | 放下；投遞
+in response | 作為回應
+remains to be seen | 仍有待觀察
+take care of | 照顧；處理
+well-to-do | 富裕的
+sent off | 送走；派去
+so to speak | 可以這麼說
+followed suit | 跟著做；仿效
+upside down | 顛倒；翻轉
+of no use | 沒有用；白費工夫
+in a word | 總之；一言以蔽之
+one-size-fits-all | 一體適用的；一刀切的
+wear down | 磨損；使損耗
+make full use of | 充分利用
+laying emphasis on | 強調；著重於
+fallen short of | 未達到（期望）
+blend in | 融入
+
+## Cloze Power-Up Unit 55
+out of the park | 表現出色；（把問題）回答得漂亮
+get the ball rolling | 開始；起頭
+do wonders for | 對……有奇效
+stand to gain | 有望獲得
+at the end of the day | 說到底；歸根究底
+game changer | 改變局面的人或事物
+from strength to strength | 越來越成功
+looking after | 照顧
+carried away | 得意忘形；失去控制；被帶走、被沖走
+taken over | 接管
+set aside | 撥出；擱置；（金錢）留給
+rooted out | 根除
+excelled at | 在……表現出色
+advised against | 建議不要做
+inquired about | 詢問
+dwelled on | 老是想著（過去的事）
+other than | 除了……之外（不包含）
+apart from | 除了……之外（還有）
+regardless of | 不論；不管
+depending on | 視……而定；取決於
+it takes a whole village to raise a child | 養育一個孩子需要全村的力量
+truth be told | 說實話
+make light work of | 輕鬆完成
+by the same token | 同樣地；出於同樣理由
+add to | 增加；有助於
+alive and well | 依然盛行；仍然存在
+turns out | 結果（成為）；結果是、原來
+bring up | 撫養；養育
+caring for | 照顧
+subscribe to | 贊同；支持（另一義為「訂閱」）
+contributing to | 對……做出貢獻
+under the employ of | 受僱於
+laced with | 充滿……的
+frowns on | 不贊同
+driven apart | 被拆散
+box office hit | 賣座電影
+watch out for traffic | 留意交通
+get down to business | 開始做正事；言歸正傳
+get rid of | 擺脫；去除
+cut down on | 減少
+
+## Cloze Power-Up Unit 56
+take on the world | 迎接任何挑戰
+beats the drum | 大力鼓吹；主導
+swept along | 被捲入；隨……而動
+soul-searching | 自我反省
+put up with | 忍受
+give way to | 被……取代
+boil down to | 可歸結為
+take part in | 參與
+in any case | 無論如何
+if necessary | 如果有必要
+as a result | 因此；結果
+worse yet | 更糟的是
+in consequence | 因此
+manifests itself in | 表現為；顯現在
+state of affairs | 情況；事態
+bitter pill to swallow | 難以接受的事實
+broke out | 爆發
+bargain over | 為……討價還價
+speaking out against | 公開反對
+all but wiped out | 幾乎消滅殆盡
+make do with | 湊合著用
+track them down | 追蹤到它們
+flesh-and-blood | 有血有肉的；真實的
+on the trail of | 追蹤
+shown off | 炫耀
+
+## Cloze Power-Up Unit 57
+far and wide | 四面八方；各地
+not far off the pace | 差距不大；不落後
+on its books | 在其名冊上
+in popular demand | 很受歡迎；需求量大
+by the book | 照規矩；按章行事
+hail from | 來自
+seek out | 尋找
+enroll at | 就讀於
+engage in | 從事
+serve as | 擔任；充當
+brought to justice | 繩之以法
+disturbing the peace | 擾亂治安
+make amends for | 彌補
+on offer | 提供的；可得到的
+beyond doubt | 毫無疑問
+on average | 平均
+on behalf of | 代表；為了……
+win the heart of | 贏得……的芳心
+drawn up | 擬定（合約）
+signs on the dotted line | 正式簽字同意
+to good use | 好好地（利用）；put sth. to good use 善加利用
+laughing matter | 可以開玩笑的事
+pay off | 還清（債務）；（努力）得到回報
+by the letter of the law | 依照法律條文
+points out | 指出
+people of color | 有色人種
+held her back | 阻礙了她
+make ends meet | 勉強維持生計
+saw to it that | 確保
+paved the way for | 為……鋪路
+
+## Cloze Power-Up Unit 58
+walked out of | 離席；罷工走出
+cost an arm and a leg | 極為昂貴
+work shoulder to shoulder | 並肩工作
+fall on deaf ears | 被置若罔聞
+turn a blind eye | 視而不見
+for the sake of argument | 為了便於討論；假設來說
+services rendered | 所提供的服務
+needless to say | 不用說
+for the time being | 暫時
+on the contrary | 相反地
+guilty of | 犯了……罪
+referred to as | 被稱為
+addicted to | 沉迷於
+compatible with | 與……相容
+tax evasion | 逃漏稅
+in his possession | 為他所擁有；在他身上
+shed light on | 闡明；為……提供解釋
+death penalty | 死刑
+see to it that | 確保
+free of charge | 免費
+
+## Cloze Power-Up Unit 59
+let the record show | 記錄在案；（正式）聲明
+to the best of his abilities | 盡他所能
+to the point | 切中要點；（to the point of / where）到……的程度
+long since | 早已
+cuts a familiar figure | 是一個熟悉的身影
+weigh up | 權衡
+throw in the towel | 認輸；放棄
+a firm leg to stand on | 站得住腳的理由
+red tape | 繁文縟節；官僚作風
+ran into | 遇上
+caused quite a stir | 引起不小的轟動
+in his favor | 對他有利
+accounting for | 占（……比例）
+abiding by | 遵守
+warding off | 避開；防止
+consulting with | 與……諮商
+deprived of | 被剝奪
+devoted to | 致力於
+compared with | 相較於
+as usual | 一如往常
+
+## Cloze Power-Up Unit 60
+out of the way | 處理完畢；解決了
+in session | 開庭中；開會中
+approach the bench | 走近法官席
+your honor | 法官大人（對法官的尊稱）
+her honor | 法官大人（第三人稱尊稱）
+laid eyes on | 看到；看見
+written all over her face | 全寫在她臉上
+guilty as sin | 千真萬確有罪
+if ever i saw one | 再明顯不過的（我見過最典型的）
+through her teeth | 咬牙切齒地
+on the throne | 在位
+blow off some steam | 宣洩情緒；紓解壓力
+sort out | 解決；處理
+side by side | 並肩；一起
+on foot | 徒步
+get you by | 讓你勉強應付
+caught off guard | 措手不及
+a case in point | 恰當的例子
+forking out | （不情願地）花大錢
+a slap on the wrist | 輕微的懲罰
+take our word for it | 相信我們
+on the right side of the law | 守法
+in some hot water | 陷入麻煩
+under any circumstances | 在任何情況下
+losing her patience | 失去耐心

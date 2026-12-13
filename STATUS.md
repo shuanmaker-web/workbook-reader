@@ -130,3 +130,9 @@
 86. **答案與解析全部照抄配合解答本**（不是推導），144 題答案已逐題與「解答篇」核對，全部相符。中譯段落與「重要字詞補充」沒有收錄；篇章結構未使用的選項，附上解答本的中譯作為「補充」。
 87. **已更正的原書印刷錯誤**：Unit 57「KC Leuven」→ KU Leuven；Unit 60「consisting a 3.9-km swim」→ consisting of；「you could face to a fine」→ face a fine。照原書保留未改：Unit 56 第 16 格所在句「This made themselves being deprived of...」（文法怪但不影響作答）、Unit 58 第 8 題選項 (C)「to involved」。
 88. Unit 60 第 2 題是一題兩格（to ___ the judge's ___），App 中第二格以 ______ 顯示。CONTEXT 新增 7 個專有名詞。CACHE 更新為 `workbook-reader-v28`。
+
+## 點字查詢支援片語（2026-12-13）
+89. 新增 `material/phrases.txt`（一行一個「片語 | 中文」），目前收 264 個片語，範圍是 Grand Slam Unit 10–11 與 Cloze Power-Up Unit 55–60：B 學測重點片語用書中釋義；其餘是文章、題目、選項中逐字查會誤解的慣用語與片語動詞（如 fall on deaf ears、set aside、throw in the towel、red tape、make ends meet），中文依本文語境撰寫，請審閱。
+90. `build_data.py` 把片語併入 dictionary.js（key 含空格或連字號，加 `phrase: 1`，不會跟單字衝突）；`app.js` 的 `wordify()` 先把文中出現的片語包成一個點擊單位（長的優先，如 in addition to 優先於 in addition；不分大小寫；跨換行也能比對），點片語中任何一個字都顯示整個片語的意思。沒有用 regex lookbehind，舊版 iPad Safari 也能執行。
+91. 片語比對是全 App 通用的，所以其他單元出現同樣片語也會整組顯示（如 in order to 在其他單元出現 57 次）。已檢查其他單元的用法，一字多義的片語（live on、pay off、carried away、to the point、in the dark、turns out）釋義已涵蓋兩種意思；make it 只收 make it on time，避免 make it drinkable 被誤判。
+92. 之後其他單元要加片語，直接在 phrases.txt 加一行再重新 build 即可。CACHE 更新為 `workbook-reader-v29`。

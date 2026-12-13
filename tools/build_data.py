@@ -681,6 +681,22 @@ def build_dictionary(sections, ecdict_path):
             dic[t] = {'meaning': f'{lemma} 的變化形　' + fmt(ec[lemma]), 'phonetic': phon}
         else:
             miss.append(t)
+    # --- multi-word phrases (material/phrases.txt): "phrase | 中文" per line. Keys contain a space or hyphen,
+    # so they never collide with single-word tokens; app.js wraps any listed phrase as one tap target.
+    pf = os.path.join(MAT, 'phrases.txt')
+    if os.path.exists(pf):
+        for ln, line in enumerate(open(pf, encoding='utf-8'), 1):
+            line = line.strip()
+            if not line or line.startswith('#'): continue
+            if '|' not in line:
+                errors.append(f'phrases.txt:{ln}: missing " | "'); continue
+            ph, zh = (x.strip() for x in line.split('|', 1))
+            key = re.sub(r'\s+', ' ', ph.lower().replace('’', "'"))
+            if not re.fullmatch(r"[a-z']+(?:[ -][a-z']+)+", key) or not zh:
+                errors.append(f'phrases.txt:{ln}: bad phrase line: {line}'); continue
+            if key in dic and dic[key].get('phrase'):
+                errors.append(f'phrases.txt:{ln}: duplicate phrase: {key}'); continue
+            dic[key] = {'meaning': zh, 'phonetic': '', 'phrase': 1}
     return dic, miss
 
 def main():
@@ -702,6 +718,8 @@ def main():
         dic, miss = {}, []
     else:
         dic, miss = build_dictionary(secs, ecp)
+        if errors:
+            print('\n'.join(errors)); print(f'{len(errors)} error(s)'); sys.exit(1)
         with open(os.path.join(ROOT, 'dictionary.js'), 'w', encoding='utf-8') as f:
             f.write('window.DICTIONARY=' + json.dumps(dic, ensure_ascii=False, separators=(',', ':')) + ';\n')
     nq = sum(1 for s in secs for i in s['items'] if i['t'] == 'q')
