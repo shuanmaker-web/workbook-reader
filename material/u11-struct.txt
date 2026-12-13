@@ -1,0 +1,89 @@
+# Unit 11 · 03 篇章結構 (photo IMG_4225, source pages 168–169)
+# Printed explanations copied for 歷屆範例 1–4; 類題練習 5–8 answers derived by Claude.
+# 已更正原書印刷錯誤：pursing → pursuing（類題選項 D）
+@section u11-struct | 篇章結構 | People & achievements | 學測重點：常考主題—人物事蹟
+@overview 常考主題：人物事蹟。綜合運用判斷重點：段落開頭、段落結尾、代名詞、連貫性與一致性。人物傳記多依時間順序展開，留意年代與 This／The book 等指涉。歷屆範例附原書解析；類題練習為本 app 推導的答案。
+
+@group 歷屆試題範例
+@page 168
+@bank
+A: Meanwhile, Copernicus was a lifelong member of the Catholic Church.
+B: If this act was an attempt to seek the Catholic Church's approval, it was of no use.
+C: This went against the philosophical and religious beliefs held during medieval times.
+D: In his spare time, Copernicus studied the stars and the planets, applying his math knowledge to the mysteries of the night sky.
+E: The book, however, wasn't published until two months before his death.
+
+@passage
+Copernicus, founder of modern astronomy, was born in 1473 to a well-to-do merchant family in Torun, Poland. He was sent off to attend university in Italy, studying mathematics and optics, and canon law. Returning from his studies abroad, Copernicus was appointed to an administrative position in the cathedral of Frauenburg. There he spent a sheltered and academic life for the rest of his days.
+
+[[1]] He made his observations from a tower situated on the protective wall around the cathedral. His observations were made with the "bare eyeball," so to speak, as a hundred years were to pass before the invention of the telescope. In 1530, Copernicus completed his famous work De Revolutionibus, which later played a major role in changing the philosophical view of humankind's place in the universe. [[2]]
+
+Copernicus died in 1543 and was never to know what a stir his work would cause. In his book, he asserted that the Earth rotated on its axis once daily and traveled around the Sun once yearly. [[3]] People then regarded the Earth as stationary, situated at the center of the universe, with the Sun and all the planets revolving around it. Copernicus' theory challenged the long-held belief that God created the Heavens and the Earth, and could overturn the core values of the Catholic world. Religious leader Martin Luther voiced his opposition to the sun-centered system model. Other ministers quickly followed suit, saying of Copernicus, "This fool wants to turn the whole art of astronomy upside down."
+
+Ironically, Copernicus had dedicated his work to Pope Paul III. [[4]] The Church ultimately banned De Revolutionibus, and the book remained on the list of forbidden reading material for nearly three centuries thereafter.
+@end
+
+Q 1 | bank | 108指考
+stem: （第 1 格）請由方框中選出最適合的句子。
+= D
+~ 判斷重點：段落開頭。空格為第二段段落開頭句，由前段及後句文意來協助判斷，可知答案為選項 (D)。前段文意：近代天文學鼻祖哥白尼，在大學時研究數學、光學和教會法。學成歸國後被任命為大教堂的行政。
+~文意 (D) 閒暇之餘，哥白尼研習恆星與行星，將所學的數學知識用於神祕夜空。他從大教堂周圍防護牆上的塔樓進行觀察。他的觀察全靠「肉眼」，也就是說在望遠鏡發明前 100 年。
+
+@page 169
+Q 2 | bank | 108指考
+stem: （第 2 格）請由方框中選出最適合的句子。
+= E
+~ 判斷重點：段落結尾。空格為段落結尾句，由前句和該段落文意做判斷，另外下個段落首句也有判斷線索，可知答案為選項 (E)。前句 famous work De Revolutionibus 即是指選項 (E) 的 The book。段落大意：哥白尼研究恆星及行星，撰寫偉大著作《天體運行論》。
+~文意 1530 年，哥白尼完成了他的偉大著作《天體運行論》，此作後來在改變人類思考自身在宇宙定位中扮演重要角色。(E) 然而，此書在他過世前兩個月才被出版。哥白尼死於 1543 年。他永遠不知道他的著作為後世帶來多大的激盪。
+
+Q 3 | bank | 108指考
+stem: （第 3 格）請由方框中選出最適合的句子。
+= C
+~ 判斷重點：代名詞。依前後文意，可判斷答案為選項 (C)。選項 (C) 的 This 意指前句哥白尼的理論。
+~文意 在書中，他斷言地球每天在其軸上旋轉一次，每年一次繞太陽運行。(C) 這和中世紀的哲學與宗教信仰背離。那時的人們認為地球位於宇宙的中心靜止不動，而太陽以及所有的星體皆繞著它運轉。
+
+Q 4 | bank | 108指考
+stem: （第 4 格）請由方框中選出最適合的句子。
+= B
+~ 判斷重點：連貫性與一致性。空格前後句文意都圍繞在教宗、教廷，故可判斷答案為選項 (B)。
+~文意 諷刺的是，哥白尼將著作獻給教宗保羅三世。(B) 此舉若是為了尋求天主教廷的支持，那完全是白費工夫。教廷最後禁止《天體運行論》，而此書更在禁書名單上長達近三個世紀。
+~補充 選項 (A) 同時，哥白尼是天主教會的終身會員。（未使用）
+
+@group 類題練習
+@page 169
+@bank
+A: Many of them have since become popular tourist destinations for fans worldwide.
+B: Tadao Ando's achievements have been widely recognized in the architectural community.
+C: This narrow concrete residence in Osaka serves as an example of Ando's mastery of minimalist design.
+D: His lack of formal education early on didn't deter him from pursuing architecture.
+E: Other lesser known sites also deserve our due attention, given their unique role in modern architecture.
+
+@passage
+Tadao Ando is a renowned Japanese architect known for his unique design style and keen sense of space. [[5]] In the early 1960s, he began self-studying architectural design and broadened his knowledge by traveling extensively to visit significant architectural works around the world.
+
+In 1969, Tadao Ando established his own architectural design studio in Osaka, and his early projects focused on residential design and showcased his distinctive approach to space, light, and the natural environment. The "Row House in Sumiyoshi," designed in 1976, brought him significant attention. [[6]] This project was a wild success and it launched him into the international architectural scene and earned him his first major architectural award.
+
+Over the next few decades, Ando created many iconic works. [[7]] Ando frequently uses exposed concrete to create pure and tranquil spaces that offer a meditative experience, encouraging a dialogue between the occupants and their surroundings.
+
+[[8]] He received the Pritzker Architecture Prize in 1995, one of the highest honors in architecture, acknowledging his outstanding contributions to the field. In a word, Ando's career exemplifies how passion, perseverance, and innovation can overcome traditional educational boundaries and leave a lasting impact on the world of architecture.
+@end
+
+Q 5 | bank | 類題 1
+stem: （第 1 格）請由方框中選出最適合的句子。
+= D
+~! 連貫性：後句說他 1960 年代初開始「自學」建築設計，(D) 他早年未受正規教育，卻沒有因此放棄建築，正好帶出自學；末段 overcome traditional educational boundaries 也呼應。
+
+Q 6 | bank | 類題 2
+stem: （第 2 格）請由方框中選出最適合的句子。
+= C
+~! 重複字詞／代名詞：前句提到 1976 年設計的「住吉的長屋」，(C) This narrow concrete residence in Osaka 指的就是它，說明它展現安藤極簡設計的功力；後句 This project 再承接。
+
+Q 7 | bank | 類題 3
+stem: （第 3 格）請由方框中選出最適合的句子。
+= A
+~! 代名詞：前句說安藤數十年間創作了許多代表作，(A) Many of them 指這些作品，說明它們成為全球粉絲的熱門景點。(E) 說「其他較不知名的地點」也值得關注，前文沒有可對比的對象，為干擾選項。
+
+Q 8 | bank | 類題 4
+stem: （第 4 格）請由方框中選出最適合的句子。
+= B
+~! 段落開頭：後句說他在 1995 年獲得普立茲克建築獎，(B) 安藤的成就廣受建築界肯定，作為主題句帶出得獎事蹟。

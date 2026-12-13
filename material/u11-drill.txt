@@ -1,0 +1,109 @@
+# Unit 11 · 01 單字、片語 · 試題演練 (photo IMG_4222, source page 162)
+# No answer key photographed for this page; answers derived from context by Claude.
+@section u11-drill | 試題演練 | Vocabulary practice | 1–14
+@overview 先做文意字彙與詞類變化（看首尾字母拼出單字，必要時變化詞類）、單字配合題，最後是學測詞彙題。本段答案皆為本 app 依語意推導，書中沒有印出解答。
+
+@group 文意字彙與詞類變化（依首尾字母填入單字）
+
+Q 1 | fill | 試題演練
+stem: Although most of the parents were n______ied about the unexpected closure of the school at one p.m. due to the severe weather conditions, some couldn't make it on time to pick up their children.
+= notified
+~! 雖然大多數家長都已「被通知」學校因惡劣天氣臨時在下午一點停課，有些人還是沒能準時來接孩子。were + Vpp 被動語態，notify 變化為 notified。
+
+Q 2 | fill | 試題演練
+stem: Due to wildlife c______n measures, hunting in these areas is forbidden, especially in the forests inhabited by endangered animals.
+= conservation
+~! 由於野生動物「保育」措施，這些地區禁止狩獵，尤其是瀕危動物棲息的森林。wildlife conservation 野生動物保育，名詞修飾 measures。
+
+Q 3 | fill | 試題演練
+stem: The new marketing strategy turned out to be highly p______le; in fact, it significantly increased the company's revenue in just three months.
+= profitable
+~! 新的行銷策略結果證明「獲利」極高；事實上，它在短短三個月內就大幅提升公司營收。highly + 形容詞，profit 變化為 profitable。
+
+Q 4 | fill | 試題演練
+stem: It is a shame that the actress has been n______ted for many awards before but unfortunately has never won any of them.
+= nominated
+~! 可惜這位女演員以前曾多次「被提名」許多獎項，卻從未得過獎。has been + Vpp 被動語態，nominate 變化為 nominated。
+
+@group 單字配合題
+@bank
+A: envious
+B: triumph
+C: somehow
+D: guilty
+E: sensible
+F: mode
+G: somewhat
+H: crime
+
+Q 5 | bank | 試題演練
+stem: Throughout history, many revolutions have been sparked by governments' failure to address the issues of poverty and ______.
+= H
+~! 縱觀歷史，許多革命都是因政府無法解決貧窮與「犯罪」問題而引發。poverty and + 名詞，與 poverty 對等，故選 crime。
+
+Q 6 | bank | 試題演練
+stem: The journalist became famous for uncovering evidence that proved that the mayor was ______ of accepting illegal donations during the election campaign.
+= D
+~! 這名記者因揭露市長在選舉期間收受非法捐款的「罪」證而成名。be guilty of N. 犯了……罪。
+
+Q 7 | bank | 試題演練
+stem: In the third quarter, the team was losing by twenty points, but ______ they were able to turn the tables and win the game.
+= C
+~! 第三節時球隊落後二十分，但他們「不知怎麼地」扭轉局勢贏了比賽。副詞修飾整個子句，somehow 以某種方式；不知怎麼地。(G) somewhat 稍微，語意不合。
+
+Q 8 | bank | 試題演練
+stem: As a(n) ______ girl, I always let my parents know where I am when I go out, especially at night, just in case anything happens to me.
+= E
+~! 身為一個「明智的」女孩，我出門時總會讓爸媽知道我在哪裡，以防萬一。a(n) + 形容詞 + girl，sensible 明智的、理智的。
+
+Q 9 | bank | 試題演練
+stem: The successful launch of India's first satellite Aryabhatta in 1975 was hailed as a ______ in the fields of space exploration and technology there.
+= B
+~! 印度第一顆衛星 Aryabhatta 於 1975 年成功發射，被譽為當地太空探索與科技領域的一大「勝利」。be hailed as a triumph 被譽為一大成就。
+
+@group 學測詞彙題
+
+Q 10 | choice | 學測詞彙題
+stem: Jennifer ______ her new neighbor's kind offer of help, but she refused because she didn't know him well and thus didn't want to owe him a favor.
+A: criminalized
+B: appreciated
+C: seized
+D: assumed
+= B
+~! Jennifer「感激」新鄰居好心提供協助，但因為和他不熟、不想欠他人情而婉拒了。(A) 宣告為犯法 (B) 感激 (C) 抓住 (D) 假設。
+
+Q 11 | choice | 學測詞彙題
+stem: This new drug is said to be able to provide immediate ______ from severe headaches, although it hasn't been fully tested yet.
+A: flock
+B: gesture
+C: relief
+D: vacuum
+= C
+~! 據說這種新藥能立即「緩解」劇烈頭痛，雖然還沒有經過完整測試。relief from N. 從……中緩解。(A) 一群 (B) 手勢 (C) 減輕；緩解 (D) 真空。
+
+Q 12 | choice | 學測詞彙題
+stem: A balanced diet and good ______ are vital to ensure the healthy growth and development of young children.
+A: possession
+B: assumption
+C: invasion
+D: nutrition
+= D
+~! 均衡飲食和良好的「營養」是確保幼兒健康成長發育的關鍵。(A) 擁有 (B) 假設 (C) 入侵 (D) 營養。
+
+Q 13 | choice | 學測詞彙題
+stem: The new table comes with detailed instructions, making it easy to ______ even for first-time buyers.
+A: assemble
+B: reject
+C: modify
+D: propose
+= A
+~! 新桌子附有詳細說明書，連第一次購買的人也能輕鬆「組裝」。(A) 組裝 (B) 拒絕 (C) 修改 (D) 提議。
+
+Q 14 | choice | 學測詞彙題
+stem: When it comes to food, Maurice has quite ______ tastes and seldom tries anything unfamiliar, so he considers exotic snacks such as fried crickets disgusting.
+A: conservative
+B: glorious
+C: cheerful
+D: aggressive
+= A
+~! 說到食物，Maurice 的口味相當「保守」，很少嘗試不熟悉的東西，所以覺得炸蟋蟀之類的異國零食很噁心。(A) 保守的 (B) 輝煌的 (C) 高興的 (D) 好鬥的。

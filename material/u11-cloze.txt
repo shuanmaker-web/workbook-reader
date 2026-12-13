@@ -1,0 +1,247 @@
+# Unit 11 · 02 綜合測驗 (photos IMG_4223–4224, source pages 164–167)
+# Printed explanations copied for 歷屆範例 1–7; 類題練習 8–17 answers derived by Claude.
+@section u11-cloze | 綜合測驗 | Conjunctions & noun clauses | 學測重點：對等連接詞、從屬連接詞、名詞子句＆間接問句
+@overview 連接詞題：先看空格連接的是兩個對等結構（單字／片語／子句）還是主要子句與從屬子句，再依前後句的語意關係（時間、條件、轉折、目的、原因、結果）選連接詞。名詞子句幾乎都考間接問句，記得 wh- + S. + V. 的語序。歷屆範例附原書解析；類題練習為本 app 推導的答案。
+
+@group 學測重點：對等連接詞、從屬連接詞、名詞子句＆間接問句
+@page 164
+= 對等連接詞
+1. 置於句中，主要連接兩個結構相同、平行對稱之單字／片語／子句。
+2. 常見對等連接詞：for 因為、and 然後、nor 也不、but 但是、yet 但是、or 或者；否則、so 所以
+= 多字對等連接詞
+> Both A and B + V複數  A 和 B 兩者皆……
+> Not only A but (also) B + V_B  不只 A 還有 B……
+> A + as well as / along with / together with / no less than + B + V_A  A 以及 B……
+> Either A or B + V_B  不是 A 就是 B……
+> Neither A nor B + V_B  不是 A 也不是 B……
+> Not A but B + V_B  不是 A 而是 B……
+＊V_A：搭配 A 的動詞；V_B：搭配 B 的動詞
+= 從屬連接詞
+1. 從屬連接詞將主要子句與從屬子句連接在一起。
+從屬連接詞 + S + V, S + V...（從屬子句在前，中間需有逗號）
+S + V... 從屬連接詞 + S + V...（主要子句在前）
+= 從屬連接詞：時間
+> before  在……之前
+> after  在……之後
+> when、while、as  當……的時候
+> each time、every time、whenever  每當……
+> till、until  直到
+> since  自從
+> once  一旦……
+> as soon as  一……就……
+= 從屬連接詞：條件
+> unless  除非……
+> in case  以防；以免……
+> wh-ever、no matter wh-  無論……
+> as long as、so long as、on condition that  只要……
+> if、supposing、suppose、provided、providing  如果……
+> assuming  假定……
+> whether ... or ...  不管是……還是……
+= 從屬連接詞：轉折（讓步）
+> even if  即使（指未發生之事）
+> whereas（只放句中）、while  然而……
+> while（只放句首）、though、although、even though  雖然、儘管……
+= 從屬連接詞：目的、原因、結果
+> so that、in order that  為了；以便……
+> lest、for fear that  唯恐；以免……
+> because、since、as、in that  因為……
+> now that、seeing、given、considering  既然；有鑒於……
+> so + adj./adv. + that ...、such + N + that ...  如此……以至於……
+@page 165
+= 名詞子句（＊幾乎都考間接問句，重點在辨別疑問詞與句意上的通順）
+1. 由 that + S + V 或 wh- + S + V 當名詞使用，作主詞、受詞、補語。
+2. 名詞子句有兩大類：that 子句、wh- 子句（又稱間接問句）。
+當主詞：That + S. + V. + V. ...／Wh- + S. + V. + V. ...
+當受詞：S. + V. + (that) + S. + V. ...／S. + V. + wh- + S. + V. ...
+當補語：S. + be V. + that + S. + V. ...／S. + be V. + wh- + S. + V. ...
+3. 間接問句 wh- 子句的順序一定是 wh- + S. + V.。
++例 Where did he go? → I don't know where he went. | 直接問句 → 間接問句（where he went 為 wh- + S. + V.，當 know 的受詞）
+
+@group 歷屆試題範例
+@page 165
+
+Q 1 | choice | 106學測
+stem: An eye stye is a small bump that develops when an oil gland at the edge of an eyelid becomes infected by bacteria. ______ a stye can look unpleasant at times, it is usually harmless and doesn't cause vision problems. Most styes heal on their own within a few days.
+A: As
+B: If
+C: Unless
+D: Although
+= D
+~ 依文意可推斷答案為 (D) Although 儘管。選項 (A) 當；因為、(B) 假如、(C) 除非，皆不合語意。
+~文意 針眼是眼瞼邊緣的油腺被細菌感染時所形成的小腫塊。儘管針眼有時看起來不舒服，但它通常是無害的，不會造成視力問題。大部分針眼會在幾天內自行癒合。
+
+Q 2 | choice | 105學測
+stem: A polygraph machine, also known as a "lie detector," is a common part of criminal investigations. The instrument is used to measure ______ a person's body reacts to questions.
+A: what
+B: when
+C: how
+D: why
+= C
+~ 空格句應為間接問句 wh- + 主詞 + 動詞作為受詞的用法，依文意可推斷答案為 (C) how 如何。
+~文意 測謊儀，也稱為「謊言偵測器」，是刑事調查的常見部分。這個儀器是用來測量一個人的身體是如何針對問題作出反應。
+
+Q 3 | choice | 103學測
+stem: When people encounter a complex issue and form an opinion, how thoroughly have they examined all the important factors involved before they make their decisions? The answer is: not very thoroughly, ______ they are executives, specialized experts, or ordinary people in the street.
+A: whoever
+B: because
+C: whether
+D: rather
+= C
+~ 判斷關鍵為空格後的 or，可知答案為 (C) whether，為 whether ... or ... 不管是……還是……用法；選項 (A) whoever 無論是誰，後方不應有身份用詞。(B) 因為、(D) 寧願，皆不合語意。
+~文意 當人遇到一個複雜問題並形成意見時，在他們做出決定前，有多徹底檢查涉及的所有重要因素呢？答案是並不太徹底，不管他們是主管、專業專家，還是街頭的一般人。
+
+Q 4 | choice | 103學測
+stem: Those who take pride in being decisive often try their best to consider all the factors beforehand. However, it is not unusual for them to come up with a decision before they have the time to do so. And ______ an opinion is formed, most of their thinking then is simply trying to find support for it.
+A: though
+B: unless
+C: once
+D: even
+= C
+~ 依空格句文意可推斷答案為 (C) once 一旦；選項 (A) 儘管、(B) 除非、(D) 甚至，皆不合語意。
+~文意 那些以果斷自豪的人往往會盡力在事先考慮所有因素。然而，他們也常在沒時間仔細考慮之前就先做出決定。一旦意見形成後，他們的大部分想法只是試圖為其找到支持。
+
+@page 166
+Q 5 | choice | 102學測
+stem: Many thousand-year-old coins often sell for no more than a few dollars because there are a lot of them around, ______ a 1913 Liberty Head Nickel may sell for over one million US dollars because there are only five in existence.
+A: since
+B: while
+C: whether
+D: if
+= B
+~ 空格前後句提及的例子是相反的，故推斷答案為 (B) while 然而；選項 (A) 自從、(C) 不管是、(D) 假如，皆不合語意。
+~文意 許多具有千年歷史的硬幣因存量很大，通常售價不超過幾美元，然而一枚 1913 年的自由女神像鎳幣可能售價超過 100 萬美元，因為世界上只存在 5 枚。
+
+Q 6 | choice | 102指考
+stem: The U.S. Postal Service has been struggling financially for some time. It plans to stop delivering mail on Saturdays, starting Aug. 1 this year. This decision was announced on Wednesday without congressional approval. ______ forbidden to do so by the Congress, the agency for the first time will deliver mail only Monday through Friday.
+A: When
+B: Unless
+C: Once
+D: Lest
+= B
+~ 空格句為分詞構句 Vpp, S + V；依文意可推斷答案為 (B) Unless 除非；選項 (A) 當、(C) 一旦、(D) 唯恐，皆不合語意。＊原句為 Unless (it is) forbidden to do so by the Congress, the agency ...
+~文意 美國郵政服務已陷入財務困境一段時間。它計劃從今年 8 月 1 日開始停止週六投遞郵件。該決議於週三宣布，還未經國會批准。除非被國會禁止如此做，該機構將首次僅在週一至週五投遞郵件。
+
+Q 7 | choice | 102指考
+stem: Post offices would remain open on Saturdays ______ customers can drop off mail or packages, buy postage stamps, or access their post office boxes. But hours would likely be reduced at thousands of smaller locations.
+A: so that
+B: as soon as
+C: in case
+D: ever since
+= A
+~ 依空格句文意可推斷答案為 (A) so that 如此一來；選項 (B) 一……就……、(C) 以防萬一、(D) 自從，皆不合語意。
+~文意 郵局將在週六保持開放，如此一來顧客可以投遞郵件及包裹、購買郵票或使用郵政信箱。但數千個較小地點的營業時間可能會減少。
+
+@group 類題練習 ①
+@page 166
+
+@passage
+Worldwide, 1.1 billion people live without access to clean drinking water. [[8]] the polar ice caps are made of undrinkable frozen seawater, icebergs that break off from glaciers are tremendous stores of fresh water good for human consumption. [[9]], an average of 195 cubic kilometers of ice fall from glaciers in Greenland annually without being used. That equals to 51 trillion gallons of potential drinking water wasted each year.
+
+In response, Georges Mougin, a French engineer, launched a project called IceDream [[10]] dragging massive icebergs from the polar regions to dry areas that lack water. To be successful, the team needs to find the right kind of iceberg, surround it with a gigantic "skirt," and tow it across the ocean before it melts.
+
+But [[11]] it works, it remains to be seen if it's practical and feasible in the long run. We can compare the costs to those of desalination, which is the process of removing the salt from sea water to make it drinkable. The fact [[12]] IceDream is cheaper than desalination doesn't make it more feasible because it won't be able to provide water for as many people. It seems there's more work to be done for IceDream to be applied widely.
+@end
+
+Q 8 | choice | 類題 1
+stem: （第 1 格）
+A: Unless
+B: As
+C: While
+D: Since
+= C
+~! 前後兩個子句語意相反：極地冰帽是不能喝的冰凍海水，「而」從冰川斷裂的冰山卻是大量可飲用的淡水，故選 (C) While「雖然；然而」。(A) 除非 (B)(D) 因為，皆不合語意。
+
+@page 167
+Q 9 | choice | 類題 2
+stem: （第 2 格）
+A: Besides
+B: Nonetheless
+C: Thus
+D: In turn
+= B
+~! 前句說冰山是大量可供人飲用的淡水，後句卻說格陵蘭每年約 195 立方公里的冰掉落而沒被利用，語意轉折，故選 (B) Nonetheless「儘管如此」。(A) 此外 (C) 因此 (D) 依次；因而。
+
+Q 10 | choice | 類題 3
+stem: （第 3 格）
+A: with regards to
+B: on top of
+C: with an eye to
+D: in addition to
+= C
+~! 這項計畫「目的在於」把巨大冰山從極地拖到缺水的乾燥地區，with an eye to + Ving 著眼於、以……為目的，故選 (C)。(A) 關於 (B) 除了……之外 (D) 除了……之外還有。
+
+Q 11 | choice | 類題 4
+stem: （第 4 格）
+A: once
+B: even if
+C: when
+D: why
+= B
+~! 「即使」這計畫行得通，長期而言是否實際可行仍有待觀察；指尚未發生之事的讓步，故選 (B) even if。(A) 一旦 (C) 當……時 (D) 為何，語意不合。
+
+Q 12 | choice | 類題 5
+stem: （第 5 格）
+A: that
+B: if
+C: when
+D: why
+= A
+~! The fact that + 完整子句（同位語名詞子句），說明 fact 的內容：「IceDream 比海水淡化便宜」這個事實，故選 (A) that。
+
+@group 類題練習 ②
+@page 167
+
+@passage
+Traffic safety is no doubt an important issue in Taiwan. In fact, Taiwan has been making modernization efforts like deploying smart traffic management systems and developing mobile apps for real-time information update.
+
+Additionally, initiatives like bike-sharing programs and shuttle services take care of last-mile connectivity, [[13]] any area be left underserved. Strict enforcement of traffic regulations and infrastructure upgrades ensure road safety for all users, [[14]] people observe the law. These multifaceted approaches aim to create an efficient, sustainable, and user-friendly transportation environment for both citizens and visitors.
+
+Furthermore, the construction of pedestrian-friendly sidewalks together with the installation of additional traffic lights [[15]] in infrastructure enhancements. Road safety campaigns and enforcement of traffic regulations underscore the commitment to safeguarding [[16]].
+
+With infrastructure development, promotion of eco-friendly modes of transport, adoption of digital solutions, and a(n) [[17]] safety measures, Taiwan endeavors to establish a comprehensive and accessible transportation system, ensuring the convenience and well-being of its populace.
+@end
+
+Q 13 | choice | 類題 6
+stem: （第 6 格）
+A: whether
+B: at any rate
+C: in case
+D: lest
+= D
+~! 空格後 any area be left underserved 用原形 be，是 lest + S + (should) V原 的句型：「以免」任何地區服務不足，故選 (D) lest。(C) in case 後接直述語氣（would be／is left），不接原形 be。
+
+Q 14 | choice | 類題 7
+stem: （第 7 格）
+A: given the fact that
+B: in order that
+C: on condition that
+D: for fear that
+= C
+~! 嚴格執法和基礎建設升級能確保所有用路人的安全，「前提是」大家都守法，故選 (C) on condition that「只要；在……條件下」。(A) 有鑒於 (B) 為了 (D) 唯恐，皆不合語意。
+
+Q 15 | choice | 類題 8
+stem: （第 8 格）
+A: have featured
+B: has been featured
+C: feature
+D: featuring
+= B
+~! 主詞是 the construction（A together with B，動詞跟著 A，視為單數），空格為句子的真正動詞；人行道建設「被列為」基礎建設改善的重點，用被動，故選 (B) has been featured。
+
+Q 16 | choice | 類題 9
+stem: （第 9 格）
+A: pedestrians and motorists alike
+B: neither pedestrians nor motorists
+C: not so much pedestrians as motorists
+D: such as pedestrians and motorists
+= A
+~! 道路安全宣導與交通執法顯示守護「行人與駕駛人皆然」的決心，A and B alike 兩者都，故選 (A)。(B) 兩者皆非 (C) 與其說是行人不如說是駕駛人，皆與文意不合；(D) such as 前需先有名詞。
+
+Q 17 | choice | 類題 10
+stem: （第 10 格）
+A: access to
+B: emphasis on
+C: recovery from
+D: relation to
+= B
+~! with 後列舉台灣的各項作為：基礎建設、推廣環保交通、數位解決方案，以及「重視」安全措施，an emphasis on N.，故選 (B) emphasis on。(A) 取用 (C) 從……恢復 (D) 與……的關係。

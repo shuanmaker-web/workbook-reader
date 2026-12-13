@@ -1,0 +1,107 @@
+# Unit 10 · 04 閱讀測驗、混合題 (photos IMG_4218–4219, source pages 154–157)
+# Printed explanations copied for 歷屆範例 1–3; 類題練習 4–7 answers derived by Claude.
+@section u10-reading | 閱讀測驗、混合題 | Cause & effect | 學測重點：因果關係
+@overview 因果關係題的判斷點在文章中關鍵詞彙（because、due to、so that、therefore…）後方的內容。歷屆範例附原書解析；類題練習為本 app 推導的答案。
+
+@group 學測重點：因果關係
+@page 154
+= 判斷關鍵
+1. 因果關係題判斷點為文章中關鍵詞彙後方的內容。
+= 試題常見敘述
+What is / was (NOT) the (main) reason ...?
+Why ...?
+What may be the consequence / result of ...?
+= 因果關係題關鍵詞彙
+> since, as, because, for, in that, because of, as a result of, due to, result from, arise from  因為
+> (in order) to V, so that, in order that  目的
+> therefore, thus, so  結果
+
+@group 歷屆試題範例
+
+@passage
+Standing proud in the savannah with their red blankets and painted shields, the Maasai people are one of the widely known symbols of East Africa. Their unique style, as remarked by Karen Blixen, author of Out of Africa, "has grown from the inside, and is an expression of the race and its history."
+
+The Maasai are a semi-nomadic group in Kenya and northern Tanzania, wandering in bands and living almost entirely on the meat, blood, and milk of their herds. Over the years, the fearless tribesmen have stood strong against slavery, and resisted the urging of the Kenyan and Tanzanian governments to adopt a more modern lifestyle. In fact, they are one of the few tribes that have retained most of their traditions. Up until recently, the only way for a Maasai boy to achieve warrior status was to single-handedly kill a lion with his spear.
+
+Maasai clothing varies with age, gender, and place. The most recognizable piece of clothing is the shuka, a sheet of fabric worn wrapped around the body. Red is a popular color, and women generally opt for checked, striped, or patterned pieces of cloth. Young men wear black for several months after their circumcision, a ritual signifying their coming of age. A Maasai warrior is rarely seen without his spear and shield. In Blixen's words, "their weapons and finery are as much a part of their being as are a stag's antlers" (a male deer's horns).
+
+Beadwork is an important part of Maasai culture. Beaded jewelry is made by women, and is famous for its complexity. Natural materials such as clay, shells, and ivory were used before trading with the Europeans in the 19th century. They were then replaced by colorful glass beads, allowing for more detailed beadwork and color patterns. Multicolored beadwork is popular among both men and women. Each color holds a special meaning: White stands for peace, green for land and production, while red—the most favored color among the Maasai—is the symbol of unity and bravery.
+@end
+
+Q 1 | choice | 111學測
+stem: Why does the author quote Blixen's comment at the end of the third paragraph?
+A: To explain how Maasai warriors hunt for deer in the wild.
+B: To exemplify the types of weapons used by Maasai warriors.
+C: To emphasize that weapons are an inseparable part of a Maasai warrior's outfit.
+D: To show the similarities between the behavior of a Maasai warrior and that of a male deer.
+= C
+~ 為什麼作者在第三段結束的地方引用了 Blixen 的評論？依 Blixen 評論與其前句文意，可知答案為選項 (C) 強調武器是馬賽戰士裝備中不可分割的一部分。選項 (A) 解釋馬賽勇士如何在野外獵鹿、(B) 舉例說明馬賽戰士使用的武器類型、(D) 顯示馬賽戰士的行為與雄鹿行為之間的相似之處，皆不正確。
+~文意 很少見到沒有長矛和盾牌的馬賽戰士。用 Blixen 的話來說，「他們的武器和服飾就像鹿角是雄鹿生命的一部分（雄鹿的角）一樣。」
+
+@page 155
+@passage
+France gave birth to restaurants, but it was no civilized affair. In fact, today's restaurant business is a byproduct of the class warfare that arose during the French Revolution.
+
+Back in the Middle Ages, fine dining was a privilege enjoyed exclusively by noble families who had their own grand kitchens and personal chefs. The only commercial diners for the masses were dusty, shabby roadside inns, where strangers crowded around mediocre buffets of lukewarm roasts and over-sauced beans. But sometime in the 1760s, the merchant class of Paris developed a taste for healthy clear broths which were considered restorative; hence the term "restaurant." By the 1780s, this new Parisian "healthy food" craze led to a handful of reputable dining halls, where customers could sit at individual tables and choose from a wide range of dishes.
+
+Ironically, the popularity of these restaurants grew at a time when the majority of the French population could not afford bread. Decades of harsh winters and oppressive taxation had taken their toll on kitchen tables. By 1789, the starving French masses could no longer be controlled. Looting and riots erupted throughout Paris, ushering in the French Revolution. Rich nobles fled to the countryside, leaving behind their highly skilled chefs and the fine wines from their cellars. Suddenly, unemployed cooks found their way to the city's eateries, and within a year, nearly 50 elegant restaurants had popped up in Paris.
+
+The restaurant business truly came into its own during the early 1800s, after General Napoleon seized control of the country. He granted "freedom of pleasure" to all citizens, as he reasoned that people who were focused on champagne and fine food probably would not conspire against him. The number of restaurants rose quickly. By 1814, about three thousand restaurants were listed in a popular travel guide. Paris became the center of the new restaurant scene, which, to some degree, it remains today.
+@end
+
+Q 2 | fill | 110指考
+stem: Which sentence in the passage best serves as the main reason for Napoleon to promote the development of restaurants? ______
+= He reasoned that people who were focused on champagne and fine food probably would not conspire against him. | as he reasoned that people who were focused on champagne and fine food probably would not conspire against him | he reasoned that people who were focused on champagne and fine food probably would not conspire against him
+~ 文中哪一句話最能作為拿破崙推動餐飲業發展的主要原因？問題關鍵詞為 Napoleon 拿破崙、promote the development of restaurants 推動餐飲業發展；關鍵線索在第四段，依文意可判斷答案為：He reasoned that people who were focused on champagne and fine food probably would not conspire against him.（as 為表原因的關鍵詞彙）
+~文意 1800 年代初期，拿破崙將軍奪取了該國的控制權後，餐飲業才真正獨樹一幟。他授予所有公民「享樂自由」，因為他認為專注於香檳和美食的人可能不會密謀反對他。
+
+Q 3 | fill | 110指考
+stem: And the word ______ means "to secretly plan with other people to do something illegal or harmful".
+= conspire
+~ ______ 這個字的意思是「秘密地與他人計畫做一些非法或有害的事情」。第四段 would not conspire against him，故答案為 conspire。
+
+@group 類題練習
+@page 156
+
+@passage
+The nose plays a crucial role in protecting the body from harmful germs and viruses. Past research has shown that nasal cells detect bacteria and release tiny sacs called extracellular vesicles to attack them before infection can occur. In our recent study, we explored whether the nose uses a similar mechanism to fight viruses. Viruses infect cells by entering them and replicating, often causing damage. We hypothesized that nasal cells release extracellular vesicles equipped with microRNA, which can destroy viruses. These vesicles also have surface receptors that bind to virus particles, preventing them from entering cells. However, we suspected that this defense weakens in colder temperatures.
+
+To test our hypothesis, we grew nasal cells in the lab and exposed them to common respiratory viruses under varying temperatures. When the nasal cells were at normal body temperature (37°C), they produced many extracellular vesicles rich in microRNA and surface receptors, effectively reducing the number of virus particles entering the cells. However, when the temperature dropped to mimic cold weather conditions (32°C), the nasal cells produced fewer vesicles, and these vesicles had less microRNA and fewer surface receptors. This weaker response allowed more virus particles to reach and infect the cells, explaining why people are more prone to colds in colder weather.
+
+Our findings highlight the importance of nasal defenses in preventing viral infections and explain the increased risk of illness during cold weather. To stay healthy, especially in colder months, it's essential to adopt preventive measures. These include washing hands frequently, cleaning shared surfaces, wearing masks when sick, and staying home when unwell. Maintaining a healthy lifestyle through proper nutrition and regular exercise can also support your immune system in fighting off viruses effectively.
+@end
+
+Q 4 | multi | 類題 1
+stem: Which of the following information is mentioned in this passage?（多選題）
+A: Personal information of the study subjects.
+B: Insight from research done in the past.
+C: Common treatment options for colds.
+D: Ways that viruses attack the human body.
+E: How to better diagnose viral colds.
+F: What they did to nasal cells in the research.
+= BDF
+~! (B) 第 1 段 Past research has shown that nasal cells detect bacteria ...。(D) 第 1 段 Viruses infect cells by entering them and replicating。(F) 第 2 段 we grew nasal cells in the lab and exposed them to common respiratory viruses under varying temperatures。
+~! (A) 研究對象是實驗室培養的鼻腔細胞，沒有受試者個資。(C) 文末談的是預防措施，不是治療方式。(E) 沒有提到如何診斷感冒。
+
+@page 156
+Q 5 | fill | 類題 2
+stem: Please arrange the following information according to the order in which it is discussed in this passage.
+  (A) The experimental setup to test the hypothesis using nasal cells.
+  (B) Practical advice to reduce the risk of illness during cold weather.
+  (C) The role of the nose in defending the body against germs and viruses.
+  (D) The results that nasal cells produce fewer and less effective vesicles.
+  ______ → ______ → ______ → ______（依序填代號）
+= C→A→D→B | CADB | C A D B | C,A,D,B | C-A-D-B
+~! 第 1 段先說鼻子防禦病菌與病毒的角色 (C)；第 2 段先描述實驗設計 (A)，再說低溫時鼻腔細胞產生較少、效果較差的囊泡 (D)；第 3 段給出寒冷天氣降低生病風險的實用建議 (B)。
+
+@page 157
+Q 6 | fill | 類題 3
+stem: Please fill in the following blanks with words from the passage. Please remember to change the form if necessary.
+  It was found by this study that ______ plays a vital role in how our nasal cells guard our body against viral infection.
+= temperature
+~! 研究發現：體溫 37°C 時鼻腔細胞產生大量富含 microRNA 與表面受體的囊泡，降到 32°C 時防禦變弱，可知「溫度」對鼻腔細胞抵禦病毒感染扮演關鍵角色。主詞為單數（plays），填 temperature。
+
+Q 7 | fill | 類題 4
+stem: What is the word that means "an idea or explanation for something that is based on known facts but has not yet been proved" in this passage?
+= hypothesis
+~! 第 2 段 To test our hypothesis：hypothesis 假說，即「根據已知事實提出、但尚未被證實的想法或解釋」。（第 1 段的動詞形 hypothesized 也是線索）

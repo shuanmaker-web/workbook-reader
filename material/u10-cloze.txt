@@ -1,0 +1,175 @@
+# Unit 10 · 02 文意選填 (photo IMG_4216, source pages 150–151)
+# Printed explanations copied for 歷屆範例 1–10; 類題練習 11–20 answers derived by Claude.
+@section u10-cloze | 文意選填 | Word-bank cloze | 學測重點：主題：生態與保育
+@overview 文意選填：先判斷選項詞性，再用句構（空格前後是什麼詞性）縮小範圍，最後依文意與詞意選出答案。歷屆範例 10 題附原書解析；類題練習 10 題為本 app 推導的答案。
+
+@group 解題步驟
+@page 150
+= 先判斷選項詞性
+(A) resistance 名詞　(B) identified 動詞（ed／pp）　(C) last 動詞／形容詞／副詞　(D) escape 動詞／名詞　(E) sadly 副詞
+(F) eventually 副詞　(G) disappearance 名詞　(H) souvenirs 名詞（複數）　(I) endangered 動詞（ed／pp）／形容詞　(J) carry 動詞
+= 以句構判斷各空格詞性，再依文意和詞意選出正答
+空格前後的詞性與語法位置（助動詞後接原形動詞、連綴動詞後接形容詞、the 後接名詞…）先縮小範圍，再看文意。
+
+@group 歷屆試題範例
+@bank
+A: resistance
+B: identified
+C: last
+D: escape
+E: sadly
+F: eventually
+G: disappearance
+H: souvenirs
+I: endangered
+J: carry
+
+@passage
+Often called "rainforests of the sea," coral reefs provide a home for 25% of all species in the ocean. They are stony structures full of dark hideaways where fish and sea animals can lay their eggs and [[1]] from predators. Without these underwater "apartment houses," there would be fewer fish in the ocean. Some species might even become [[2]] or disappear completely.
+
+There are thousands of reefs in the world; [[3]], however, they are now in serious danger. More than one-third are in such bad shape that they could die within ten years. Many might not even [[4]] that long! Scientists are working hard to find out what leads to this destruction. There are still a lot of questions unanswered, but three main causes have been [[5]].
+
+The first cause is pollution on land. The pollutants run with rainwater into rivers and streams, which [[6]] the poisons into the ocean. Chemicals from the poisons kill reefs or make them weak, so they have less [[7]] to diseases. Global warming is another reason. Higher ocean temperatures kill the important food source for the coral—the algae, the tiny greenish-gold water plants that live on coral. When the algae die, the coral loses its color and it also dies [[8]]. This process, known as "coral bleaching," has happened more and more frequently in recent years.
+
+The last factor contributing to the [[9]] of coral reefs is people. People sometimes crash into reefs with their boats or drop anchors on them, breaking off large chunks of coral. Divers who walk on reefs can also do serious damage. Moreover, some people even break coral off to collect for [[10]] since it is so colorful and pretty.
+
+How can we help the reefs? We need to learn more about them and work together to stop the activities that may threaten their existence.
+@end
+
+Q 1 | bank | 102學測
+stem: （第 1 格）
+= D
+~ can 是助動詞，後接原形動詞；從 and 可知空格應和 lay 一樣為原形動詞，再依文意可判斷答案為 (D) escape 逃離。＊escape from ... 逃離……
+~文意 它們是充滿黑暗藏身處的石質結構，可供魚和海洋生物產卵及逃離捕食者。
+
+Q 2 | bank | 102學測
+stem: （第 2 格）
+= I
+~ become 是連綴動詞，後方接形容詞／名詞，依文意可判斷答案為 (I) endangered 瀕臨絕種的。
+~文意 有些物種甚至可能變得瀕臨絕種或完全消失。
+
+Q 3 | bank | 102學測
+stem: （第 3 格）
+= E
+~ 空格後有逗點及表轉折的 however，空格應為副詞，依文意可判斷答案為 (E) sadly 不幸。
+~文意 世界上有成千上萬的珊瑚礁；然而不幸的是，它們現在正處於嚴重的危險之中。
+
+Q 4 | bank | 102學測
+stem: （第 4 格）
+= C
+~ might 是助動詞，空格應為原形動詞，依文意可判斷答案為 (C) last 維持、持續。
+~文意 許多珊瑚礁甚至也許無法活那麼久。
+
+Q 5 | bank | 102學測
+stem: （第 5 格）
+= B
+~ been 後方可接形容詞／動名詞／動詞（被動），依文意可判斷答案為 (B) identified 被確認。
+~文意 雖然還有很多問題沒有得到解答，但三個主要原因已被確認。
+
+Q 6 | bank | 102學測
+stem: （第 6 格）
+= J
+~ 此句的 which 代替 rivers and streams 當主詞，空格應為動詞，依文意可判斷答案為 (J) carry 運送。＊carry ... into ... 帶……進入……
+~文意 汙染物隨雨水流入河流和溪流，進而將毒物帶進海洋。
+
+Q 7 | bank | 102學測
+stem: （第 7 格）
+= A
+~ have 是動詞，less 後應接不可數名詞，依文意可判斷答案為 (A) resistance 抵抗力。
+~文意 毒物中的化學物質會殺死珊瑚礁或使它們變得虛弱，因此它們對疾病的抵抗力較差。
+
+Q 8 | bank | 102學測
+stem: （第 8 格）
+= F
+~ dies 是動詞，空格應為副詞，依文意可判斷答案為 (F) eventually 最終。
+~文意 當藻類死亡時，珊瑚就會失去顏色，最終也會死亡。
+
+Q 9 | bank | 102學測
+stem: （第 9 格）
+= G
+~ the 後接名詞，依文意可判斷答案為 (G) disappearance 消失。
+~文意 最後一個導致珊瑚礁消失的因素是人類。
+
+Q 10 | bank | 102學測
+stem: （第 10 格）
+= H
+~ for 是介係詞，空格應為名詞／動名詞，依文意可判斷答案為 (H) souvenirs 紀念品。
+~文意 此外，有些人甚至把珊瑚折下來收集起來當紀念品，因為它色彩繽紛、漂亮。
+
+@group 類題練習
+@page 151
+@bank
+A: initiatives
+B: continents
+C: resistance
+D: native to
+E: due
+F: relieve
+G: enforce
+H: invasive
+I: awareness
+J: critical
+
+@passage
+Efforts to conserve endangered species are underway worldwide, as nations recognize the importance of preserving biodiversity. Across [[11]], organizations, governments, and communities are collaborating to protect threatened wildlife.
+
+In Africa, [[12]] focus on safeguarding iconic species such as elephants, rhinos, and lions. Conservationists employ anti-poaching patrols, establish wildlife corridors, and implement community-based conservation projects to [[13]] human-wildlife tensions.
+
+In Asia, conservation efforts target species like tigers, orangutans, and pandas. Governments [[14]] stricter laws against illegal wildlife trade. Meanwhile, organizations promote sustainable eco-tourism for local communities living near habitats where several species are in [[15]] danger.
+
+In the Americas, conservationists strive to raise [[16]] of the need to protect species like jaguars, sea turtles, and condors. Yet, they face great [[17]] from locals who live on illegal trade of rare species. Efforts have been made to connect non-governmental groups with government agencies to alert the public in the region.
+
+In Oceania, efforts concentrate on species [[18]] the region, such as the koala, kakapo, and Great Barrier Reef marine life, animals we can hardly see elsewhere. Endeavors focus especially on [[19]] species control, since local systems are sensitive and highly vulnerable to alien plants and animals.
+
+Given wide-ranging challenges like habitat destruction, climate change, and poaching, global conservation efforts certainly deserve our [[20]] attention. Our collective goal remains clear: to ensure the survival of endangered species for future generations.
+@end
+
+Q 11 | bank | 類題 1
+stem: （第 1 格）
+= B
+~! 介系詞 Across 後接名詞；下文依序談非洲、亞洲、美洲、大洋洲，故選 (B) continents「各大洲」：各大洲的組織、政府與社區正合作保護受威脅的野生動物。
+
+Q 12 | bank | 類題 2
+stem: （第 2 格）
+= A
+~! 空格是句子主詞，後接複數動詞 focus，需要複數名詞；「（保育）行動／計畫」聚焦於保護大象、犀牛、獅子等代表性物種，故選 (A) initiatives。
+
+Q 13 | bank | 類題 3
+stem: （第 3 格）
+= F
+~! to + 原形動詞；推動社區型保育計畫是為了「緩和」人與野生動物之間的緊張關係，relieve tensions，故選 (F) relieve。
+
+Q 14 | bank | 類題 4
+stem: （第 4 格）
+= G
+~! 主詞 Governments 後缺動詞；政府「執行」更嚴格的法律打擊非法野生動物貿易，enforce laws，故選 (G) enforce。
+
+Q 15 | bank | 類題 5
+stem: （第 5 格）
+= J
+~! in + 形容詞 + danger；幾種物種處於「嚴重的」危險之中，in critical danger，故選 (J) critical。
+
+Q 16 | bank | 類題 6
+stem: （第 6 格）
+= I
+~! raise awareness of N. 提高對……的意識：提高大眾對保護美洲豹、海龜、禿鷹必要性的認識，故選 (I) awareness。
+
+Q 17 | bank | 類題 7
+stem: （第 7 格）
+= C
+~! Yet 表轉折，great + 名詞 + from；他們面臨靠非法交易稀有物種維生的當地人的強烈「抵制」，face resistance from，故選 (C) resistance。
+
+Q 18 | bank | 類題 8
+stem: （第 8 格）
+= D
+~! 無尾熊、鴞鸚鵡、大堡礁海洋生物是「原產於」該地區、在別處幾乎看不到的動物，species native to the region，故選 (D) native to。
+
+Q 19 | bank | 類題 9
+stem: （第 9 格）
+= H
+~! 形容詞修飾 species；後文說當地生態系統對外來動植物非常脆弱，故重點在控制「入侵」物種，invasive species，故選 (H) invasive。
+
+Q 20 | bank | 類題 10
+stem: （第 10 格）
+= E
+~! our + 形容詞 + attention；全球保育工作理應得到我們「應有的」關注，due attention，故選 (E) due。

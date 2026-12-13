@@ -1,0 +1,373 @@
+# Unit 10 · 01 單字、片語 (photos IMG_4212–4215, source pages 145–148)
+# Phonetic line: "[...]" right after "= word".
+# 已更正原書錯誤：spirit 的 [pl.] 釋義「潮流，風氣」→「情緒；心情」
+@section u10-vocab
+@group A 學測重點單字
+
+@page 145
+= frequent
+[ˈfrikwənt]
+a. 頻繁的
+vt. 常去
+= stale
+[stel]
+a. 陳舊的；不新鮮的
+= litter
+[ˈlɪtɚ]
+n. 垃圾
+vt./vi. 亂丟垃圾
+= remain
+[rɪˈmen]
+vi. 保持；留下
+= punch
+[pʌntʃ]
+vt./vi. 用拳猛擊
+n. 拳打
+= sorrow
+[ˈsɑro]
+n. 悲傷；痛苦
+= march
+[mɑrtʃ]
+n./vi. 行軍；遊行
+= dip
+[dɪp]
+vt./vi. 浸；沾
+n. 浸泡；調味料
+= plentiful
+[ˈplɛntɪfəl]
+a. 豐富的；充足的
+= flexible
+[ˈflɛksəbl̩]
+a. 靈活的；柔韌的
+= nickname
+[ˈnɪkˌnem]
+n. 綽號
+vt. 給……取綽號
+= container
+[kənˈtenɚ]
+n. 容器；集裝箱
+= establish
+[ɪsˈtæblɪʃ]
+vt. 建立；設立
+= postpone
+[postˈpon]
+vt. 延期；推遲
+= guidance
+[ˈgaɪdn̩s]
+n. 指導；引導
+= contrary
+[ˈkɑntrɛrɪ]
+a. 相反的；對立的
+n. 相反；對立面
+= fame
+[fem]
+n. 名聲；聲望
+= tease
+[tiz]
+vt./vi./n. 取笑；戲弄
+= mild
+[maɪld]
+a. 溫和的；輕微的
+= deposit
+[dɪˈpɑzɪt]
+n./vt./vi. 存放；儲存
+= embrace
+[ɪmˈbres]
+vt./vi. 擁抱；包含
+n. 擁抱
+= fraction
+[ˈfrækʃən]
+n. 部分；片段
+= glare
+[glɛr]
+vi./n. 怒視
+= vanish
+[ˈvænɪʃ]
+vt./vi. 消失；突然不見
+= leisurely
+[ˈliʒɚlɪ]
+adv. 悠閒地；從容地
+= murmur
+[ˈmɝmɚ]
+n./vt. 低語；咕噥
+= permanent
+[ˈpɝmənənt]
+a. 永久的；持久的
+= foundation
+[faʊnˈdeʃən]
+n. 基礎；基金會
+= scramble
+[ˈskræmbl̩]
+n./vt./vi. 爭奪；攀爬
+= automatic
+[ˌɔtəˈmætɪk]
+a. 自動的
+= interrupt
+[ˌɪntəˈrʌpt]
+vt. 打斷；中斷
+= pilot
+[ˈpaɪlət]
+n. 飛行員；舵手
+vt. 駕駛；領航
+= statistic
+[stəˈtɪstɪk]
+n. 統計數據
+> statistics  常用複數
+= statistical
+[stəˈtɪstɪkl̩]
+a. 統計的；統計學的
+> statistical analysis  統計分析
+= maintain
+[menˈten]
+vt. 維持；保養
+vt. 主張；堅持
++同義 sustain、preserve
+> maintain one's opinion/position  堅持自己的意見／立場
+> maintain that S + V  主張……
+= maintenance
+[ˈmentənəns]
+n. 維修；保養；維持
+> under maintenance  在維修中
+
+@page 146
+= excess
+[ɪkˈsɛs]
+n. 過量；過度
+> in excess of + 數量  超過某數量
+> to excess  過多地
+> an excess of ...  過多的某物
+= exceed
+[ɪkˈsid]
+vt. 超過；超出
+vi. 突出；超越
+> exceed sb. in sth.  在……方面超過人
+> exceed by + 數量  超過某數量
+> exceed in N.  在某方面超越
+= excessive
+[ɪkˈsɛsɪv]
+a. 過度的；極度的
+> be excessive in N.  在某方面過度
+= prove
+[pruv]
+vt./vi. 證明；顯示
+> prove that + 子句  證明某事
+= proof
+[pruf]
+n. 證據；證明
+a. 防／耐……的
++同義 evidence、verification、confirmation
+> be proof against N.  對……有抵抗力
+> proof from N.  避免……的傷害
+> waterproof  防水的
+> fireproof  防火的
+> bulletproof  防彈的
+= professional
+[prəˈfɛʃənl̩]
+a. 專業的；職業的
+n. 專業人士；職業選手
+> be professional in/at ...  在……方面很專業
++同義 expert、specialist
+= profession
+[prəˈfɛʃən]
+n. 職業；專業
+> by profession  以……為業
+= professor
+[prəˈfɛsɚ]
+n. 教授；專家
+= suspect
+[ˈsʌspɛkt] [səˈspɛkt]
+n. 嫌疑犯
+vt. 懷疑
+> suspect that + 子句  懷疑……
+= suspicious
+[səˈspɪʃəs]
+a. 懷疑的；可疑的
+> be suspicious of/about ...  對……感到懷疑
+= suspicion
+[səˈspɪʃən]
+n. 懷疑；猜測
+> on suspicion of ...  懷疑……
+> under suspicion  遭受懷疑
+> above/beyond suspicion  沒有嫌疑
+= consist
+[kənˈsɪst]
+vi. 組成；構成
+vi. 在於
+> consist of N.  由……組成
+> consist in ...  在於……
+= consistent
+[kənˈsɪstənt]
+a. 一致的；連貫的
+> be consistent with ...  與……一致
++反義 inconsistent
+= haste
+[hest]
+n. 匆忙；急忙
+> in haste  倉促地
+> Haste makes waste.  欲速則不達（諺語）
+= hasty
+[ˈhestɪ]
+a. 倉促的；輕率的
+> be hasty in N./Ving  在某事上過於匆忙
+= hasten
+[ˈhesn̩]
+vi./vt. 急忙進行
+vt. 催促；促使
+> hasten to do sth.  趕快做某事
+
+@page 147
+= device
+[dɪˈvaɪs]
+n. 裝置；設備
+n. 方法；策略
+> a mobile device  行動裝置
+> an electronic device  電子裝置
+= devise
+[dɪˈvaɪz]
+vt. 設計；發明
+vt. 策劃；圖謀
+> devise a plan  制定計劃
+> devise a solution  想出解決方案
+= accident
+[ˈæksədənt]
+n. 意外；事故；偶然；機緣
+> car accident  車禍
+> by accident  意外地；偶然地
+= accidental
+[ˌæksəˈdɛntl̩]
+a. 意外的；偶然的
+> accidental death  意外死亡
+> accidental discovery  意外發現
+= convention
+[kənˈvɛnʃən]
+n. 習俗；慣例
+n. 會議
+n. 公約；協定
+> social convention  社會習俗
+> business convention  商業會議
+> international convention  國際公約
+= conventional
+[kənˈvɛnʃənl̩]
+a. 傳統的；保守的
++同義 traditional
+= spirit
+[ˈspɪrɪt]
+n. 精神、心靈
+n. 鬼魂、靈魂
+n. [pl.] 情緒；心情（原書誤印為「潮流，風氣」）
+vt. 鼓舞；鼓勵
+vt. 拐走
+> in the spirit of  本著……的精神
+> evil spirit  邪靈
+> be in high/low spirits  心情好／不好
+> raise someone's spirits  讓某人振作
+> spirit sb. away  悄悄帶走某人
+= spiritual
+[ˈspɪrɪtʃʊəl]
+a. 宗教的、信仰的；精神上的
+> spiritual leader  宗教領袖
+= modest
+[ˈmɑdɪst]
+a. 謙虛的
+a. 適度的
+a. 端莊的
+> be modest about/in N.  在……保持謙虛
+> modest price  價格適中
+> modest budget  節制的預算
+> wear modest clothing  穿著端莊
+= modesty
+[ˈmɑdɪstɪ]
+n. 謙虛；節制；端莊
+= evident
+[ˈɛvədənt]
+a. 明顯的；顯然的
+> It is evident that .../be evident in N.  顯而易見某事……
++同義 obvious、apparent、clear
+= evidence
+[ˈɛvədəns]
+n. 證據
+> lack of evidence  缺乏證據
+> sufficient evidence  足夠的證據
+= generate
+[ˈdʒɛnəˌret]
+vt. 產生；製造
+vt. 引起；導致
++同義 produce、create、bring about；cause
+= generation
+[ˌdʒɛnəˈreʃən]
+n. 世代
+n. （能源）產生
+> younger/older/new generation  年輕一輩／老一輩／新一代
+> power generation  發電
+= generator
+[ˈdʒɛnəˌretɚ]
+n. 發電機
+> power generator  發電機
+= courtesy
+[ˈkɝtəsɪ]
+n. 禮貌
+> as a courtesy to sb.  出於對……的禮貌
+= courteous
+[ˈkɝtjəs]
+a. 有禮貌的
+> be courteous to sb.  對人有禮貌
++同義 polite、respectful、considerate
+
+@page 148
+= stable
+[ˈstebl̩]
+a. 穩定的；穩固的
+n. 廄；牛棚
++同義 steady
+= stability
+[stəˈbɪlətɪ]
+n. 穩定；穩固
+> political/economic stability  政權／經濟穩定
+> emotional/mental stability  情緒／心理穩定
+= stabilize
+[ˈstebl̩ˌaɪz]
+vt./vi. 穩定；穩固
+vi. 漸趨穩定
+
+@group B 學測重點片語
+@page 148
+= hold on (to N.)
+等一下；堅持；緊抓
+= identify with ...
+認同
+= in accordance with ...
+根據；與……一致
+= in addition, ...
+此外
+= in addition to ...
+除了……之外還有
+= in advance
+事先（＝beforehand）
+= in conjunction with ...
+聯合……
+= in contrast
+對比之下
+= in due course / time
+在將來適當的時候
+= in fact / reality / effect
+事實上
+= in general, ...
+一般來說
+= in light / view of ...
+因為；有鑒於
+= in no time
+馬上；立刻（＝instantly）
+= in order
+按照順序（＋of ...）；為了……（＋to V.）
+= in other words, ...
+換句話說
+= in particular
+特別是
+= in place of ...
+取代……
+= in regard to N.
+關於……
+= in return
+作為回報
+= in store
+即將發生

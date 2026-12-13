@@ -1,0 +1,110 @@
+# Unit 10 · 01 單字、片語 · 試題演練 (photos IMG_4214–4215, source pages 148–149)
+# No answer key photographed for this page; answers derived from context by Claude.
+# 已更正原書印刷錯誤：hippi → hippie（Q2）
+@section u10-drill | 試題演練 | Vocabulary practice | 1–14
+@overview 先做文意字彙與詞類變化（看首尾字母拼出單字，必要時變化詞類）、單字配合題，最後是學測詞彙題。本段答案皆為本 app 依語意推導，書中沒有印出解答。
+
+@group 文意字彙與詞類變化（依首尾字母填入單字）
+
+Q 1 | fill | 試題演練
+stem: It's OK to t______se close friends for fun sometimes, but you went too far with Molly and upset her quite badly by making fun of her in that way.
+= tease
+~! 偶爾和好朋友開玩笑地「取笑」一下沒關係，但你那樣嘲弄 Molly 太過分了，讓她很難過。to + 原形動詞，故填 tease。
+
+Q 2 | fill | 試題演練
+stem: The 1960s were marked by a rebellious s______t that influenced fashion, music, and social movements across the globe; it was termed "hippie culture."
+= spirit
+~! 1960 年代的特色是一股反叛的「精神／風氣」，影響了全球的時尚、音樂與社會運動，被稱為「嬉皮文化」。a rebellious + 單數名詞，故填 spirit。
+
+Q 3 | fill | 試題演練
+stem: That black box is a portable d______ce that can purify water from any natural source, and it is ideal for camping trips and other outdoor adventures.
+= device
+~! 那個黑盒子是一台可攜式「裝置」，能淨化任何天然水源的水，非常適合露營和其他戶外活動。a portable + 名詞，故填 device（不是動詞 devise）。
+
+Q 4 | fill | 試題演練
+stem: Doctors have warned that e______ve consumption of caffeine may lead to disturbed sleep patterns as well as increased anxiety.
+= excessive
+~! 醫生警告，「過量」攝取咖啡因可能導致睡眠紊亂以及焦慮加劇。形容詞修飾 consumption，故把 excess 變化為 excessive。
+
+@group 單字配合題
+@bank
+A: flexible
+B: courtesy
+C: interrupted
+D: accident
+E: establish
+F: maintenance
+G: exceeded
+H: evident
+
+Q 5 | bank | 試題演練
+stem: Our charity organization's current goal is to ______ a shelter that provides food and support for the needy in the city, especially the homeless.
+= E
+~! 我們慈善組織目前的目標是「設立」一間收容所，為市內有需要的人（尤其是無家可歸者）提供食物與支援。to + 原形動詞，establish a shelter 設立收容所。
+
+Q 6 | bank | 試題演練
+stem: The important discussion in the meeting room was ______ by a sudden power outage, leaving the room in complete darkness.
+= C
+~! 會議室裡的重要討論「被」突如其來的停電「打斷」，整個房間一片漆黑。was + Vpp 被動語態，故選 interrupted。
+
+Q 7 | bank | 試題演練
+stem: The receptionist greeted every guest with a warm smile and exceptional ______, making visitors feel welcome and respected.
+= B
+~! 櫃檯人員以溫暖的微笑和非凡的「禮貌」迎接每位客人，讓訪客覺得受歡迎、受尊重。形容詞 exceptional 後接名詞，courtesy 禮貌。
+
+Q 8 | bank | 試題演練
+stem: I really want to buy that Gogoro, but I'm hoping the dealer can be more ______ about the price, as I'm on a tight budget.
+= A
+~! 我很想買那台 Gogoro，但預算很緊，希望經銷商在價格上能更「有彈性」。be more + 形容詞，flexible 靈活的。
+
+Q 9 | bank | 試題演練
+stem: The management committee is responsible for the ______ of the building, including fixing broken elevators and cleaning the communal areas.
+= F
+~! 管理委員會負責大樓的「維護」，包括修理故障的電梯和清潔公共區域。the + 名詞 + of，maintenance 維修、保養。
+
+@group 學測詞彙題
+
+Q 10 | choice | 學測詞彙題
+stem: The damaged structure was quickly ______ by installing some pillars to prevent further collapse after a powerful earthquake struck the region.
+A: stabilized
+B: scrambled
+C: postponed
+D: murmured
+= A
+~! 強烈地震襲擊該地區後，受損的建築迅速以加裝柱子的方式「穩固」，以防進一步倒塌。(A) 穩定 (B) 爭奪；攀爬 (C) 延期 (D) 低語。
+
+Q 11 | choice | 學測詞彙題
+stem: Since some financial documents were found to have been falsified, ______ has been cast on the company's claim to have achieved record-breaking profits last year.
+A: container
+B: foundation
+C: suspicion
+D: fraction
+= C
+~! 由於發現部分財務文件遭到竄改，該公司聲稱去年獲利創新高一事受到「懷疑」。cast suspicion on N. 使人對……起疑。(A) 容器 (B) 基礎 (C) 懷疑 (D) 部分。
+
+Q 12 | choice | 學測詞彙題
+stem: Customers are advised to ______ their valuables in a safety box at the hotel's reception desk during their stay.
+A: embrace
+B: deposit
+C: vanish
+D: glare
+= B
+~! 建議顧客住宿期間把貴重物品「寄存」在飯店櫃檯的保險箱。(A) 擁抱 (B) 存放 (C) 消失 (D) 怒視。
+
+Q 13 | choice | 學測詞彙題
+stem: Doris used to work part time at a restaurant when she was studying in college, but now she is looking for a ______ job as she is about to graduate.
+A: plentiful
+B: frequent
+C: contrary
+D: permanent
+= D
+~! Doris 大學時在餐廳打工，但現在快畢業了，她在找一份「正職（長期）」工作。與 part time 對比，permanent job 長期的工作。(A) 豐富的 (B) 頻繁的 (C) 相反的 (D) 永久的。
+
+Q 14 | choice | 學測詞彙題
+stem: The police discovered crucial ______ at the crime scene, including fingerprints on the broken window and a dropped wallet.
+A: generation
+B: guidance
+C: convention
+D: evidence
+= D
+~! 警方在犯罪現場發現關鍵「證據」，包括破窗上的指紋和一個掉落的皮夾。(A) 世代 (B) 指導 (C) 習俗；會議 (D) 證據。

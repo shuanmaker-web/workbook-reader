@@ -1,0 +1,379 @@
+# Unit 11 · 01 單字、片語 (photos IMG_4220–4221, source pages 158–161)
+# Phonetic line: "[...]" right after "= word".
+@section u11-vocab
+@group A 學測重點單字
+
+@page 158
+= flock
+[flɑk]
+n. 一群
+vi. 聚集；成群
+= reject
+[rɪˈdʒɛkt]
+vt. 拒絕；駁回
+= despite
+[dɪˈspaɪt]
+prep. 儘管；雖然
+= triumph
+[ˈtraɪəmf]
+n./vi. 勝利；成功
+= incident
+[ˈɪnsədn̩t]
+n. 事件；事故
+= seize
+[siz]
+vt. 抓住；占領
+= mode
+[mod]
+n. 模式；方式
+= modify
+[ˈmɑdəˌfaɪ]
+vt. 修改；修正
+= fold
+[fold]
+vt./vi./n. 折疊；對折
+= aggressive
+[əˈgrɛsɪv]
+a. 具侵略性的；好鬥的
+= assemble
+[əˈsɛmbl̩]
+vt./vi. 集合；組裝
+= somehow
+[ˈsʌmˌhaʊ]
+adv. 以某種方式；不知怎麼地
+= somewhat
+[ˈsʌmˌhwɑt]
+adv. 稍微；有點
+= extraordinary
+[ɪkˈstrɔrdn̩ˌɛrɪ]
+a. 非凡的；特別的
+= absolute
+[ˈæbsəˌlut]
+a. 絕對的；完全的
+= announce
+[əˈnaʊns]
+vt. 宣布；發表
+= awe
+[ɔ]
+vt./n. 敬畏；驚奇
+= notify
+[ˈnotəˌfaɪ]
+vt. 通知；告知
+= fake
+[fek]
+a. 假的
+vi./vt. 偽造；假裝
+= cheerful
+[ˈtʃɪrfəl]
+a. 高興的；快樂的
+= glorious
+[ˈglorɪəs]
+a. 輝煌的；光榮的
+= fearful
+[ˈfɪrfəl]
+a. 害怕的；擔心的
+= entry
+[ˈɛntrɪ]
+n. 入口；登錄
+= receiver
+[rɪˈsivɚ]
+n. 接收者；收件人
+= gesture
+[ˈdʒɛstʃɚ]
+n. 手勢；姿勢
+vt./vi. 做手勢
+= appreciate
+[əˈpriʃɪˌet]
+vt. 欣賞；感激
+= signature
+[ˈsɪgnətʃɚ]
+n. 簽名；署名
+= atmosphere
+[ˈætməsˌfɪr]
+n. 氣氛；大氣層
+= vacuum
+[ˈvækjʊəm]
+n. 真空；吸塵器
+= sensible
+[ˈsɛnsəbl̩]
+a. 明智的；理智的
+= nominate
+[ˈnɑməˌnet]
+vt. 提名；任命
+= sober
+[ˈsobɚ]
+a. 清醒的；嚴肅的
+vt./vi. 使清醒；變得冷靜
+= conserve
+[kənˈsɝv]
+vt. 保護；保存
++同義 protect、preserve、save
+= conservation
+[ˌkɑnsɚˈveʃən]
+n. 保護；節約
+> environmental/wildlife conservation  環境／野生動植物保護
+> energy conservation  能源節約
+= conservative
+[kənˈsɝvətɪv]
+a. 保守的
+n. 保守派／人士
+> be conservative about N.  在……上保持保守
+> political conservatives  政治保守派
+
+@page 159
+= profit
+[ˈprɑfɪt]
+n. 利潤；收益
+vi./vt. 獲利；受惠
+> make a profit  賺取利潤
+> profit margin  利潤率
+> net profit  淨利潤
+> profit from/by N.  從……獲利／受益
+= non-profit
+[ˌnɑnˈprɑfɪt]
+a. 非營利的
+> non-profit organization  非營利組織
+= profitable
+[ˈprɑfɪtəbl̩]
+a. 有利潤的
+a. 有益的
+> profitable investment  有收益的投資
+> highly profitable  高利潤的
+> profitable advice/experience  有益的建議／經驗
+= bare
+[bɛr]
+a. 赤裸的、空的；光禿禿的
+a. 基本的；僅僅的；勉強的
+vt. 暴露
+> bare feet  赤腳
+> bare hands  空手
+> bare walls  光禿禿的牆壁
+* 103學測 | On a sunny afternoon last month, we all took off our shoes and walked on the grass with bare feet. | 上個月一個陽光明媚的下午，我們都脫掉鞋子，光著腳走在草地上。
+* 112學測 | Upon hearing the warning of a super typhoon, Nancy rushed to the supermarket—only to find the shelves almost bare and all the stock nearly gone. | 超強颱風警報傳來後，Nancy 趕到超市，卻發現貨架上幾乎空空如也，庫存也幾乎消失了。
+> bare essentials  基本必需品
+> bare income  微薄收入
+> bare one's soul  傾訴心事
+> bare the teeth  露出牙齒
+= barely
+[ˈbɛrlɪ]
+adv. 僅僅；幾乎不
+> barely enough  僅僅夠
+> barely visible  幾乎看不見
+> barely V.  幾乎無法做……
+* 106學測 | After spending most of her salary on rent and food, Amelia barely had any money left for entertainment and other expenses. | Amelia 的大部分工資都花在了房租和食物上，她幾乎沒有錢用於娛樂和其他開支。
+= assume
+[əˈsjum]
+vt. 假設；認為
+vt. 承擔；接任
+> assume that ...  假設某事
+> be assumed to V.  被認為會做……
+> assume power  掌權
+> assume office  就職
++同義 take on、undertake
+= assumption
+[əˈsʌmpʃən]
+n. 假設；前提
+n. 承擔；接任
+> make an assumption  做出假設
+> assumption of duties  承擔職責
+= crime
+[kraɪm]
+n. 犯罪；罪行
+> commit a crime  犯罪
+> the rising crime rate  攀升的犯罪率
+= criminal
+[ˈkrɪmənl̩]
+n. 罪犯；犯罪者
+a. 犯罪的
+> convicted criminal  已定罪的罪犯
+> criminal behavior  犯罪行為
++同義 illegal
+
+@page 160
+= criminalize
+[ˈkrɪmənl̩ˌaɪz]
+vt. 宣告……為犯法行為
+> criminalize N.  將……定為犯罪
+* 106指考 | The French government has passed a bill that will criminalize the use of excessively skinny models in fashion shows. | 法國政府通過了一項法案，將使用過瘦模特兒定為犯罪行為。
+= dare
+[dɛr]
+vt. 膽敢、敢於
+n. 挑戰
+> (not) dare to V.  （不）敢於做某事
+> How dare you V.  你怎麼敢……
+> truth or dare  真心話大冒險
++同義 challenge
+= daring
+[ˈdɛrɪŋ]
+a. 大膽的；勇敢的
+> be daring enough to V.  勇於做某事
+= element
+[ˈɛləmənt]
+n. 要素；成分；化學元素
+> key element  關鍵要素
+> basic element  基本成分
+= elementary
+[ˌɛləˈmɛntərɪ]
+a. 基本的；初級的
+> elementary school  小學
+> elementary concept  基本概念
+= guilt
+[gɪlt]
+n. 罪惡感；內疚
+n. 犯罪；罪行
+> be racked with guilt  深感內疚
+> admit guilt  承認罪行
+= guilty
+[ˈgɪltɪ]
+a. 有罪的；犯法的
+> feel guilty about N./Ving  對……感到內疚
+> be guilty of N.  犯了……罪，犯了……錯
+= relief
+[rɪˈlif]
+n. 減輕；緩解；寬慰；安心
+n. 援助；救濟
+> a sense of relief  如釋重負
+> relief at N.  對……的寬慰
+> disaster relief  災害救濟
+> emergency relief  緊急救援
+= relieve
+[rɪˈliv]
+vt. 減輕；解除；消除
+> relieve pain  緩解疼痛
+> relieve stress  紓解壓力
+> be relieved of duty  被解除職務
+= relieved
+[rɪˈlivd]
+a. 感到寬慰的；放心的
+> be relieved that .../about N.  對……感到寬慰
+= possess
+[pəˈzɛs]
+vt. 擁有；具有
+vt. 控制（情感／精神）
+> possess power  擁有權力
+> possess knowledge  具備知識
+> possess one's mind  控制人的思想
+> possess sb. with N.  使人充滿……（某情感）
+= possession
+[pəˈzɛʃən]
+n. 擁有；占有
+n. 財產；所有物
+> take/lose possession of  取得／失去……的所有權
+> personal possessions  個人財產
+= invade
+[ɪnˈved]
+vt./vi. 入侵；侵犯
+> be invaded by N.  被……侵略
+> invade privacy  侵犯隱私
+= invasion
+[ɪnˈveʒən]
+n. 入侵；侵犯
+> military invasion  軍事入侵
+> an invasion of + place  對某地的入侵
+= strength
+[strɛŋθ]
+n. 力量；力氣
+n. 優勢；長處
+n. 強度；力度
+> physical strength  體力
+> inner strength  內在力量
+> competitive strength  競爭優勢
+> military strength  軍事實力
+> material strength  材料強度
+
+@page 161
+= strengthen
+[ˈstrɛŋθən]
+vt./vi. 增強；加強
+vt. 鞏固；使穩固
++同義 reinforce
+> strengthen A against B  鞏固 A 以抵禦 B
+= propose
+[prəˈpoz]
+vt./vi. 提議；建議
+vt./vi. 求婚
+> propose to V./that ...  建議做……／某事
+> propose to sb.  向某人求婚
+= proposal
+[prəˈpozl̩]
+n. 提議；建議
+n. 求婚
+> formal proposal  正式提案
+> accept/reject a proposal  接受／拒絕提議
+> make a proposal to sb.  向某人求婚
+= envy
+[ˈɛnvɪ]
+n. 羨慕；嫉妒
+vt. 羨慕；嫉妒
+> green with envy  非常嫉妒
+> feel envy towards sb.  對某人感到嫉妒
+> envy sb. for sth.  因……妒忌某人
+= envious
+[ˈɛnvɪəs]
+a. 嫉妒的；羨慕的
+> be envious of sb./sth.  嫉妒或羨慕某人／某物
+= nutrition
+[njuˈtrɪʃən]
+n. 營養；營養學
+> lack of nutrition  營養不良
+= nutritious
+[njuˈtrɪʃəs]
+a. 有營養的
++同義 healthy
+= scarce
+[skɛrs]
+a. 稀少的；不足的
+a. 罕見的；稀有的
+> be scarce in N.  在某事物上稀缺
+> scarce opportunity  罕見的機會
+> scarce commodity  稀有商品
+= scarcely
+[ˈskɛrslɪ]
+adv. 幾乎不；勉強
+> scarcely enough  幾乎不夠
+> scarcely believe  無法相信
+> scarcely V.  幾乎無法完成……
++同義 barely
+
+@group B 學測重點片語
+@page 161
+= in service
+使用中；在職；服務中
+= in short
+總之
+= in spite of ...
+儘管……（＝despite）
+= in terms of ...
+就……方面來說
+= in the event of ...
+如果發生……
+= in the long run
+最終；長久下來
+= in the mood to V
+有意要做……
+= in the presence of ...
+在……的面前
+= in turn
+依次；因而……
+= in vain
+徒勞無功
+= instead of ...
+而非……（＝rather than）
+= jump on the bandwagon
+跟風；順應潮流
+= keep an eye on ...
+注意；留神
+= keep pace with ...
+跟上；齊步並進
+= keep sb. in the dark
+隱瞞某人
+= keep up with ...
+跟上；保持聯繫
+= leap in the dark
+輕舉妄動
+= let alone ...
+更別提（＝even/much/still + less；＝not to mention）
+= let go of ...
+鬆開；釋懷
+= little by little
+逐漸（＝bit by bit）

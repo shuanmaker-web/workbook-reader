@@ -1,0 +1,86 @@
+# Unit 10 · 03 篇章結構 (photo IMG_4217, source pages 152–153)
+# Printed explanations copied for 歷屆範例 1–4; 類題練習 5–8 answers derived by Claude.
+@section u10-struct | 篇章結構 | History & culture | 學測重點：常考主題—歷史文化
+@overview 常考主題：歷史文化。綜合運用判斷重點：連貫性與一致性、段落開頭、重複字詞、轉承語詞。歷屆範例附原書解析；類題練習為本 app 推導的答案。
+
+@group 歷屆試題範例
+@page 152
+@bank
+A: Gladiators were recruited from different sources.
+B: The origins of gladiators were obscure and mysterious.
+C: Gladiators fought for the entertainment of Rome's rich and mighty, as well as for the public.
+D: Also, there was little sign of meat or dairy products in the diet of almost all of these professional fighters.
+E: Recent research findings suggest that this name was likely literal.
+
+@passage
+Gladiators were combatants who fought against criminals, wild animals, and each other during the time of the Roman Empire. They were armed with deadly weapons and in most cases fought till either one of them accepted defeat or was killed. [[1]] Roman people enjoyed the sight of blood and violent death. They crowded into the arenas to watch gladiator games, just like we watch football, baseball, and tennis matches today.
+
+[[2]] Some were slaves bought from different lands under Roman control, and some were prisoners of war. Most of the others were volunteers, a group which once accounted for half of all gladiators. The majority of the gladiators were Thracians, Gauls, and Africans. These combatants were generally skilled fighters and were paid for their services. There is evidence to suggest that females also participated in gladiator contests. All of the fighters, both male and female, were well looked after by their owners and rewarded after winning fights.
+
+Roman historians sometimes called gladiators hordearii, a Latin term which means "barley eaters" in English. [[3]] Chemical analyses of the bones found in a gladiator graveyard indicated that the typical food eaten by gladiators was wheat, barley, and beans. [[4]] In addition to a plant-heavy diet, gladiators drank plant ashes to fortify the body after physical exertion and to promote better bone healing. The diet that gladiators followed may be unconventional by modern athletic standards, but in the days of the Romans, this was the diet of heroes.
+@end
+
+Q 1 | bank | 109指考
+stem: （第 1 格）請由方框中選出最適合的句子。
+= C
+~ 判斷重點：連貫性與一致性。依前後句文意可判斷角鬥士戰鬥被視為一項娛樂，故答案應為選項 (C)。
+~文意 角鬥士是羅馬帝國時期與罪犯、野生動物、彼此對抗的戰士。他們配備了致命武器，在大多數情況下，戰鬥直到其中一人認輸或被殺。(C) 角鬥士為羅馬富豪和公眾的娛樂而戰。羅馬人喜歡看到流血以及暴力的死亡。他們湧入競技場觀看角鬥士比賽，就像我們今天看足球、棒球和網球比賽一樣。
+
+Q 2 | bank | 109指考
+stem: （第 2 格）請由方框中選出最適合的句子。
+= A
+~ 判斷重點：段落開頭。空格後句主詞為 Some were slaves，由此可知空格句中應有複數名詞；且後句文意是在說明來源，可推測答案應為選項 (A)。
+~文意 (A) 角鬥士是從不同來源招募的。有些是從羅馬控制下的不同土地上買來的奴隸，有些是戰俘。
+
+@page 153
+Q 3 | bank | 109指考
+stem: （第 3 格）請由方框中選出最適合的句子。
+= E
+~ 判斷重點：重複字詞。依空格前後語意，可推測答案應為選項 (E)。選項 (E) 的 this name 即為前句的 hordearii, a Latin term；此詞語解釋提到 barley 大麥，空格後句提及角鬥士飲食也有 barley，正是選項 (E) 名字是字面上意思。
+~文意 羅馬歷史學家有時將角鬥士稱為 hordearii，這是個拉丁詞語，在英語中的意思是「吃大麥的人」。(E) 最近的研究結果顯示這個名字很可能是字面意思。角鬥士墓地中發現的骨頭化學分析表明，角鬥士吃的典型食物是小麥、大麥和豆類。
+
+Q 4 | bank | 109指考
+stem: （第 4 格）請由方框中選出最適合的句子。
+= D
+~ 判斷重點：轉承語詞。依空格前後語意都在說明角鬥士的飲食，可推測答案應為選項 (D)。
+~文意 角鬥士墓地中發現的骨頭化學分析表明，角鬥士吃的典型食物是小麥、大麥和豆類。(D) 此外，幾乎所有這些專業戰士的飲食中都沒有肉類或乳製品的跡象。除了大多以植物為主的飲食外，角鬥士還喝植物灰來在體力消耗後增強身體並讓骨骼癒合得更好。
+~補充 選項 (B) 角鬥士的起源模糊而神秘。（未使用）
+
+@group 類題練習
+@page 153
+@bank
+A: As soon as slavery was abolished, the government introduced a number of important policies.
+B: This marked the collapse of Confederate resistance, preserving the Union as a single nation.
+C: President Abraham Lincoln was thus prompted to mobilize forces to suppress the rebellion.
+D: These crucial battles did more than just turn the tide in favor of the Union.
+E: They often disagreed with each other over issues such as states' rights and economic inequality, most notably concerning slavery.
+
+@passage
+The American Civil War, fought from 1861 to 1865, was a watershed moment in United States history. This war pitted the Northern states (the Union) against the Southern states of the Confederacy. [[5]]
+
+The conflict erupted on April 12, 1861, with the Confederate attack on Fort Sumter in South Carolina. [[6]] Despite the Union's industrial and numerical advantages, the Confederacy, led by skilled generals like Robert E. Lee, presented a formidable opposition driven by strong ideological beliefs.
+
+Several major battles defined the course of the war, with each contributing to its evolving narrative. The Battle of Antietam in September 1862 remains the bloodiest single-day battle in American history, highlighting the intense and costly nature of the conflict. Meanwhile, the Battle of Gettysburg in July 1863 is often regarded as the turning point of the war. The Union's decisive victory at Gettysburg significantly weakened the Confederate forces. [[7]] They also awakened us to the profound human cost and strategic stakes of the Civil War.
+
+The war concluded on April 9, 1865, with General Robert E. Lee's surrender to Union General Ulysses S. Grant at Appomattox Court House, Virginia. [[8]] What's more, this heralded the eventual abolition of slavery with the adoption of the 13th Amendment. The Civil War's profound impacts, including its staggering death toll and transformative effects on American society, continue to resonate in the nation's historical consciousness.
+@end
+
+Q 5 | bank | 類題 1
+stem: （第 1 格）請由方框中選出最適合的句子。
+= E
+~! 段落結尾／代名詞：前句提到北方（the Union）與南方邦聯對立，(E) They 指南北雙方，說明他們在州權、經濟不平等，尤其是奴隸制度上意見分歧，補充開戰背景。
+
+Q 6 | bank | 類題 2
+stem: （第 2 格）請由方框中選出最適合的句子。
+= C
+~! 轉承語詞：前句說邦聯攻擊 Sumter 堡揭開戰爭序幕，(C) thus「因此」林肯總統動員軍隊鎮壓叛亂，承接因果；後句接著比較雙方實力。
+
+Q 7 | bank | 類題 3
+stem: （第 3 格）請由方框中選出最適合的句子。
+= D
+~! 連貫性：本段談 Antietam 與 Gettysburg 等關鍵戰役，(D) These crucial battles 總括前述戰役；後句 They also awakened us ... 的 also 正呼應 (D) 的 did more than just turn the tide「不只扭轉戰局」。
+
+Q 8 | bank | 類題 4
+stem: （第 4 格）請由方框中選出最適合的句子。
+= B
+~! 代名詞：前句說 Lee 將軍向 Grant 投降，(B) This 指這次投降，標誌邦聯抵抗瓦解、聯邦得以維持統一；後句 What's more, this heralded ... 再補充另一層意義。(A) 說奴隸制度廢除後政府推出政策，與段落文意及時間順序不符，為干擾選項。
