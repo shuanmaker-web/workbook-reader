@@ -433,7 +433,7 @@ CONTEXT = {
     'lambert': '人名：Kelly Lambert（凱莉・蘭伯特，神經科學家）', 'rov': '縮寫：ROV rat-operated vehicle 老鼠駕駛車',
     'froot': '品牌名：Froot Loops（家樂氏彩色圈圈穀片）', 'bafta': '縮寫：BAFTA 英國電影學院獎',
     'vaaler': '人名：Johan Vaaler（約翰・瓦勒），挪威發明家，與迴紋針的發明有關',
-    'gem': '公司名：Gem Manufacturing Ltd.（英國），生產雙迴圈迴紋針；此處的 Gem clip 指該款迴紋針',
+    'gem': 'n. 寶石；珍品；公司名：Gem Manufacturing Ltd.（英國），生產雙迴圈迴紋針；Gem clip 指該款迴紋針',
     'oslo': '地名：奧斯陸（挪威首都）', 'norway': '地名：挪威', 'norwegian': 'a. 挪威的；n. 挪威人',
     'norwegians': 'n. 挪威人（複數）', 'nazis': 'n. 納粹黨人', 'mozart': '人名：莫札特（作曲家）',
     'beethoven': '人名：貝多芬（作曲家）', 'franklin': '人名：富蘭克林（Benjamin Franklin，美國開國元勳）',
@@ -442,18 +442,18 @@ CONTEXT = {
     'mcstuffins': '人名：McStuffins（動畫《Doc McStuffins》的姓氏）', 'nee': '人名：Chris Nee（《Doc McStuffins》的創作者）',
     'mariana': '地名：馬里亞納（海溝）', 'pcbs': '縮寫：PCBs 多氯聯苯（一種持久性有機汙染物）',
     'pbdes': '縮寫：PBDEs 多溴二苯醚（一種持久性有機汙染物）', 'pops': '縮寫：POPs 持久性有機汙染物',
-    'pcb': '縮寫：PCB 多氯聯苯', 'who': '縮寫：WHO 世界衛生組織', 'mri': '縮寫：MRI 磁振造影', 'pet': 'n. 寵物；此處 PET scans 指正子斷層掃描',
+    'pcb': '縮寫：PCB 多氯聯苯', 'who': 'pron. 誰；（關係代名詞）……的人；縮寫：WHO 世界衛生組織', 'mri': '縮寫：MRI 磁振造影', 'pet': 'n. 寵物；此處 PET scans 指正子斷層掃描',
     'ac': '縮寫：AC 交流電', 'dc': '縮寫：DC 直流電', 'glamping': 'n. 豪華露營（glamorous + camping）', 'yurts': 'n. 蒙古包（yurt 的複數）',
     'nt': '縮寫：NT$ 新臺幣',
-    'jade': '地名：玉山（Mt. Jade / Jade Mountain，臺灣最高峰）', 'gary': '人名：Gary（蓋瑞）',
-    'jessica': '人名：Jessica（潔西卡）', 'amy': '人名：Amy（艾咪）', 'mark': '人名：Mark（馬克）',
+    'jade': 'n. 玉；翡翠；地名：玉山（Mt. Jade / Jade Mountain，臺灣最高峰）', 'gary': '人名：Gary（蓋瑞）',
+    'jessica': '人名：Jessica（潔西卡）', 'amy': '人名：Amy（艾咪）', 'mark': 'n. 記號；分數；痕跡；vt. 標記；使有別於（mark A out from B）；人名：Mark（馬克）',
     'tom': '人名：Tom（湯姆）', 'david': '人名：David（大衛）',
     'taitung': '地名：臺東', 'wangs': '人名：the Wangs 王家（一家人）',
     'scammers': 'n. 詐騙者（scammer 的複數）', 'propagandas': 'n. 宣傳（propaganda 的複數）',
     'kemball': '人名：Laurence Kemball-Cook，Pavegen 發電地磚的發明人', 'pavegen': '專有名詞：Pavegen（踩踏發電地磚品牌）',
     'fosen': '地名：Fosen Vind（挪威大型風力發電複合案場）', 'geitfjellet': '地名：Geitfjellet（挪威風力發電場之一）',
     'hitra': '地名：Hitra（挪威島嶼，風力發電場所在地）', 'snillfjord': '地名：Snillfjord（挪威島嶼，風力發電場所在地）',
-    'gosun': '專有名詞：GoSun（太陽能燒烤爐品牌）', 'bloom': '專有名詞：Bloom Energy Corporation（燃料電池公司）',
+    'gosun': '專有名詞：GoSun（太陽能燒烤爐品牌）', 'bloom': 'n./vi. 開花；花；專有名詞：Bloom Energy Corporation（燃料電池公司）',
     'saccharomyces': '生物學名：Saccharomyces cerevisiae 釀酒酵母菌', 'cerevisiae': '生物學名：Saccharomyces cerevisiae 釀酒酵母菌',
     'electrocytes': 'n. 發電細胞（electrocyte 的複數，電魚體內產生電流的特化細胞）',
     'elephantnose': '專有名詞：elephantnose fish 象鼻魚（一種能發電的非洲淡水魚）',
@@ -464,10 +464,10 @@ CONTEXT = {
     'jr': '縮寫：JR（Japan Railways，日本鐵路公司，如 JR Tokai、JR East）',
     'siemens': '專有名詞：Siemens（西門子，德國跨國科技公司）', 'hamburg': '地名：漢堡（德國城市）',
     'fuxing': '專有名詞：復興號（Fuxing，中國大陸高速列車型號）', 'beijing': '地名：北京',
-    'carrier': '人名：Willis Carrier（威利斯・開利，現代冷氣機發明人）',
+    'carrier': 'n. 運送者；航空公司；帶原者；人名：Willis Carrier（威利斯・開利，現代冷氣機發明人）',
     'ifetch': '專有名詞：iFetch（自動拋球遛狗裝置品牌）',
     'neo': '人名：Neo（電影《駭客任務》男主角）',
-    'matrix': '專有名詞：The Matrix（電影《駭客任務》）',
+    'matrix': 'n. 矩陣；母體；專有名詞：The Matrix（電影《駭客任務》）',
     # Grand Slam Unit 3–4
     'camino': '專有名詞：Camino de Santiago 聖雅各之路（西班牙朝聖路線）；camino 為西班牙語「道路」',
     'frances': '專有名詞：Camino Frances 法國之路（聖雅各之路最熱門的路線）',
@@ -660,6 +660,43 @@ def build_dictionary(sections, ecdict_path):
             txt = cut[:k] if k > 40 else cut
         return txt
 
+    # Inflected forms whose own ECDICT entry is a different part of speech (attempted = "a. 企圖的", attending =
+    # "a. 主治的", taxis = "[醫]整腹法", cars = "abbr. …") show the base word's meaning first, then any sense of
+    # their own that isn't a technical-field tag. Only applies when the entry neither mentions the base word nor
+    # (for verb forms) has a verb sense of its own.
+    VTAG = re.compile(r'(?:^|[；\s])(?:v|vt|vi|vbl|vt\.& vi|vt\.&vi|vt\./vi)\.')
+    def infl(t, row, lemma):
+        if not row or not lemma or lemma == t or lemma not in ec or not (ec[lemma]['translation'] or '').strip():
+            return None
+        f = re.search(r'(?:^|/)1:([^/]+)', row['exchange'] or '')
+        forms = f.group(1) if f else ''
+        tr = cc.convert(row['translation'] or '')
+        if lemma in tr.lower():
+            return None
+        verb = set(forms) & set('pdi3')
+        if verb and VTAG.search(tr):
+            return None
+        if not verb and 's' not in forms:
+            return None
+        if 's' in forms and '3' in forms: label = '複數／第三人稱單數'
+        elif 's' in forms: label = '複數'
+        elif '3' in forms: label = '第三人稱單數'
+        elif 'p' in forms and 'd' in forms: label = '過去式／過去分詞'
+        elif 'p' in forms: label = '過去式'
+        elif 'd' in forms: label = '過去分詞'
+        else: label = '現在分詞／動名詞'
+        def short(x, n=4):   # "vt. 嘗試, 企圖, …" -> at most n glosses per sense
+            m = re.match(r'([a-z./& ]+\.\s*)?(.*)', x)
+            return (m.group(1) or '') + ', '.join(m.group(2).split(', ')[:n])
+        segs = [x for x in fmt(ec[lemma]).split('；') if x and not x.startswith('[')]
+        want = r'(v|vt|vi)\b' if verb and 's' not in forms else r'n\.' if not verb else None
+        if want and any(re.match(want, x) for x in segs):
+            segs = [x for x in segs if re.match(want, x)]
+        base = '；'.join(short(x) for x in segs[:2])
+        own = [short(x) for x in fmt(row).split('；') if x and not re.match(r'(\[|abbr\.|\(|\d)', x)][:2]
+        out = f'{lemma} 的{label}　{base}'
+        return out + (' ｜ ' + '；'.join(own) if own else '')
+
     dic = {}
     miss = []
     for t in sorted(tokens | set(book)):
@@ -675,6 +712,8 @@ def build_dictionary(sections, ecdict_path):
             dic[t] = {'meaning': f'{lemma} 的變化形　' + ' ｜ '.join(book[lemma]), 'phonetic': phon, 'book': 1}
         elif t in CONTEXT:
             dic[t] = {'meaning': CONTEXT[t], 'phonetic': ''}
+        elif infl(t, row, lemma):
+            dic[t] = {'meaning': infl(t, row, lemma), 'phonetic': phon}
         elif row and (row['translation'] or '').strip():
             dic[t] = {'meaning': fmt(row), 'phonetic': phon}
         elif lemma and lemma in ec and (ec[lemma]['translation'] or '').strip():
@@ -692,11 +731,31 @@ def build_dictionary(sections, ecdict_path):
                 errors.append(f'phrases.txt:{ln}: missing " | "'); continue
             ph, zh = (x.strip() for x in line.split('|', 1))
             key = re.sub(r'\s+', ' ', ph.lower().replace('’', "'"))
-            if not re.fullmatch(r"[a-z']+(?:[ -][a-z']+)+", key) or not zh:
+            if not (re.fullmatch(r"[a-z']+(?:[ -][a-z']+)+", key) or re.fullmatch(r"[a-z](?:\.[a-z])+\.?|[a-z']+(?:[ -][a-z'.]+)+", key)) or not zh:
                 errors.append(f'phrases.txt:{ln}: bad phrase line: {line}'); continue
             if key in dic and dic[key].get('phrase'):
                 errors.append(f'phrases.txt:{ln}: duplicate phrase: {key}'); continue
             dic[key] = {'meaning': zh, 'phonetic': '', 'phrase': 1}
+    # --- single-word sense overrides (material/words.txt): "word | 中文" per line. Replaces whatever the book /
+    # CONTEXT / ECDICT gave for that surface form everywhere in the app (phonetic kept).
+    wf = os.path.join(MAT, 'words.txt')
+    if os.path.exists(wf):
+        seen = set()
+        for ln, line in enumerate(open(wf, encoding='utf-8'), 1):
+            line = line.strip()
+            if not line or line.startswith('#'): continue
+            if '|' not in line:
+                errors.append(f'words.txt:{ln}: missing " | "'); continue
+            w, zh = (x.strip() for x in line.split('|', 1))
+            key = w.lower().replace('’', "'")
+            if not re.fullmatch(r"[a-z]+(?:'[a-z]+)?", key) or not zh:
+                errors.append(f'words.txt:{ln}: bad word line: {line}'); continue
+            if key in seen:
+                errors.append(f'words.txt:{ln}: duplicate word: {key}'); continue
+            seen.add(key)
+            old_d = dic.get(key, {})
+            dic[key] = {'meaning': zh, 'phonetic': old_d.get('phonetic', '')}
+            if old_d.get('book'): dic[key]['book'] = 1
     return dic, miss
 
 def main():

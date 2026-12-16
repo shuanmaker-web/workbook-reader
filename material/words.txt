@@ -1,0 +1,46 @@
+# Single-word sense overrides for tap-to-define.
+# One word per line:  word | 中文
+# Replaces whatever the book word list / CONTEXT / ECDICT gives for this exact surface form, everywhere in the app
+# (the phonetic is kept). Use it when the automatic gloss is the wrong part of speech or misses the sense used in
+# the passages, and keep the book's own sense in the new text so other units still read correctly.
+# Multi-word expressions go in phrases.txt instead.
+
+## 2026-12-16 · Beat the GSAT Unit 18 review
+# Book-list glosses that only covered one sense
+given | give 的過去分詞　vt. 給予（be given 被給予、收到） ｜ prep./conj. 有鑑於；考慮到（given that …）
+like | prep./conj. 像；如；和…一樣 ｜ vt. 喜歡
+likes | like 的第三人稱單數　vt. 喜歡 ｜ n. 喜好（likes and dislikes）
+liked | like 的過去式／過去分詞　vt. 喜歡
+liking | like 的現在分詞／動名詞　vt. 喜歡 ｜ n. 喜愛；愛好
+so | adv. 如此；這麼；也（so do I） ｜ conj. 所以；因此（so that 以便）
+label | n. 標籤；標記；唱片公司（record label） ｜ vt. 貼標籤；把……稱為
+deposit | n. 押金；保證金；存款；沉積物 ｜ vt./vi. 存放；儲存
+# Inflected forms: sense used in the passages
+called | call 的過去式／過去分詞　vt. 稱為；叫；打電話給（be called 被稱為）
+requires | require 的第三人稱單數　vt. 需要；要求
+checks | check 的第三人稱單數／複數　vt. 檢查；確認 ｜ n. 支票；檢查
+honored | honor 的過去式／過去分詞　vt. 給予榮譽 ｜ a. 感到榮幸的（be honored 深感榮幸）；受尊敬的
+ranked | rank 的過去式／過去分詞　vt. 將……排名、評等（be ranked (as) 被評為）
+featuring | feature 的現在分詞　vt. 以……為特色；由……主演
+streamed | stream 的過去式／過去分詞　v. 流動；串流播放（live-streamed 直播的）
+breaking | break 的現在分詞／動名詞　vt. 打破；突破；打進（市場）（break a market 打進某市場）
+measuring | measure 的現在分詞　vt. 測量 ｜ vi. （長度、大小）有……（measuring five meters 長五公尺）
+dating | date 的現在分詞／動名詞　n. （地質、考古的）年代測定；約會
+manufactured | manufacture 的過去式／過去分詞　vt. 製造；生產；（偶像團體、流行音樂）刻意打造、包裝
+tastes | taste 的複數／第三人稱單數　n. 品味；喜好；味道 ｜ vi. 嚐起來
+clips | clip 的複數　n. （影片）片段；夾子；迴紋針
+episodes | episode 的複數　n. （節目的）一集；插曲；一段經歷
+times | time 的複數　n. 次；倍（10 times larger 大十倍）；時代；時間
+taxis | taxi 的複數　n. 計程車
+ones | one 的複數　pron. （代替前面提過的名詞）……的那些（black ones 黑色的那些）
+jaws | jaw 的複數　n. 上下顎；嘴巴
+# Senses missing from the generic gloss
+over | prep./adv. 超過（over 4,000 四千多）；在……之上；越過 ｜ adv. 結束
+formula | n. 公式；配方；固定模式、套路（follow a formula 照公式走、千篇一律）
+invasion | n. 入侵；侵犯；（大批人潮的）湧入
+breakout | a. 一炮而紅的；突破性的 ｜ n. 越獄；突圍
+thankfully | adv. 幸好；感激地
+twitter | 平臺名：Twitter 推特（現名 X） ｜ n. 啁啾聲
+v | V = verb 動詞（句型中的 V 表示動詞）；人名：V（金泰亨，BTS 成員）
+th | 序數字尾（12th 第十二）
+s | 字尾 -s（1990s 1990 年代）

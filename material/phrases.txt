@@ -4,7 +4,8 @@
 # (so inflected forms are listed separately, e.g. "set aside" / "rooted out").
 # Tapping any word inside a listed phrase shows the phrase's meaning instead of the single word's.
 # Longer phrases win over shorter ones ("in addition to" over "in addition").
-# Scope (2026-12-13): Grand Slam Unit 10–11 and Cloze Power-Up Unit 55–60.
+# Scope: Grand Slam Unit 10–11, Cloze Power-Up Unit 55–60 (2026-12-13); Beat the GSAT Unit 18 (2026-12-16).
+# Keys may also be dotted abbreviations (U.K., p.m.). Single-word sense fixes go in words.txt.
 # B 學測重點片語 entries use the book's own glosses; the rest are written for their sense in these passages.
 
 ## Grand Slam Unit 10 · B 學測重點片語（書中釋義）
@@ -288,3 +289,107 @@ on the right side of the law | 守法
 in some hot water | 陷入麻煩
 under any circumstances | 在任何情況下
 losing her patience | 失去耐心
+
+## Beat the GSAT Unit 18（2026-12-16，依本文語境撰寫）
+# 一、綜合測驗（藝術與娛樂）
+it could be argued that | 可以說……；有人會主張……
+pop music | 流行音樂
+market research | 市場調查
+point of controversy | 爭議點
+fit in | 融入；適應（fit in with 和……合得來）
+comes down to | 歸結於；取決於
+in the end | 最後；終究
+# 二、文意選填（各國學校生活）
+distraction tactics | 轉移注意力的方法
+in the days before | 在……之前的那幾天
+well-known | 有名的；眾所周知的
+hello kitty | 凱蒂貓（三麗鷗卡通角色）
+come in | 進來；登場、派上用場；（產品）有……（款式、顏色、尺寸）可選
+comes in | 進來；登場、派上用場；（產品）有……（款式、顏色、尺寸）可選
+move up | 升級；升上（更高的年級、職位）
+school day | 上課日；學校的一天
+lunch break | 午休時間
+three-course | 三道菜的（前菜、主菜、甜點）
+p.m. | 下午（時間）
+a.m. | 上午（時間）
+# 三、篇章結構（聖母峰垃圾）
+mount everest | 聖母峰（珠穆朗瑪峰）
+adventure-seekers | 尋求冒險刺激的人
+attempted the feat | 嘗試這項壯舉（attempt 嘗試；feat 壯舉）
+gazing upon | 凝視；注視
+snow-covered | 白雪覆蓋的
+took off | 起飛；脫下；（產品、活動）迅速發展、走紅
+led to | 導致（lead to 的過去式／過去分詞）
+oxygen tanks | 氧氣瓶
+of even greater concern | 更令人擔憂的是
+human waste | 人類排泄物（糞便）
+looking to | 打算；希望（be looking to V）
+biogas plants | 沼氣廠（把有機廢物轉成沼氣燃料的工廠）
+renewable fuel | 再生燃料
+water source | 水源
+dispensable supplies | 非必要的物資
+as memorable as the venture is | 這趟冒險雖然難忘（Adj. + as + S + be：雖然……）
+leaving a legacy | 留下遺產；留下（長遠的）影響
+cleaning up | 清理；打掃
+hacking through | 劈開；砍出一條路
+ice axe | 冰斧
+measures are being taken | 正在採取措施（take measures 採取措施）
+bring back | 帶回；恢復
+mindful of | 留意；注意
+# 四、閱讀測驗（BTS）
+music video | 音樂錄影帶（MV）
+no more dream | 歌名：No More Dream（BTS 2013 年出道曲）
+k-pop | 韓國流行音樂
+k-pop's | 韓國流行音樂的
+breakout success | 一炮而紅；突破性的成功
+idol groups | 偶像團體
+big hit entertainment | 公司名：Big Hit Entertainment（BTS 的經紀公司，現為 HYBE）
+break through | 突破；脫穎而出
+industry connections | 業界人脈
+big money | 大筆資金；雄厚財力
+social media | 社群媒體
+live-streaming | 直播（的）
+live-streamed | 直播的
+v live | 平臺名：V Live（韓國直播平臺）
+pull pranks on | 對……惡作劇；捉弄
+web show | 網路節目
+run bts | 節目名：Run BTS!（BTS 的網路綜藝節目）
+build up | 累積；逐漸建立、塑造
+j-hope | 人名：J-Hope（鄭號錫，BTS 成員）
+pun-loving | 愛說雙關語（冷笑話）的
+high-energy | 精力充沛的；活力十足的
+romantic lives | 感情生活
+fan base | 粉絲群
+overseas market | 海外市場
+a.r.m.y | 粉絲名：A.R.M.Y（BTS 的官方粉絲團名稱）
+act as | 充當；擔任
+non-korean speaking | 不說韓語的
+big names | 大人物；知名人士（或知名企業）
+partnering with | 與……合作
+play jokes on | 開……的玩笑；捉弄
+gained popularity | 變得受歡迎；人氣上升
+# 五、混合題（Etches 海龍）
+fossil hunter | 化石獵人（尋找、收集化石的人）
+sea dragon | 海龍（此指魚龍類的海中爬蟲）
+came across | 偶然發現；偶遇
+well-preserved | 保存良好的
+jurassic coast | 侏羅紀海岸（英格蘭南部的海岸，世界遺產）
+named after | 以……命名
+late jurassic | 侏羅紀晚期（約 1.6–1.45 億年前）
+u.k. | 英國（the United Kingdom）
+settled in | 沉入；安頓在
+tail end | 尾端；末端
+marine predators | 海洋掠食者
+cone-shaped | 圓錐形的
+rib cage | 胸腔；肋骨架
+sticks out | 突出；伸出
+on either side | 在兩側
+mark it out from | 使牠和……有所區別（mark A out from B）
+low-light | 光線微弱的
+so far | 到目前為止
+in length | 長度（為）
+take its name from | 以……命名；名稱來自……
+dolphin-like | 像海豚的
+manta ray | 鬼蝠魟
+geologic timeline | 地質年代表
+seed bearing plants | 種子植物（會結種子的植物）
