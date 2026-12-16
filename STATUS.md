@@ -142,4 +142,4 @@
 94. 新增 `material/words.txt`（一行一個「單字 | 中文」）：覆寫自動釋義，最優先。這次收 36 個，例如 given（書中只有「有鑑於」，補上 give 的過去分詞）、like／liking（補「喜歡」）、so（書中只有「也」）、label（補「唱片公司」）、deposit（補「押金」）、called、ranked、times（倍）、ones、V（句型的 V／BTS 成員）。
 95. 修正 `CONTEXT` 把常用字整個蓋掉的問題：who 原本全 App 都顯示「WHO 世界衛生組織」、mark 只顯示「人名：Mark」，carrier、bloom、gem、jade、matrix 也只顯示專有名詞；現在一般字義在前、專有名詞在後。
 96. `phrases.txt` 新增 Unit 18 片語 97 個（attempted the feat、took off、human waste、biogas plants、pull pranks on、mark it out from、named after、come in、fit in、comes down to 等）。片語 key 現在可以是帶點的縮寫（U.K.、p.m.、a.m.、A.R.M.Y）。中文依本文語境撰寫，請審閱。
-97. 片語是全 App 共用的；已檢查 took off（起飛／脫下）、come(s) in、build up、fit in、led to、so far、in the end 等在其他單元的用法，釋義已涵蓋。CACHE 更新為 `workbook-reader-v30`。尚未 push。
+97. 片語是全 App 共用的；已檢查 took off（起飛／脫下）、come(s) in、build up、fit in、led to、so far、in the end 等在其他單元的用法，釋義已涵蓋。CACHE 更新為 `workbook-reader-v30`。已 push（2026-12-16）。
