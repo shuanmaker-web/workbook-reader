@@ -1,0 +1,104 @@
+# Book 3 (龍騰) Lesson 9 · 課文 + 單字 (teacher's photos IMG_4403–4406, source pages 356–363)
+# Passage: "# " line = lesson title (shown without a paragraph number); **word** = vocabulary word.
+# Glosses + phonetics copied from the book; 詞性 of phrases added by Claude.
+@section b3-09-text | 課文・單字 | Mazu Mania: A Great Pilgrimage That Unifies the People | Part A 課文
+@overview 龍騰 Book 3 Lesson 9 課文。右欄是課文的粗體單字與片語（中文、音標照抄課本）；點右欄單字會跳到課文裡的位置，課文裡標色的字就是這些單字。unify 只出現在課文標題。
+
+@passage
+# Mazu Mania: A Great **Pilgrimage** That **Unifies** the People
+
+Every year, more than five million people participate in the Mazu pilgrimage. It is no **exaggeration** to say that this event might just be the world's largest and wildest birthday party. The festivities do not end until the participants have celebrated for nine days and journeyed over 300 kilometers in central Taiwan. **Undoubtedly**, the Mazu pilgrimage is a can't-miss event for visitors to Taiwan.
+
+The pilgrimage, which honors the sea goddess Mazu, **sets out** from Dajia's Zhenlan Temple around her birthday, the twenty-third day of the third month on Taiwan's lunar calendar. The **exact** date and time, which vary from year to year, are determined earlier. During the Lantern Festival, temple **authorities** **cast** two half-moon-shaped wooden blocks to decide the actual schedule. At the chosen time, some 200,000 pilgrims set out from Zhenlan Temple on foot and visit more than 100 temples over the course of nine days. They are accompanied every step of the way by a statue of Mazu, which is carried in a sedan chair. Although the pilgrims' strength may wane during the long journey, never do their passion and dedication fade.
+
+Apart from being a chance for people to show their **devotion** to the goddess, this annual festival is a spectacular and heart-warming event. The gathering in front of Zhenlan Temple before the pilgrimage begins is a scene like no other. **Throngs** of people fill the streets, while the **explosive** sounds of drums, horns, fireworks, and firecrackers **pierce** the air. When the statue of Mazu finally **emerges** from the temple in her sedan chair, the crowd surrounds her, excited to **send her off** on her long journey. Along the route, millions of people also join in the celebration and come out to receive her **blessing**. Some even **kneel** or lie face down on the **pavement** to allow the sedan chair to pass over them, which symbolizes their hope for good luck. **In the meantime**, locals show their **hospitality** by **enthusiastically** offering free food, washing **facilities**, and **accommodations** to passing pilgrims. Rarely can such generosity be seen during a **religious** event. It reflects not only the locals' dedication to Mazu but also the warmth and **humanity** that are characteristic of the Taiwanese people.
+
+Over the years, the Mazu pilgrimage has transformed into more than just a religious **ritual**, and every year it attracts **all manner of** people–young and old, foreign and Taiwanese. Thus, the Mazu pilgrimage has been **designated** as one of Taiwan's important national folk customs. For those who **are looking to** experience Taiwan's cultural **heritage**, participating in the Mazu pilgrimage is essential!
+@end
+
+@page 356
+= pilgrimage
+[ˈpɪlɡrəmɪdʒ]
+n. 朝聖之旅
+= unifies
+[ˈjunəˌfaɪz]
+v. 使……成為一體；凝聚（原形 unify）
+= exaggeration
+[ɪɡˌzædʒəˈreʃən]
+n. 誇張；誇大
+= undoubtedly
+[ʌnˈdaʊtɪdlɪ]
+adv. 無疑地
+@page 358
+= sets out
+v. phr. 出發（原形 set out）
+= exact
+[ɪɡˈzækt]
+adj. 精確的
+= authorities
+[əˈθɔrətɪz]
+n. 當局；掌權者
+= cast
+[kæst]
+v. 擲；拋
+@page 360
+= devotion
+[dɪˈvoʃən]
+n. 虔誠
+= throngs
+[θrɔŋz]
+n. 聚集的人群；一大群人（單數 throng）
+= explosive
+[ɪkˈsplosɪv]
+adj. 震耳欲聾的
+= pierce
+[pɪrs]
+v. （光線、聲音等）穿過
+= emerges
+[ɪˈmɝdʒɪz]
+v. 出現（原形 emerge）
+= send her off
+v. phr. 送行（send … off）
+= blessing
+[ˈblɛsɪŋ]
+n. 神的祝福
+= kneel
+[nil]
+v. 跪
+= pavement
+[ˈpevmənt]
+n. （鋪過的）路面
+= in the meantime
+adv. phr. 期間；同時
+= hospitality
+[ˌhɑspɪˈtælətɪ]
+n. 好客
+= enthusiastically
+[ɪnˌθuzɪˈæstɪklɪ]
+adv. 熱情地
+= facilities
+[fəˈsɪlətɪz]
+n. 設施
+= accommodations
+[əˌkɑməˈdeʃənz]
+n. 住宿
+= religious
+[rɪˈlɪdʒəs]
+adj. 宗教的
+= humanity
+[hjuˈmænətɪ]
+n. 人道；仁慈
+@page 363
+= ritual
+[ˈrɪtʃʊəl]
+n. 宗教儀式
+= all manner of
+adj. phr. 各式各樣的
+= designated
+[ˈdɛzɪɡˌnetɪd]
+v. 指定；認定（原形 designate）
+= are looking to
+v. phr. 試圖……（原形 be looking to）
+= heritage
+[ˈhɛrətɪdʒ]
+n. （一國家或社會所形成的）遺產

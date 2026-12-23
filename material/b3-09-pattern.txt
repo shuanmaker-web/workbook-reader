@@ -1,0 +1,73 @@
+# Book 3 (龍騰) Lesson 9 · Part D 句型分析 (IMG_4414–4415, source pages 378–381). Copied from the book.
+@section b3-09-pattern | 句型 | Sentence patterns | Part D 句型分析
+@overview 照抄課本 Part D 句型分析的兩個句型：否定副詞置於句首的倒裝句，以及 It is no exaggeration / not too much to say that；另附 Part A 解析的分詞構句與課本練習的參考答案。
+
+@group 一、否定副詞倒裝
+= Never / Seldom / Hardly / Rarely / Barely + be + S / aux. + S + V …
+此句型為將否定副詞置於句首的倒裝句。當要強調某事件的罕見或稀有程度，並引出此出人意表的訊息時，常將否定副詞移至句首，形成倒裝句。
+此類否定副詞有 never（未曾）、seldom / rarely（很少）、hardly / barely（幾乎不）等。
++課文 Although the pilgrims' strength may wane during the long journey, never do their passion and dedication fade.
++課文 Rarely can such generosity be seen during a religious event.
+= 改寫 (1)　S + be / aux. / have / has / had + …
+A. 將否定副詞移至句首。
+B. 將 be 動詞、情態助動詞、助動詞 have / has / had，與主詞對調。
++原句 Ted would never lie to his girlfriend.
++例 Never would Ted lie to his girlfriend. | Ted 絕不會欺騙他的女朋友。
+= 改寫 (2)　S + V / V-ed + …
+A. 將否定副詞移至句首。
+B. 在主詞前加上助動詞 do / does / did，並將動詞還原成原形。
++原句 Melissa rarely goes out after dark.
++例 Rarely does Melissa go out after dark. | Melissa 很少在天黑後出門。
+= 補充：其他否定副詞
+> little  很少
+> not until  直到
+> not only … but (also) …  不僅……而且……
+> by no means  絕不
+> under / in no circumstances  在任何情形下絕不；無論如何不
+> no sooner … than …  一……就……
+> hardly / scarcely … when / before  一……就……
++原句 We won't have time to relax until we finish our work.
++例 Not until we finish our work will we have time to relax. | 直到我們完成工作才有時間放鬆。
++原句 Pete was not only late for the class, but he forgot his textbook.
++例 Not only was Pete late for the class, but he forgot his textbook. | Pete 不僅上課遲到，還忘了帶他的課本。
++原句 It is by no means easy to master a foreign language.
++例 By no means is it easy to master a foreign language. | 精通一種外語一點都不容易。
++原句 I had no sooner mentioned Joe's name than he appeared.
++例 No sooner had I mentioned Joe's name than he appeared. | 我一提到 Joe 的名字，他就出現了。
+= 補充：no wonder / no doubt 不倒裝
+no / little / small wonder 由 it is no / little / small wonder that … 簡化而成，表示「並不奇怪」；no doubt 是由 there is no doubt that … 簡化而成，表示「無疑」。兩者移至句首表強調時，其後不需倒裝。
++例 No wonder the floor is wet, for the dog just came in from the rain. | 因為那隻狗剛從雨中進來，地板濕了並不奇怪。
++例 No doubt the team will make it in the end. | 無疑這團隊最終將會成功。
+
+@group 二、It is no exaggeration to say that
+= It is no exaggeration / not too much to say that …
+本句型表示「說……一點也不誇張」，由 that 子句可看出原陳述的事情。
++例 It is no exaggeration to say that Jeff Bezos is one of the richest men on earth. | 傑夫．貝索斯是世上最富有的人之一，這麼說一點也不誇張。
++例 It is not too much to say that many people around the world are crazy about football. | 世界各地有很多人對足球著迷，這麼說一點也不誇張。
++例 It is no exaggeration to say that J.K. Rowling is one of the best writers of fantasy novels. | J. K. 羅琳是最棒的奇幻小說家之一，這麼說一點也不誇張。
++例 It is not too much to say that everyone would be influenced by this new policy. | 所有人都會受到這新政策的影響，這麼說一點也不誇張。
++例 It is no exaggeration to say that the problem of global warming is getting more and more serious. | 說全球暖化的問題變得愈來愈嚴重一點也不誇張。
++課文 It is no exaggeration to say that this event might just be the world's largest and wildest birthday party.
+= It goes without saying that … / Needless to say, …
+> It goes without saying that + S + V  自不待言；不用說
+> It is needless to say that + S + V  自不待言；不用說
+> Needless to say, S + V  不用說
++例 It goes without saying that those who want to get promoted need to work hard. | 不用說，那些想升遷的人需要努力工作。
++例 Needless to say, the computer plays an important role in our lives. | 不用說，電腦在我們生活中扮演著重要的角色。
+
+@group 三、課文其他句型
+= 分詞構句：…, excited to …
+, excited … 為 , and is excited … 簡化而成的分詞構句。
++課文 The crowd surrounds her, excited to send her off on her long journey.
++原句 Dennis looked at the box and was curious about what was inside.
++例 Dennis looked at the box, curious about what was inside. | Dennis 看了一下盒子，好奇裡面是什麼。
+= 非限定形容詞子句：…, who / which …
+先行詞已經明確、不需再特別限定時，關係代名詞前須加上逗點，表示該形容詞子句僅作補充說明。
++課文 The pilgrimage, which honors the sea goddess Mazu, sets out from Dajia's Zhenlan Temple around her birthday.
++例 My grandfather, who fought in World War II, was a colonel in the army. | 我的祖父曾參與第二次世界大戰，他是陸軍上校。
+
+@group 四、課本練習
+= Sentence Pattern · Practice A（參考答案）
+課本 Part E（p.381）印的參考答案，第 2–3 題（其餘在 p.382，照片沒有拍到）。
++例 Seldom does the coach of the team yell at his players.
++例 Hardly did the police believe what the witness said.

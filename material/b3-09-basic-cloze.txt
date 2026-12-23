@@ -1,0 +1,104 @@
+# Book 3 (龍騰) Lesson 9 · Part G 自我評量 (p.385–386) — photographed by the teacher (IMG_4416–4420).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-09-basic-cloze | 基礎題：綜合測驗 | Self-test: Cloze | 綜合測驗 1–10
+@overview Part G 自我評量「基礎題」的綜合測驗。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 綜合測驗
+
+@passage
+The Mazu pilgrimage is an annual event in Taiwan. Every year, more than five [[1]] participants attend its festivities, while about 200,000 of them travel over 300 kilometers through central Taiwan. [[2]], all traveling is done on foot! The purpose of the journey, [[3]] is completed over a nine-day period, is to celebrate the birthday of Mazu, the goddess of the sea.
+
+Each year, a few months earlier on the Lantern Festival, a celebration [[4]] signals the end of the Chinese New Year period, a special ritual is performed at Zhenlan Temple in Dajia. Two moon-shaped wooden blocks are cast [[5]] the starting date of the pilgrimage. On the date, the dedicated pilgrims [[6]] from Zhenlan Temple and visit over 100 other temples during the nine days.
+
+A statue of Mazu is carried in a special chair during the pilgrimage. Before departing, the statue of the goddess [[7]] from Zhenlan Temple and the excited crowd surrounds her. [[8]] the pilgrimage, many local people show their hospitality by [[9]] free food and accommodations for passing pilgrims. Such generosity shows not only their devotion to Mazu [[10]] the hospitality of the Taiwanese people. Today, the Mazu pilgrimage is said to be the world's largest birthday party!
+@end
+
+Q 1 | choice | 綜合測驗 1
+stem: （第 1 格）
+A: million
+B: millions
+C: million of
+D: millions of
+= A
+~! 前面有數字 five 時，million 不加 s，也不接 of：five million participants。
+
+Q 2 | choice | 綜合測驗 2
+stem: （第 2 格）
+A: However
+B: Nevertheless
+C: Furthermore
+D: Hence
+= C
+~! 前句說約二十萬人走三百多公里，後句再補充更驚人的一點：全程步行，用 Furthermore「此外」。However / Nevertheless 表轉折、Hence 表結果，皆不合。
+
+Q 3 | choice | 綜合測驗 3
+stem: （第 3 格）
+A: that
+B: which
+C: who
+D: of which
+= B
+~! 先行詞 the journey 是事物，逗點後的非限定關係子句缺主詞，用 which。(A) that 不用於非限定用法。
+
+Q 4 | choice | 綜合測驗 4
+stem: （第 4 格）
+A: what
+B: when
+C: where
+D: that
+= D
+~! 先行詞 a celebration，關係子句 signals … 缺主詞，用關係代名詞 that。when / where 為關係副詞，後接完整子句。
+
+Q 5 | choice | 綜合測驗 5
+stem: （第 5 格）
+A: to decide
+B: for deciding
+C: decided
+D: deciding
+= A
+~! 擲筊「以便決定」出發日期，不定詞 to decide 表目的。同課文 cast two … blocks to decide the actual schedule。
+
+Q 6 | choice | 綜合測驗 6
+stem: （第 6 格）
+A: set about
+B: set aside
+C: set up
+D: set off
+= D
+~! set off from 從……「出發」，同 set out。set about 著手、set aside 擱置；留出、set up 設立。
+
+Q 7 | choice | 綜合測驗 7
+stem: （第 7 格）
+A: designates
+B: emerges
+C: kneels
+D: pierces
+= B
+~! 神像從鎮瀾宮「出現」，emerge from。designates 指定、kneels 跪、pierces 穿過。
+
+Q 8 | choice | 綜合測驗 8
+stem: （第 8 格）
+A: With
+B: Of
+C: During
+D: To
+= C
+~! During + 名詞「在……期間」：遶境期間，當地人展現好客。
+
+Q 9 | choice | 綜合測驗 9
+stem: （第 9 格）
+A: provide
+B: providing
+C: provided
+D: provides
+= B
+~! by + V-ing「藉由……」，by providing free food。
+
+Q 10 | choice | 綜合測驗 10
+stem: （第 10 格）
+A: and
+B: so
+C: for
+D: but
+= D
+~! not only … but (also) …「不僅……而且……」，also 可省略。

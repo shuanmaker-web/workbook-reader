@@ -1,13 +1,15 @@
 # Book 3 (龍騰) Lesson 8 · 課文 + 單字 (teacher's photos IMG_4386–4389, source pages 321–327)
 # Passage: **word** = vocabulary word. Glosses + phonetics copied from the book; 詞性 from Part B, or added by Claude where the book prints none (calves, trappers, phrases).
-# abuse: glossed in the lesson title; marked at "physical abuse" in paragraph 2 so that the jump works.
+# "# " line in the passage = lesson title (shown without a paragraph number); abuse is glossed in the title.
 @section b3-08-text | 課文・單字 | Elephant Abuse: The Thai Tourism Industry's Dark Secret | Part A 課文
-@overview 龍騰 Book 3 Lesson 8 課文。右欄是課文的粗體單字與片語（中文、音標照抄課本）；點右欄單字會跳到課文裡的位置，課文裡標色的字就是這些單字。abuse 在課本是標示於標題，這裡標在第 2 段的 physical abuse。
+@overview 龍騰 Book 3 Lesson 8 課文。右欄是課文的粗體單字與片語（中文、音標照抄課本）；點右欄單字會跳到課文裡的位置，課文裡標色的字就是這些單字。
 
 @passage
+# Elephant **Abuse**: The Thai Tourism Industry's Dark Secret
+
 Every year, Thailand sees millions of tourists, many of whom have a lot of fun riding elephants. In fact, this activity is often the **highlight** of a visitor's vacation, and these rides bring a lot of money into the Thai **economy**. However, there is a dark side to elephant tourism that would horrify many travelers.
 
-Due to high **demand** in Thailand's tourism industry, some young wild elephants are **illegally** captured and sold to tourist attractions. These young elephants are **lured** away from their mothers and into traps. Wild elephants live in **herds** led by females, and it is natural for mothers to protect their babies. Any females from the herd that try to defend their **calves** may be shot by **brutal** **trappers**. Once the captured elephants are sold to tour **operators**, the real horror begins as they are often violently abused. Confined in small cages, these poor creatures are beaten **mercilessly** for days and even **struck** with sharp nails. Such psychological torture and physical **abuse**, both of which cause extreme suffering, are **committed** in order to make them **obedient** to their human trainers.
+Due to high **demand** in Thailand's tourism industry, some young wild elephants are **illegally** captured and sold to tourist attractions. These young elephants are **lured** away from their mothers and into traps. Wild elephants live in **herds** led by females, and it is natural for mothers to protect their babies. Any females from the herd that try to defend their **calves** may be shot by **brutal** **trappers**. Once the captured elephants are sold to tour **operators**, the real horror begins as they are often violently abused. Confined in small cages, these poor creatures are beaten **mercilessly** for days and even **struck** with sharp nails. Such psychological torture and physical abuse, both of which cause extreme suffering, are **committed** in order to make them **obedient** to their human trainers.
 
 After the elephants are **tamed**, they are forced into a life of slavery. Many of them are made to carry people on their backs at tourist attractions and elephant camps. Since an elephant's spine is **vulnerable** to pressure from above, carrying heavy tourists for hours every day can **lead to** painful, **permanent** back injuries. **What's more**, they are denied an **adequate** amount of food and water, which further contributes to their **exhaustion**. **Worse still**, these elephants are beaten as they work; their flesh is struck with bullhooks. On average, more than 13 million tourists ride elephants in Thailand every year. This puts money in the pockets of those who capture and take advantage of them, which allows the cruel elephant trade to continue.
 

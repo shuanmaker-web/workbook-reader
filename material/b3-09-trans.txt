@@ -1,0 +1,27 @@
+# Book 3 (龍騰) Lesson 9 · Part G 自我評量 (p.393) — photographed by the teacher (IMG_4416–4420).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-09-trans | 進階題：整句式翻譯 | Self-test: Translation | 整句式翻譯 1–3
+@overview Part G 自我評量「進階題」的整句式翻譯，學生寫在紙上。參考答案為本 app 推導，請老師審閱。
+
+@group 整句式翻譯
+
+Q 1 | trans | 翻譯 1
+stem: 旅行中，我不僅碰到各式各樣的人還體驗了不同的文化和風俗。（Not only...）
+= Not only did I meet all manner of people during my trip, but I also experienced different cultures and customs.
+~替換 all manner of: all kinds of / all sorts of
+~替換 meet: encounter / run into
+~! Not only 放句首要倒裝，過去式用 did + S + 原形動詞；but also 後面的子句不倒裝。
+
+Q 2 | trans | 翻譯 2
+stem: 溫馨和仁慈是臺灣人所特有的，這樣說一點也不誇張。
+= It is no exaggeration to say that warmth and humanity are characteristic of the Taiwanese people.
+~替換 no exaggeration: not too much
+~! It is no exaggeration / not too much to say that …；be characteristic of 是……的特色。
+
+Q 3 | trans | 翻譯 3
+stem: 請告訴凡是要參加週末活動的人，除了食物外還要帶飲料。
+= Please tell those who are going to participate in the weekend activity to bring drinks apart from food.
+~替換 participate in: take part in
+~替換 those who: people who
+~替換 apart from: besides / in addition to / aside from
+~! tell sb. to VR 告訴某人做……；those who + 複數動詞；apart from + N 除了……外（還有）。

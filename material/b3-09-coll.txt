@@ -1,0 +1,391 @@
+# Book 3 (龍騰) Lesson 9 · 搭配詞 (IMG_4403–4414, source pages 356–378)
+# All collocations and examples copied from the book: 一 = Part A 解析, 二 = Part B 字彙分析, 三 = Part C 片語及慣用語.
+# Not transcribed: English definitions; grammar notes that repeat the 句型 section.
+@section b3-09-coll | 搭配詞 | Collocations | 課文・字彙・片語
+@overview 照抄課本的搭配詞與例句。「課文」是 Part A 解析裡的用法，「字彙」是 Part B 字彙分析（含衍生字），「片語」是 Part C 片語及慣用語。英文定義沒有收錄。
+
+@group 一、課文
+= more than
+> more than  超過（同 over）
+= five million
+> 數字 + hundred / thousand / million  百／千／百萬的……
+> hundreds / thousands / millions of  數以百／千／百萬計的……
++例 I can give you a hundred reasons for not going out with Terry. | 我可以給你一百個我不跟 Terry 出去的理由。
++例 Thousands of people came to see the show last night. | 昨天晚上，數以千計的人來看了這場表演。
+= participate in
+> participate in  參加（同 take part in）
++例 The professor was invited to participate in a TV debate on the death penalty. | 那位教授被邀請參加一場關於死刑的電視辯論。
+= might
+> might + be  對現在事件可能性的推測（可能性較 may + be 小）
+> might + have p.p.  對過去事件可能性的推測
++例 Nick might still be in the office, but I'm not sure. | Nick 可能還在辦公室裡，可是我不確定。
++例 Luckily, the car stopped in time, or it might have fallen into the water. | 幸好，那輛汽車及時停了下來，否則它可能會掉進水裡。
+= not … until
+> not … until …  直到……才……
++例 The students are not allowed to leave the classroom until the bell rings. | 學生們要到鈴響時才被允許離開教室。
+= journey
+> journey + 地方／方向  旅行（同 travel）
++例 As the explorers journeyed north, it became colder and colder. | 當探險家們往北旅行時，天氣變得愈來愈冷。
+= can't-miss
+> can't-miss  不容錯過的
+> must-see  必看的
+> must-read  必讀的
++例 The statue is one of the must-see pieces in the museum. | 這雕像是這博物館裡必看的物件之一。
++例 Romeo and Juliet is a must-read play for English department students. | 《羅密歐與茱麗葉》是英文系學生必讀的劇本。
+= around
+> around + 時間  大約在……之時
++例 The accident happened around 5:30 a.m. | 這起事故發生在清晨五點三十分左右。
+= vary from … to
+> vary from … to …  ……和……之間有所不同
++例 Driving regulations vary from country to country. | 駕駛法規在不同國家間有所不同。
+= during
+> during + N  在……期間／之時
++例 People in Taiwan enjoy rice dumplings and exciting dragon boat races during the Dragon Boat Festival. | 臺灣人在端午節享受粽子和激動人心的龍舟比賽。
++例 Many people in Taiwan choose to take a trip abroad during the Chinese New Year holidays. | 許多臺灣人選擇在春節假期出國旅遊。
+= half-moon-shaped
+> half-moon-shaped  半月形的
+> rose-colored  玫瑰色的
+> lion-hearted  無畏的
+> baby-faced  娃娃臉的
++說明 N-Ned 形式的複合形容詞。
+= to
+> (in order) to VR / so as to VR  為了；以便於
+> for the purpose of V-ing / with a view to V-ing  為了……
++例 Jenny turned the TV off to hear me better. | Jenny 把電視關掉，以便更清楚地聽我說話。
++例 The young man studied French hard for the purpose of mastering it as soon as possible. | 那位年輕男人為了盡快精通法文而努力學習。
+= some
+> some + 數字  大約（同 about、around、approximately）
++例 The basement is some 2 to 3 meters beneath the ground. | 這個地下室在地下大約二至三公尺深的地方。
+= on foot
+> on foot  步行；走路
++例 Do you usually go to school on foot or by bus? | 你通常走路還是搭公車上學？
+= over
+> over + 一段時間  在……期間（同 during）
++例 Nancy has helped me a lot over the past year. | Nancy 在過去一年間幫了我很多忙。
+= apart from
+> apart from + N / V-ing  除了……外（同 besides、in addition to）
++例 Apart from tea, I also like juice and milk. These are my three favorite drinks. | 除了茶外，我還喜歡果汁和牛奶。這三種是我最喜歡的飲品。
++例 Apart from teaching, Kent works as an editor for a magazine. | 除了教書外，Kent 還是一本雜誌的編輯。
+= a chance for
+> a chance + for sb. + to VR  某人做某事的機會
++例 It's a chance for you to introduce yourself. | 這是你自我介紹的一個機會。
+= heart-warming
+> heart-warming  溫馨的；暖心的
+> English-speaking  說英文的
+> award-winning  得獎的
+> record-breaking  打破紀錄的
+> time-saving  省時的
+> peace-loving  愛好和平的
++說明 N-V-ing 形式的複合形容詞。
+= in front of
+> in front of  在……的前面
++例 The teacher stood in front of her students. | 那個老師站在她學生的前面。
+= lie face down
+> lie face down  趴在地上
+= by + V-ing
+> by + V-ing  經由；透過
++例 You can increase your vocabulary by reading more. | 你可以經由多閱讀來增加字彙。
+= offer
+> offer sth. to sb. = offer sb. sth.  提供某人某物
++例 The manager offered a very good job to Jenny. | 那位經理提供 Jenny 一個很好的工作。
+= not only … but also
+> not only / just … but (also) …  不僅……而且……
++例 Soft music can not only ease our minds but (also) help us relax. | 輕音樂不僅能紓解我們的心靈而且還能幫我們放鬆。
++例 Jason is not just interested in playing chess but (also) good at sports. | Jason 不僅對下西洋棋感興趣而且還擅長運動。
++例 Not only you but I was invited to Connie's birthday party. | 不僅你而且還有我被邀請參加 Connie 的生日派對。
++說明 連接兩個文法上對等的字詞；作主詞時，動詞要與後者一致。
+= be characteristic of
+> be characteristic of  是……的特色
++例 Sympathy is a feeling that is characteristic of humankind. | 同情心是人類所特有的一種情感。
+= transform into
+> transform into  變成
++例 The little brown caterpillar has transformed into a beautiful butterfly. | 那隻小小的棕色毛毛蟲已經變成一隻美麗的蝴蝶。
+= young and old
+> young and old / rich and poor / men and women  老老少少／貧富／男男女女（兩兩對照的名詞前可省略 the）
++例 The gap between rich and poor is at its highest in the last 30 years. | 貧富差距在過去三十年達到最高點。
+= those who
+> those who + 複數動詞  凡是……的人（those 可用 people 代換）
+> anyone who / he who / whoever + 單數動詞  ……的人
++例 Those who are wearing shorts or sandals are not allowed to enter the restaurant. | 凡是穿短褲或涼鞋的人不得進入這間餐廳。
++例 He who finds the solution to the problem will be the winner of a big prize. | 找出這問題解答的人將獲得一個大獎。
+= V-ing 當主詞
+> V-ing … + 單數動詞  動名詞片語當主詞，視為單一事件
++例 It is believed that reading books broadens our knowledge. | 一般人相信讀書增廣我們的知識。
+
+@group 二、字彙
+= pilgrimage
+[ˈpɪlɡrəmɪdʒ]
+n. 朝聖之旅
+> make / go on a pilgrimage (to somewhere)  （去某地）朝聖
+> take place  舉行
+> depend (up)on sth.  視……；取決於……
++例 There are two main Mazu pilgrimages in Taiwan, and they usually take place in January and April, depending on Mazu's will. | 臺灣有兩個主要的媽祖遶境，它們通常在一月和四月舉行，視媽祖的意願而定。
+= pilgrim
+[ˈpɪlɡrɪm]
+n. 朝聖者；香客
+> out of  出於；因為
++例 Every year, millions of pilgrims travel to the ancient city of Mecca out of devotion to Allah. | 每年，幾百萬的朝聖者出於對阿拉的虔誠而去到古城麥加。
+= unify
+[ˈjunəˌfaɪ]
+v. 使……成為一體；凝聚
+> be considered (to be) + N  被認為是……
+> founding father  開國元勛；奠基者
++例 The country's first president unified the people and is considered the founding father of the nation. | 那個國家的第一位總統凝聚了人民，他被認為是該國的國父。
+= unification
+n. 統一
++例 A continued struggle has led to the unification of the divided nation. | 持續的努力已經促成那四分五裂的國家統一。
+= exaggeration
+[ɪɡˌzædʒəˈreʃən]
+n. 誇張；誇大
+> It is such a / an + N + to VR  （做某事）是如此……
+> It's no exaggeration to say that …  說……一點也不誇張
++例 Newspaper reports should be written without exaggeration and personal opinions. | 新聞報導不應該寫得誇大並有個人意見。
++例 "It's such an exaggeration to say you've answered that question a thousand times. I've only asked you twice!" said James. | James 說：「說你已經回答這個問題一千次了，太誇張。我只問過你兩次！」
++例 It's no exaggeration to say that the firefighter has saved many lives. | 這位消防員已拯救了很多生命，這樣說一點也不誇張。
+= exaggerate
+[ɪɡˈzædʒəˌret]
+v. 誇張；誇大
++例 When Carol said her husband always forgets her birthday, she was definitely exaggerating. It only happened once. | 當 Carol 說她先生老是忘記她的生日，她無疑是誇張了。這種事只發生過一次而已。
+= undoubtedly
+[ʌnˈdaʊtɪdlɪ]
+adv. 無疑地
++例 Physical contact, especially in the form of a hug, is undoubtedly one of the best ways to comfort someone feeling miserable. | 身體接觸，特別是以擁抱的方式，無疑地是安慰一個覺得痛苦的人最好的方式之一。
+= exact
+[ɪɡˈzækt]
+adj. 精確的
+> to be exact  精確地說
++例 Though the travel agent couldn't give us the exact price for an economy class seat, she promised it would be under $30,000. | 雖然那位旅行代辦人無法給我們一個經濟艙座位的確切價錢，不過她承諾會低於三萬元。
++例 To be exact, the incident happened 25 years ago. | 精確地說，那件事發生在二十五年前。
+= exactly
+[ɪɡˈzæktlɪ]
+adv. 準確地；正好
++例 They asked the boy to tell them exactly where he found the wallet. | 他們要求那個男孩告訴他們確切是在哪裡找到皮夾的。
++例 Thank you for the gift; it's exactly what I wanted. | 謝謝你的禮物；這正好是我想要的。
+= authorities
+[əˈθɔrətɪz]
+n. 當局；掌權者
+> the authorities concerned = the proper authorities  有關當局
+> namely  也就是說
+> get … back  取回；重獲
++例 Ashley has to contact the transportation authorities, namely the police or the Traffic Department, to get her towed car back. | Ashley 必須跟運輸當局，也就是警方或交通局聯絡，以便取回她被拖吊的汽車。
+= authority
+[əˈθɔrətɪ]
+n. 權力；權威；專家
+> on behalf of  代表
+> have / possess authority over / with …  對……有權力
+> an authority on …  ……的權威
++例 As sales manager, Richard has the authority to sign contracts with clients on behalf of his company. | 身為業務經理，Richard 有權代表他的公司跟客戶簽約。
++例 The Ministry of Education has absolute authority over all public and private schools. | 教育部對所有公私立學校有絕對的權力。
++例 The professor is an authority on modern Western literature. | 那位教授是一位現代西方文學的權威。
+= authorize
+[ˈɔθəˌraɪz]
+v. 授權
+> be authorized to VR  有權……
++例 I'm not authorized to answer your questions. | 我無權回答你的問題。
+= cast
+[kæst]
+v. 擲；拋（cast—cast—casting）
+n. 擲；拋；（一齣戲劇或一部電影的）全體演員
+> cast aside / away / off  拋棄；放棄
+> cast pearls before swine  對牛彈琴
+> send + sb. / sth. + V-ing / adj. / into N  使做……；使進入（某種狀況）
++例 In one quick movement, the cowboy cast the rope around the pole and pulled it tight. | 一下子，那個牛仔就拋繩子套住柱子，並把繩子拉緊。
++例 As soon as the singer became famous, he cast his old friends aside. | 那位歌手一成名，就把他的老朋友們給拋棄了。
++例 Due to the accident, Frank had to cast off his idea of studying abroad. | 因為那場意外，Frank 只好放棄出國深造的念頭。
++例 With a powerful cast, the fisherman sent the net flying, and it splashed into the water some distance from the boat. | 漁夫用力一拋，把網撒開，而網就落在離船不遠的水裡。
++例 The wind sent the leaves flying all over. | 那陣風使得葉子到處飛。
++例 The explosion sent the passengers into a panic. | 那爆炸使乘客們陷入恐慌。
++例 The latest Iron Man movie has a splendid cast that includes Hollywood superstars Robert Downey, Jr., and Gwyneth Paltrow. | 最新的《鋼鐵人》電影有著華麗的卡司，包括好萊塢超級巨星小勞勃．道尼和葛妮絲．派特洛。
+= devotion
+[dɪˈvoʃən]
+n. 虔誠；致力；投入；摯愛
+> devotion to …  對……的虔誠；對……的投入
+> pay off  有回報
+> the -est … ever to VR  有史以來……的最……
++例 Catherine's lifelong devotion to her faith guided every decision she made, big or small. | Catherine 終其一生對信仰的虔誠引導著她做出的每一個決定，無論大或小。
++例 Magnus Carlsen's devotion to chess paid off when he became the youngest player ever to be ranked world number one. | 當馬格努斯．卡爾森成為有史以來位居世界第一的最年輕棋手，他對西洋棋的投入有了回報。
++例 Linda has always shown intense devotion to her children. | Linda 一直深愛著她的小孩。
+= devoted
+[dɪˈvotɪd]
+adj. 獻身的；摯愛的
+> be devoted to N / V-ing  獻身；投入
++例 All her life, Mother Teresa was devoted to helping the poor in India. | 德蕾莎修女一生都獻身在幫助印度的窮人。
+= devote
+[dɪˈvot]
+v. 致力；投入
+> devote oneself to N / V-ing  獻身；投入
+> devote … to …  把……專用於……
+> upon / on V-ing, S + V  一……就……（= as soon as）
++例 Upon graduating from nursing school, Daniel devoted himself to taking care of patients. | 一從護理學校畢業後，Daniel 便全力投入照顧病人。
++例 Days before the show, we devoted the afternoons to rehearsals. | 表演前幾天，我們把下午都拿來排練。
+= throng
+[θrɔŋ]
+n. 聚集的人群；一大群人
+v. （人群）蜂擁；群聚
+> a throng of  一大群……
++例 The politician was surrounded by a throng of reporters asking about his recent shocking statements, but he refused to reply to them. | 那位政治人物被一群記者包圍，並詢問關於他最近驚人的聲明，可是他拒絕回答。
++例 Fans thronged to see the movie star when he arrived at the airport. | 當那位電影明星到達機場時，影迷蜂擁而至來看他。
+= explosive
+[ɪkˈsplosɪv]
+adj. 震耳欲聾的；爆炸的；爆炸性的；易發脾氣的
+> put on  舉辦；演出
+> anger sb.  使生氣；激怒
+> an explosive temper  火爆脾氣
++例 The explosive sounds coming from the stadium where a famous pop singer was putting on a concert really angered the nearby residents. | 震耳欲聾的聲音從體育場內一名知名流行歌手舉行的演唱會傳出，這讓附近的居民相當生氣。
++例 According to the police, two explosive devices were found at the airport. | 根據警方表示，在機場發現兩個爆炸裝置。
++例 No one likes to be with Peter, for he has an explosive temper. | 沒有人喜歡跟 Peter 在一起，因為他脾氣火爆。
+= explode
+[ɪkˈsplod]
+v. 爆炸；引爆；（情緒）突然爆發
+> explode with anger  大發脾氣
++例 If you take a bottle of soda on an airplane, there is a good chance it will explode during the flight. | 如果你將一瓶汽水帶上飛機，很有可能它會在飛行期間爆開。
++例 Robert exploded with anger when his colleagues laughed at his idea. | 當 Robert 的同事們嘲笑他的想法時，他大發脾氣。
+= explosion
+[ɪkˈsploʒən]
+n. 爆炸；爆裂；（情感、笑聲等）突然爆發、發作
++例 There was a horrible explosion in the chemical factory, but fortunately no one was injured. | 那間化學工廠發生了可怕的爆炸，但很幸運沒人受傷。
++例 Bob felt better after an explosion of dissatisfaction. | 在一陣發洩不滿後，Bob 覺得比較好了。
+= pierce
+[pɪrs]
+v. （光線、聲音等）穿過；扎；刺穿
+> flashes of lightning  一道道閃電
+> spend + the evening / night / weekend + V-ing  做……度過夜晚／夜晚／週末
++例 With no power supply during the storm, villagers spent the evening watching flashes of lightning pierce the dark sky above. | 因為暴風雨期間停電，村民們看著一道道閃電劃過夜空度過夜晚。
++例 My father is using a machine to pierce some holes in the hard wood. | 我父親正用一臺機器在那堅硬的木頭上鑽一些洞。
+= emerge
+[ɪˈmɝdʒ]
+v. 出現
+> emerge from …  從……出現
++例 A sharp cry of fear pierced the night air as Nicholas saw two large bears emerge from the dark cave. | 當 Nicholas 看見兩隻巨大的熊從黑漆漆的洞裡出現時，一個恐懼的尖叫聲劃破夜空。
+= blessing
+[ˈblɛsɪŋ]
+n. 神的祝福；幸事；喜事
+> a blessing in disguise  因禍得福
++例 In their prayers, the devoted nuns always ask for the Lord's blessing so that He may guide and protect them. | 禱告時，虔誠的修女們總是祈求上帝的賜福，以便祂能引導並保護她們。
++例 It is a blessing that no one was badly hurt in the accident. | 沒有人在那場意外中嚴重受傷，真是一件幸事。
++例 Missing the flight was a blessing in disguise to Jerry, for the airplane crashed after taking off. | 對 Jerry 來說，沒搭上那班飛機真是因禍得福，因為那架飛機起飛後就墜毀了。
+= bless
+[blɛs]
+v. 祝福
+> be blessed with  擁有
++例 "May God bless you," said the priest with an earnest gesture of his hand, "and always keep you safe." | 神父真摯地做了一個手勢，說「願主保佑你，一直保你平安。」
++例 I hope you will always be blessed with good health. | 我希望你永遠健康。
+= kneel
+[nil]
+v. 跪（knelt—knelt—kneeling）
+> kneel down  跪下
+> then and there  當場（同 there and then）
++例 Megan was stunned when Pat knelt down right then and there in the street and asked her to marry him. | 當 Pat 在街上當場跪了下來，並要她嫁給他時，Megan 大吃一驚。
+= pavement
+[ˈpevmənt]
+n. （鋪過的）路面
+> be equipped with sth.  裝備某物
++例 Any vehicle which will go up the mountain this week should be equipped with snow chains to prevent sliding on the icy pavement. | 這一週，凡是要上山的車輛都要裝上雪鏈，以免在結冰的路面上打滑。
+= hospitality
+[ˌhɑspɪˈtælətɪ]
+n. 好客
+> on the way out  離開時；出門時
+> thank sb. for doing sth.  感謝某人做某事
++例 On the way out, the guest thanked the hosts again for offering her such warm hospitality during her stay. | 那位客人離開時，再次感謝主人們在她停留期間那麼熱情地款待她。
+= hospitable
+[ˈhɑspɪtəbl̩]
+adj. 好客的
+> be hospitable to  對……好客
+> with open arms  熱情地
++例 Norman and his wife are very hospitable to guests and even welcome complete strangers with open arms. | Norman 和他太太非常好客，甚至熱情地歡迎完全陌生的人。
+= enthusiastically
+[ɪnˌθuzɪˈæstɪklɪ]
+adv. 熱情地
++例 Fans cheered enthusiastically when the singer emerged onto the stage. | 當那位歌手出現在舞臺上時，粉絲們熱情地歡呼。
+= enthusiastic
+[ɪnˌθuzɪˈæstɪk]
+adj. 熱情的
+> be enthusiastic about  熱衷……
++例 Both kids were enthusiastic about the trip to the beach and had got all their toys and towels ready the night before. | 兩個小孩都熱衷去沙灘玩，前一晚就把所有玩具和毛巾準備好。
+= enthusiasm
+[ɪnˈθuzɪˌæzəm]
+n. 熱情；熱忱
+> show enthusiasm for (doing) sth.  表現出對（做）某事的熱情
+> with enthusiasm  熱情地（同 enthusiastically）
++例 After a series of failures, the basketball player didn't give up; he maintained his enthusiasm and kept trying to improve his skills. | 在一連串的失敗之後，那名籃球員並沒有放棄；他保持熱忱，繼續努力改善他的球技。
++例 They showed enthusiasm for the sport. | 他們表現出對這項運動的熱情。
++例 The locals greeted the visitors with great enthusiasm. | 當地人非常熱情地迎接遊客。
+= facilities
+[fəˈsɪlətɪz]
+n. 設施
+> boast + N  以擁有……而自豪
+> a (wide) range of  各種的
++例 Princeton University boasts a splendid range of sports facilities that include football stadiums, a rowing center, and a nine-hole golf course. | 普林斯頓大學自豪擁有各種很棒的運動設施，包括足球場、一座划船中心和一座九個洞的高爾夫球場。
+= facility
+[fəˈsɪlətɪ]
+n. 場所
++例 Did you know that your iPhone was probably manufactured at a facility in China? | 你知道你的 iPhone 可能是中國某地製造出來的嗎？
+= accommodations
+[əˌkɑməˈdeʃənz]
+n. 住宿
++例 The hotel offers small but clean rooms to travelers seeking cheaper accommodations. | 這家旅館提供小卻乾淨的房間給想找便宜住宿的旅客。
+= accommodate
+[əˈkɑməˌdet]
+v. 容納
+> up to  多達
++例 Aunt June's cabin near the lake is quite large and can easily accommodate up to eight people. | June 姑媽的湖邊小屋很大，能輕易容納多達八個人。
+= religious
+[rɪˈlɪdʒəs]
+adj. 宗教的；虔誠的
+> for religious reasons  為了宗教因素
++例 It's not that the monks don't enjoy meat or fish dishes. They're vegetarian for religious reasons. | 僧侶們不是不喜歡吃用肉或魚做的菜。他們吃素是為了宗教因素。
++例 The woman is deeply religious and regularly goes to church. | 那位婦人很虔誠，定期上教堂做禮拜。
+= religion
+[rɪˈlɪdʒən]
+n. 宗教
+> be reborn  重生
++例 In the Buddhist religion, it is believed that after one dies, one is reborn in a new form. | 在佛教裡，普遍認為人死後，會在新的形體裡重生。
+= humanity
+[hjuˈmænətɪ]
+n. 人道；仁慈；人類
+> as a result of  因為（同 because of）
++例 If that country's leaders had any humanity, they wouldn't let so many innocent women and children suffer as a result of the war. | 如果那國家的領導者們有人性，就不會讓那麼多無辜的婦女和小孩因為戰爭而受苦。
++例 It is sad to learn that 30% of humanity lives in terrible poverty. | 知道有百分之三十的人生活很困苦，真讓人難過。
+= ritual
+[ˈrɪtʃʊəl]
+n. 宗教儀式
+adj. 宗教儀式的
+> perform a ritual  舉行儀式
++例 Before the tribe offers the slaughtered beast to the gods, they perform an ancient ritual to clean and bless the flesh. | 那個部落在把宰殺的野獸獻給眾神之前，他們會先舉行一個古老的儀式來淨化和賜福獸肉。
++例 Some people performed a ritual dance in front of the temple. | 有些人在這座廟前跳宗教儀式上的舞蹈。
+= designate
+[ˈdɛzɪɡˌnet]
+v. 指定；認定；委派
+> so … that …  如此……以致於……
++例 The country's water supply is now so vulnerable that its government has officially designated the crisis a national emergency. | 那個國家的供水現在是如此地岌岌可危，以致於政府已經正式認定這場危機是國家緊急狀況。
++例 The math problem is so difficult that no one in the class knows the answer. | 這道數學題是如此難，以致於班上沒有人知道答案。
++例 The man has been designated to be ambassador to France. | 那位男子已經被指定為駐法國大使。
+= heritage
+[ˈhɛrətɪdʒ]
+n. （一國家或社會所形成的）遺產
+> national / cultural heritage  國家／文化遺產
++例 Folk songs appear to be an important part of this country's national heritage. | 民歌似乎是這個國家的國家遺產重要的一部分。
+
+@group 三、片語
+= set out
+> set out  出發
++例 After enjoying the family's hospitality for three nights, the pilgrim set out again for his final destination. | 那名朝聖者在接受那家人殷勤招待三個晚上後，再次出發前往他最終的目的地。
+= send … off
+> send sb. off  送行
+> send sth. off  郵寄
++例 When Harold set out on a trip across Europe alone, his whole family came to the airport to send him off. | 當 Harold 出發要獨自遊遍歐洲時，全家人都來機場送他。
++例 We'll send the parcel off early tomorrow morning. | 明天一大早我們會把這包裹寄出。
+= in the meantime
+> in the meantime  期間；同時
++例 I am going out to do some grocery shopping later. In the meantime, you can help finish the chores. | 我稍後會出去買一些雜貨。這期間，你可以幫忙完成家事。
+= all manner of
+> all manner of + Ns  各式各樣的（同 all sorts of、all kinds of）
+> up and down  到處（同 here and there）
+> feast on  盡情享用（美食佳餚）
+> in a manner of speaking  在某種意義上
++例 As the visitors strolled up and down the night market, they feasted on all manner of delicious local snacks. | 當遊客在夜市裡逛來逛去時，他們盡情享用各式各樣美味的當地小吃。
++例 In a manner of speaking, the building is completed. | 在某種意義上，那棟建築物已完工了。
+= be looking to
+> be looking to VR  試圖……；計劃……
++例 Ryder had been looking to open his own company for years, and this year his dream finally came true. | Ryder 多年來一直試圖自己開公司，今年他的夢想終於實現了。
++例 My brother is looking to start his own business. | 我哥哥計劃開始他自己的事業。

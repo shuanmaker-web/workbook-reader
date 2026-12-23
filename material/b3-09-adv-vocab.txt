@@ -1,0 +1,96 @@
+# Book 3 (龍騰) Lesson 9 · Part G 自我評量 (p.387–388) — photographed by the teacher (IMG_4416–4420).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-09-adv-vocab | 進階題：文意字彙 | Self-test: Advanced vocabulary | 文意字彙 1–10
+@overview Part G 自我評量「進階題」的文意字彙。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 文意字彙
+
+Q 1 | choice | 字彙 1
+stem: Apparently, George is ______ about the project. He is highly interested in it and feels excited about working on it.
+A: enthusiastic
+B: economical
+C: conscious
+D: hospitable
+= A
+~! 後句說他很有興趣又興奮，所以是「熱衷的」，be enthusiastic about。economical 節約的、conscious 意識到的（接 of）、hospitable 好客的。
+
+Q 2 | choice | 字彙 2
+stem: It would be no ______ to say that the invention of the computer has changed the world.
+A: abbreviation
+B: demonstration
+C: exaggeration
+D: explosion
+= C
+~! It is no exaggeration to say that … 說……一點也不「誇張」。abbreviation 縮寫、demonstration 示範、explosion 爆炸。
+
+Q 3 | choice | 字彙 3
+stem: The Christian asked God's ______ on his sick children, hoping God would take care of them.
+A: authority
+B: gesture
+C: highlight
+D: blessing
+= D
+~! 祈求神「賜福」給生病的孩子，God's blessing。authority 權力、gesture 手勢、highlight 最精彩的部分。
+
+Q 4 | choice | 字彙 4
+stem: The old woman showed her ______ when she gave the last of her money to help feed the starving children.
+A: demand
+B: humanity
+C: pilgrimage
+D: mankind
+= B
+~! 用最後的錢幫助挨餓的孩子，展現「仁慈」，humanity。demand 需求、pilgrimage 朝聖之旅、mankind 人類（不表仁慈）。
+
+Q 5 | choice | 字彙 5
+stem: The ______ was deeply religious; he made a long and difficult journey to the remote sacred temple by himself.
+A: religion
+B: pilgrim
+C: victim
+D: strike
+= B
+~! 虔誠地長途跋涉到聖殿的人是「朝聖者」。religion 宗教、victim 受害者、strike 罷工。
+
+Q 6 | choice | 字彙 6
+stem: The fisherman ______ from the sea, took a deep breath, and then dove for oysters again.
+A: emerged
+B: interacted
+C: operated
+D: unified
+= A
+~! 從海裡「冒出來」換氣後再潛下去，emerge from。interacted 互動、operated 營運、unified 統一。
+
+Q 7 | choice | 字彙 7
+stem: Since the tour guide will see to your ______, you don't have to worry about having no place to stay.
+A: authorities
+B: achievements
+C: advantages
+D: accommodations
+= D
+~! 後句說不用擔心沒地方住，所以是「住宿」。authorities 當局、achievements 成就、advantages 優點。
+
+Q 8 | choice | 字彙 8
+stem: The United Nations has ______ the date of September 21 as the International Day of Peace to encourage ceasefires and nonviolence around the world.
+A: announced
+B: reversed
+C: designated
+D: exaggerated
+= C
+~! designate A as B 把 A「指定」為 B。announce 宣布，不用 announce A as B 表示「定為」；reversed 顛倒、exaggerated 誇大。
+
+Q 9 | choice | 字彙 9
+stem: ______, students' academic achievement depends on the amount of effort they put into their studies. As the old saying goes, "No pain, no gain."
+A: Undoubtedly
+B: Enthusiastically
+C: Automatically
+D: Initially
+= A
+~! 引用諺語「一分耕耘，一分收穫」佐證，所以是「無疑地」成績取決於努力。Enthusiastically 熱情地、Automatically 自動地、Initially 起初。
+
+Q 10 | choice | 字彙 10
+stem: The Confucian temple is a vital part of the country's cultural ______. Though it was built in the past, it still has historical importance now.
+A: throng
+B: heritage
+C: innovation
+D: instrument
+= B
+~! 過去建造、至今仍有歷史意義，是文化「遺產」，cultural heritage。throng 人群、innovation 創新、instrument 樂器；儀器。

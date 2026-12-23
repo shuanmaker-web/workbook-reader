@@ -1,0 +1,306 @@
+# Book 3 (龍騰) Lesson 9 · Part G 自我評量 (p.388–393) — photographed by the teacher (IMG_4416–4420).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-09-adv | 進階題：克漏字・閱讀 | Self-test: Advanced | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
+@overview Part G 自我評量「進階題」的綜合測驗（10 題）、文意選填（10 題）、篇章結構（4 題）、閱讀測驗（4 題）、混合題（3 題）。題號與課本相同。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、綜合測驗
+
+@passage
+The Matsu Islands are a collection of small islands belonging to Taiwan. The largest of these islands is Nangan, [[1]] the Lienchiang County government office is located. On this island, [[2]] who wish to honor Mazu, the sea goddess, will find one of Taiwan's tallest statues of her.
+
+The Statue of the Goddess Mazu sits on top of Menqian Mountain and faces out toward the ocean [[3]] over the seas. The statue was built in 2009 and measures [[4]] twenty-eight meters in height. The easiest way to reach it [[5]] on foot. After [[6]] the signs in Matsu Village, you will eventually reach Matsu Port. From here, a hundred steps lead up to the statue, which [[7]] appears as you near the top. After you reach the top of the steps, you will first come to a giant structure that looks like a boat. Do not stop [[8]] you have walked through this structure and arrived at the viewing platform on the other side. At this point, the statue will be right [[9]] you, and its massive* size will really become apparent.
+
+Clear, cloudless* days offer the best opportunities for visitors [[10]] their respect to the Statue of the Goddess Mazu. On such days, the view of the statue with the ocean in the background can leave one feeling wonderfully at peace.
+
+註＊：massive 巨大的；cloudless 晴朗的；無雲的
+@end
+
+Q 1 | choice | 綜合測驗 1
+stem: （第 1 格）
+A: that
+B: which
+C: where
+D: there
+= C
+~! 先行詞 Nangan 是地點，空格後是完整子句，用關係副詞 where。(D) there 不能連接兩個子句。
+
+Q 2 | choice | 綜合測驗 2
+stem: （第 2 格）
+A: them
+B: those
+C: they
+D: their
+= B
+~! those who + 複數動詞「凡是……的人」。
+
+Q 3 | choice | 綜合測驗 3
+stem: （第 3 格）
+A: to watch
+B: watching
+C: watches
+D: watched
+= B
+~! 分詞構句，由 and watches over the seas 簡化而來，主動用現在分詞 watching；watch over 守護。
+
+Q 4 | choice | 綜合測驗 4
+stem: （第 4 格）
+A: from
+B: toward
+C: between
+D: over
+= D
+~! measure over + 數字，高度「超過」二十八公尺。
+
+Q 5 | choice | 綜合測驗 5
+stem: （第 5 格）
+A: are
+B: being
+C: is
+D: to be
+= C
+~! 主詞 The easiest way 為單數，句子缺主要動詞，用 is。
+
+Q 6 | choice | 綜合測驗 6
+stem: （第 6 格）
+A: follow
+B: following
+C: follows
+D: followed
+= B
+~! After 當介系詞，後接 V-ing：After following the signs 沿著指標走之後。
+
+Q 7 | choice | 綜合測驗 7
+stem: （第 7 格）
+A: finally
+B: fortunately
+C: necessarily
+D: typically
+= A
+~! 爬上一百階，接近頂端時雕像「終於」出現。fortunately 幸運地、necessarily 必然地、typically 通常。
+
+Q 8 | choice | 綜合測驗 8
+stem: （第 8 格）
+A: since
+B: after
+C: before
+D: until
+= D
+~! not … until … 直到……才……：穿過船形建築、抵達觀景臺之前不要停下來。
+
+Q 9 | choice | 綜合測驗 9
+stem: （第 9 格）
+A: in the middle of
+B: in back of
+C: in front of
+D: on top of
+= C
+~! 抵達觀景臺後，雕像就在你「正前方」，right in front of you。
+
+Q 10 | choice | 綜合測驗 10
+stem: （第 10 格）
+A: paying
+B: to pay
+C: paid
+D: in paying
+= B
+~! opportunities + for sb. + to VR 某人做某事的機會；pay one's respect to 向……致敬。
+
+
+@group 二、文意選填
+
+@bank
+A: devotion
+B: undoubtedly
+C: designated
+D: for example
+E: over
+F: blessing
+G: throngs
+H: in
+I: heritage
+J: religious
+
+@passage
+Mazuism refers to the worship of the sea goddess Mazu. Worshippers* practice Mazuism at around 1,500 temples in [[11]] twenty countries worldwide. Taiwan is [[12]] the country most devoted to Mazu worship. Close to 1,000 Mazu temples are located [[13]] Taiwan alone. Also, more than one million people show their [[14]] to Mazu by participating in an annual event called the Mazu pilgrimage. In Taiwan, temples that honor Mazu are commonly registered as [[15]] sites devoted to Taoism*. By contrast, in mainland China, Mazuism is officially [[16]] as separate from Buddhism* and Taoism. However, many Taoist and Buddhist temples in the country still display Mazu shrines for visitors to receive her [[17]]. Hong Kong contains more than 90 temples devoted to Mazu beliefs.
+
+Outside Taiwan, Hong Kong, and China, most Mazu temples are located in Chinese communities where people have carried their Chinese [[18]] with them overseas. [[19]], in Melbourne, Australia, Chinese migrants make up a large portion of the city's growing population. There, you'll find the Heavenly Queen Temple, a site dedicated to Mazu visited by [[20]] of people every year.
+
+These examples show that Mazuism has spread beyond its origins, connecting Chinese communities worldwide. Mazu temples serve not only as places of worship but also as cultural bridges that unite people across generations and national boundaries.
+
+註＊：worshipper 信徒；Taoism 道教；Buddhism 佛教
+@end
+
+Q 11 | bank | 文意選填 1
+stem: （第 1 格）
+= E
+~! in ___ twenty countries：數字前表「超過」，over = more than。
+
+Q 12 | bank | 文意選填 2
+stem: （第 2 格）
+= B
+~! is ___ the country most devoted to …：副詞修飾整句，臺灣「無疑地」是最虔誠信奉媽祖的國家，後句以近千座廟宇佐證。
+
+Q 13 | bank | 文意選填 3
+stem: （第 3 格）
+= H
+~! are located ___ Taiwan：be located in 位於……。
+
+Q 14 | bank | 文意選填 4
+stem: （第 4 格）
+= A
+~! show their ___ to Mazu：所有格後接名詞，devotion to 對……的虔誠。
+
+Q 15 | bank | 文意選填 5
+stem: （第 5 格）
+= J
+~! ___ sites：形容詞修飾 sites，登記為「宗教」場所，religious。
+
+Q 16 | bank | 文意選填 6
+stem: （第 6 格）
+= C
+~! is officially ___ as：被動語態，be designated as 被認定為……。
+
+Q 17 | bank | 文意選填 7
+stem: （第 7 格）
+= F
+~! receive her ___：所有格後接名詞，接受媽祖的「賜福」，blessing。
+
+Q 18 | bank | 文意選填 8
+stem: （第 8 格）
+= I
+~! carried their Chinese ___ with them overseas：名詞，把中華文化「遺產」帶到海外，heritage。
+
+Q 19 | bank | 文意選填 9
+stem: （第 9 格）
+= D
+~! 前句說廟宇多在華人社區，後句舉墨爾本為例，For example「例如」。
+
+Q 20 | bank | 文意選填 10
+stem: （第 10 格）
+= G
+~! visited by ___ of people：throngs of people 大批的人群。
+
+
+@group 三、篇章結構
+
+@bank
+A: And rarely is Diwali celebrated without saying a prayer to the goddess Lakshmi.
+B: The first legend surrounds King Rama and his wife, Sita, who was kidnapped* by a terrible demon.
+C: Ever since then, people have been lighting lamps during Diwali to mark the triumph of light over darkness, and good over evil.
+D: Diwali is also widely celebrated outside India, especially in countries with large Hindu populations like Nepal, Sri Lanka, and Malaysia.
+E: A major religious festival in Hinduism*, this five-day Indian holiday takes place in late October or early November, and it's observed by over a billion people.
+
+@passage
+One of the most popular festivals in the world is Diwali. [[21]] Hardly is there a more beautiful festival, for Diwali is also known as the "Festival of Lights," a time when people light up rows of clay lamps filled with oil outside their homes. Similar to Christmas, Diwali includes the traditions of gift-giving and feasting, but its origin stems from* two legends that go much farther back.
+
+[[22]] After Rama saved Sita from a prison on an island, the couple made their long journey back to their kingdom, and everyone there lit oil lamps to welcome their return. The second legend concerns Narakasura, who was the son of Mother Earth. Narakasura was evil, invading kingdoms and kidnapping women. When people cried out for help, the god Krishna killed Narakasura and restored peace in the world. [[23]] Today, people also prepare for Diwali with a thorough house cleaning and by preparing lots of delicious treats. A favorite among them is ghughra, a pastry filled with nuts, raisins, and spices. Families gather together to enjoy these and other dishes in a huge feast. Another Diwali tradition is creating colorful, patterned floor decorations with powder, sand, spices, or beans to welcome guests. [[24]] During the prayer, sweets, flowers, and spices are offered to the goddess in return for her blessing.
+
+Diwali is a celebration of light, knowledge, family, and love—basically, all the things in life we can be grateful for. Add delicious food and beautiful decorations to that, and you'll see that there is no other holiday like it.
+
+註＊：Hinduism 印度教；stem from 源自；kidnap 綁架
+@end
+
+Q 21 | bank | 篇章結構 1
+stem: （第 1 格）請由方框中選出最適合的句子。
+= E
+~! 前句介紹 Diwali 是全球最受歡迎的節日之一；(E) 接著說明它是什麼節日：印度教重要節慶、為期五天、時間與參與人數。
+
+Q 22 | bank | 篇章結構 2
+stem: （第 2 格）請由方框中選出最適合的句子。
+= B
+~! 前段末提到 two legends；(B) The first legend 介紹第一個傳說，後句 After Rama saved Sita … 接續，且與後面的 The second legend 呼應。
+
+Q 23 | bank | 篇章結構 3
+stem: （第 3 格）請由方框中選出最適合的句子。
+= C
+~! 前句：Krishna 殺死 Narakasura、恢復和平；(C) Ever since then 從此人們在 Diwali 點燈，象徵光明戰勝黑暗、善良戰勝邪惡；後句 Today, people also … 再談今日的習俗。
+
+Q 24 | bank | 篇章結構 4
+stem: （第 4 格）請由方框中選出最適合的句子。
+= A
+~! 後句 During the prayer … offered to the goddess 指的就是 (A) 的 saying a prayer to the goddess Lakshmi。(D) 談印度以外的慶祝，與各處上下文無關，為多餘選項。
+
+
+@group 四、閱讀測驗
+
+@passage
+Once a year, Muslims* from all over the world travel to the city of Mecca, Saudi Arabia, on a pilgrimage known as the Hajj. The Hajj is a journey that all Muslims are required to complete at least once during their lives, providing they are sufficiently physically healthy and possess enough money to support their families while they are away. The Hajj takes place between the eighth and thirteenth days of the final month of the Islamic* calendar.
+
+In Arabic, the most common language amongst believers of the Islam faith, the word "Hajj" means to set out on a journey. In this sense, Hajj refers to both a physical journey and an inward, personal one toward a goal or with a specific intention in mind. One of the main purposes of the pilgrimage is for Muslims to visit the House of Allah, the one true God in the Islamic faith. The object in Mecca that is thought to be the House of Allah is the Kaaba, a large cube-shaped building located in the center of the Great Mosque of Mecca, which is considered Islam's principal mosque* worldwide. During the Hajj period, all participating Muslims are expected to perform several rituals, one of which is to walk around the Kaaba seven times in a counterclockwise direction.
+
+The Hajj is one of the largest yearly gatherings of Muslims worldwide, second only to the Arba'een Pilgrimage in Karbala, Iraq.
+
+註＊：Muslim 穆斯林；Islamic 伊斯蘭教的；mosque 清真寺
+@end
+
+Q 25 | choice | 閱讀測驗 1
+stem: What is the purpose of the passage?
+A: To remind people to make a pilgrimage.
+B: To introduce a great Islamic pilgrimage.
+C: To explain the need to hold a pilgrimage.
+D: To teach people what to do during a pilgrimage.
+= B
+~! 全文介紹 Hajj 的時間、意義、目的、儀式與規模，目的是「介紹」這個伊斯蘭教的重大朝聖。(D) 儀式只是第 2 段的部分內容。
+
+Q 26 | choice | 閱讀測驗 2
+stem: According to the passage, which of the following is true about the Hajj?
+A: It is the largest gathering of Muslims in the world.
+B: It is the annual pilgrimage made by Muslims to Mecca.
+C: All Muslims are asked to complete it at least twice in their lifetime.
+D: It is performed over a week in the last month of the Islamic calendar.
+= B
+~! 第 1 段 Once a year, Muslims … travel to the city of Mecca。(A) 第 3 段說規模僅次於 Arba'een；(C) 是至少一次；(D) 第八到第十三天只有六天，不超過一週。
+
+Q 27 | choice | 閱讀測驗 3
+stem: What is a primary goal of the Hajj?
+A: To test pilgrims' faith and strength.
+B: To help pilgrims learn more about Islam.
+C: To lead pilgrims to visit the House of Allah.
+D: To encourage pilgrims to meet people from around the world.
+= C
+~! 第 2 段 One of the main purposes of the pilgrimage is for Muslims to visit the House of Allah。
+
+Q 28 | choice | 閱讀測驗 4
+stem: According to the passage, which of the following is true about the Kaaba?
+A: It looks much like a giant tube.
+B: It lies far away from the Great Mosque in Mecca.
+C: It is believed to be the second most important Islamic mosque.
+D: It is in the center of a mosque and pilgrims move counterclockwise around it.
+= D
+~! 第 2 段：Kaaba 位於麥加大清真寺中央，朝聖者要逆時針繞行七圈。(A) 是 cube-shaped（方塊形），不是 tube（管狀）；(B) 就在大清真寺裡；(C) Kaaba 不是清真寺，大清真寺則是最主要的清真寺。
+
+
+@group 五、混合題
+
+@passage
+Dear God,
+
+I want to thank You for giving me so many blessings in life like food, health, happiness, and a wonderful family. Because I am the only child in my family, I always feel lonely. Therefore, I am asking for a puppy as my birthday present. They are so cute! Also, a puppy could play with me, keep me company wherever I go, protect me, and even do some tricks if I train it well. With a dog's company, I know I could have more fun in my life. Some people like cats, but I prefer dogs. Dogs are tender and patient while cats tend to scratch furniture, get fleas, and wake people up when people are sleeping.
+
+However, my parents think I already have a heavy burden as a senior high student. They also think I will forget about my parrot. They worry that I won't take responsibility as a pet owner and end up abandoning my parrot or dog. I promise I will do my best to take good care of both of them if I can get a dog.
+
+In Jesus's sweet name I pray. Amen.
+@end
+
+Q 29 | choice | 混合題 1
+stem: Why did Patty say the prayer?
+A: To introduce her pet dog
+B: To show off her blessings in life
+C: To complain about her school life
+D: To ask for something for her birthday present
+= D
+~! 第 1 段 I am asking for a puppy as my birthday present：祈求得到一隻小狗當生日禮物。(A) 她還沒有狗；(B) 她是感謝，不是炫耀。
+
+Q 30 | choice | 混合題 2
+stem: According to the passage, which of the following is one of the reasons why Patty prefers dogs to cats?
+A: They get fleas easily.
+B: They can do tricks without training.
+C: They don't need to be played with.
+D: They are gentle and have patience.
+= D
+~! 第 1 段末 Dogs are tender and patient：tender = gentle、patient = have patience。(A) 說的是貓；(B) 文中說要訓練得好才會；(C) 文中說小狗可以陪她玩。
+
+Q 31 | fill | 混合題 3
+stem: Why don't Patty's parents want her to get another pet?
+= They think she already has a heavy burden as a senior high student, and they worry that she won't take responsibility as a pet owner. | Because they think she already has a heavy burden as a senior high student and will forget about her parrot. | They think she already has a heavy burden as a senior high student. | They worry that she won't take responsibility as a pet owner and will end up abandoning her parrot or dog.
+~! 答案在第 2 段：父母認為她身為高中生負擔已經很重、會忘了照顧鸚鵡，也擔心她不負責任、最後棄養鸚鵡或狗。注意人稱要從 I / my 改成 she / her。簡答題寫法不只一種，請老師判斷。

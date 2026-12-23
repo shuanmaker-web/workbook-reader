@@ -386,6 +386,7 @@ main .hero.lesson+.split,main .hero.lesson+.unit-switch+select+.split{margin-top
    **word** in the passage = vocabulary word; tap a word in the right column to jump to it in the passage, and vice versa.
    narrow screens (phone): the vocabulary list follows the passage. */
 .kw-passage p{position:relative}
+.kw-title{margin:0 0 16px;font-size:calc(var(--reading) + 3px);line-height:1.4}
 .kw-passage .pnum{display:inline-block;min-width:22px;margin-right:6px;font:600 11px var(--mono);color:var(--accent);vertical-align:2px}
 mark.kw{background:color-mix(in srgb,var(--accent) 28%,transparent);color:inherit;font-weight:700;padding:0 2px;border-radius:3px;cursor:pointer}
 mark.kw.on{background:var(--accent);color:#111}

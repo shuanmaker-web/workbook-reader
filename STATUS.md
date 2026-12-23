@@ -163,3 +163,10 @@
 107. 新增 5 節，結構同 Lesson 7：`b3-08-basic`（25）、`b3-08-basic-cloze`（10）、`b3-08-adv-vocab`（10）、`b3-08-adv`（31 題，混合題第 3 題拆成 3(1)、3(2)，App 計 32）、`b3-08-trans`（3）。課本題數 79。
 108. **答案與解析全部是 Claude 推導**（標「推導」）。老師之後會傳 Lesson 7、8 的解答，屆時逐題核對：答案相符的在檔頭註明，不符的改正。p.346 上半頁的答案屬於 Part F 習作，不是 Part G，沒有使用。
 109. `b3-08-pattern` 新增「課本練習」：Part E（p.343）Practice A 第 2–6 題參考答案。`phrases.txt` 新增 10 個片語、`words.txt` 新增 23 個字義。CACHE 更新為 `workbook-reader-v34`。
+
+## Book 3 Lesson 9（2026-12-23，老師拍的課本 p.356–381、384–393，IMG_4403–4420）
+110. 新增 unit `b3l9`「Mazu Mania: A Great Pilgrimage That Unifies the People」八節：課文・單字（4 段 + 29 個單字與片語）、搭配詞、句型、自我評量五節（79 題，結構同 Lesson 7、8）。課文、搭配詞、句型照抄課本 Part A–D。
+111. **自我評量的答案與解析全部是 Claude 推導**，待老師的解答核對。答案可能不只一種：引導式翻譯 2（set out／set off）、5（is looking to／will look to）。p.384 上方「VI. 閱讀測驗 1.B 2.D 3.D」是 Part F 習作的答案，沒有使用。
+112. **沒有拍到 p.382–383**（Part E 其餘答案、Part F 習作答案），所以句型「課本練習」只有 Practice A 第 2–3 題。
+113. 課文標題：material 的 passage 以 `# ` 開頭的一行會顯示為標題（不編段落號），標題裡也可用 `**word**`。Lesson 9 的 pilgrimage、unifies 與 Lesson 8 的 abuse 因此標在標題，與課本一致（取代第 104 項 abuse 的說明）。
+114. `phrases.txt` 新增 22 個片語、`words.txt` 新增 52 個字義（ECDICT 把 Mazu 解釋成馬祖島，已改為媽祖）。CACHE 更新為 `workbook-reader-v35`。

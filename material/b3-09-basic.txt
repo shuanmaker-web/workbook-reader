@@ -1,0 +1,162 @@
+# Book 3 (龍騰) Lesson 9 · Part G 自我評量 (p.384–387) — photographed by the teacher (IMG_4416–4420).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-09-basic | 基礎題：字彙・文法・翻譯 | Self-test: Basics | 文意字彙與詞類變化・文法選擇・引導式翻譯
+@overview Part G 自我評量「基礎題」的文意字彙與詞類變化（15 題）、文法選擇（5 題）、引導式翻譯（5 題）。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、文意字彙與詞類變化
+
+Q 1 | fill | 字彙 1
+stem: After the rain, we saw the full moon e______e from behind the clouds, hanging in the low sky.
+= emerge
+~! 雨後看見滿月從雲後「出現」。感官動詞 see + 受詞 + 原形動詞；emerge from 從……出現。
+
+Q 2 | fill | 字彙 2
+stem: R______s freedom is a basic human right. It allows people to think, express, and act upon what they strongly believe.
+= Religious
+~! 形容詞修飾 freedom，religious freedom 宗教自由；放句首，第一個字母大寫。
+
+Q 3 | fill | 字彙 3
+stem: There are u______y more people at the festival this year than there were last year. No one questions it.
+= undoubtedly
+~! 後句說沒有人質疑，所以是「無疑地」比去年多人，用副詞 undoubtedly。
+
+Q 4 | fill | 字彙 4
+stem: All the prisoners were treated with h______y, and the sick or the wounded were carefully attended.
+= humanity
+~! 傷病者受到細心照料，囚犯受到「人道」對待，with humanity。介系詞 with 後接名詞。
+
+Q 5 | fill | 字彙 5
+stem: Among the leisure f______s at this five-star hotel are a gym and an indoor swimming pool.
+= facilities
+~! 健身房和室內游泳池都是休閒「設施」。本句為倒裝句，動詞為 are，主詞為複數；facility → facilities。
+
+Q 6 | fill | 字彙 6
+stem: To wear those beautiful silver earrings, Fiona had her ears p______ed the day before yesterday.
+= pierced
+~! 為了戴耳環去「穿」耳洞；使役動詞 have + 受詞 + Vpp，耳朵是「被穿」，pierce → pierced。
+
+Q 7 | fill | 字彙 7
+stem: When a priest performs the r______l of taking the bread and wine, it is believed that he turns it into the body and blood of Christ.
+= ritual
+~! perform a ritual 舉行宗教「儀式」。
+
+Q 8 | fill | 字彙 8
+stem: When Dennis said he was so hungry that he could eat a horse, he was e______ting his hunger.
+= exaggerating
+~! 說餓到能吃下一匹馬是「誇大」自己的飢餓。was + V-ing 過去進行式，exaggerate → exaggerating。
+
+Q 9 | fill | 字彙 9
+stem: The p______t is icy this morning, so be careful when you drive to work.
+= pavement
+~! 開車要小心，因為「路面」結冰。
+
+Q 10 | fill | 字彙 10
+stem: It is impossible to make an e______t prediction about when and where an earthquake is going to happen.
+= exact
+~! 無法「精確」預測地震何時何地發生，形容詞修飾 prediction。
+
+Q 11 | fill | 字彙 11
+stem: I really appreciated the warmth of their welcome; they were so friendly and ______ (hospitality).
+= hospitable
+~! 與 friendly 對等的形容詞，hospitality（n.）→ hospitable（adj. 好客的）。
+
+Q 12 | fill | 字彙 12
+stem: The boss has accepted our proposal. We have the ______ (authorities) to carry out the project now.
+= authority
+~! have the authority to VR 有「權力」做……；authorities 是「當局」，表「權力」時用不可數名詞 authority。
+
+Q 13 | fill | 字彙 13
+stem: The fire at the nuclear power plant caused a series of powerful ______ (explosive) and killed dozens of people.
+= explosions
+~! a series of 後接複數名詞，explosive（adj.）→ explosion（n. 爆炸）→ explosions。
+
+Q 14 | fill | 字彙 14
+stem: The lobby of this five-star hotel can ______ (accommodation) more than three hundred guests. There is no need to worry about its size.
+= accommodate
+~! 助動詞 can 後接原形動詞，accommodation（n.）→ accommodate（v. 容納）。
+
+Q 15 | fill | 字彙 15
+stem: When you apply for college, it is essential to show genuine interest and ______ (enthusiastically) for your target department during the interview.
+= enthusiasm
+~! 與 interest 對等的名詞，enthusiastically（adv.）→ enthusiasm（n. 熱忱）；show enthusiasm for 表現出對……的熱情。
+
+
+@group 二、文法選擇
+
+Q 16 | choice | 文法 1
+stem: Hardly ______ a word when the woman heard the bad news.
+A: she could speak
+B: she spoke
+C: could she speak
+D: she had spoken
+= C
+~! 否定副詞 Hardly 放句首，後面要倒裝：Hardly + 助動詞 + S + V，故選 could she speak。其他選項都沒有倒裝。
+
+Q 17 | choice | 文法 2
+stem: It is not too much ______ that vocabulary is the key to learning English well.
+A: to say
+B: saying
+C: said
+D: for saying
+= A
+~! It is not too much to say that …「說……一點也不誇張」，固定句型。
+
+Q 18 | choice | 文法 3
+stem: Not until Linda lost her health ______ the importance of it.
+A: she realized
+B: she realizes
+C: did she realize
+D: does she realize
+= C
+~! Not until + 子句放句首，主要子句要倒裝；lost 為過去式，故用 did she realize。
+
+Q 19 | choice | 文法 4
+stem: The visitors were waiting there, ______ to explore a new town together.
+A: exciting
+B: excited
+C: excitement
+D: excitedly
+= B
+~! , excited … 為 , and were excited … 簡化而成的分詞構句；人感到興奮用 excited，exciting 形容事物「令人興奮的」。
+
+Q 20 | choice | 文法 5
+stem: My mother ______ be still at home, but I am not sure.
+A: should
+B: must
+C: can
+D: might
+= D
+~! 後句說不確定，might + be 表示對現在事件較沒把握的推測。must 是很有把握的推測，與 I am not sure 矛盾。
+
+
+@group 三、引導式翻譯
+
+Q 21 | fill | 翻譯 1
+stem: Amy 的家人來到機場為要出國深造的她送行。
+  Amy's family came to the airport to ______ her ______ to a foreign country for further studies.
+= send off | send, off | send; off | send her off | send … off | send...off
+~! send sb. off 為某人送行，為本課片語。依序輸入兩格的字即可。
+
+Q 22 | fill | 翻譯 2
+stem: 我們在週六一大早出發前往沙灘，以便避開交通擁堵。
+  We ______ ______ for the beach early on Saturday morning in order to beat the traffic.
+= set out | set off
+~! set out 出發，為本課片語；set 三態同形。set off 同義，也符合兩格。
+
+Q 23 | fill | 翻譯 3
+stem: Roger 喜歡各式各樣的食物，可是他特別喜歡法式料理。
+  Roger likes ______ m______ ______ food, but he is particularly fond of French cuisine.
+= all manner of
+~! all manner of 各式各樣的，為本課片語，同 all kinds of。
+
+Q 24 | fill | 翻譯 4
+stem: 我的汽車要花幾天的時間修理，所以在這期間我要借一輛汽車。
+  It is going to take several days for my car to be repaired, so i______ ______ ______ I'm borrowing one.
+= in the meantime
+~! in the meantime 在這期間，為本課片語。
+
+Q 25 | fill | 翻譯 5
+stem: 政府將試圖經由擴充運輸和貿易基礎建設來提升經濟。
+  The government ______ l______ ______ boost the economy through transport and trade infrastructure expansion.
+= is looking to | will look to
+~! be looking to + VR 試圖……，為本課片語；government 視為單數，用 is。will look to 也符合提示字母與語意，請老師決定是否給分。
