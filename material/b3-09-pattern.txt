@@ -1,6 +1,6 @@
-# Book 3 (龍騰) Lesson 9 · Part D 句型分析 (IMG_4414–4415, source pages 378–381). Copied from the book.
+# Book 3 (龍騰) Lesson 9 · Part D 句型分析 (IMG_4414–4415, source pages 378–380). Copied from the book.
 @section b3-09-pattern | 句型 | Sentence patterns | Part D 句型分析
-@overview 照抄課本 Part D 句型分析的兩個句型：否定副詞置於句首的倒裝句，以及 It is no exaggeration / not too much to say that；另附 Part A 解析的分詞構句與課本練習的參考答案。
+@overview 照抄課本 Part D 句型分析的兩個句型：否定副詞置於句首的倒裝句，以及 It is no exaggeration / not too much to say that；另附 Part A 解析的分詞構句與非限定形容詞子句。
 
 @group 一、否定副詞倒裝
 = Never / Seldom / Hardly / Rarely / Barely + be + S / aux. + S + V …
@@ -65,9 +65,3 @@ no / little / small wonder 由 it is no / little / small wonder that … 簡化�
 先行詞已經明確、不需再特別限定時，關係代名詞前須加上逗點，表示該形容詞子句僅作補充說明。
 +課文 The pilgrimage, which honors the sea goddess Mazu, sets out from Dajia's Zhenlan Temple around her birthday.
 +例 My grandfather, who fought in World War II, was a colonel in the army. | 我的祖父曾參與第二次世界大戰，他是陸軍上校。
-
-@group 四、課本練習
-= Sentence Pattern · Practice A（參考答案）
-課本 Part E（p.381）印的參考答案，第 2–3 題（其餘在 p.382，照片沒有拍到）。
-+例 Seldom does the coach of the team yell at his players.
-+例 Hardly did the police believe what the witness said.

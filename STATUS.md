@@ -170,3 +170,4 @@
 112. **沒有拍到 p.382–383**（Part E 其餘答案、Part F 習作答案），所以句型「課本練習」只有 Practice A 第 2–3 題。
 113. 課文標題：material 的 passage 以 `# ` 開頭的一行會顯示為標題（不編段落號），標題裡也可用 `**word**`。Lesson 9 的 pilgrimage、unifies 與 Lesson 8 的 abuse 因此標在標題，與課本一致（取代第 104 項 abuse 的說明）。
 114. `phrases.txt` 新增 22 個片語、`words.txt` 新增 52 個字義（ECDICT 把 Mazu 解釋成馬祖島，已改為媽祖）。CACHE 更新為 `workbook-reader-v35`。
+115. **Book 3 每課都不收 Part E（課本單元參考答案）與 Part F（習作參考答案）**（老師 2026-12-23 決定）。Lesson 8、9「句型」的「課本練習」（Part E Practice A）已移除，第 109、112 項的相關說明作廢；p.382–383 不需要補拍。
