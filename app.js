@@ -3,7 +3,7 @@
    items: group | entries | bank | passage | q   (q.type: choice | multi | bank | fill | trans)
    Translation (trans) questions: students answer on paper; the app only offers a "看參考答案" button,
    controlled by a teacher switch (state.transOn, remembered in localStorage). */
-const CACHE='workbook-reader-v30'; // keep in sync with sw.js
+const CACHE='workbook-reader-v31'; // keep in sync with sw.js
 const STORE='workbook-reader-v1';
 const exam=window.EXAM,dict=window.DICTIONARY||{};
 /* multi-word phrases from material/phrases.txt (dictionary keys with a space/hyphen and phrase:1). Longest first.
@@ -58,7 +58,8 @@ const isSolo=s=>!hasPassage(s)&&questions(s).length>0&&!questions(s).some(isTran
 const isVocabSplit=s=>hasPassage(s)&&!questions(s).length&&s.items.some(i=>i.t==='entries');
 function kwText(t){return String(t).split(/(\*\*[^*]+\*\*)/).map(ch=>{const m=ch.match(/^\*\*([^*]+)\*\*$/);return m?`<mark class="kw" data-kw="${esc(m[1].toLowerCase())}">${wordify(m[1])}</mark>`:wordify(ch)}).join('')}
 function renderKwPassage(it){return `<div class="reading-card"><div class="article-label">THE PASSAGE / 課文</div><div class="passage kw-passage">${it.paras.map((p,i)=>`<p><span class="pnum">${i+1}</span>${kwText(p)}</p>`).join('')}</div></div>`}
-function kwJump(key,to){document.querySelectorAll('#main mark.kw.on,#main .vlink.on').forEach(x=>x.classList.remove('on'));const marks=[...document.querySelectorAll(`#main mark.kw[data-kw="${CSS.escape(key)}"]`)],link=document.querySelector(`#main .vlink[data-kwgo="${CSS.escape(key)}"]`);marks.forEach(m=>m.classList.add('on'));if(link)link.classList.add('on');
+function kwJump(key,to){document.querySelectorAll('#main mark.kw.on,#main .vlink.on').forEach(x=>x.classList.remove('on'));let marks=[...document.querySelectorAll(`#main mark.kw[data-kw="${CSS.escape(key)}"]`)];if(!marks.length)marks=[...document.querySelectorAll('#main mark.kw')].filter(m=>(' '+m.dataset.kw+' ').includes(' '+key+' ')); /* word only marked inside a phrase, e.g. circumstances → under the circumstances */
+ const link=document.querySelector(`#main .vlink[data-kwgo="${CSS.escape(key)}"]`);marks.forEach(m=>m.classList.add('on'));if(link)link.classList.add('on');
  if(to==='passage'&&marks[0]){const stick=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--stick'))||0;window.scrollTo({top:marks[0].getBoundingClientRect().top+scrollY-stick-innerHeight*0.25,behavior:'smooth'});marks.forEach(flashEl)}
  if(to==='panel'&&link){const pn=$('#vPanel');if(pn&&getComputedStyle(pn).position==='sticky')pn.scrollTo({top:link.offsetTop-pn.offsetTop-40,behavior:'smooth'});flashEl(link)}}
 function renderVocabPanel(items){const list=items.filter(i=>i.t==='entries').flatMap(i=>i.list);return `<div class="qpanel-label">VOCABULARY / 單字（${list.length}）</div>`+list.map(e=>`<div class="vlink" data-kwgo="${esc(e.w.toLowerCase())}">${renderEntry(e)}</div>`).join('')}
