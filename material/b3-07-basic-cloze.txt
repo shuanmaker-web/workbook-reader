@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 7 · Part G 自我評量 (p.313–314) — photographed by the teacher (IMG_4382–4386).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.431–433, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-07-basic-cloze | 基礎題：綜合測驗 | Self-test: Cloze | 綜合測驗 1–10
-@overview Part G 自我評量「基礎題」的綜合測驗。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「基礎題」的綜合測驗。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 綜合測驗
 
@@ -29,6 +29,7 @@ B: how
 C: what
 D: why
 = A
+~ whether … (or not) 名詞子句在此當 know 的受詞。
 ~! know whether … or not 知道「是否」……；句尾的 or not 與 whether 搭配。
 
 Q 3 | choice | 綜合測驗 3
@@ -38,6 +39,7 @@ B: tend
 C: consider
 D: feel
 = B
+~ tend + to VR 傾向於……。
 ~! tend to + VR「往往、傾向」：說謊的人往往動作僵硬。have to 必須，語意不合；consider 後接 V-ing；feel 不接 to VR 表傾向。
 
 Q 4 | choice | 綜合測驗 4
@@ -47,6 +49,7 @@ B: least
 C: less
 D: fewer
 = D
+~ 由於 arm and hand gestures 為可數名詞，故須用比較級 fewer 來修飾。
 ~! gestures 是可數複數名詞，用 fewer「較少的」；little / less / least 修飾不可數名詞。課文：liars exhibit fewer arm and hand gestures。
 
 Q 5 | choice | 綜合測驗 5
@@ -56,6 +59,7 @@ B: talking
 C: telling
 D: saying
 = C
+~ tell the truth 表「說實話」。
 ~! tell the truth 說實話，固定搭配。
 
 Q 6 | choice | 綜合測驗 6
@@ -74,6 +78,7 @@ B: in
 C: behind
 D: through
 = B
+~ in … way 表「以……的方式」。
 ~! in … ways 以……方式，in subtle ways 以細微的方式。
 
 Q 8 | choice | 綜合測驗 8
@@ -83,6 +88,7 @@ B: around
 C: upon
 D: for
 = D
+~ for + 時間表「歷時……之久」。
 ~! for + 一段時間：for slightly longer than usual 比平常稍久一點。課文：for just slightly longer than normal。
 
 Q 9 | choice | 綜合測驗 9
@@ -101,4 +107,5 @@ B: better
 C: the best
 D: the better
 = C
+~ one of the + 最高級 + 複數名詞表「最……之一」。
 ~! one of the + 最高級 + 複數名詞「最……的之一」，one of the best ways。

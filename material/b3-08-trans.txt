@@ -1,28 +1,26 @@
 # Book 3 (龍騰) Lesson 8 · Part G 自我評量 (p.355) — photographed by the teacher (IMG_4398–4402).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.433–436, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-08-trans | 進階題：整句式翻譯 | Self-test: Translation | 整句式翻譯 1–3
-@overview Part G 自我評量「進階題」的整句式翻譯，學生寫在紙上。參考答案為本 app 推導，請老師審閱。
+@overview Part G 自我評量「進階題」的整句式翻譯，學生寫在紙上。參考答案照抄課本解答；「可替換的說法」與補充由本 app 整理。
 
 @group 整句式翻譯
 
 Q 1 | trans | 翻譯 1
 stem: 現在該是我們強調野生動物保育（wildlife conservation）的必要性以及重要性的時候了。（It is high time that....）
-= It is high time that we emphasized the necessity and importance of wildlife conservation.
-~替換 emphasized: highlighted / stressed
-~! It is high time that + S + 過去式「該是……的時候了」；highlight 當動詞「強調」也是本課單字。
+= It is high time that we highlighted the necessity and importance of wildlife conservation.
+~替換 highlighted: emphasized / stressed
+~補充 It is high time that + S + 過去式「該是……的時候了」；highlight 當動詞「強調」也是本課單字。
 
 Q 2 | trans | 翻譯 2
 stem: 這個年輕男子有很多行為的（behavioral）問題，許多問題與重度使用手機有關。（..., many of which...）
-= The young man has a lot of behavioral problems, many of which are related to heavy use of his cell phone.
-~替換 a lot of: many
-~替換 are related to: are connected to / have to do with
-~替換 heavy use of his cell phone: excessive cell phone use
-~! 「量詞 + of which」連接兩個子句，先行詞 problems 是事物，用 which；前面要有逗點。
+= The young man has many behavioral problems, many of which have something to do with the heavy use of a cell phone.
+~替換 many behavioral problems: a lot of behavioral problems
+~替換 have something to do with: are related to / are connected to
+~補充 「量詞 + of which」連接兩個子句，先行詞 problems 是事物，用 which；前面要有逗點。
 
 Q 3 | trans | 翻譯 3
 stem: 動物經歷（undergo）殘忍的訓練，為的是娛樂觀光客。現在該是人們停止對這些動物的身體及精神虐待的時候了。
-= Animals undergo cruel training in order to entertain tourists. It is high time that people stopped the physical and mental abuse of these animals.
-~替換 cruel: brutal
-~替換 in order to: so as to / to
-~替換 mental: psychological
-~! in order to + VR 為了……；It is high time that + S + 過去式，故用 stopped；physical and mental abuse 身體及精神虐待。
+= Animals undergo brutal training (in order) to entertain tourists. It is high time that people stopped the physical and mental abuse of these animals.
+~替換 the physical and mental abuse of these animals: these animals' physical and mental abuse
+~替換 brutal: cruel
+~補充 in order to + VR 為了……；It is high time that + S + 過去式，故用 stopped；physical and mental abuse 身體及精神虐待。

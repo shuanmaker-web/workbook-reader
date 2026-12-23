@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 8 · Part G 自我評量 (p.350–355) — photographed by the teacher (IMG_4398–4402).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.433–436, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-08-adv | 進階題：克漏字・閱讀 | Self-test: Advanced | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
-@overview Part G 自我評量「進階題」的綜合測驗（10 題）、文意選填（10 題）、篇章結構（4 題）、閱讀測驗（4 題）、混合題（3 題，第 3 題分兩小題）。題號與課本相同。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「進階題」的綜合測驗（10 題）、文意選填（10 題）、篇章結構（4 題）、閱讀測驗（4 題）、混合題（3 題，第 3 題分兩小題）。題號與課本相同。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 一、綜合測驗
 
@@ -22,6 +22,7 @@ B: to live
 C: lived
 D: living
 = B
+~ allow … to VR 表示「讓／允許……做……」。
 ~! allow + O + to VR 讓……能夠……，故選 to live。
 
 Q 2 | choice | 綜合測驗 2
@@ -31,6 +32,7 @@ B: all of these
 C: all of which
 D: and all of which
 = C
+~ 此格需要用 all of which「量詞 + of + 關係代名詞」引導形容詞子句，相當於 and all of them。
 ~! 先行詞 elephants 是動物，用「量詞 + of which」連接兩個子句。(A)(B) 少了連接詞；(D) 不可再加 and。
 
 Q 3 | choice | 綜合測驗 3
@@ -40,6 +42,7 @@ B: on foot
 C: in misery
 D: without mercy
 = A
+~ 根據語意要選 (A) 平靜地。(B) 步行 (C) 悲慘地 (D) 毫不憐憫地。
 ~! 提供自然環境讓大象能「平靜地」生活，in peace。on foot 步行、in misery 悲慘地、without mercy 毫不留情地。
 
 Q 4 | choice | 綜合測驗 4
@@ -49,6 +52,7 @@ B: into
 C: through
 D: away from
 = D
+~ 根據語意，此保護區的大象是從殘酷的環境帶出來的，故選 (D) away from。其他選項皆不合語意。
 ~! 把大象從殘酷的處境中「帶離」，take … away from。
 
 Q 5 | choice | 綜合測驗 5
@@ -58,6 +62,7 @@ B: where
 C: which
 D: when
 = B
+~ 此格需要表地點的關係副詞引導形容詞子句 they can feel free，修飾前面的先行詞 an environment，也可用 in which。
 ~! 先行詞 an environment 為地點，空格後 they can feel free 是完整子句，用關係副詞 where（= in which）。
 
 Q 6 | choice | 綜合測驗 6
@@ -67,6 +72,7 @@ B: fallen victim to
 C: taken advantage of
 D: taken pleasure in
 = C
+~ 對等連接詞前面是被動語態 being captured，所以此格也要用被動語態，故選 (C) taken advantage of「被利用」。(A) come up with「想出」，(B) fall victim to「成為……的受害者」，(D) take pleasure in「喜歡做……」，(A)(B)(D) 皆沒有被動語態，應用主動語態。
 ~! being captured and + Vpp 被動語態，大象被捕捉並「被利用」，be taken advantage of。(A) come up with 想出；(B) fall victim to 後需接受詞、且無被動；(D) 以……為樂，語意不合。
 
 Q 7 | choice | 綜合測驗 7
@@ -76,6 +82,7 @@ B: profited
 C: being profited
 D: to profit
 = A
+~ rather than + V-ing 表示「而不是……」。本句主詞為 the sanctuary，故選主動語態 profiting from，意思是保護區不是要從動物獲利。
 ~! rather than + V-ing「而不是……」：保護區不靠這些動物獲利，所以不對外開放。profit from 從……獲利，為主動，故不用 (C)。
 
 Q 8 | choice | 綜合測驗 8
@@ -85,6 +92,7 @@ B: Unfortunately
 C: Furthermore
 D: However
 = D
+~ 前一句說保護區不對大眾開放，下一句卻說保護區歡迎大眾來做志工，兩句語意對比，故選 (D)。
 ~! 前句說不對外開放，後句說歡迎民眾當志工，語氣轉折用 However。
 
 Q 9 | choice | 綜合測驗 9
@@ -94,6 +102,7 @@ B: by
 C: without
 D: from
 = C
+~ 此句來自兩句話：Volunteers provide vital extra help. The sanctuary staff would be unable to complete certain projects without the extra help. 兩句整合為本句，without 表示「沒有……」。
 ~! 沒有志工的協助，員工「就無法」完成某些計畫，without which + would be unable to，表示假設。
 
 Q 10 | choice | 綜合測驗 10
@@ -103,6 +112,7 @@ B: Those who
 C: Whoever
 D: No matter who
 = B
+~ (A) 和 (C) 後面要接單數動詞 wishes，故不能選。(D) no matter who wishes … 只能出現在副詞子句。
 ~! those who + 複數動詞「凡是……的人」，動詞 wish 為複數。(A)(C) 後接單數動詞 wishes；(D) 引導副詞子句，不能當主詞。
 
 
@@ -134,6 +144,7 @@ stem: （第 1 格）
 Q 12 | bank | 文意選填 2
 stem: （第 2 格）
 = D
+~ 由施打藥物，為的是給牠們足夠的力量去戰鬥，可推知答案為 adequate。
 ~! have ___ strength to fight：形容詞修飾 strength，給藥確保狗有「足夠的」力氣打鬥，adequate。
 
 Q 13 | bank | 文意選填 3
@@ -149,6 +160,7 @@ stem: （第 4 格）
 Q 15 | bank | 文意選填 5
 stem: （第 5 格）
 = B
+~ 前一句說鬥狗在美國是非法的，下一句卻說在這個國家許多地方仍然是普遍的問題，兩句語意衝突，可推知答案為 However。
 ~! 前句違法、後句仍普遍存在，語氣轉折用 However「然而」。
 
 Q 16 | bank | 文意選填 6
@@ -164,11 +176,13 @@ stem: （第 7 格）
 Q 18 | bank | 文意選填 8
 stem: （第 8 格）
 = C
+~ 由傷重的狗被認為沒有用處而被殺，可推知答案為 mercilessly「冷酷無情地」。
 ~! killed ___：副詞修飾動詞，被「無情地」殺掉，mercilessly。
 
 Q 19 | bank | 文意選填 9
 stem: （第 9 格）
 = F
+~ 由前面的 dogfight fans「鬥狗迷」以及後面搭配的介系詞 in，可推知是動詞片語 take pleasure in，表示「以……為樂；喜歡做……」。
 ~! ___ in this form of cruelty：take pleasure in 以……為樂；關係子句主詞為複數 fans，用原形。
 
 Q 20 | bank | 文意選填 10
@@ -201,21 +215,25 @@ Dolphins always appear to be happy, but they're not actually smiling; dolphins a
 Q 21 | bank | 篇章結構 1
 stem: （第 1 格）請由方框中選出最適合的句子。
 = B
+~ 本題格前一句說 advertisements，而 (B) 開頭就提到 These ads。
 ~! 前句：我們都看過水族館的廣告（advertisements）；(B) These ads 承接，描述廣告裡人與海豚共游、親吻的畫面；後句 Looks like fun, right? 評論這些畫面。(D) 提到廣告支出，但無法接 Looks like fun，為多餘選項。
 
 Q 22 | bank | 篇章結構 2
 stem: （第 2 格）請由方框中選出最適合的句子。
 = E
+~ 本段提到海豚活在狹小低淺的水池，而 (E) 說明低淺的水池對海豚造成的傷害。
 ~! 本段談水槽太小、不適合海豚；(E) The shallow tanks 承接 six feet deep，too 表示補充另一個害處：太淺，無法躲避陽光。
 
 Q 23 | bank | 篇章結構 3
 stem: （第 3 格）請由方框中選出最適合的句子。
 = A
+~ 此格前一句提到海豚被迫和不熟悉、合不來的海豚作伴，而 (A) 開頭的 Such artificial pods 就是接續前一句的論述，表示這樣的海豚群是人為硬湊成的。
 ~! 前句：海豚被迫和可能處不來的海豚同住；(A) Such artificial pods 指這種人為湊成的群體，會導致打架受傷。
 
 Q 24 | bank | 篇章結構 4
 stem: （第 4 格）請由方框中選出最適合的句子。
 = C
+~ 此格前一句提到海豚的微笑給人的錯覺是以為牠們很快樂，而 (C) 提到 take advantage of this facial feature，表示利用此臉部特徵，來掩飾對海豚的虐待。
 ~! 前句：海豚看起來在笑，其實不是真的在笑；(C) this facial feature 指這種「微笑」的長相，業者卻利用它來掩飾虐待。
 
 
@@ -238,6 +256,7 @@ B: An Endangered Marine Species
 C: A Horrible Animal Skin
 D: A Global Population Issue
 = A
+~ 本文第一句為主題句，解釋何謂割鯊魚鰭（shark finning），全文都在討論這殘忍的捕魚手法，故選 (A)。(B) 雖也有提到，但卻是最後一段才出現，並非全文探討的主題。(C) 和 (D) 皆為錯誤敘述。
 ~! 全文說明割鯊魚鰭的做法、原因和後果，第 1 段稱它為 a highly brutal and savage practice，故選「血腥的捕魚行為」。(B) 瀕危只是第 3 段的細節；(C) 文中談的是鰭，不是皮；(D) 太廣。
 
 Q 26 | choice | 閱讀測驗 2
@@ -247,6 +266,7 @@ B: why the demand for shark fins is growing
 C: what measures are being taken to stop shark finning
 D: where the finless sharks end up
 = C
+~ (A) 有提到，第二段提到日本及中國飲食文化有吃魚翅；(B) 也有提到，第二段提到因為中國的經濟振興，消費力增加，對魚翅的需求也增加；(C) 沒提到，本文未提及確實制止割鯊魚鰭的措施；(D) 也有提到，第一段提到失去魚鰭的鯊魚下場就是被丟下船、很快死亡。
 ~! 文末只說 it must be stamped out，沒有提到正在採取什麼措施。(A) 第 2 段 China and Japan；(B) 第 2 段經濟成長、更多人吃得起；(D) 第 1 段 thrown back into the ocean。
 
 Q 27 | choice | 閱讀測驗 3
@@ -256,6 +276,7 @@ B: Sharks are disappearing.
 C: Fins are growing more nutritious.
 D: Boats are becoming bigger.
 = B
+~ 第三段提到鯊魚數量已經減少到瀕臨絕種（endangered），故選 (B)。
 ~! 第 3 段 a huge reduction in global shark populations、some shark species are now endangered。(C) 與第 2 段 very little nutritional value 相反；(A)(D) 沒有提到。
 
 Q 28 | choice | 閱讀測驗 4
@@ -265,6 +286,7 @@ B: Doubtful.
 C: Positive.
 D: Negative.
 = D
+~ (A) 支持的 (B) 懷疑的 (C) 正面的 (D) 負面的；反對的。作者用到 brutal、savage、unnecessary killing、serious problem、it must be stamped out 這些負面的用語，表示作者對割鯊魚鰭這件事是反對的，故選 (D)。
 ~! 作者用 brutal and savage、even worse、must be stamped out 等字眼，態度是負面的、反對的。
 
 
@@ -293,6 +315,7 @@ B: Losing certain body parts.
 C: Having close-range encounter with humans.
 D: Being drugged to look tame.
 = C
+~ 根據本文，老虎和獅子（幼獅）都被迫與人類照相，故答案是 (C)。
 ~! 老虎讓遊客近距離合照，小獅子也供人撫摸、拍照（good for photo opportunities），兩者都要和人類近距離接觸。(A) 是大象；(B)(D) 文中只提到老虎。
 
 Q 30 | choice | 混合題 2
@@ -302,16 +325,19 @@ B: By giving examples.
 C: By giving pros and cons.
 D: By telling a personal story.
 = B
+~ 本文藉由敘述三個例子的方式論述動物觀光業的殘酷面，故答案為 (B)。
 ~! 第 1 段 just one case among many. Here are two more，接著舉老虎保護區和撫摸小獅子兩個例子。
 
 Q 31 | fill | 混合題 3(1)
 stem: Based on the passage, give one example of physical abuse against the tigers and the lions respectively.
   (1) Physical abuse against the tigers: ______
-= Their teeth and claws may have been removed. | Some have their tendons cut. | They are often sedated. | Their teeth and claws are removed. | Having their teeth and claws removed. | Having their tendons cut. | Being sedated.
+= Their teeth and claws are removed. | Their tendons are cut. | Their teeth and claws may have been removed. | Some have their tendons cut. | They are often sedated. | Having their teeth and claws removed. | Having their tendons cut. | Being sedated.
+~ 文中提到，老虎的牙齒及爪子被拔掉以降低攻擊遊客的危險性，肌腱被切除使牠們無法快速移動。
 ~! 答案在 1. Tiger Sanctuaries：牙齒和爪子被拔除、肌腱被割斷、被施打鎮定劑，三者擇一。簡答題寫法不只一種，只要舉出其中一項即可，請老師判斷。
 
 Q 32 | fill | 混合題 3(2)
 stem: Based on the passage, give one example of physical abuse against the tigers and the lions respectively.
   (2) Physical abuse against the lions: ______
-= They are forced into a life of frequent breeding. | They are shot with guns or crossbows. | Being forced into frequent breeding. | Being shot with guns or crossbows. | The mothers are forced into a life of frequent breeding.
+= Female lions are forced into frequent breeding. | Adult lions become the target in "canned hunting" and eventually get killed by wealthy hunters. | They are forced into a life of frequent breeding. | They are shot with guns or crossbows. | Being forced into frequent breeding. | Being shot with guns or crossbows. | The mothers are forced into a life of frequent breeding.
+~ 母獅被迫頻繁地繁殖小獅子，成獅則被困在一個區域裡供人們獵殺。
 ~! 答案在 2. Baby Lion Petting：母獅被迫頻繁繁殖，或獅子長大後被獵人用槍或十字弓射殺，兩者擇一。簡答題寫法不只一種，只要舉出其中一項即可，請老師判斷。

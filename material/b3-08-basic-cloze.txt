@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 8 · Part G 自我評量 (p.348–349) — photographed by the teacher (IMG_4398–4402).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.433–436, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-08-basic-cloze | 基礎題：綜合測驗 | Self-test: Cloze | 綜合測驗 1–10
-@overview Part G 自我評量「基礎題」的綜合測驗。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「基礎題」的綜合測驗。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 綜合測驗
 
@@ -20,6 +20,7 @@ B: However
 C: Worse still
 D: Therefore
 = B
+~ 前面一句是客觀事實的敘述，而下一句卻是負面的陳述，兩句語意衝突，故用 However 作轉折詞。
 ~! 前句說騎大象是泰國觀光業的重要部分，後句轉而揭露大象遭到殘酷對待，語氣轉折用 However。
 
 Q 2 | choice | 綜合測驗 2
@@ -29,6 +30,7 @@ B: To need
 C: They need
 D: Needed
 = D
+~ 後面的 young elephants … 為完整子句，判斷空格所屬的部分為從屬子句簡化而來的分詞構句。原句為 Because young elephants are needed for tourism purposes, …，省略連接詞 Because、主詞 young elephants 和 be 動詞 are，小象是「被需要」，故使用過去分詞 Needed。
 ~! 分詞構句，由 Because they are needed for tourism purposes 簡化而來；小象是「被需要」，用過去分詞 Needed。(C) 兩個子句間少了連接詞。
 
 Q 3 | choice | 綜合測驗 3
@@ -38,6 +40,7 @@ B: lure
 C: protect
 D: exhaust
 = C
+~ protect … from 表示「保護……免於……」。
 ~! protect A from B「保護」A 免於 B：母象試圖保護幼象不被捕獸者抓走。demand 要求、lure 引誘、exhaust 使筋疲力盡。
 
 Q 4 | choice | 綜合測驗 4
@@ -47,6 +50,7 @@ B: which
 C: that
 D: what
 = B
+~ 空格後面的內容說明前面整個子句，故選 which，用來代替前面的子句。
 ~! 逗點後的非限定關係子句，which 代替前面整句話。(A) 少了連接詞；(C) that 不用於非限定用法；(D) what 不能有先行詞。
 
 Q 5 | choice | 綜合測驗 5
@@ -65,6 +69,7 @@ B: If
 C: Until
 D: Unless
 = A
+~ 符合文意的選項只有 as，表示「當……的時候」，其他連接詞語意上不合邏輯。
 ~! As + 子句「當……的時候」：牠們工作時仍常被毆打。同課文 beaten as they work。
 
 Q 7 | choice | 綜合測驗 7
@@ -83,6 +88,7 @@ B: million of
 C: millions
 D: millions of
 = D
+~ 單位數量字 million 前面沒有數字，可推知要用「millions of + 複數名詞」，表示「數以百萬計的」。
 ~! 前面沒有數字，用 millions of + 複數名詞「數以百萬計的」。
 
 Q 9 | choice | 綜合測驗 9
@@ -101,4 +107,5 @@ B: As
 C: To
 D: On
 = B
+~ as 表示「作為……」。
 ~! as an alternative 作為替代方案，固定用法。同課文 As an alternative。

@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 9 · Part G 自我評量 (p.387–388) — photographed by the teacher (IMG_4416–4420).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.436–438, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-09-adv-vocab | 進階題：文意字彙 | Self-test: Advanced vocabulary | 文意字彙 1–10
-@overview Part G 自我評量「進階題」的文意字彙。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「進階題」的文意字彙。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 文意字彙
 
@@ -21,6 +21,7 @@ B: demonstration
 C: exaggeration
 D: explosion
 = C
+~ It would be no exaggeration to say that … 表示「說……一點也不誇張」。
 ~! It is no exaggeration to say that … 說……一點也不「誇張」。abbreviation 縮寫、demonstration 示範、explosion 爆炸。
 
 Q 3 | choice | 字彙 3
@@ -39,6 +40,7 @@ B: humanity
 C: pilgrimage
 D: mankind
 = B
+~ 由 when she gave the last of her money to help feed the starving children 可以推知是「仁慈」。
 ~! 用最後的錢幫助挨餓的孩子，展現「仁慈」，humanity。demand 需求、pilgrimage 朝聖之旅、mankind 人類（不表仁慈）。
 
 Q 5 | choice | 字彙 5
@@ -66,6 +68,7 @@ B: achievements
 C: advantages
 D: accommodations
 = D
+~ 由 you don't have to worry about having no place to stay 可以推知導遊會安排「住宿」。
 ~! 後句說不用擔心沒地方住，所以是「住宿」。authorities 當局、achievements 成就、advantages 優點。
 
 Q 8 | choice | 字彙 8
@@ -75,6 +78,7 @@ B: reversed
 C: designated
 D: exaggerated
 = C
+~ designate … as … 表示「指定……為……」。
 ~! designate A as B 把 A「指定」為 B。announce 宣布，不用 announce A as B 表示「定為」；reversed 顛倒、exaggerated 誇大。
 
 Q 9 | choice | 字彙 9
@@ -84,6 +88,7 @@ B: Enthusiastically
 C: Automatically
 D: Initially
 = A
+~ 由 As the old saying goes, "No pain, no gain." 可以推知「無疑地」成績好壞視努力而定。
 ~! 引用諺語「一分耕耘，一分收穫」佐證，所以是「無疑地」成績取決於努力。Enthusiastically 熱情地、Automatically 自動地、Initially 起初。
 
 Q 10 | choice | 字彙 10
@@ -93,4 +98,5 @@ B: heritage
 C: innovation
 D: instrument
 = B
+~ 由主詞孔廟以及 Though it was built in the past, it still has historical importance now. 可以推知是文化「遺產」。
 ~! 過去建造、至今仍有歷史意義，是文化「遺產」，cultural heritage。throng 人群、innovation 創新、instrument 樂器；儀器。

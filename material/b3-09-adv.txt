@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 9 · Part G 自我評量 (p.388–393) — photographed by the teacher (IMG_4416–4420).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.436–438, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-09-adv | 進階題：克漏字・閱讀 | Self-test: Advanced | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
-@overview Part G 自我評量「進階題」的綜合測驗（10 題）、文意選填（10 題）、篇章結構（4 題）、閱讀測驗（4 題）、混合題（3 題）。題號與課本相同。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「進階題」的綜合測驗（10 題）、文意選填（10 題）、篇章結構（4 題）、閱讀測驗（4 題）、混合題（3 題）。題號與課本相同。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 一、綜合測驗
 
@@ -22,6 +22,7 @@ B: which
 C: where
 D: there
 = C
+~ 關係副詞 where 引導非限定用法的關係子句，來補充說明表地方的先行詞 Nangan。
 ~! 先行詞 Nangan 是地點，空格後是完整子句，用關係副詞 where。(D) there 不能連接兩個子句。
 
 Q 2 | choice | 綜合測驗 2
@@ -31,6 +32,7 @@ B: those
 C: they
 D: their
 = B
+~ those / people / they who 表「凡是……的人」，後接複數動詞。
 ~! those who + 複數動詞「凡是……的人」。
 
 Q 3 | choice | 綜合測驗 3
@@ -39,8 +41,8 @@ A: to watch
 B: watching
 C: watches
 D: watched
-= B
-~! 分詞構句，由 and watches over the seas 簡化而來，主動用現在分詞 watching；watch over 守護。
+= A
+~! 不定詞 to watch 表目的：媽祖像面向大海，「為了」守護海洋；watch over 守護。課本解答為 (A)，但課本沒有附解析。(B) watching 當分詞構句文法上也說得通。
 
 Q 4 | choice | 綜合測驗 4
 stem: （第 4 格）
@@ -49,6 +51,7 @@ B: toward
 C: between
 D: over
 = D
+~ over 相當於 more than 的用法，表示「超過」，於此用來說明尺寸。
 ~! measure over + 數字，高度「超過」二十八公尺。
 
 Q 5 | choice | 綜合測驗 5
@@ -85,6 +88,7 @@ B: after
 C: before
 D: until
 = D
+~ not … until … 表示「直到……才……」，強調某個動作開始的時間點。
 ~! not … until … 直到……才……：穿過船形建築、抵達觀景臺之前不要停下來。
 
 Q 9 | choice | 綜合測驗 9
@@ -103,6 +107,7 @@ B: to pay
 C: paid
 D: in paying
 = B
+~ offer an opportunity for sb. + to VR 表示「提供（某人）做……的機會」。
 ~! opportunities + for sb. + to VR 某人做某事的機會；pay one's respect to 向……致敬。
 
 
@@ -138,6 +143,7 @@ stem: （第 1 格）
 Q 12 | bank | 文意選填 2
 stem: （第 2 格）
 = B
+~ undoubtedly 表「無疑地」，為副詞，用來修飾全句。
 ~! is ___ the country most devoted to …：副詞修飾整句，臺灣「無疑地」是最虔誠信奉媽祖的國家，後句以近千座廟宇佐證。
 
 Q 13 | bank | 文意選填 3
@@ -158,11 +164,13 @@ stem: （第 5 格）
 Q 16 | bank | 文意選填 6
 stem: （第 6 格）
 = C
+~ be designated as 表「被指定為……」，用來說明 Mazuism。
 ~! is officially ___ as：被動語態，be designated as 被認定為……。
 
 Q 17 | bank | 文意選填 7
 stem: （第 7 格）
 = F
+~ 所有格後接名詞 blessing 表「祝福」。
 ~! receive her ___：所有格後接名詞，接受媽祖的「賜福」，blessing。
 
 Q 18 | bank | 文意選填 8
@@ -173,11 +181,13 @@ stem: （第 8 格）
 Q 19 | bank | 文意選填 9
 stem: （第 9 格）
 = D
+~ for example 表示「例如」，舉 Melbourne 的華人移民為例，來說明 Chinese communities 的習俗。
 ~! 前句說廟宇多在華人社區，後句舉墨爾本為例，For example「例如」。
 
 Q 20 | bank | 文意選填 10
 stem: （第 10 格）
 = G
+~ throngs / crowds of 表「成群的……」，用來修飾 people。
 ~! visited by ___ of people：throngs of people 大批的人群。
 
 
@@ -203,6 +213,7 @@ Diwali is a celebration of light, knowledge, family, and love—basically, all t
 Q 21 | bank | 篇章結構 1
 stem: （第 1 格）請由方框中選出最適合的句子。
 = E
+~ 由第一句可推知，第二句應該是要介紹與 Diwali 相關的節日資訊。
 ~! 前句介紹 Diwali 是全球最受歡迎的節日之一；(E) 接著說明它是什麼節日：印度教重要節慶、為期五天、時間與參與人數。
 
 Q 22 | bank | 篇章結構 2
@@ -213,6 +224,7 @@ stem: （第 2 格）請由方框中選出最適合的句子。
 Q 23 | bank | 篇章結構 3
 stem: （第 3 格）請由方框中選出最適合的句子。
 = C
+~ 在講完第二個傳說 Krishna 殺死邪惡的 Narakasura 並 restored peace 後，可以推知應該接這個傳說所代表的意義 to mark the triumph of light over darkness, and good over evil。
 ~! 前句：Krishna 殺死 Narakasura、恢復和平；(C) Ever since then 從此人們在 Diwali 點燈，象徵光明戰勝黑暗、善良戰勝邪惡；後句 Today, people also … 再談今日的習俗。
 
 Q 24 | bank | 篇章結構 4
@@ -240,6 +252,7 @@ B: To introduce a great Islamic pilgrimage.
 C: To explain the need to hold a pilgrimage.
 D: To teach people what to do during a pilgrimage.
 = B
+~ 從上下文可以得知本文主要在介紹 a pilgrimage known as the Hajj，所以答案 (B) 較適合。
 ~! 全文介紹 Hajj 的時間、意義、目的、儀式與規模，目的是「介紹」這個伊斯蘭教的重大朝聖。(D) 儀式只是第 2 段的部分內容。
 
 Q 26 | choice | 閱讀測驗 2
@@ -249,6 +262,7 @@ B: It is the annual pilgrimage made by Muslims to Mecca.
 C: All Muslims are asked to complete it at least twice in their lifetime.
 D: It is performed over a week in the last month of the Islamic calendar.
 = B
+~ 從上下文可以得知答案為 (B)。(A) 應該是世上第二大穆斯林聚會 second only to the Arba'een Pilgrimage；(C) 應該是至少一次 complete at least once during their lives；(D) 活動應該是第八天到第十三天，共六天 between the eighth and thirteenth days of the final month。
 ~! 第 1 段 Once a year, Muslims … travel to the city of Mecca。(A) 第 3 段說規模僅次於 Arba'een；(C) 是至少一次；(D) 第八到第十三天只有六天，不超過一週。
 
 Q 27 | choice | 閱讀測驗 3
@@ -258,6 +272,7 @@ B: To help pilgrims learn more about Islam.
 C: To lead pilgrims to visit the House of Allah.
 D: To encourage pilgrims to meet people from around the world.
 = C
+~ 從第二段第三句可以得知答案為 (C)。
 ~! 第 2 段 One of the main purposes of the pilgrimage is for Muslims to visit the House of Allah。
 
 Q 28 | choice | 閱讀測驗 4
@@ -267,6 +282,7 @@ B: It lies far away from the Great Mosque in Mecca.
 C: It is believed to be the second most important Islamic mosque.
 D: It is in the center of a mosque and pilgrims move counterclockwise around it.
 = D
+~ 從第二段可以得知答案為 (D)。(A) 應該是立方體 a large cube-shaped；(B) 應該是位在 the Great Mosque of Mecca 的中央；(C) 應是最重要的伊斯蘭教清真寺 Islam's principal mosque。
 ~! 第 2 段：Kaaba 位於麥加大清真寺中央，朝聖者要逆時針繞行七圈。(A) 是 cube-shaped（方塊形），不是 tube（管狀）；(B) 就在大清真寺裡；(C) Kaaba 不是清真寺，大清真寺則是最主要的清真寺。
 
 
@@ -289,6 +305,7 @@ B: To show off her blessings in life
 C: To complain about her school life
 D: To ask for something for her birthday present
 = D
+~ 根據第一段第三句 I am asking for a puppy as my birthday present 可以得知答案為 (D)。
 ~! 第 1 段 I am asking for a puppy as my birthday present：祈求得到一隻小狗當生日禮物。(A) 她還沒有狗；(B) 她是感謝，不是炫耀。
 
 Q 30 | choice | 混合題 2
@@ -298,9 +315,11 @@ B: They can do tricks without training.
 C: They don't need to be played with.
 D: They are gentle and have patience.
 = D
+~ 從第一段最後一句可以得知為 (D)。(A) 應該是覺得貓容易長跳蚤，(B) 和 (C) 都不是 Patty 喜歡狗多於貓的原因。
 ~! 第 1 段末 Dogs are tender and patient：tender = gentle、patient = have patience。(A) 說的是貓；(B) 文中說要訓練得好才會；(C) 文中說小狗可以陪她玩。
 
 Q 31 | fill | 混合題 3
 stem: Why don't Patty's parents want her to get another pet?
-= They think she already has a heavy burden as a senior high student, and they worry that she won't take responsibility as a pet owner. | Because they think she already has a heavy burden as a senior high student and will forget about her parrot. | They think she already has a heavy burden as a senior high student. | They worry that she won't take responsibility as a pet owner and will end up abandoning her parrot or dog.
+= They worry that she won't take responsibility as a pet owner and end up abandoning her parrot or dog. | They think she already has a heavy burden as a senior high student, and they worry that she won't take responsibility as a pet owner. | Because they think she already has a heavy burden as a senior high student and will forget about her parrot. | They think she already has a heavy burden as a senior high student.
+~ 從第二段可以得知他們擔心她可能會忙到沒有時間照顧寵物，最後不是棄養狗、就是棄養鸚鵡。
 ~! 答案在第 2 段：父母認為她身為高中生負擔已經很重、會忘了照顧鸚鵡，也擔心她不負責任、最後棄養鸚鵡或狗。注意人稱要從 I / my 改成 she / her。簡答題寫法不只一種，請老師判斷。

@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 7 · Part G 自我評量 (p.316–320) — photographed by the teacher (IMG_4382–4386).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.431–433, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-07-adv | 進階題：克漏字・閱讀 | Self-test: Advanced | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
-@overview Part G 自我評量「進階題」的綜合測驗（10 題）、文意選填（10 題）、篇章結構（4 題）、閱讀測驗（4 題）、混合題（3 題）。題號與課本相同。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「進階題」的綜合測驗（10 題）、文意選填（10 題）、篇章結構（4 題）、閱讀測驗（4 題）、混合題（3 題）。題號與課本相同。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 一、綜合測驗
 
@@ -22,6 +22,7 @@ B: getting
 C: paying
 D: catching
 = C
+~ pay attention to … 表「注意」，而 draw / get / catch one's attention 則表「吸引某人的注意」。
 ~! pay attention to 注意；try + V-ing 試試看。draw / get / catch attention 是「吸引注意」，不接 to your hand gestures 的用法。
 
 Q 2 | choice | 綜合測驗 2
@@ -31,6 +32,7 @@ B: that
 C: how
 D: what
 = B
+~ that 在此當關係子句的受格，也可省略。
 ~! 先行詞 gestures，關係子句 you can use 缺受詞，用關係代名詞 that。(A) in which 後需接完整子句；(D) what 前不能有先行詞。
 
 Q 3 | choice | 綜合測驗 3
@@ -40,6 +42,7 @@ B: on
 C: from
 D: through
 = A
+~ by + V-ing 表「藉由……」。
 ~! by + V-ing「藉由……」表示方法，by using your hands。through 也可表方法，但接 V-ing 說明具體做法時 by 最自然。
 
 Q 4 | choice | 綜合測驗 4
@@ -49,6 +52,7 @@ B: attracted
 C: devoted
 D: connected
 = D
+~ be connected to 表「和……有關」。
 ~! be connected to 和……有關：食量和體重增加有關。reunited 重聚、attracted 被吸引、devoted 致力，皆不合。
 
 Q 5 | choice | 綜合測驗 5
@@ -76,6 +80,7 @@ B: miraculously
 C: previously
 D: occasionally
 = A
+~ typically 表「通常」，為副詞，修飾動詞 means。
 ~! 掌心朝外舉手「通常」表示停止。miraculously 奇蹟似地、previously 先前、occasionally 偶爾，不合一般認知。
 
 Q 8 | choice | 綜合測驗 8
@@ -94,6 +99,7 @@ B: along
 C: forward
 D: in
 = D
+~ in … direction 表「朝……方向」。
 ~! in a(n) … direction 朝……方向，in an upward direction 朝上。
 
 Q 10 | choice | 綜合測驗 10
@@ -103,6 +109,7 @@ B: The rest
 C: Another
 D: Other
 = C
+~ another 用以表達「（特定的）另一個」。
 ~! 前面介紹一種尖塔手勢（朝上），再提「另一個」選擇（朝下），Another + 單數名詞 option。Other 後接複數名詞。
 
 
@@ -138,6 +145,7 @@ stem: （第 1 格）
 Q 12 | bank | 文意選填 2
 stem: （第 2 格）
 = E
+~ interact with … 表「和……交流」。
 ~! when we ___ with others：缺動詞，interact with 與……互動。
 
 Q 13 | bank | 文意選填 3
@@ -148,6 +156,7 @@ stem: （第 3 格）
 Q 14 | bank | 文意選填 4
 stem: （第 4 格）
 = A
+~ 這裡在補充說明愛慕你的人會有什麼舉動，故用 in addition 作連接。
 ~! 句首副詞片語，前句說想靠近你，後句補充還想多一點肢體接觸，In addition「此外」。as well 放句尾，不放句首。
 
 Q 15 | bank | 文意選填 5
@@ -158,6 +167,7 @@ stem: （第 5 格）
 Q 16 | bank | 文意選填 6
 stem: （第 6 格）
 = F
+~ 從上一句的 physical contact 可以得知這裡要用 hug，因為這也是肢體接觸的一種。
 ~! a ___ or a simple pat on the back：與 pat（輕拍）對等的單數名詞，a hug 擁抱。
 
 Q 17 | bank | 文意選填 7
@@ -168,11 +178,13 @@ stem: （第 7 格）
 Q 18 | bank | 文意選填 8
 stem: （第 8 格）
 = C
+~ see 為感官動詞，後面先接受詞，再接 VR / V-ing；exhibit 表「展現（行為）」。
 ~! see sb. + 原形動詞（感官動詞）：看過某個你認識的人「表現出」這些行為，exhibit these behaviors。
 
 Q 19 | bank | 文意選填 9
 stem: （第 9 格）
 = G
+~ be attracted to sb. 表「對某人有好感；喜歡某人」。
 ~! be attracted to sb. 對某人有好感。
 
 Q 20 | bank | 文意選填 10
@@ -210,16 +222,19 @@ stem: （第 1 格）請由方框中選出最適合的句子。
 Q 22 | bank | 篇章結構 2
 stem: （第 2 格）請由方框中選出最適合的句子。
 = B
+~ 本句和上一句形成強烈對比，說明人在肢體上的空間表現會傳遞一個人是否有想掌控的個性。
 ~! 前句：展現權力的人會張開手腳、占較多空間；(B) In contrast 相反地，沒有安全感的人會縮起手腳、占較少空間；後句 These tendencies 指這兩種傾向。
 
 Q 23 | bank | 篇章結構 3
 stem: （第 3 格）請由方框中選出最適合的句子。
 = D
+~ 本句用數據在詳細說明兩組的實驗結果。
 ~! 前句：讓受試者有機會賭博來檢視他們的感受；(D) 說明結果：高權力姿勢組 86% 選擇賭博，低權力組只有 60%；後句 The idea was tested again。
 
 Q 24 | bank | 篇章結構 4
 stem: （第 4 格）請由方框中選出最適合的句子。
 = A
+~ 本句在表達從研究中得到的結論，同時也為本文做總結。
 ~! 最後一段下結論：(A) 這項研究顯示「弄假直到成真」這句老話或許有道理；後句說明擺出有力姿勢能增加自信，進而帶來成功。
 
 
@@ -242,6 +257,7 @@ B: The significance of facial expressions.
 C: Different forms of human communication.
 D: The meaning behind nonverbal communication.
 = B
+~ 本文主要在說明臉部表情對人類溝通的重要性，故選 (B)。
 ~! 三段都在談臉部表情在溝通中為何重要：第 1 段 an important part、第 2 段 are important because …、第 3 段 are key to …，故主旨是「臉部表情的重要性」。(A)(C)(D) 範圍都太廣。
 
 Q 26 | choice | 閱讀測驗 2
@@ -251,6 +267,7 @@ B: It allows us to better understand others.
 C: It helps us express our views more freely.
 D: It enables us to understand others' religious backgrounds.
 = B
+~ 從第二段最後一句可以得知答案為 (B)。
 ~! 末句 key to humans acquiring a deeper understanding of one another：讓我們更了解別人。(A) 正好相反；(C) 文中沒提；(D) 宗教只是影響言語溝通的因素。
 
 Q 27 | choice | 閱讀測驗 3
@@ -260,6 +277,7 @@ B: The speaker's education.
 C: The speaker's standard of living.
 D: The speaker's cultural background.
 = C
+~ 從第二段可以得知這些因素並未包括生活水準，故選 (C)。
 ~! 第 2 段提到 first languages or accents、cultural background, religion, and education，沒有提到生活水準。
 
 Q 28 | choice | 閱讀測驗 4
@@ -269,6 +287,7 @@ B: Facial expressions are of little use in communication.
 C: Facial expressions can help people express their political views.
 D: Facial expressions can provide clues about the speaker's religion.
 = A
+~ 最後一段將臉部表情如何表達出說話者感覺的方式一一列出，當然透露了其真正的感覺。
 ~! 第 3 段 facial expressions give much away about a speaker's feelings（give away 洩露），還能看出是否誠實，故選 (A)。(B) 與文意相反；(C)(D) 沒有提到。
 
 
@@ -293,6 +312,7 @@ B: It uses words and sentences to communicate.
 C: It clearly reflects a person's reasoning process.
 D: It not only conveys our emotions but also affects the viewers'.
 = D
+~ 根據第一段第二句可以得知答案為 (D)。
 ~! 第 1 段 body language expresses a person's emotions … and it tends to affect the emotions … of viewers。(A) 文中說 can be easily understood；(B) 它不是由字詞句子組成；(C) 是 verbal language 的特點。
 
 Q 30 | choice | 混合題 2
@@ -302,9 +322,11 @@ B: Improper.
 C: Unique.
 D: Abundant.
 = C
+~ 從這個字後面提到 vary from person to person … its mother 可以推知答案為 (C)。
 ~! 後面說 vary from person to person，並舉嬰兒的手勢只有媽媽懂為例，所以是「個人獨有的」，Unique。(A) Universal 是前一句「所有文化都懂」的意思，正好相反。
 
 Q 31 | fill | 混合題 3
 stem: What forms does body language include?
 = It includes facial expressions, eye contact, posture, hand gestures, physical responses, and paralinguistic cues. | facial expressions, eye contact, posture, hand gestures, physical responses, and paralinguistic cues | It includes facial expressions, eye contact, posture, hand gestures, physical responses like blushing and body odors, and paralinguistic cues like the rapidity and loudness of speech or stressing of certain words and syllables. | facial expressions, eye contact, posture, hand gestures, physical responses like blushing and body odors, and paralinguistic cues like the rapidity and loudness of speech or stressing of certain words and syllables
+~ 倒數第二段有提及肢體語言所包含的範疇。
 ~! 答案在第 3 段第一句 Body language takes many different forms, including …。共六種：臉部表情、眼神接觸、姿勢、手勢、生理反應（臉紅、體味）、附屬語言線索（語速、音量、重音）。服裝與首飾是 extensions（延伸），不算在這六種內。簡答題寫法不只一種，請以六項是否齊全判斷。

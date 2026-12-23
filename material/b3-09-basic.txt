@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 9 · Part G 自我評量 (p.384–387) — photographed by the teacher (IMG_4416–4420).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.436–438, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-09-basic | 基礎題：字彙・文法・翻譯 | Self-test: Basics | 文意字彙與詞類變化・文法選擇・引導式翻譯
-@overview Part G 自我評量「基礎題」的文意字彙與詞類變化（15 題）、文法選擇（5 題）、引導式翻譯（5 題）。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「基礎題」的文意字彙與詞類變化（15 題）、文法選擇（5 題）、引導式翻譯（5 題）。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 一、文意字彙與詞類變化
 
@@ -13,6 +13,7 @@ stem: After the rain, we saw the full moon e______e from behind the clouds, hang
 Q 2 | fill | 字彙 2
 stem: R______s freedom is a basic human right. It allows people to think, express, and act upon what they strongly believe.
 = Religious
+~ 由 to think, express, and act upon what they strongly believe 可以推知與信仰有關。
 ~! 形容詞修飾 freedom，religious freedom 宗教自由；放句首，第一個字母大寫。
 
 Q 3 | fill | 字彙 3
@@ -23,6 +24,7 @@ stem: There are u______y more people at the festival this year than there were l
 Q 4 | fill | 字彙 4
 stem: All the prisoners were treated with h______y, and the sick or the wounded were carefully attended.
 = humanity
+~ 由 the sick or the wounded were carefully attended 可以推知是以「人道」對待。
 ~! 傷病者受到細心照料，囚犯受到「人道」對待，with humanity。介系詞 with 後接名詞。
 
 Q 5 | fill | 字彙 5
@@ -33,6 +35,7 @@ stem: Among the leisure f______s at this five-star hotel are a gym and an indoor
 Q 6 | fill | 字彙 6
 stem: To wear those beautiful silver earrings, Fiona had her ears p______ed the day before yesterday.
 = pierced
+~ 由 To wear those beautiful silver earrings 這目的可以推知是「穿」耳洞。
 ~! 為了戴耳環去「穿」耳洞；使役動詞 have + 受詞 + Vpp，耳朵是「被穿」，pierce → pierced。
 
 Q 7 | fill | 字彙 7
@@ -43,16 +46,19 @@ stem: When a priest performs the r______l of taking the bread and wine, it is be
 Q 8 | fill | 字彙 8
 stem: When Dennis said he was so hungry that he could eat a horse, he was e______ting his hunger.
 = exaggerating
+~ 由 he was so hungry that he could eat a horse 可以推知是「誇大」。
 ~! 說餓到能吃下一匹馬是「誇大」自己的飢餓。was + V-ing 過去進行式，exaggerate → exaggerating。
 
 Q 9 | fill | 字彙 9
 stem: The p______t is icy this morning, so be careful when you drive to work.
 = pavement
+~ 由 be careful when you drive to work 可以推知是「路面」結冰。
 ~! 開車要小心，因為「路面」結冰。
 
 Q 10 | fill | 字彙 10
 stem: It is impossible to make an e______t prediction about when and where an earthquake is going to happen.
 = exact
+~ make an exact prediction about sth. 表示「精準預測某事」。
 ~! 無法「精確」預測地震何時何地發生，形容詞修飾 prediction。
 
 Q 11 | fill | 字彙 11
@@ -63,6 +69,7 @@ stem: I really appreciated the warmth of their welcome; they were so friendly an
 Q 12 | fill | 字彙 12
 stem: The boss has accepted our proposal. We have the ______ (authorities) to carry out the project now.
 = authority
+~ 由 the boss has accepted our proposal 可以推知是有「權力」去執行。
 ~! have the authority to VR 有「權力」做……；authorities 是「當局」，表「權力」時用不可數名詞 authority。
 
 Q 13 | fill | 字彙 13
@@ -78,6 +85,7 @@ stem: The lobby of this five-star hotel can ______ (accommodation) more than thr
 Q 15 | fill | 字彙 15
 stem: When you apply for college, it is essential to show genuine interest and ______ (enthusiastically) for your target department during the interview.
 = enthusiasm
+~ 由 show + N + and + N，可推知對等連接詞 and 後也要接名詞，作動詞 show 的受詞。
 ~! 與 interest 對等的名詞，enthusiastically（adv.）→ enthusiasm（n. 熱忱）；show enthusiasm for 表現出對……的熱情。
 
 
@@ -108,6 +116,7 @@ B: she realizes
 C: did she realize
 D: does she realize
 = C
+~ 否定副詞 not until 置於句首時，主要子句要用倒裝句，並要配合子句時態，用過去式。
 ~! Not until + 子句放句首，主要子句要倒裝；lost 為過去式，故用 did she realize。
 
 Q 19 | choice | 文法 4
@@ -117,6 +126,7 @@ B: excited
 C: excitement
 D: excitedly
 = B
+~ excited … 為 and were excited … 簡化而成的分詞構句。
 ~! , excited … 為 , and were excited … 簡化而成的分詞構句；人感到興奮用 excited，exciting 形容事物「令人興奮的」。
 
 Q 20 | choice | 文法 5
@@ -126,6 +136,7 @@ B: must
 C: can
 D: might
 = D
+~ 由 but I am not sure 可推知要用 might。might + be 表示「對現在事件可能性的推測」，其可能性小。
 ~! 後句說不確定，might + be 表示對現在事件較沒把握的推測。must 是很有把握的推測，與 I am not sure 矛盾。
 
 
@@ -134,8 +145,8 @@ D: might
 Q 21 | fill | 翻譯 1
 stem: Amy 的家人來到機場為要出國深造的她送行。
   Amy's family came to the airport to ______ her ______ to a foreign country for further studies.
-= send off | send, off | send; off | send her off | send … off | send...off
-~! send sb. off 為某人送行，為本課片語。依序輸入兩格的字即可。
+= send off | see off | see, off | see; off | see her off | send, off | send; off | send her off | send … off | send...off
+~! send sb. off 為某人送行，為本課片語。see sb. off 同義，也可以。依序輸入兩格的字即可。
 
 Q 22 | fill | 翻譯 2
 stem: 我們在週六一大早出發前往沙灘，以便避開交通擁堵。
@@ -158,5 +169,5 @@ stem: 我的汽車要花幾天的時間修理，所以在這期間我要借一�
 Q 25 | fill | 翻譯 5
 stem: 政府將試圖經由擴充運輸和貿易基礎建設來提升經濟。
   The government ______ l______ ______ boost the economy through transport and trade infrastructure expansion.
-= is looking to | will look to
-~! be looking to + VR 試圖……，為本課片語；government 視為單數，用 is。will look to 也符合提示字母與語意，請老師決定是否給分。
+= is looking to
+~! be looking to + VR 試圖……，為本課片語；government 視為單數，用 is。

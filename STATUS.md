@@ -171,3 +171,10 @@
 113. 課文標題：material 的 passage 以 `# ` 開頭的一行會顯示為標題（不編段落號），標題裡也可用 `**word**`。Lesson 9 的 pilgrimage、unifies 與 Lesson 8 的 abuse 因此標在標題，與課本一致（取代第 104 項 abuse 的說明）。
 114. `phrases.txt` 新增 22 個片語、`words.txt` 新增 52 個字義（ECDICT 把 Mazu 解釋成馬祖島，已改為媽祖）。CACHE 更新為 `workbook-reader-v35`。
 115. **Book 3 每課都不收 Part E（課本單元參考答案）與 Part F（習作參考答案）**（老師 2026-12-23 決定）。Lesson 8、9「句型」的「課本練習」（Part E Practice A）已移除，第 109、112 項的相關說明作廢；p.382–383 不需要補拍。
+
+## Book 3 Lesson 7–9 自我評量：核對課本解答（2026-12-23，解答 p.431–438，IMG_4421–4425）
+116. 有固定答案的 225 題逐題用程式比對：**224 題相符，1 題不符並已改正**——Lesson 9 進階綜合測驗第 3 題，由 (B) watching 改為 (A) to watch（課本沒有附解析；(B) 文法上也說得通）。
+117. 整句式翻譯 9 題與混合題簡答改以課本印的答案為主；原本推導的寫法留作替換說法或其他可接受答案。
+118. 照抄課本「難題解析」137 則（沒有「推導」標記）；標「推導」的是 Claude 另寫的解析。**答案不再需要老師審閱**，取代第 100、108、111 項的待審說明。
+119. Lesson 9 引導式翻譯第 1 題加收 see … off、第 5 題只收 is looking to（拿掉 will look to），依課本解答。課本沒有列、但 App 仍算對的同義答案：L7 Apart from、Under these／such circumstances；L8 Even worse、result in。
+120. CACHE 更新為 `workbook-reader-v36`。解答頁同時拍到 Review 3 的答案，題目頁尚未收到。

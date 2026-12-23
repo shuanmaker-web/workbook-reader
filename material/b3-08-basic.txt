@@ -1,48 +1,56 @@
 # Book 3 (龍騰) Lesson 8 · Part G 自我評量 (p.346–349) — photographed by the teacher (IMG_4398–4402).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.433–436, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-08-basic | 基礎題：字彙・文法・翻譯 | Self-test: Basics | 文意字彙與詞類變化・文法選擇・引導式翻譯
-@overview Part G 自我評量「基礎題」的文意字彙與詞類變化（15 題）、文法選擇（5 題）、引導式翻譯（5 題）。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「基礎題」的文意字彙與詞類變化（15 題）、文法選擇（5 題）、引導式翻譯（5 題）。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 一、文意字彙與詞類變化
 
 Q 1 | fill | 字彙 1
 stem: According to the investigation, the train derailment（脫軌）incident h______ts the need for stricter safety procedures. It also emphasizes the importance of training.
 = highlights
+~ 由第二句的 also emphasizes，可以推測要填 highlights，表示「強調（……的需要）」。
 ~! 火車脫軌事故「凸顯」了更嚴格安全程序的必要，後句 also emphasizes 呼應；主詞 incident 為單數，highlight → highlights。
 
 Q 2 | fill | 字彙 2
 stem: We saw a large h______d of wild buffalo roaming in the safari park. What a magnificent sight!
 = herd
+~ 由 of 和後面的 wild buffalo 可以推測要用 a herd of 表示「一群」。
 ~! a large herd of 一大群（獸群）。
 
 Q 3 | fill | 字彙 3
 stem: Waiting alone near the entrance of the deserted factory late at night, I felt so unprotected and v______e.
 = vulnerable
+~ 由 unprotected「未受保護的」，可以推知要填 vulnerable「容易受傷害的」。
 ~! 與 unprotected（沒有保護的）對等的形容詞，vulnerable 脆弱的；容易受傷害的。
 
 Q 4 | fill | 字彙 4
 stem: Unable to resist the l______e of easy money, Sam became a drug dealer.
 = lure
+~ 由成為毒販 drug dealer，可以推知是無法抵擋「賺快錢的誘惑」the lure of easy money。
 ~! the lure of money 金錢的「誘惑」，resist the lure of 抵擋……的誘惑。
 
 Q 5 | fill | 字彙 5
 stem: Although the surgery was successful, it left a p______t scar on my cheek. I hoped it would fade away but it never did.
 = permanent
+~ 由第二句提到疤退不掉，可以推測是 a permanent scar「永久性的疤痕」。fade away 表示「逐漸消失」。
 ~! 後句說疤痕一直沒有消退，所以是「永久的」疤。形容詞修飾 scar。
 
 Q 6 | fill | 字彙 6
 stem: It is difficult to believe child a______e still exists in our society. Any form of violence against children is unforgivable.
 = abuse
+~ 後面的句子提到兒童遭受暴力 violence against children，可推知是 child abuse「虐待兒童」。
 ~! child abuse 虐待兒童，後句 violence against children 呼應。
 
 Q 7 | fill | 字彙 7
 stem: The police officer d______ded that the driver show his license but the man did not obey the order.
 = demanded
+~ 由第二句提到不服從命令 did not obey the order，可推知警察做了「要求」demanded。
 ~! demand that + S + (should) VR「要求」某人做……，所以 driver 後用原形 show；全句為過去式，用 demanded。
 
 Q 8 | fill | 字彙 8
 stem: Our school library's resources for research are more than a______e. Besides books, there are also plenty of computers and some printers.
 = adequate
+~ 由 plenty of「許多」，可推知資源是「充足的」adequate。more than 表示「非常；極其」。
 ~! more than adequate 非常充足，後句列舉書籍、電腦、印表機。
 
 Q 9 | fill | 字彙 9
@@ -53,6 +61,7 @@ stem: Running the 1600-meter race really e______ted me. I could barely move my l
 Q 10 | fill | 字彙 10
 stem: The king showed unusual m______y for the prisoner. Instead of having him killed, the king released him from prison.
 = mercy
+~ 由第二句提到國王沒有殺囚犯，反而釋放他，可推知是 show mercy for the prisoner「憐憫囚犯」。
 ~! 國王沒有處死囚犯反而釋放他，展現了「仁慈」。show mercy 展現憐憫。
 
 Q 11 | fill | 字彙 11
@@ -68,6 +77,7 @@ stem: Capital punishment aims to deter people from c______ting crimes.
 Q 13 | fill | 字彙 13
 stem: Gambling is still ______ (legal) in Taiwan. It is impossible to find a lawful casino anywhere on the island.
 = illegal
+~ 由第二句提到不可能找到合法賭場 impossible to find a lawful casino，可推知在臺灣賭博 gambling 是「非法的」illegal。
 ~! 後句說找不到合法賭場，所以賭博是「違法的」，legal → illegal。
 
 Q 14 | fill | 字彙 14
@@ -90,6 +100,7 @@ B: Once
 C: Unless
 D: Until
 = B
+~ 壞習慣「一旦」形成，就很難除去。其他答案語意上不合邏輯。
 ~! Once + 子句「一旦……」：壞習慣一旦養成就很難改掉。Though 雖然、Unless 除非、Until 直到，皆不合語意。
 
 Q 17 | choice | 文法 2
@@ -108,6 +119,7 @@ B: visiting
 C: to visit
 D: visited
 = D
+~ 本句的主要動詞是 is，判斷 The museum 後面接形容詞子句簡化而來的分詞片語。博物館是「被參觀」，故使用過去分詞 visited。
 ~! 由 which is visited by … 簡化而來的分詞片語，博物館是「被參觀」，用過去分詞 visited；句子的主要動詞是 is famous。
 
 Q 19 | choice | 文法 4
@@ -117,6 +129,7 @@ B: half of whom
 C: half of which
 D: and half of whom
 = B
+~ 「量詞 + of whom / which」的結構，先行詞是 people，所以要用 whom；half of whom 的用法相當於 and half of them。
 ~! 先行詞是人，用「量詞 + of whom」連接兩個子句。(A) 少了連接詞；(C) which 指事物；(D) whom 已有連接功能，不可再加 and。
 
 Q 20 | choice | 文法 5
@@ -146,7 +159,7 @@ stem: 這些耳環很漂亮，而且都是這個女孩自己做的。
 Q 23 | fill | 翻譯 3
 stem: 我早上錯過公車。更糟的是，下一班車誤點三十分鐘。
   I missed my bus this morning. ______ ______, the next bus was delayed for thirty minutes.
-= Worse still | Even worse | What's worse
+= Worse still | What's worse | Even worse
 ~! worse still 更糟的是，為本課片語；放句首，第一個字母大寫。even worse、what's worse 同義，也符合兩格。
 
 Q 24 | fill | 翻譯 4

@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 9 · Part G 自我評量 (p.385–386) — photographed by the teacher (IMG_4416–4420).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.436–438, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-09-basic-cloze | 基礎題：綜合測驗 | Self-test: Cloze | 綜合測驗 1–10
-@overview Part G 自我評量「基礎題」的綜合測驗。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「基礎題」的綜合測驗。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 綜合測驗
 
@@ -20,6 +20,7 @@ B: millions
 C: million of
 D: millions of
 = A
+~ 「數字 + million + N」，而 millions of 表「數以百萬的……」。
 ~! 前面有數字 five 時，million 不加 s，也不接 of：five million participants。
 
 Q 2 | choice | 綜合測驗 2
@@ -38,6 +39,7 @@ B: which
 C: who
 D: of which
 = B
+~ 逗點後只可用關係代名詞 which，來引導子句，對表事物的先行詞作補充說明。
 ~! 先行詞 the journey 是事物，逗點後的非限定關係子句缺主詞，用 which。(A) that 不用於非限定用法。
 
 Q 4 | choice | 綜合測驗 4
@@ -56,6 +58,7 @@ B: for deciding
 C: decided
 D: deciding
 = A
+~ (in order) to + VR 表示「為了；以便於」，相當於 with a view to V-ing 或 for the purpose of V-ing。
 ~! 擲筊「以便決定」出發日期，不定詞 to decide 表目的。同課文 cast two … blocks to decide the actual schedule。
 
 Q 6 | choice | 綜合測驗 6
@@ -92,6 +95,7 @@ B: providing
 C: provided
 D: provides
 = B
+~ 介系詞 by 後要接動名詞 providing。
 ~! by + V-ing「藉由……」，by providing free food。
 
 Q 10 | choice | 綜合測驗 10

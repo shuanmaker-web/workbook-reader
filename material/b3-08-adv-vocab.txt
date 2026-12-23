@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 8 · Part G 自我評量 (p.349–350) — photographed by the teacher (IMG_4398–4402).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.433–436, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-08-adv-vocab | 進階題：文意字彙 | Self-test: Advanced vocabulary | 文意字彙 1–10
-@overview Part G 自我評量「進階題」的文意字彙。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「進階題」的文意字彙。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 文意字彙
 
@@ -12,6 +12,7 @@ B: economical
 C: permanent
 D: obedient
 = B
+~ 由第二句提到一張紙巾要用至少六次才丟，可推知是「很節約的使用……」be economical with。
 ~! 一張紙巾至少用六次才丟，表示她很「節省」，economical 節約的。merciless 冷酷無情的、permanent 永久的、obedient 服從的。
 
 Q 2 | choice | 字彙 2
@@ -21,6 +22,7 @@ B: highlight
 C: obedience
 D: commitment
 = C
+~ 由第二句提到對命令不准提問及抱怨，可推知是要求 unconditional obedience「無條件的服從」。
 ~! 後句說不許質疑或抱怨命令，所以要求的是無條件的「服從」，demand obedience from sb.。commitment 承諾，不如 obedience 貼切。
 
 Q 3 | choice | 字彙 3
@@ -30,6 +32,7 @@ B: abused
 C: tamed
 D: struck
 = A
+~ violent crime 暴力犯罪。
 ~! commit a crime 犯罪，被動為 crimes are committed。abused 虐待、tamed 馴服、struck 擊打。
 
 Q 4 | choice | 字彙 4
@@ -48,6 +51,7 @@ B: legal
 C: reverse
 D: stylish
 = B
+~ 由第二句的 there are laws to protect everyone 得知，前一句是敘述與法律相關的事。legal system 表示「司法制度」。
 ~! 後句提到 laws，所以是「法律的」體系，legal system 司法體系。brutal 殘暴的、reverse 相反的、stylish 時髦的。
 
 Q 6 | choice | 字彙 6
@@ -57,6 +61,7 @@ B: herd
 C: mercy
 D: lure
 = A
+~ 由 protest「抗議」可推知是 go on strike「進行罷工」。
 ~! go on strike 進行「罷工」，抗議工時長、工作環境差。
 
 Q 7 | choice | 字彙 7
@@ -75,6 +80,7 @@ B: operations
 C: exhibitions
 D: highlights
 = D
+~ the highlights of the championship game 表示「冠軍賽最精彩的部分」。
 ~! 為錯過比賽的人播放冠軍賽的「精彩片段」，highlights。emotions 情緒、operations 營運、exhibitions 展覽。
 
 Q 9 | choice | 字彙 9
@@ -93,4 +99,5 @@ B: intelligent
 C: generous
 D: adequate
 = B
+~ 由第二句提到學習和理解又容易又快速，可以推知是 intelligent「聰明的」。
 ~! 學習理解又快又輕鬆，表示她很「聰明」，highly intelligent。generous 慷慨的、adequate 足夠的。

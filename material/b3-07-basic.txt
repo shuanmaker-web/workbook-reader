@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 7 · Part G 自我評量 (p.312–314) — photographed by the teacher (IMG_4382–4386).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.431–433, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-07-basic | 基礎題：字彙・文法・翻譯 | Self-test: Basics | 文意字彙與詞類變化・文法選擇・引導式翻譯
-@overview Part G 自我評量「基礎題」的文意字彙與詞類變化（15 題）、文法選擇（5 題）、引導式翻譯（5 題）。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「基礎題」的文意字彙與詞類變化（15 題）、文法選擇（5 題）、引導式翻譯（5 題）。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 一、文意字彙與詞類變化
 
@@ -13,6 +13,7 @@ stem: Having had a strange dream last night, Ivy looked for some information onl
 Q 2 | fill | 字彙 2
 stem: The grandfather gave his granddaughter a big hug to show his a______n for her.
 = affection
+~ 從 a big hug 可以推知是在表達「喜愛」。
 ~! 給孫女一個大擁抱來表達對她的「疼愛」。show affection for sb. 對某人表現喜愛。
 
 Q 3 | fill | 字彙 3
@@ -23,11 +24,13 @@ stem: When people communicate with others, they often use different g______es to
 Q 4 | fill | 字彙 4
 stem: Today, our basketball team won a s______t victory against our long-time rival.
 = significant
+~ 從 against our long-time rival 可以推知是一場「重要的」勝利。
 ~! 籃球隊擊敗宿敵，贏得「重大的」勝利。形容詞修飾 victory，significant 重要的；顯著的。
 
 Q 5 | fill | 字彙 5
 stem: These young artists' paintings and sculptures will be e______ted at the art gallery in September.
 = exhibited
+~ 從 paintings and sculptures 和 art gallery 可以推知是在藝廊「展覽」。
 ~! 畫作與雕塑九月將在美術館「展出」。will be + Vpp 被動語態，exhibit → exhibited；本課課文中的意思是「表現；表露」，這裡是「展覽」。
 
 Q 6 | fill | 字彙 6
@@ -38,6 +41,7 @@ stem: Under no c______es will Tommy lend you his car; it is far too important to
 Q 7 | fill | 字彙 7
 stem: Don't s______h your wound even when it itches, or it will take a longer time to heal.
 = scratch
+~ 從 take a longer time to heal 可以推知不能「抓」傷口。
 ~! 傷口癢也不要「抓」，否則會更慢癒合。Don't + 原形動詞。
 
 Q 8 | fill | 字彙 8
@@ -58,6 +62,7 @@ stem: The manager left the office in a hurry after g______cing at the note on hi
 Q 11 | fill | 字彙 11
 stem: Now that you have a job and I don't, our situations are ______ (reverse).
 = reversed
+~ 彼此情況「被反轉」，在 be 動詞後要用過去分詞表被動。
 ~! 既然你有工作而我沒有，我們的處境「顛倒過來」了。be + Vpp，reverse（v. 使顛倒）→ reversed。
 
 Q 12 | fill | 字彙 12
@@ -78,6 +83,7 @@ stem: The woman regained ______ (conscious) three hours after the accident, but 
 Q 15 | fill | 字彙 15
 stem: Jack was attacked by a crazy man and suffered a head injury. He is currently under ______ (observe) in the hospital.
 = observation
+~ 要留在醫院「觀察」；under 為介系詞，其後要接名詞。
 ~! 介系詞 under 後接名詞，observe（v.）→ observation（n. 觀察）；under observation 接受觀察中。
 
 
@@ -99,6 +105,7 @@ B: staring
 C: stare
 D: to stare
 = C
+~ couldn't help but + V 表「忍不住；不禁」。
 ~! couldn't help but + 原形動詞「忍不住……」，故選 stare。比較：couldn't help + V-ing。
 
 Q 18 | choice | 文法 3
@@ -108,6 +115,7 @@ B: of
 C: which
 D: that
 = D
+~ 由 that 引導名詞子句作為 evidence 的同位語。
 ~! evidence that + 完整子句：that 引導同位語子句，說明 evidence 的內容。(A)(B) 介系詞後不能直接接子句；(C) which 後需接不完整的子句。
 
 Q 19 | choice | 文法 4
@@ -117,6 +125,7 @@ B: cried
 C: crying
 D: cries
 = C
+~ couldn't help + N / V-ing 表「忍不住；不禁」。
 ~! couldn't help + V-ing「忍不住……」，故選 crying。比較第 2 題 couldn't help but + 原形動詞。
 
 Q 20 | choice | 文法 5

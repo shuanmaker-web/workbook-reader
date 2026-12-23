@@ -1,7 +1,7 @@
 # Book 3 (龍騰) Lesson 7 · Part G 自我評量 (p.315–316) — photographed by the teacher (IMG_4382–4386).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.431–433, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-07-adv-vocab | 進階題：文意字彙 | Self-test: Advanced vocabulary | 文意字彙 1–10
-@overview Part G 自我評量「進階題」的文意字彙，第 7–10 題為學測題。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+@overview Part G 自我評量「進階題」的文意字彙，第 7–10 題為學測題。答案已逐題與課本解答核對；標「推導」的解析由本 app 撰寫，其餘照抄課本「難題解析」。
 
 @group 文意字彙
 
@@ -12,6 +12,7 @@ B: deserved
 C: exhibited
 D: appreciated
 = C
+~ 從 the auto show 可以推知車輛會被「展覽」。
 ~! 車展上「展出」車款，be exhibited。adored 熱愛、deserved 應得、appreciated 欣賞；感激，皆不合。
 
 Q 2 | choice | 字彙 2
@@ -48,6 +49,7 @@ B: initial
 C: stiff
 D: remarkable
 = C
+~ 從 having been standing for more than five hours 可以推知腿會「僵硬」和痠痛。
 ~! 站了五個多小時，雙腿「僵硬」又痠痛，stiff and sore。academic 學術的、initial 最初的、remarkable 卓越的。
 
 Q 6 | choice | 字彙 6
@@ -66,6 +68,7 @@ B: interpret
 C: transfer
 D: revise
 = B
+~ 從 want to know what your dreams mean 可以推知可上網尋求資料來「解釋」夢境。
 ~! 想知道夢的意思，網站可幫你「解讀」它們。overcome 克服、transfer 轉移、revise 修訂。
 
 Q 8 | choice | 字彙 8
@@ -75,6 +78,7 @@ B: interact
 C: negotiate
 D: participate
 = B
+~ 從 instead of staying in his room to play computer games 可以推知應該要多和他人「互動」。
 ~! interact with sb. 與某人「互動」，和窩在房間打電動形成對比。negotiate with 與……協商，語意不合；participate 後接 in。
 
 Q 9 | choice | 字彙 9
@@ -84,6 +88,7 @@ B: associates
 C: demonstrates
 D: exaggerates
 = C
+~ 從 before she lets her students use it on their own 可以推知老師會先「示範」實驗器材的用法。
 ~! 學生自己操作前，老師先「示範」設備用法。tolerates 容忍、associates 聯想、exaggerates 誇大。
 
 Q 10 | choice | 字彙 10
@@ -93,4 +98,5 @@ B: estimation
 C: assurance
 D: observation
 = D
+~ 從 has impressed readers 可以推知是因為驚人的「觀察」力。
 ~! 偵探福爾摩斯以驚人的「觀察」力著稱，powers of observation。innocence 清白、estimation 估計、assurance 保證。

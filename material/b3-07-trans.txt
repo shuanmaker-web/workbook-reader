@@ -1,27 +1,25 @@
 # Book 3 (龍騰) Lesson 7 · Part G 自我評量 (p.320) — photographed by the teacher (IMG_4382–4386).
-# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+# Answers checked against the printed key (p.431–433, IMG_4421–4425). "~ " = the book's 難題解析; "~!" = written by Claude.
 @section b3-07-trans | 進階題：整句式翻譯 | Self-test: Translation | 整句式翻譯 1–3
-@overview Part G 自我評量「進階題」的整句式翻譯，學生寫在紙上。參考答案為本 app 推導，請老師審閱。
+@overview Part G 自我評量「進階題」的整句式翻譯，學生寫在紙上。參考答案照抄課本解答；「可替換的說法」與補充由本 app 整理。
 
 @group 整句式翻譯
 
 Q 1 | trans | 翻譯 1
 stem: Johnny 認為塗鴉是一種偽裝成藝術表現的破壞行為（an act of vandalism）。（...the opinion that...）
-= Johnny is of the opinion that graffiti is an act of vandalism disguised as artistic expression.
-~替換 is of the opinion that: holds the opinion that
-~替換 disguised as: which is disguised as
-~! be of the opinion that + 子句「認為……」，that 引導同位語子句；disguised as 偽裝成，過去分詞片語修飾 vandalism。
+= Johnny holds the opinion that graffiti is an act of vandalism disguised as artistic expression.
+~替換 holds the opinion that: is of the opinion that
+~補充 be of the opinion that + 子句「認為……」，that 引導同位語子句；disguised as 偽裝成，過去分詞片語修飾 vandalism。
 
 Q 2 | trans | 翻譯 2
 stem: 我忍不住在想 Mike 是否對 Nina 有好感。
-= I can't help wondering whether Mike is attracted to Nina.
-~替換 can't help wondering: can't help but wonder / cannot but wonder
-~替換 whether: if
-~! can't help + V-ing 忍不住……；whether 是否；be attracted to 對……有好感，都是本課重點。
+= I can't help but wonder whether Mike is attracted to Nina.
+~替換 can't help but wonder: can't help wondering
+~補充 can't help but + 原形動詞／can't help + V-ing 忍不住……；whether 是否；be attracted to 對……有好感，都是本課重點。
 
 Q 3 | trans | 翻譯 3
 stem: 除了購物外，我們也吃了一些美食。最棒的是，我們去了藝術展。（Aside from...）
-= Aside from shopping, we also ate some delicious food. Best of all, we went to an art exhibition.
-~替換 ate: enjoyed / had
-~替換 an art exhibition: an art exhibit
-~! aside from + N / V-ing 除了……之外；best of all 最棒的是，都是本課片語。
+= Aside from going shopping, we had some delicious food as well. Best of all, we went to an art exhibition.
+~替換 going shopping: shopping
+~替換 had: ate / enjoyed
+~補充 aside from + N / V-ing 除了……之外；best of all 最棒的是，都是本課片語。
