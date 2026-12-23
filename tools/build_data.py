@@ -92,7 +92,7 @@ UNITS = [
     {'id': 'cz52', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 52', 'sub': 'Plants・綜合測驗・文意選填・篇章結構'},
     {'id': 'cz53', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 53', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
     {'id': 'b3l7', 'book': 'b3', 'kind': 'unit', 'title': 'Lesson 7', 'sub': 'Bodies Speak Louder Than Words・課文・單字・搭配詞・自我評量'},
-    {'id': 'b3l8', 'book': 'b3', 'kind': 'unit', 'title': 'Lesson 8', 'sub': 'Elephant Abuse・課文・單字・搭配詞・句型'},
+    {'id': 'b3l8', 'book': 'b3', 'kind': 'unit', 'title': 'Lesson 8', 'sub': 'Elephant Abuse・課文・單字・搭配詞・句型・自我評量'},
     {'id': 'cz54', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 54', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
     {'id': 'cz55', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 55', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
     {'id': 'cz56', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 56', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
@@ -139,7 +139,8 @@ UNIT_OF = {'tr-1': 'tr1', 'tr-2': 'tr2', 'tr-3': 'tr3', 'tr-4': 'tr4', 'tr-r1': 
            'cloze-53': 'cz53', 'cloze-54': 'cz54', 'cloze-55': 'cz55', 'cloze-56': 'cz56', 'cloze-57': 'cz57', 'cloze-58': 'cz58', 'cloze-59': 'cz59', 'cloze-60': 'cz60',
            'b3-07-text': 'b3l7', 'b3-07-coll': 'b3l7',
            'b3-07-basic': 'b3l7', 'b3-07-basic-cloze': 'b3l7', 'b3-07-adv-vocab': 'b3l7', 'b3-07-adv': 'b3l7', 'b3-07-trans': 'b3l7',
-           'b3-08-text': 'b3l8', 'b3-08-coll': 'b3l8', 'b3-08-pattern': 'b3l8'}
+           'b3-08-text': 'b3l8', 'b3-08-coll': 'b3l8', 'b3-08-pattern': 'b3l8',
+           'b3-08-basic': 'b3l8', 'b3-08-basic-cloze': 'b3l8', 'b3-08-adv-vocab': 'b3l8', 'b3-08-adv': 'b3l8', 'b3-08-trans': 'b3l8'}
 
 # Level 3–5 and Level 6 (imported from Vocaboo by tools/import_vocaboo.py): one section per workbook unit,
 # material/l35-NN.txt / material/l6-NN.txt, grouped ten units per sidebar group.
@@ -163,7 +164,8 @@ ORDER = ['u1-vocab', 'u1-drill', 'u1-cloze', 'u1-struct', 'u1-reading',
          'cloze-53', 'cloze-54', 'cloze-55', 'cloze-56', 'cloze-57', 'cloze-58', 'cloze-59', 'cloze-60',
          'gsat-08', 'gsat-09', 'gsat-10', 'gsat-14', 'gsat-15', 'gsat-16', 'gsat-17', 'gsat-18',
          'b3-07-text', 'b3-07-coll', 'b3-07-basic', 'b3-07-basic-cloze', 'b3-07-adv-vocab', 'b3-07-adv', 'b3-07-trans',
-         'b3-08-text', 'b3-08-coll', 'b3-08-pattern']
+         'b3-08-text', 'b3-08-coll', 'b3-08-pattern',
+         'b3-08-basic', 'b3-08-basic-cloze', 'b3-08-adv-vocab', 'b3-08-adv', 'b3-08-trans']
 FILES = {'u1-vocab': 'u1-words.txt', 'u1-drill': 'u1-drill.txt', 'u1-cloze': 'u1-cloze.txt',
          'u1-struct': 'u1-struct.txt', 'u1-reading': 'u1-reading.txt',
          'u2-vocab': 'u2-words.txt', 'u2-drill': 'u2-drill.txt', 'u2-cloze': 'u2-cloze.txt',
@@ -187,7 +189,8 @@ FILES = {'u1-vocab': 'u1-words.txt', 'u1-drill': 'u1-drill.txt', 'u1-cloze': 'u1
          'gsat-16': 'gsat-16.txt', 'gsat-17': 'gsat-17.txt', 'gsat-18': 'gsat-18.txt',
          'b3-07-text': 'b3-07-text.txt', 'b3-07-coll': 'b3-07-coll.txt',
          'b3-07-basic': 'b3-07-basic.txt', 'b3-07-basic-cloze': 'b3-07-basic-cloze.txt', 'b3-07-adv-vocab': 'b3-07-adv-vocab.txt', 'b3-07-adv': 'b3-07-adv.txt', 'b3-07-trans': 'b3-07-trans.txt',
-         'b3-08-text': 'b3-08-text.txt', 'b3-08-coll': 'b3-08-coll.txt', 'b3-08-pattern': 'b3-08-pattern.txt'}
+         'b3-08-text': 'b3-08-text.txt', 'b3-08-coll': 'b3-08-coll.txt', 'b3-08-pattern': 'b3-08-pattern.txt',
+         'b3-08-basic': 'b3-08-basic.txt', 'b3-08-basic-cloze': 'b3-08-basic-cloze.txt', 'b3-08-adv-vocab': 'b3-08-adv-vocab.txt', 'b3-08-adv': 'b3-08-adv.txt', 'b3-08-trans': 'b3-08-trans.txt'}
 for b, nums in VOCABOO_UNITS.items():
     ORDER += [f'{b}-{n:02d}' for n in nums]
     FILES.update({f'{b}-{n:02d}': f'{b}-{n:02d}.txt' for n in nums})
@@ -404,7 +407,7 @@ def validate(sec):
                 if not (e['s'] or e['p'] or e['n'] or e['e']):
                     err(f, 0, f'entry {e["w"]!r} has no content')
     for q in qs:
-        m = re.match(r'^(?:類題|試題演練|字彙|文法|翻譯|綜合測驗|文意選填|篇章結構|閱讀測驗|混合題) (\d+)$|^(?:類題|試題演練) (\d+)', q['src'])
+        m = re.match(r'^(?:類題|試題演練|字彙|文法|翻譯|綜合測驗|文意選填|篇章結構|閱讀測驗|混合題) (\d+)(?:\(\d\))?$|^(?:類題|試題演練) (\d+)', q['src'])
         q['show'] = int(m.group(1) or m.group(2)) if m else q['n']
     # every blank question inside a passage must be referenced (informational)
 

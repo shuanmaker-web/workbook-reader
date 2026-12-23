@@ -158,3 +158,8 @@
 104. 由 Claude 決定、請審閱：calves、trappers 與片語的詞性（課本沒印）；abuse 課本標在標題，App 標在第 2 段 physical abuse 才能跳轉。
 105. 沒有收錄：課文中譯、英文定義、Part E 課本單元參考答案（p.342–343，沒有對應的題目頁）、commit suicide 的例句（只留搭配詞）。
 106. `phrases.txt` 新增 11 個片語、`words.txt` 新增 19 個字義（含人名 Benny、Pratt、Harry 等，ECDICT 原釋義不適合學生）。CACHE 更新為 `workbook-reader-v33`。自我評量題目待老師傳照片。
+
+## Book 3 Lesson 8 自我評量（2026-12-23，老師拍的課本 Part G，p.346–355，IMG_4398–4402）
+107. 新增 5 節，結構同 Lesson 7：`b3-08-basic`（25）、`b3-08-basic-cloze`（10）、`b3-08-adv-vocab`（10）、`b3-08-adv`（31 題，混合題第 3 題拆成 3(1)、3(2)，App 計 32）、`b3-08-trans`（3）。課本題數 79。
+108. **答案與解析全部是 Claude 推導**（標「推導」）。老師之後會傳 Lesson 7、8 的解答，屆時逐題核對：答案相符的在檔頭註明，不符的改正。p.346 上半頁的答案屬於 Part F 習作，不是 Part G，沒有使用。
+109. `b3-08-pattern` 新增「課本練習」：Part E（p.343）Practice A 第 2–6 題參考答案。`phrases.txt` 新增 10 個片語、`words.txt` 新增 23 個字義。CACHE 更新為 `workbook-reader-v34`。

@@ -38,3 +38,12 @@
 = 分詞構句：Confined in small cages, …
 由從屬子句 When these poor creatures are confined in small cages, … 簡化而來：省略從屬連接詞 When、主詞 these poor creatures 和 be 動詞 are；這些可憐的動物是「被拘禁」，故使用過去分詞 Confined。
 +課文 Confined in small cages, these poor creatures are beaten mercilessly for days and even struck with sharp nails.
+
+@group 四、課本練習
+= Sentence Pattern · Practice A（參考答案）
+課本 Part E（p.343）印的參考答案，第 2–6 題。都是「量詞 + of which / whom」的句子。
++例 On the shelf are over twenty mugs, all of which are painted with sunflowers.
++例 This course will be taught by two distinguished professors, both of whom are experts in advanced physics.
++例 In the meeting, my colleagues and I made several proposals, none of which was / were accepted by my boss.
++例 Over a thousand people, most of whom were female, participated in the marathon.
++例 Hundreds of people, many of whom were tourists, died in the horrible terrorist attack.

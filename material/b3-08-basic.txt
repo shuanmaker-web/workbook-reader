@@ -1,0 +1,162 @@
+# Book 3 (龍騰) Lesson 8 · Part G 自我評量 (p.346–349) — photographed by the teacher (IMG_4398–4402).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-08-basic | 基礎題：字彙・文法・翻譯 | Self-test: Basics | 文意字彙與詞類變化・文法選擇・引導式翻譯
+@overview Part G 自我評量「基礎題」的文意字彙與詞類變化（15 題）、文法選擇（5 題）、引導式翻譯（5 題）。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、文意字彙與詞類變化
+
+Q 1 | fill | 字彙 1
+stem: According to the investigation, the train derailment（脫軌）incident h______ts the need for stricter safety procedures. It also emphasizes the importance of training.
+= highlights
+~! 火車脫軌事故「凸顯」了更嚴格安全程序的必要，後句 also emphasizes 呼應；主詞 incident 為單數，highlight → highlights。
+
+Q 2 | fill | 字彙 2
+stem: We saw a large h______d of wild buffalo roaming in the safari park. What a magnificent sight!
+= herd
+~! a large herd of 一大群（獸群）。
+
+Q 3 | fill | 字彙 3
+stem: Waiting alone near the entrance of the deserted factory late at night, I felt so unprotected and v______e.
+= vulnerable
+~! 與 unprotected（沒有保護的）對等的形容詞，vulnerable 脆弱的；容易受傷害的。
+
+Q 4 | fill | 字彙 4
+stem: Unable to resist the l______e of easy money, Sam became a drug dealer.
+= lure
+~! the lure of money 金錢的「誘惑」，resist the lure of 抵擋……的誘惑。
+
+Q 5 | fill | 字彙 5
+stem: Although the surgery was successful, it left a p______t scar on my cheek. I hoped it would fade away but it never did.
+= permanent
+~! 後句說疤痕一直沒有消退，所以是「永久的」疤。形容詞修飾 scar。
+
+Q 6 | fill | 字彙 6
+stem: It is difficult to believe child a______e still exists in our society. Any form of violence against children is unforgivable.
+= abuse
+~! child abuse 虐待兒童，後句 violence against children 呼應。
+
+Q 7 | fill | 字彙 7
+stem: The police officer d______ded that the driver show his license but the man did not obey the order.
+= demanded
+~! demand that + S + (should) VR「要求」某人做……，所以 driver 後用原形 show；全句為過去式，用 demanded。
+
+Q 8 | fill | 字彙 8
+stem: Our school library's resources for research are more than a______e. Besides books, there are also plenty of computers and some printers.
+= adequate
+~! more than adequate 非常充足，後句列舉書籍、電腦、印表機。
+
+Q 9 | fill | 字彙 9
+stem: Running the 1600-meter race really e______ted me. I could barely move my legs the next day.
+= exhausted
+~! 跑步讓我「筋疲力盡」；後句 could 為過去式，exhaust（v.）→ exhausted。
+
+Q 10 | fill | 字彙 10
+stem: The king showed unusual m______y for the prisoner. Instead of having him killed, the king released him from prison.
+= mercy
+~! 國王沒有處死囚犯反而釋放他，展現了「仁慈」。show mercy 展現憐憫。
+
+Q 11 | fill | 字彙 11
+stem: Ever since the civil war broke out, the nation has been in a weak ______ (economy) state.
+= economic
+~! 形容詞修飾 state，economy（n.）→ economic（adj. 經濟上的）；economic state 經濟狀況。不可用 economical（節約的）。
+
+Q 12 | fill | 字彙 12
+stem: Capital punishment aims to deter people from c______ting crimes.
+= committing
+~! 介系詞 from + V-ing；commit crimes 犯罪，commit → committing（重複 t）。
+
+Q 13 | fill | 字彙 13
+stem: Gambling is still ______ (legal) in Taiwan. It is impossible to find a lawful casino anywhere on the island.
+= illegal
+~! 後句說找不到合法賭場，所以賭博是「違法的」，legal → illegal。
+
+Q 14 | fill | 字彙 14
+stem: The tour ______ (operate) arranges travel tours. The company is responsible for performing the service that is specified in a given package tour.
+= operator
+~! 後句以 The company 代稱，需用名詞；operate（v.）→ operator（n. 經營者）；tour operator 旅行社、旅遊業者。動詞 arranges 為單數，故用單數。
+
+Q 15 | fill | 字彙 15
+stem: The child displays remarkable ______ (intelligent). He takes college courses and gets excellent grades.
+= intelligence
+~! 形容詞 remarkable 後接名詞當受詞，intelligent（adj.）→ intelligence（n. 智力；才智）。
+
+
+@group 二、文法選擇
+
+Q 16 | choice | 文法 1
+stem: ______ a bad habit is formed, it is hard to get rid of.
+A: Though
+B: Once
+C: Unless
+D: Until
+= B
+~! Once + 子句「一旦……」：壞習慣一旦養成就很難改掉。Though 雖然、Unless 除非、Until 直到，皆不合語意。
+
+Q 17 | choice | 文法 2
+stem: It is high time that the school ______ some action to discourage bullying.
+A: take
+B: takes
+C: took
+D: will take
+= C
+~! It is high time that + S + 過去式「該是……的時候了」，為與現在事實相反的假設語氣，故選 took。
+
+Q 18 | choice | 文法 3
+stem: The museum ______ by millions of people each year is famous for its extensive art collection.
+A: visits
+B: visiting
+C: to visit
+D: visited
+= D
+~! 由 which is visited by … 簡化而來的分詞片語，博物館是「被參觀」，用過去分詞 visited；句子的主要動詞是 is famous。
+
+Q 19 | choice | 文法 4
+stem: Over five hundred people signed up for the national talent show, ______ were under 20 years old.
+A: half of them
+B: half of whom
+C: half of which
+D: and half of whom
+= B
+~! 先行詞是人，用「量詞 + of whom」連接兩個子句。(A) 少了連接詞；(C) which 指事物；(D) whom 已有連接功能，不可再加 and。
+
+Q 20 | choice | 文法 5
+stem: At the birthday party, the boy got a lot of gifts, ______ were picture books.
+A: some of which
+B: some of whom
+C: some of them
+D: and some of which
+= A
+~! 先行詞 gifts 是事物，用 some of which。(B) whom 指人；(C) 少了連接詞；(D) 不可再加 and。
+
+
+@group 三、引導式翻譯
+
+Q 21 | fill | 翻譯 1
+stem: 我們需要有人告知如何開始做這份課堂作業。
+  We need someone to tell us how to ______ ______ starting this class project.
+= go about
+~! go about + N / V-ing 做……；著手進行……，為本課片語。how to 後接原形動詞。
+
+Q 22 | fill | 翻譯 2
+stem: 這些耳環很漂亮，而且都是這個女孩自己做的。
+  These earrings are very beautiful and ______ ______, the girl made them herself.
+= what's more
+~! what's more 此外、而且，為本課片語；放在句中，不用大寫。
+
+Q 23 | fill | 翻譯 3
+stem: 我早上錯過公車。更糟的是，下一班車誤點三十分鐘。
+  I missed my bus this morning. ______ ______, the next bus was delayed for thirty minutes.
+= Worse still | Even worse | What's worse
+~! worse still 更糟的是，為本課片語；放句首，第一個字母大寫。even worse、what's worse 同義，也符合兩格。
+
+Q 24 | fill | 翻譯 4
+stem: 我的祖母七十歲了，仍然非常喜歡學習新語言。
+  At age 70, my grandmother still ______ great ______ ______ learning new languages.
+= takes pleasure in | takes, pleasure, in | takes; pleasure; in | takes great pleasure in
+~! take (great) pleasure in + V-ing 以……為樂；喜歡做……。主詞第三人稱單數、現在式，用 takes。依序輸入三格的字即可。
+
+Q 25 | fill | 翻譯 5
+stem: 一個小錯誤可能導致嚴重的後果。
+  A minor mistake may ______ ______ serious consequences.
+= lead to | result in
+~! lead to 導致，為本課片語；助動詞 may 後用原形。result in 同義，也符合兩格。

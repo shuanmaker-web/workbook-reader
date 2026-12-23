@@ -1,0 +1,317 @@
+# Book 3 (龍騰) Lesson 8 · Part G 自我評量 (p.350–355) — photographed by the teacher (IMG_4398–4402).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-08-adv | 進階題：克漏字・閱讀 | Self-test: Advanced | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
+@overview Part G 自我評量「進階題」的綜合測驗（10 題）、文意選填（10 題）、篇章結構（4 題）、閱讀測驗（4 題）、混合題（3 題，第 3 題分兩小題）。題號與課本相同。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、綜合測驗
+
+@passage
+The Elephant Sanctuary* in Tennessee is a nonprofit organization in Hohenwald, Tennessee, USA. The sanctuary opened in 1995 to allow elephants [[1]] in a safe environment. Since its establishment, the sanctuary has cared for twenty-eight elephants, [[2]] were previously working in circuses or kept in zoos. These elephants have been provided with natural surroundings to enable them to live [[3]]. Currently, the sanctuary houses four African elephants and seven Asian elephants that have been taken [[4]] cruel circumstances.
+
+The purpose of the sanctuary is to provide care and safety for elephants in an environment [[5]] they can feel free. In addition, the sanctuary strives to educate the general public about elephants being captured and [[6]].
+
+The sanctuary employs vets* and animal experts who ensure that all the elephants are provided with high-quality care. Rather than [[7]] from these animals, the sanctuary is closed to the public. [[8]], members of the public are welcome to volunteer. Volunteers provide vital extra help, [[9]] which the sanctuary staff would be unable to complete certain projects. [[10]] wish to help the sanctuary's cause can also do so in other ways as well. People can donate* money or spread the word about the harsh conditions suffered by elephants that are used for profit.
+
+註＊：sanctuary 保護區；vet 獸醫；donate 捐贈
+@end
+
+Q 1 | choice | 綜合測驗 1
+stem: （第 1 格）
+A: live
+B: to live
+C: lived
+D: living
+= B
+~! allow + O + to VR 讓……能夠……，故選 to live。
+
+Q 2 | choice | 綜合測驗 2
+stem: （第 2 格）
+A: all of them
+B: all of these
+C: all of which
+D: and all of which
+= C
+~! 先行詞 elephants 是動物，用「量詞 + of which」連接兩個子句。(A)(B) 少了連接詞；(D) 不可再加 and。
+
+Q 3 | choice | 綜合測驗 3
+stem: （第 3 格）
+A: in peace
+B: on foot
+C: in misery
+D: without mercy
+= A
+~! 提供自然環境讓大象能「平靜地」生活，in peace。on foot 步行、in misery 悲慘地、without mercy 毫不留情地。
+
+Q 4 | choice | 綜合測驗 4
+stem: （第 4 格）
+A: between
+B: into
+C: through
+D: away from
+= D
+~! 把大象從殘酷的處境中「帶離」，take … away from。
+
+Q 5 | choice | 綜合測驗 5
+stem: （第 5 格）
+A: how
+B: where
+C: which
+D: when
+= B
+~! 先行詞 an environment 為地點，空格後 they can feel free 是完整子句，用關係副詞 where（= in which）。
+
+Q 6 | choice | 綜合測驗 6
+stem: （第 6 格）
+A: come up with
+B: fallen victim to
+C: taken advantage of
+D: taken pleasure in
+= C
+~! being captured and + Vpp 被動語態，大象被捕捉並「被利用」，be taken advantage of。(A) come up with 想出；(B) fall victim to 後需接受詞、且無被動；(D) 以……為樂，語意不合。
+
+Q 7 | choice | 綜合測驗 7
+stem: （第 7 格）
+A: profiting
+B: profited
+C: being profited
+D: to profit
+= A
+~! rather than + V-ing「而不是……」：保護區不靠這些動物獲利，所以不對外開放。profit from 從……獲利，為主動，故不用 (C)。
+
+Q 8 | choice | 綜合測驗 8
+stem: （第 8 格）
+A: In fact
+B: Unfortunately
+C: Furthermore
+D: However
+= D
+~! 前句說不對外開放，後句說歡迎民眾當志工，語氣轉折用 However。
+
+Q 9 | choice | 綜合測驗 9
+stem: （第 9 格）
+A: for
+B: by
+C: without
+D: from
+= C
+~! 沒有志工的協助，員工「就無法」完成某些計畫，without which + would be unable to，表示假設。
+
+Q 10 | choice | 綜合測驗 10
+stem: （第 10 格）
+A: One who
+B: Those who
+C: Whoever
+D: No matter who
+= B
+~! those who + 複數動詞「凡是……的人」，動詞 wish 為複數。(A)(C) 後接單數動詞 wishes；(D) 引導副詞子句，不能當主詞。
+
+
+@group 二、文意選填
+
+@bank
+A: brutal
+B: however
+C: mercilessly
+D: adequate
+E: forced into
+F: take pleasure
+G: abuse
+H: illegal
+I: worse still
+J: dealt with
+
+@passage
+Dogfighting* is an activity where dogs are made to fight one another for the entertainment of spectators. This activity is a form of animal [[11]]. The dogs are typically given drugs to ensure they have [[12]] strength to fight. In addition, a dog trained to fight may have its ears cut off and tail attached to its body. These [[13]] measures are taken to prevent body language clues that could help an opponent* dog during a fight. Dogfighting is [[14]] in the United States. [[15]], it is still a widespread problem in many parts of the country. A dogfight can be very fierce and, [[16]], could go on for several hours. After they are [[17]] fights, the dogs commonly suffer nasty injuries, including broken bones and serious blood loss. Furthermore, dogs that are too severely injured to fight again are often considered useless and killed [[18]]. Statistics* suggest that thousands of dogfight fans who [[19]] in this form of cruelty are active in the United States. The problem must be [[20]]. Otherwise, many dogs will continue to suffer.
+
+註＊：dogfighting 鬥狗；opponent 敵對的；statistics 統計資料
+@end
+
+Q 11 | bank | 文意選填 1
+stem: （第 1 格）
+= G
+~! a form of animal ___：名詞，鬥狗是一種「虐待」動物的形式，animal abuse。
+
+Q 12 | bank | 文意選填 2
+stem: （第 2 格）
+= D
+~! have ___ strength to fight：形容詞修飾 strength，給藥確保狗有「足夠的」力氣打鬥，adequate。
+
+Q 13 | bank | 文意選填 3
+stem: （第 3 格）
+= A
+~! These ___ measures：形容詞修飾 measures，指前句割耳朵等「殘忍的」手段，brutal。
+
+Q 14 | bank | 文意選填 4
+stem: （第 4 格）
+= H
+~! is ___ in the United States：形容詞，鬥狗在美國是「違法的」；後句說仍然很普遍，形成對比。
+
+Q 15 | bank | 文意選填 5
+stem: （第 5 格）
+= B
+~! 前句違法、後句仍普遍存在，語氣轉折用 However「然而」。
+
+Q 16 | bank | 文意選填 6
+stem: （第 6 格）
+= I
+~! 前面說鬥狗很激烈，「更糟的是」可能持續好幾個小時，worse still 為插入語。
+
+Q 17 | bank | 文意選填 7
+stem: （第 7 格）
+= E
+~! they are ___ fights：be forced into 被迫參與，之後常受重傷。
+
+Q 18 | bank | 文意選填 8
+stem: （第 8 格）
+= C
+~! killed ___：副詞修飾動詞，被「無情地」殺掉，mercilessly。
+
+Q 19 | bank | 文意選填 9
+stem: （第 9 格）
+= F
+~! ___ in this form of cruelty：take pleasure in 以……為樂；關係子句主詞為複數 fans，用原形。
+
+Q 20 | bank | 文意選填 10
+stem: （第 10 格）
+= J
+~! must be ___：被動語態，這個問題必須「被處理」，deal with → dealt with。
+
+
+@group 三、篇章結構
+
+@bank
+A: Such artificial pods can lead dolphins to fight with one another and get injured.
+B: These ads typically show images of people swimming with or kissing smiling dolphins.
+C: Still, the dolphin entertainment industry takes advantage of this facial feature to cover up their cruelty against these animals.
+D: Despite growing concerns from animal rights groups, many aquariums continue to spend heavily on advertising to promote dolphin shows.
+E: The shallow tanks can be harmful, too, since they don't allow dolphins to swim deep enough to escape the sun's rays, which can damage dolphins' sensitive skin during the summer.
+
+@passage
+Most of us have seen advertisements for aquariums that allow visitors to interact with dolphins. [[21]] Looks like fun, right? The truth is that these places are anything but fun for the dolphins.
+
+Dolphins that work in aquariums live in tanks, some of which may be as small as twenty-four feet long, twenty-four feet wide, and six feet deep. These conditions are unsuitable because dolphins are used to swimming more than eighty kilometers a day when they're in the ocean. [[22]]
+
+Being such highly intelligent and social creatures, dolphins in the wild live in groups called pods* with other dolphins that they choose to stay with. But dolphins used in entertainment have been separated from their pods and are forced to live with dolphins they might not get along with. [[23]] Dolphins are typically denied food as a way to train them to perform tricks. What's more, they're forced to interact with hundreds of people every day, which can be stressful.
+
+Dolphins always appear to be happy, but they're not actually smiling; dolphins appear to smile even when they're dead. [[24]] The best way to help dolphins is to turn down any opportunities to swim or interact with them. You could also tell your friends and family not to take part in such activities. Instead, go snorkeling* or remain on shore while you observe dolphins in their natural environment. These are the best ways to show your appreciation for these beautiful creatures.
+
+註＊：pod （海豚、鯨魚等的）一小群；snorkel 戴呼吸管潛水；浮潛
+@end
+
+Q 21 | bank | 篇章結構 1
+stem: （第 1 格）請由方框中選出最適合的句子。
+= B
+~! 前句：我們都看過水族館的廣告（advertisements）；(B) These ads 承接，描述廣告裡人與海豚共游、親吻的畫面；後句 Looks like fun, right? 評論這些畫面。(D) 提到廣告支出，但無法接 Looks like fun，為多餘選項。
+
+Q 22 | bank | 篇章結構 2
+stem: （第 2 格）請由方框中選出最適合的句子。
+= E
+~! 本段談水槽太小、不適合海豚；(E) The shallow tanks 承接 six feet deep，too 表示補充另一個害處：太淺，無法躲避陽光。
+
+Q 23 | bank | 篇章結構 3
+stem: （第 3 格）請由方框中選出最適合的句子。
+= A
+~! 前句：海豚被迫和可能處不來的海豚同住；(A) Such artificial pods 指這種人為湊成的群體，會導致打架受傷。
+
+Q 24 | bank | 篇章結構 4
+stem: （第 4 格）請由方框中選出最適合的句子。
+= C
+~! 前句：海豚看起來在笑，其實不是真的在笑；(C) this facial feature 指這種「微笑」的長相，業者卻利用它來掩飾虐待。
+
+
+@group 四、閱讀測驗
+
+@passage
+Put simply, shark finning refers to catching a shark at sea, dragging it onto a boat, and cutting its fins off. The finless shark is then thrown back into the ocean, where it inevitably dies not long after. In other words, shark finning is a highly brutal and savage* practice.
+
+So why does this seemingly unnecessary killing of sharks happen at all? The answer is that shark fins are extremely valuable as meat, especially compared with meat from the other parts of a shark; in fact, the remainder* of the shark is tossed overboard* so that the boat has more space for fins. What makes this practice even worse is that shark fins have no special flavor and very little nutritional value. However, in spite of these facts, in parts of Asia such as China and Japan, serving dishes containing shark fin meat is a symbol of wealth and high status. In China, in particular, as the country's economy strengthens, more people are able to afford shark fin dishes, and therefore the demand for fins is increasing.
+
+The practice of shark finning has led to a huge reduction in global shark populations, to the point where some shark species are now endangered. Studies suggest that shark finning causes the death of as many as one hundred million sharks worldwide every year! Such statistics show what a serious problem this practice is and why it must be stamped out.
+
+註＊：savage 兇殘的；remainder 剩餘物；overboard 從船上落下
+@end
+
+Q 25 | choice | 閱讀測驗 1
+stem: What is the best title for this passage?
+A: A Bloody Fishing Practice
+B: An Endangered Marine Species
+C: A Horrible Animal Skin
+D: A Global Population Issue
+= A
+~! 全文說明割鯊魚鰭的做法、原因和後果，第 1 段稱它為 a highly brutal and savage practice，故選「血腥的捕魚行為」。(B) 瀕危只是第 3 段的細節；(C) 文中談的是鰭，不是皮；(D) 太廣。
+
+Q 26 | choice | 閱讀測驗 2
+stem: This passage does NOT mention ______.
+A: which cultures enjoy shark fins
+B: why the demand for shark fins is growing
+C: what measures are being taken to stop shark finning
+D: where the finless sharks end up
+= C
+~! 文末只說 it must be stamped out，沒有提到正在採取什麼措施。(A) 第 2 段 China and Japan；(B) 第 2 段經濟成長、更多人吃得起；(D) 第 1 段 thrown back into the ocean。
+
+Q 27 | choice | 閱讀測驗 3
+stem: According to the passage, which of the following is a consequence of shark finning?
+A: People are losing jobs.
+B: Sharks are disappearing.
+C: Fins are growing more nutritious.
+D: Boats are becoming bigger.
+= B
+~! 第 3 段 a huge reduction in global shark populations、some shark species are now endangered。(C) 與第 2 段 very little nutritional value 相反；(A)(D) 沒有提到。
+
+Q 28 | choice | 閱讀測驗 4
+stem: What is the author's attitude toward shark finning?
+A: Supportive.
+B: Doubtful.
+C: Positive.
+D: Negative.
+= D
+~! 作者用 brutal and savage、even worse、must be stamped out 等字眼，態度是負面的、反對的。
+
+
+@group 五、混合題
+
+@passage
+An interaction with wild animals has become one of the highlights of many vacations. However, behind each fantastic picture with a cute animal is a heart-breaking story. The elephant rides in Thailand are just one case among many. Here are two more.
+
+1. Tiger Sanctuaries
+
+Nothing seems more thrilling than taking a photo with a big cat at a tiger sanctuary. These majestic* animals look so tame! However, like elephants, these tigers have been separated from their mothers and raised by humans. Their teeth and claws may have been removed to reduce the danger of attacks against visitors. Some even have their tendons* cut so that they can't move quickly. They are also often sedated* so that visitors can feel safe when taking pictures with them.
+
+2. Baby Lion Petting
+
+The sad truth is that the young lions are removed from their mothers a few days after birth, making them "legal" orphans in need of human breeding. The baby lions are good for photo opportunities. What about their mothers? They are forced into a life of frequent breeding, averaging five litters in two years, which causes physical and mental stress. In contrast, a lioness in the wild only produces the young once every two or three years. What is even more shocking is that when these young lions grow up, they are sold to big game* hunters for a sport called "canned hunting." The lions are released into an enclosed area where they roam aimlessly for hours. The wealthy hunters follow them in trucks and shoot them with guns or crossbows.
+
+So if you really love animals, don't participate in animal tourism.
+
+註＊：majestic 雄偉的；威嚴的；tendons 腱；sedate 打鎮定劑；game 獵物
+@end
+
+Q 29 | choice | 混合題 1
+stem: Which of the following happens to both the tigers and the lions?
+A: Carrying tourists on their backs.
+B: Losing certain body parts.
+C: Having close-range encounter with humans.
+D: Being drugged to look tame.
+= C
+~! 老虎讓遊客近距離合照，小獅子也供人撫摸、拍照（good for photo opportunities），兩者都要和人類近距離接觸。(A) 是大象；(B)(D) 文中只提到老虎。
+
+Q 30 | choice | 混合題 2
+stem: How does the author argue against animal tourism?
+A: By making inferences.
+B: By giving examples.
+C: By giving pros and cons.
+D: By telling a personal story.
+= B
+~! 第 1 段 just one case among many. Here are two more，接著舉老虎保護區和撫摸小獅子兩個例子。
+
+Q 31 | fill | 混合題 3(1)
+stem: Based on the passage, give one example of physical abuse against the tigers and the lions respectively.
+  (1) Physical abuse against the tigers: ______
+= Their teeth and claws may have been removed. | Some have their tendons cut. | They are often sedated. | Their teeth and claws are removed. | Having their teeth and claws removed. | Having their tendons cut. | Being sedated.
+~! 答案在 1. Tiger Sanctuaries：牙齒和爪子被拔除、肌腱被割斷、被施打鎮定劑，三者擇一。簡答題寫法不只一種，只要舉出其中一項即可，請老師判斷。
+
+Q 32 | fill | 混合題 3(2)
+stem: Based on the passage, give one example of physical abuse against the tigers and the lions respectively.
+  (2) Physical abuse against the lions: ______
+= They are forced into a life of frequent breeding. | They are shot with guns or crossbows. | Being forced into frequent breeding. | Being shot with guns or crossbows. | The mothers are forced into a life of frequent breeding.
+~! 答案在 2. Baby Lion Petting：母獅被迫頻繁繁殖，或獅子長大後被獵人用槍或十字弓射殺，兩者擇一。簡答題寫法不只一種，只要舉出其中一項即可，請老師判斷。

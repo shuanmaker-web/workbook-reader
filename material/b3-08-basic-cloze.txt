@@ -1,0 +1,104 @@
+# Book 3 (龍騰) Lesson 8 · Part G 自我評量 (p.348–349) — photographed by the teacher (IMG_4398–4402).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-08-basic-cloze | 基礎題：綜合測驗 | Self-test: Cloze | 綜合測驗 1–10
+@overview Part G 自我評量「基礎題」的綜合測驗。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 綜合測驗
+
+@passage
+An important part of Thailand's tourism industry is elephant rides for tourists. [[1]], did you know that many of these elephants are actually treated with extreme cruelty?
+
+[[2]] for tourism purposes, young elephants are trapped and taken from their natural habitats. Mother elephants that attempt to [[3]] their babies from trappers may be shot and killed. The young elephants are then sold to tour operators, [[4]] marks the beginning of the real horror. Once sold, they are kept in small cages and beaten, sometimes [[5]] iron bars. Once tamed, the elephants are then forced to carry tourists on their backs for hours every day. [[6]] they work, they are still regularly beaten. Their backbreaking labor brings in lots of money for the very people who keep abusing them.
+
+If you are planning to visit Thailand and have fun [[7]] an elephant, think again. At present, [[8]] tourists every year ride these poor creatures, but we must stop the abuse. Avoid [[9]] money to companies that profit from this form of animal cruelty. [[10]] a kinder alternative, consider visiting one of Thailand's national parks. There, you can see elephants living their lives in peace and freedom.
+@end
+
+Q 1 | choice | 綜合測驗 1
+stem: （第 1 格）
+A: Moreover
+B: However
+C: Worse still
+D: Therefore
+= B
+~! 前句說騎大象是泰國觀光業的重要部分，後句轉而揭露大象遭到殘酷對待，語氣轉折用 However。
+
+Q 2 | choice | 綜合測驗 2
+stem: （第 2 格）
+A: Needing
+B: To need
+C: They need
+D: Needed
+= D
+~! 分詞構句，由 Because they are needed for tourism purposes 簡化而來；小象是「被需要」，用過去分詞 Needed。(C) 兩個子句間少了連接詞。
+
+Q 3 | choice | 綜合測驗 3
+stem: （第 3 格）
+A: demand
+B: lure
+C: protect
+D: exhaust
+= C
+~! protect A from B「保護」A 免於 B：母象試圖保護幼象不被捕獸者抓走。demand 要求、lure 引誘、exhaust 使筋疲力盡。
+
+Q 4 | choice | 綜合測驗 4
+stem: （第 4 格）
+A: it
+B: which
+C: that
+D: what
+= B
+~! 逗點後的非限定關係子句，which 代替前面整句話。(A) 少了連接詞；(C) that 不用於非限定用法；(D) what 不能有先行詞。
+
+Q 5 | choice | 綜合測驗 5
+stem: （第 5 格）
+A: in
+B: for
+C: from
+D: with
+= D
+~! with + 工具「用……」：用鐵棒毆打。同課文 struck with sharp nails。
+
+Q 6 | choice | 綜合測驗 6
+stem: （第 6 格）
+A: As
+B: If
+C: Until
+D: Unless
+= A
+~! As + 子句「當……的時候」：牠們工作時仍常被毆打。同課文 beaten as they work。
+
+Q 7 | choice | 綜合測驗 7
+stem: （第 7 格）
+A: to ride
+B: riding
+C: ridden
+D: rode
+= B
+~! have fun + V-ing 做某事得到樂趣，故選 riding。
+
+Q 8 | choice | 綜合測驗 8
+stem: （第 8 格）
+A: million
+B: million of
+C: millions
+D: millions of
+= D
+~! 前面沒有數字，用 millions of + 複數名詞「數以百萬計的」。
+
+Q 9 | choice | 綜合測驗 9
+stem: （第 9 格）
+A: give
+B: given
+C: to give
+D: giving
+= D
+~! avoid + V-ing 避免做……，故選 giving。
+
+Q 10 | choice | 綜合測驗 10
+stem: （第 10 格）
+A: At
+B: As
+C: To
+D: On
+= B
+~! as an alternative 作為替代方案，固定用法。同課文 As an alternative。
