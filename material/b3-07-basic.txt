@@ -1,0 +1,162 @@
+# Book 3 (龍騰) Lesson 7 · Part G 自我評量 (p.312–314) — photographed by the teacher (IMG_4382–4386).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-07-basic | 基礎題：字彙・文法・翻譯 | Self-test: Basics | 文意字彙與詞類變化・文法選擇・引導式翻譯
+@overview Part G 自我評量「基礎題」的文意字彙與詞類變化（15 題）、文法選擇（5 題）、引導式翻譯（5 題）。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、文意字彙與詞類變化
+
+Q 1 | fill | 字彙 1
+stem: Having had a strange dream last night, Ivy looked for some information online to i______t it.
+= interpret
+~! 昨晚做了怪夢，上網找資料來「解讀」它。to + 原形動詞，interpret 理解；詮釋。
+
+Q 2 | fill | 字彙 2
+stem: The grandfather gave his granddaughter a big hug to show his a______n for her.
+= affection
+~! 給孫女一個大擁抱來表達對她的「疼愛」。show affection for sb. 對某人表現喜愛。
+
+Q 3 | fill | 字彙 3
+stem: When people communicate with others, they often use different g______es to emphasize their points.
+= gestures
+~! 溝通時常用不同的「手勢」來強調重點。different 後接複數名詞，gesture → gestures。
+
+Q 4 | fill | 字彙 4
+stem: Today, our basketball team won a s______t victory against our long-time rival.
+= significant
+~! 籃球隊擊敗宿敵，贏得「重大的」勝利。形容詞修飾 victory，significant 重要的；顯著的。
+
+Q 5 | fill | 字彙 5
+stem: These young artists' paintings and sculptures will be e______ted at the art gallery in September.
+= exhibited
+~! 畫作與雕塑九月將在美術館「展出」。will be + Vpp 被動語態，exhibit → exhibited；本課課文中的意思是「表現；表露」，這裡是「展覽」。
+
+Q 6 | fill | 字彙 6
+stem: Under no c______es will Tommy lend you his car; it is far too important to him.
+= circumstances
+~! under no circumstances 絕不；放句首時主詞與助動詞倒裝（will Tommy lend …）。
+
+Q 7 | fill | 字彙 7
+stem: Don't s______h your wound even when it itches, or it will take a longer time to heal.
+= scratch
+~! 傷口癢也不要「抓」，否則會更慢癒合。Don't + 原形動詞。
+
+Q 8 | fill | 字彙 8
+stem: Unpleasant childhood memories may cause p______l problems, even after many years.
+= psychological
+~! 不愉快的童年記憶可能造成「心理的」問題。形容詞修飾 problems，psychology（n.）→ psychological（adj.）。
+
+Q 9 | fill | 字彙 9
+stem: After watching the salesman d______e how to use the microwave, I was very impressed and bought it immediately.
+= demonstrate
+~! 看完銷售員「示範」如何使用微波爐。感官動詞 watch + 受詞 + 原形動詞；demonstrate 在這裡是「示範」。
+
+Q 10 | fill | 字彙 10
+stem: The manager left the office in a hurry after g______cing at the note on his desk.
+= glancing
+~! 「瞥了一眼」桌上的字條後匆忙離開。介系詞 after + V-ing，glance → glancing；glance at 瞥一眼。
+
+Q 11 | fill | 字彙 11
+stem: Now that you have a job and I don't, our situations are ______ (reverse).
+= reversed
+~! 既然你有工作而我沒有，我們的處境「顛倒過來」了。be + Vpp，reverse（v. 使顛倒）→ reversed。
+
+Q 12 | fill | 字彙 12
+stem: The first chapter of this book provides a ______ (theory) basis for the more advanced concepts introduced in later chapters.
+= theoretical
+~! 形容詞修飾 basis，theory（n.）→ theoretical（adj. 理論的）；a theoretical basis 理論基礎。
+
+Q 13 | fill | 字彙 13
+stem: If you want to learn about human ______ (interact), you can simply watch how people around you behave.
+= interaction | interactions
+~! 介系詞 about 後接名詞，interact（v.）→ interaction（n. 互動）；human interaction 人際互動。
+
+Q 14 | fill | 字彙 14
+stem: The woman regained ______ (conscious) three hours after the accident, but the doctor is not sure yet when she will fully recover.
+= consciousness
+~! regain 後接名詞當受詞，conscious（adj.）→ consciousness（n. 意識）；regain consciousness 恢復意識。
+
+Q 15 | fill | 字彙 15
+stem: Jack was attacked by a crazy man and suffered a head injury. He is currently under ______ (observe) in the hospital.
+= observation
+~! 介系詞 under 後接名詞，observe（v.）→ observation（n. 觀察）；under observation 接受觀察中。
+
+
+@group 二、文法選擇
+
+Q 16 | choice | 文法 1
+stem: We need to look for the person ______ the lost kitten belongs.
+A: whom
+B: whose
+C: that
+D: to whom
+= D
+~! belong to sb. 屬於某人；關係子句中把介系詞 to 移到關係代名詞前，成為 to whom。(A)(C) 少了 to。同課文 someone to whom they are attracted 的句型。
+
+Q 17 | choice | 文法 2
+stem: I couldn't help but ______ at Jill when she walked into the room wearing an evening gown.
+A: stared
+B: staring
+C: stare
+D: to stare
+= C
+~! couldn't help but + 原形動詞「忍不住……」，故選 stare。比較：couldn't help + V-ing。
+
+Q 18 | choice | 文法 3
+stem: There is plenty of evidence ______ different people will have different interpretations of the very same event inside their heads.
+A: for
+B: of
+C: which
+D: that
+= D
+~! evidence that + 完整子句：that 引導同位語子句，說明 evidence 的內容。(A)(B) 介系詞後不能直接接子句；(C) which 後需接不完整的子句。
+
+Q 19 | choice | 文法 4
+stem: Nina couldn't help ______ after seeing the terrible accident.
+A: cry
+B: cried
+C: crying
+D: cries
+= C
+~! couldn't help + V-ing「忍不住……」，故選 crying。比較第 2 題 couldn't help but + 原形動詞。
+
+Q 20 | choice | 文法 5
+stem: A bee cannot speak, but it can ______ some dancing.
+A: go
+B: do
+C: take
+D: make
+= B
+~! do some + V-ing 表示做某項活動，do some dancing 跳跳舞。go 後直接接 V-ing（go dancing），不加 some。
+
+
+@group 三、引導式翻譯
+
+Q 21 | fill | 翻譯 1
+stem: 除了主菜外，我們還有一些小菜和一份甜點。
+  ______ ______ the main course, we also had several side dishes and a dessert.
+= Aside from | Apart from
+~! aside from + N 除了……之外（還有），為本課片語；apart from 同義，也符合兩格。
+
+Q 22 | fill | 翻譯 2
+stem: 根據最近的研究，牛奶、堅果和小麥占了食物過敏原很大的比率。
+  According to recent research, milk, nuts, and wheat ______ ______ a large percentage of all food allergens.
+= account for
+~! account for + 比例「占……」；主詞為複數，用現在式原形 account。
+
+Q 23 | fill | 翻譯 3
+stem: 這名失業的男子找不到工作，且他的孩子們已經挨餓兩天了。在這種情況下，他只好去找當地的慈善機構幫忙。
+  The unemployed man couldn't find a job, and his children had gone hungry for two days. ______ ______ ______, he had no choice but to ask the local charity for help.
+= Under the circumstances | Under these circumstances | Under such circumstances
+~! under the circumstances 在這種情況下，為本課片語；放句首，第一個字母大寫。
+
+Q 24 | fill | 翻譯 4
+stem: 我們這個週末要去山上露營。你何不也一起來？
+  We'll go camping in the mountains this weekend. Why don't you come along ______ ______?
+= as well
+~! as well 也（= too），放句尾。
+
+Q 25 | fill | 翻譯 5
+stem: 起初，只有一些餐廳停止供應顧客塑膠吸管，可是後來愈來愈多餐廳照著做。
+  In the beginning, only a few restaurants stopped providing their customers with plastic straws, but afterward more and more restaurants ______ ______.
+= followed suit
+~! follow suit 照著做；配合前面的過去式 stopped，用 followed。

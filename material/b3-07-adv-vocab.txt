@@ -1,0 +1,96 @@
+# Book 3 (龍騰) Lesson 7 · Part G 自我評量 (p.315–316) — photographed by the teacher (IMG_4382–4386).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-07-adv-vocab | 進階題：文意字彙 | Self-test: Advanced vocabulary | 文意字彙 1–10
+@overview Part G 自我評量「進階題」的文意字彙，第 7–10 題為學測題。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 文意字彙
+
+Q 1 | choice | 字彙 1
+stem: Dozens of car and truck models will be ______ in the auto show next month.
+A: adored
+B: deserved
+C: exhibited
+D: appreciated
+= C
+~! 車展上「展出」車款，be exhibited。adored 熱愛、deserved 應得、appreciated 欣賞；感激，皆不合。
+
+Q 2 | choice | 字彙 2
+stem: My mom will only allow me to stay overnight at a friend's house under certain ______.
+A: circumstances
+B: resources
+C: ambitions
+D: gestures
+= A
+~! under certain circumstances 在某些「情況」下。resources 資源、ambitions 抱負、gestures 手勢。
+
+Q 3 | choice | 字彙 3
+stem: I have great ______ for my cousin Daniel. He is more like a brother than a cousin to me.
+A: talent
+B: affection
+C: evidence
+D: consciousness
+= B
+~! 後句說他更像親兄弟，所以是對他有很深的「感情」，have affection for sb.。talent 才能、evidence 證據、consciousness 意識。
+
+Q 4 | choice | 字彙 4
+stem: I think you should stop taking the drug because it has many side effects. ______, it can be addictive.
+A: Occasionally
+B: Automatically
+C: Previously
+D: Moreover
+= D
+~! 前句說副作用多，後句再補充一個壞處（會上癮），用 Moreover「此外」。Occasionally 偶爾、Automatically 自動地、Previously 先前。
+
+Q 5 | choice | 字彙 5
+stem: Having been standing for more than five hours, the salesclerk's legs were ______ and sore.
+A: academic
+B: initial
+C: stiff
+D: remarkable
+= C
+~! 站了五個多小時，雙腿「僵硬」又痠痛，stiff and sore。academic 學術的、initial 最初的、remarkable 卓越的。
+
+Q 6 | choice | 字彙 6
+stem: Our homeroom teacher often says that positive thinking leads to a successful and ______ life.
+A: meaningful
+B: historical
+C: capable
+D: conscious
+= A
+~! 與 successful 對等，成功又「有意義的」人生。historical 歷史的、capable 有能力的、conscious 有意識的。
+
+Q 7 | choice | 字彙 7
+stem: If you want to know what your dreams mean, now there are websites you can visit to help you ______ them.（101 學測）
+A: overcome
+B: interpret
+C: transfer
+D: revise
+= B
+~! 想知道夢的意思，網站可幫你「解讀」它們。overcome 克服、transfer 轉移、revise 修訂。
+
+Q 8 | choice | 字彙 8
+stem: John should ______ more often with his friends and family after work, instead of staying in his room to play computer games.（104 學測）
+A: explore
+B: interact
+C: negotiate
+D: participate
+= B
+~! interact with sb. 與某人「互動」，和窩在房間打電動形成對比。negotiate with 與……協商，語意不合；participate 後接 in。
+
+Q 9 | choice | 字彙 9
+stem: The science teacher always ______ the use of the laboratory equipment before she lets her students use it on their own.（105 學測）
+A: tolerates
+B: associates
+C: demonstrates
+D: exaggerates
+= C
+~! 學生自己操作前，老師先「示範」設備用法。tolerates 容忍、associates 聯想、exaggerates 誇大。
+
+Q 10 | choice | 字彙 10
+stem: Sherlock Holmes, a detective in a popular fiction series, has impressed readers with his amazing powers of ______ and his knowledge of trivial facts.（106 學測）
+A: innocence
+B: estimation
+C: assurance
+D: observation
+= D
+~! 偵探福爾摩斯以驚人的「觀察」力著稱，powers of observation。innocence 清白、estimation 估計、assurance 保證。

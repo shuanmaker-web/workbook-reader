@@ -1,0 +1,104 @@
+# Book 3 (龍騰) Lesson 7 · Part G 自我評量 (p.313–314) — photographed by the teacher (IMG_4382–4386).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-07-basic-cloze | 基礎題：綜合測驗 | Self-test: Cloze | 綜合測驗 1–10
+@overview Part G 自我評量「基礎題」的綜合測驗。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 綜合測驗
+
+@passage
+Most human communication is done through words, right? Actually, no. We communicate [[1]] our bodies much more than you may think. If you understand body language, it can even help you know [[2]] someone is lying or not. People who are lying [[3]] to move stiffly, touch their faces, and move their eyes more than usual. Furthermore, people use [[4]] arm and hand gestures when lying. If you notice someone doing any of these things while talking, it may be because he or she is not [[5]] the truth.
+
+[[6]] body language can also teach you things about attraction and love. People's body language may change [[7]] subtle ways when talking with those they feel attracted to. A person's eyes might rest on someone he or she is attracted to [[8]] slightly longer than usual. In addition, they sometimes unconsciously copy the actions and gestures of those they fancy or stand [[9]] them.
+
+Learning more about body language is one of [[10]] ways of understanding how others think and feel. With this knowledge, we can communicate with one another more sincerely.
+@end
+
+Q 1 | choice | 綜合測驗 1
+stem: （第 1 格）
+A: at
+B: in
+C: with
+D: about
+= C
+~! communicate with our bodies「用」身體溝通，with + 工具或身體部位。同課文 achieve … communication with our bodies。
+
+Q 2 | choice | 綜合測驗 2
+stem: （第 2 格）
+A: whether
+B: how
+C: what
+D: why
+= A
+~! know whether … or not 知道「是否」……；句尾的 or not 與 whether 搭配。
+
+Q 3 | choice | 綜合測驗 3
+stem: （第 3 格）
+A: have
+B: tend
+C: consider
+D: feel
+= B
+~! tend to + VR「往往、傾向」：說謊的人往往動作僵硬。have to 必須，語意不合；consider 後接 V-ing；feel 不接 to VR 表傾向。
+
+Q 4 | choice | 綜合測驗 4
+stem: （第 4 格）
+A: little
+B: least
+C: less
+D: fewer
+= D
+~! gestures 是可數複數名詞，用 fewer「較少的」；little / less / least 修飾不可數名詞。課文：liars exhibit fewer arm and hand gestures。
+
+Q 5 | choice | 綜合測驗 5
+stem: （第 5 格）
+A: making
+B: talking
+C: telling
+D: saying
+= C
+~! tell the truth 說實話，固定搭配。
+
+Q 6 | choice | 綜合測驗 6
+stem: （第 6 格）
+A: Understanding
+B: Understand
+C: Understands
+D: Understood
+= A
+~! 空格到 body language 是句子的主詞，動詞為 can teach，故用動名詞 Understanding。
+
+Q 7 | choice | 綜合測驗 7
+stem: （第 7 格）
+A: by
+B: in
+C: behind
+D: through
+= B
+~! in … ways 以……方式，in subtle ways 以細微的方式。
+
+Q 8 | choice | 綜合測驗 8
+stem: （第 8 格）
+A: within
+B: around
+C: upon
+D: for
+= D
+~! for + 一段時間：for slightly longer than usual 比平常稍久一點。課文：for just slightly longer than normal。
+
+Q 9 | choice | 綜合測驗 9
+stem: （第 9 格）
+A: close to
+B: apart from
+C: instead of
+D: as far as
+= A
+~! stand close to sb. 站得離某人很近，表示好感。apart from 除了、instead of 而不是、as far as 遠至，皆不合語意。
+
+Q 10 | choice | 綜合測驗 10
+stem: （第 10 格）
+A: good
+B: better
+C: the best
+D: the better
+= C
+~! one of the + 最高級 + 複數名詞「最……的之一」，one of the best ways。

@@ -1,0 +1,310 @@
+# Book 3 (龍騰) Lesson 7 · Part G 自我評量 (p.316–320) — photographed by the teacher (IMG_4382–4386).
+# No printed answer key in the photos: all answers and analyses derived by Claude (~!).
+@section b3-07-adv | 進階題：克漏字・閱讀 | Self-test: Advanced | 綜合測驗・文意選填・篇章結構・閱讀測驗・混合題
+@overview Part G 自我評量「進階題」的綜合測驗（10 題）、文意選填（10 題）、篇章結構（4 題）、閱讀測驗（4 題）、混合題（3 題）。題號與課本相同。照片上沒有附解答，答案與解析皆為本 app 推導，請老師審閱。
+
+@group 一、綜合測驗
+
+@passage
+Do you want to appear more confident in conversation? If so, try [[1]] attention to your hand gestures. Here are a few tips about gestures [[2]] you can use to appear in control.
+
+Firstly, try to create visual relationships between the things you are discussing [[3]] using your hands. Let's say you are describing how the amount you eat is [[4]] to how much weight you gain. [[5]] you use your left hand to represent food and your right hand for weight, your audience will be able to picture the relationship. Secondly, the direction your palms face influences how your audience perceives* [[6]] you are saying. For example, holding your hand up with the palm facing outward [[7]] means "stop." Therefore, [[8]] this gesture could imply that you're unwilling to work for the person you're talking to.
+
+Lastly, the "steeple*" gesture is when you join the tips of your fingers to point [[9]] an upward direction. This makes you seem confident and in control. [[10]] option is to position your hands so that the steeple is pointing down to represent your willingness and openness to listen to others. Try to use these techniques the next time you are in a conversation or meeting. You may be surprised by how they help you take command of the situation.
+
+註＊：perceive 看待；steeple 尖頂；尖塔
+@end
+
+Q 1 | choice | 綜合測驗 1
+stem: （第 1 格）
+A: drawing
+B: getting
+C: paying
+D: catching
+= C
+~! pay attention to 注意；try + V-ing 試試看。draw / get / catch attention 是「吸引注意」，不接 to your hand gestures 的用法。
+
+Q 2 | choice | 綜合測驗 2
+stem: （第 2 格）
+A: in which
+B: that
+C: how
+D: what
+= B
+~! 先行詞 gestures，關係子句 you can use 缺受詞，用關係代名詞 that。(A) in which 後需接完整子句；(D) what 前不能有先行詞。
+
+Q 3 | choice | 綜合測驗 3
+stem: （第 3 格）
+A: by
+B: on
+C: from
+D: through
+= A
+~! by + V-ing「藉由……」表示方法，by using your hands。through 也可表方法，但接 V-ing 說明具體做法時 by 最自然。
+
+Q 4 | choice | 綜合測驗 4
+stem: （第 4 格）
+A: reunited
+B: attracted
+C: devoted
+D: connected
+= D
+~! be connected to 和……有關：食量和體重增加有關。reunited 重聚、attracted 被吸引、devoted 致力，皆不合。
+
+Q 5 | choice | 綜合測驗 5
+stem: （第 5 格）
+A: Though
+B: Unless
+C: If
+D: Whether
+= C
+~! 主要子句 will be able to picture the relationship 是結果，前面為條件「如果」你用左手代表食物……，選 If。
+
+Q 6 | choice | 綜合測驗 6
+stem: （第 6 格）
+A: why
+B: what
+C: that
+D: which
+= B
+~! perceives 的受詞是名詞子句，you are saying 缺受詞，用複合關係代名詞 what（= the thing that）。
+
+Q 7 | choice | 綜合測驗 7
+stem: （第 7 格）
+A: typically
+B: miraculously
+C: previously
+D: occasionally
+= A
+~! 掌心朝外舉手「通常」表示停止。miraculously 奇蹟似地、previously 先前、occasionally 偶爾，不合一般認知。
+
+Q 8 | choice | 綜合測驗 8
+stem: （第 8 格）
+A: made
+B: make
+C: making
+D: being made
+= C
+~! 句子動詞是 could imply，空格 + this gesture 當主詞，用動名詞 making；make a gesture 做手勢。
+
+Q 9 | choice | 綜合測驗 9
+stem: （第 9 格）
+A: for
+B: along
+C: forward
+D: in
+= D
+~! in a(n) … direction 朝……方向，in an upward direction 朝上。
+
+Q 10 | choice | 綜合測驗 10
+stem: （第 10 格）
+A: The one
+B: The rest
+C: Another
+D: Other
+= C
+~! 前面介紹一種尖塔手勢（朝上），再提「另一個」選擇（朝下），Another + 單數名詞 option。Other 後接複數名詞。
+
+
+@group 二、文意選填
+
+@bank
+A: in addition
+B: gestures
+C: exhibit
+D: with
+E: interact
+F: hug
+G: to
+H: way
+I: as well
+J: clues
+
+@passage
+Body language is a form of nonverbal* communication. It involves such characteristics as hand [[11]] and body movements. We are often unaware* of our bodies' actions when we [[12]] with others. However, observing people's body language can offer [[13]] about how they feel, particularly regarding love. This article details some of the most common body language features that demonstrate someone's affection for you.
+
+Someone who adores you will likely want to sit or stand very close to you. [[14]], they will want to engage in as much physical contact [[15]] you as possible. Therefore, they may find reasons to touch you, such as a [[16]] or a simple pat on the back. They may want to stay close by your side during social situations [[17]].
+
+Perhaps you've seen someone you know [[18]] these behaviors. If so, there's a chance that they are attracted [[19]] you. If you feel the same [[20]], try to display similar behaviors yourself. This could possibly help you start a romantic relationship.
+
+註＊：nonverbal 非言語的；unaware 未意識到的
+@end
+
+Q 11 | bank | 文意選填 1
+stem: （第 1 格）
+= B
+~! hand ___ and body movements：與 body movements 對等的複數名詞，hand gestures 手勢。
+
+Q 12 | bank | 文意選填 2
+stem: （第 2 格）
+= E
+~! when we ___ with others：缺動詞，interact with 與……互動。
+
+Q 13 | bank | 文意選填 3
+stem: （第 3 格）
+= J
+~! offer ___ about how they feel：offer 的受詞，觀察肢體語言可提供「線索」，clues。
+
+Q 14 | bank | 文意選填 4
+stem: （第 4 格）
+= A
+~! 句首副詞片語，前句說想靠近你，後句補充還想多一點肢體接觸，In addition「此外」。as well 放句尾，不放句首。
+
+Q 15 | bank | 文意選填 5
+stem: （第 5 格）
+= D
+~! physical contact with sb. 與某人的肢體接觸。
+
+Q 16 | bank | 文意選填 6
+stem: （第 6 格）
+= F
+~! a ___ or a simple pat on the back：與 pat（輕拍）對等的單數名詞，a hug 擁抱。
+
+Q 17 | bank | 文意選填 7
+stem: （第 7 格）
+= I
+~! 句尾表「也」，as well：在社交場合也想待在你身邊。
+
+Q 18 | bank | 文意選填 8
+stem: （第 8 格）
+= C
+~! see sb. + 原形動詞（感官動詞）：看過某個你認識的人「表現出」這些行為，exhibit these behaviors。
+
+Q 19 | bank | 文意選填 9
+stem: （第 9 格）
+= G
+~! be attracted to sb. 對某人有好感。
+
+Q 20 | bank | 文意選填 10
+stem: （第 10 格）
+= H
+~! feel the same way 有同樣的感覺。
+
+
+@group 三、篇章結構
+
+@bank
+A: This study suggests that there may be some truth in the old saying "Fake it till you make it."
+B: In contrast, those who feel insecure may draw in their arms and legs to occupy less space.
+C: Therefore, it makes sense to be concerned about the messages that our own body language sends out.
+D: The result was that 86% of those who held high-power poses chose to gamble, compared to only 60% of those who held low-power poses.
+E: Interestingly, FBI agents have been trained to observe and analyze people's postures and other minute movements to determine whether someone is lying.
+
+@passage
+People notice each other's body language a lot. Whether it's hand gestures or posture*, we pick up on such details and make judgments about others based on them. These judgments can lead to important outcomes* in life, such as whether someone can get a promotion or earn another's trust. [[21]] However, there's one question most of us fail to consider: does our body language affect how we feel about ourselves?
+
+In answering this question, the scientist Amy Cuddy produced the idea that humans express power and dominance* through body language by taking up more space. They may sit in an open position, with arms and legs stretched out. [[22]] These tendencies can be observed across cultures and even species. Taking this into consideration, Cuddy wondered if "power posing" could make people feel more powerful.
+
+In an experiment, one group of participants was asked to hold high-power poses for two minutes, while the other group held low-power poses. To check their feelings afterward, they were given an opportunity to gamble since confident people tend to be more tolerant of stress than less confident people. [[23]] The idea was tested again outside the lab. People were asked to give a job-interview speech after sitting in either high-power or low-power poses. The listeners had no idea what poses each participant had assumed, but they gave better evaluations* to those who had held high-power poses.
+
+[[24]] Power posing may increase one's feelings of confidence, which in turn can lead to greater success.
+
+註＊：posture 姿勢；outcome 結果；dominance 支配（地位）；evaluation 評價
+@end
+
+Q 21 | bank | 篇章結構 1
+stem: （第 1 格）請由方框中選出最適合的句子。
+= C
+~! 前句：別人依肢體語言做的判斷會影響升遷、信任；(C) 因此，在意自己的肢體語言傳達什麼訊息是合理的；後句 However 轉到另一個問題——肢體語言是否影響我們對自己的感覺。(E) FBI 判斷說謊與本段主旨無關，為多餘選項。
+
+Q 22 | bank | 篇章結構 2
+stem: （第 2 格）請由方框中選出最適合的句子。
+= B
+~! 前句：展現權力的人會張開手腳、占較多空間；(B) In contrast 相反地，沒有安全感的人會縮起手腳、占較少空間；後句 These tendencies 指這兩種傾向。
+
+Q 23 | bank | 篇章結構 3
+stem: （第 3 格）請由方框中選出最適合的句子。
+= D
+~! 前句：讓受試者有機會賭博來檢視他們的感受；(D) 說明結果：高權力姿勢組 86% 選擇賭博，低權力組只有 60%；後句 The idea was tested again。
+
+Q 24 | bank | 篇章結構 4
+stem: （第 4 格）請由方框中選出最適合的句子。
+= A
+~! 最後一段下結論：(A) 這項研究顯示「弄假直到成真」這句老話或許有道理；後句說明擺出有力姿勢能增加自信，進而帶來成功。
+
+
+@group 四、閱讀測驗
+
+@passage
+Facial expressions are an important part of how we communicate during conversation. Similar to hand gestures, facial expressions are a type of nonverbal communication that falls under the broad category* of body language. When you are talking to someone, an intelligent listener will consider not only your words but also what your facial expressions reveal about what you are saying. For example, a smile can indicate that you approve of what you are saying or hearing. By contrast, a frown likely signals disapproval*. Understanding such expressions is vital to our ability to communicate effectively.
+
+Facial expressions during communication are important because verbal communication can be influenced, often negatively, by a variety of factors. These factors include the participants of a conversation having different first languages or accents. Moreover, their thoughts and opinions might be affected by aspects of their character, including their cultural background, religion, and education. These factors can lead to a lack of understanding between speakers. In such situations, facial expressions can be vital for us to interpret the deeper meaning behind what someone is saying.
+
+In addition, facial expressions give much away about a speaker's feelings regarding any given topic of conversation. Facial expressions can be used to express almost any emotion, from elation* to extreme sadness. Furthermore, they can provide clues for whether people are being honest and genuine in what they are saying. In this manner, facial expressions during spoken communication are key to humans acquiring* a deeper understanding of one another.
+
+註＊：category 類別；disapproval 不贊同；elation 興高采烈；acquire 獲得
+@end
+
+Q 25 | choice | 閱讀測驗 1
+stem: What is the main topic of this passage?
+A: Ways to understand other people.
+B: The significance of facial expressions.
+C: Different forms of human communication.
+D: The meaning behind nonverbal communication.
+= B
+~! 三段都在談臉部表情在溝通中為何重要：第 1 段 an important part、第 2 段 are important because …、第 3 段 are key to …，故主旨是「臉部表情的重要性」。(A)(C)(D) 範圍都太廣。
+
+Q 26 | choice | 閱讀測驗 2
+stem: In what way is understanding facial expressions vital to communication?
+A: It keeps us from knowing others well.
+B: It allows us to better understand others.
+C: It helps us express our views more freely.
+D: It enables us to understand others' religious backgrounds.
+= B
+~! 末句 key to humans acquiring a deeper understanding of one another：讓我們更了解別人。(A) 正好相反；(C) 文中沒提；(D) 宗教只是影響言語溝通的因素。
+
+Q 27 | choice | 閱讀測驗 3
+stem: Which of the following is NOT mentioned as a factor that can affect verbal communication?
+A: The speaker's accent.
+B: The speaker's education.
+C: The speaker's standard of living.
+D: The speaker's cultural background.
+= C
+~! 第 2 段提到 first languages or accents、cultural background, religion, and education，沒有提到生活水準。
+
+Q 28 | choice | 閱讀測驗 4
+stem: What can we learn from the last paragraph?
+A: Facial expressions reveal a speaker's true feelings.
+B: Facial expressions are of little use in communication.
+C: Facial expressions can help people express their political views.
+D: Facial expressions can provide clues about the speaker's religion.
+= A
+~! 第 3 段 facial expressions give much away about a speaker's feelings（give away 洩露），還能看出是否誠實，故選 (A)。(B) 與文意相反；(C)(D) 沒有提到。
+
+
+@group 五、混合題
+
+@passage
+Though body language is not a real language, consisting of words and sentences, its expressions can be easily understood. Generally, body language expresses a person's emotions, feelings, and attitudes, and it tends to affect the emotions, feelings, and attitudes of viewers. In contrast, verbal language more specifically expresses and affects reasoning processes. Body language, by itself or together with verbal expression, conveys shades of meaning that words alone cannot express.
+
+Some nonverbal expressions are understood by people in all cultures, such as a smile and a frown. Others are idiosyncratic and vary from person to person. A particular gesture made by a baby, for example, may have meaning only to its mother.
+
+Body language takes many different forms, including facial expressions, eye contact, posture, hand gestures, physical responses like blushing and body odors, and paralinguistic* cues like the rapidity and loudness of speech or stressing of certain words and syllables. Extensions* of body language include cues like clothing and jewelry.
+
+An important question in the study of body language is which body traits are to be classed as communication. Eye color and height, for example, are not communication. On the other hand, a distinctive posture, such as drooping* the head or sitting up straight, may be very revealing.
+
+註＊：paralinguistic 附屬語言的；extension 延伸；droop 下垂
+@end
+
+Q 29 | choice | 混合題 1
+stem: What is true about nonverbal language?
+A: It can hardly be understood.
+B: It uses words and sentences to communicate.
+C: It clearly reflects a person's reasoning process.
+D: It not only conveys our emotions but also affects the viewers'.
+= D
+~! 第 1 段 body language expresses a person's emotions … and it tends to affect the emotions … of viewers。(A) 文中說 can be easily understood；(B) 它不是由字詞句子組成；(C) 是 verbal language 的特點。
+
+Q 30 | choice | 混合題 2
+stem: Which of the following is closest in meaning to "idiosyncratic" in the second paragraph?
+A: Universal.
+B: Improper.
+C: Unique.
+D: Abundant.
+= C
+~! 後面說 vary from person to person，並舉嬰兒的手勢只有媽媽懂為例，所以是「個人獨有的」，Unique。(A) Universal 是前一句「所有文化都懂」的意思，正好相反。
+
+Q 31 | fill | 混合題 3
+stem: What forms does body language include?
+= It includes facial expressions, eye contact, posture, hand gestures, physical responses, and paralinguistic cues. | facial expressions, eye contact, posture, hand gestures, physical responses, and paralinguistic cues | It includes facial expressions, eye contact, posture, hand gestures, physical responses like blushing and body odors, and paralinguistic cues like the rapidity and loudness of speech or stressing of certain words and syllables. | facial expressions, eye contact, posture, hand gestures, physical responses like blushing and body odors, and paralinguistic cues like the rapidity and loudness of speech or stressing of certain words and syllables
+~! 答案在第 3 段第一句 Body language takes many different forms, including …。共六種：臉部表情、眼神接觸、姿勢、手勢、生理反應（臉紅、體味）、附屬語言線索（語速、音量、重音）。服裝與首飾是 extensions（延伸），不算在這六種內。簡答題寫法不只一種，請以六項是否齊全判斷。

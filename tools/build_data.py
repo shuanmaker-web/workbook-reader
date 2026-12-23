@@ -39,7 +39,7 @@ BOOKS = [
     {'id': 'win', 'title': 'Beat the GSAT', 'english': '', 'sub': '綜合測驗・文意選填・篇章結構・閱讀測驗・混合題', 'plan': []},
     {'id': 'l35', 'title': 'Level 3–5', 'english': '', 'sub': '字彙王練習題本・文意字彙・選擇題・配合題', 'plan': []},
     {'id': 'l6', 'title': 'Level 6', 'english': '', 'sub': '字彙王練習題本・文意字彙・選擇題・配合題', 'plan': []},
-    {'id': 'b3', 'title': 'Book 3', 'english': '', 'sub': '龍騰課本・課文・單字・搭配詞', 'plan': []},
+    {'id': 'b3', 'title': 'Book 3', 'english': '', 'sub': '龍騰課本・課文・單字・搭配詞・自我評量', 'plan': []},
 ]
 UNITS = [
     # kind: 'unit' (regular units), 'trans' (translation) or 'write' (writing) — the app's quick-switch bar has one tab per kind.
@@ -91,7 +91,7 @@ UNITS = [
     {'id': 'cz51', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 51', 'sub': 'Plants・綜合測驗・文意選填・篇章結構'},
     {'id': 'cz52', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 52', 'sub': 'Plants・綜合測驗・文意選填・篇章結構'},
     {'id': 'cz53', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 53', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
-    {'id': 'b3l7', 'book': 'b3', 'kind': 'unit', 'title': 'Lesson 7', 'sub': 'Bodies Speak Louder Than Words・課文・單字・搭配詞'},
+    {'id': 'b3l7', 'book': 'b3', 'kind': 'unit', 'title': 'Lesson 7', 'sub': 'Bodies Speak Louder Than Words・課文・單字・搭配詞・自我評量'},
     {'id': 'cz54', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 54', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
     {'id': 'cz55', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 55', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
     {'id': 'cz56', 'book': 'cloze', 'kind': 'unit', 'title': 'Unit 56', 'sub': 'Society・綜合測驗・文意選填・篇章結構'},
@@ -136,7 +136,8 @@ UNIT_OF = {'tr-1': 'tr1', 'tr-2': 'tr2', 'tr-3': 'tr3', 'tr-4': 'tr4', 'tr-r1': 
            'cloze-45': 'cz45', 'cloze-46': 'cz46', 'cloze-47': 'cz47', 'cloze-48': 'cz48',
            'cloze-49': 'cz49', 'cloze-50': 'cz50', 'cloze-51': 'cz51', 'cloze-52': 'cz52',
            'cloze-53': 'cz53', 'cloze-54': 'cz54', 'cloze-55': 'cz55', 'cloze-56': 'cz56', 'cloze-57': 'cz57', 'cloze-58': 'cz58', 'cloze-59': 'cz59', 'cloze-60': 'cz60',
-           'b3-07-text': 'b3l7', 'b3-07-coll': 'b3l7'}
+           'b3-07-text': 'b3l7', 'b3-07-coll': 'b3l7',
+           'b3-07-basic': 'b3l7', 'b3-07-basic-cloze': 'b3l7', 'b3-07-adv-vocab': 'b3l7', 'b3-07-adv': 'b3l7', 'b3-07-trans': 'b3l7'}
 
 # Level 3–5 and Level 6 (imported from Vocaboo by tools/import_vocaboo.py): one section per workbook unit,
 # material/l35-NN.txt / material/l6-NN.txt, grouped ten units per sidebar group.
@@ -159,7 +160,7 @@ ORDER = ['u1-vocab', 'u1-drill', 'u1-cloze', 'u1-struct', 'u1-reading',
          'cloze-49', 'cloze-50', 'cloze-51', 'cloze-52',
          'cloze-53', 'cloze-54', 'cloze-55', 'cloze-56', 'cloze-57', 'cloze-58', 'cloze-59', 'cloze-60',
          'gsat-08', 'gsat-09', 'gsat-10', 'gsat-14', 'gsat-15', 'gsat-16', 'gsat-17', 'gsat-18',
-         'b3-07-text', 'b3-07-coll']
+         'b3-07-text', 'b3-07-coll', 'b3-07-basic', 'b3-07-basic-cloze', 'b3-07-adv-vocab', 'b3-07-adv', 'b3-07-trans']
 FILES = {'u1-vocab': 'u1-words.txt', 'u1-drill': 'u1-drill.txt', 'u1-cloze': 'u1-cloze.txt',
          'u1-struct': 'u1-struct.txt', 'u1-reading': 'u1-reading.txt',
          'u2-vocab': 'u2-words.txt', 'u2-drill': 'u2-drill.txt', 'u2-cloze': 'u2-cloze.txt',
@@ -181,7 +182,8 @@ FILES = {'u1-vocab': 'u1-words.txt', 'u1-drill': 'u1-drill.txt', 'u1-cloze': 'u1
          'gsat-08': 'gsat-08.txt', 'gsat-09': 'gsat-09.txt', 'gsat-10': 'gsat-10.txt',
          'gsat-14': 'gsat-14.txt', 'gsat-15': 'gsat-15.txt',
          'gsat-16': 'gsat-16.txt', 'gsat-17': 'gsat-17.txt', 'gsat-18': 'gsat-18.txt',
-         'b3-07-text': 'b3-07-text.txt', 'b3-07-coll': 'b3-07-coll.txt'}
+         'b3-07-text': 'b3-07-text.txt', 'b3-07-coll': 'b3-07-coll.txt',
+         'b3-07-basic': 'b3-07-basic.txt', 'b3-07-basic-cloze': 'b3-07-basic-cloze.txt', 'b3-07-adv-vocab': 'b3-07-adv-vocab.txt', 'b3-07-adv': 'b3-07-adv.txt', 'b3-07-trans': 'b3-07-trans.txt'}
 for b, nums in VOCABOO_UNITS.items():
     ORDER += [f'{b}-{n:02d}' for n in nums]
     FILES.update({f'{b}-{n:02d}': f'{b}-{n:02d}.txt' for n in nums})
@@ -398,8 +400,8 @@ def validate(sec):
                 if not (e['s'] or e['p'] or e['n'] or e['e']):
                     err(f, 0, f'entry {e["w"]!r} has no content')
     for q in qs:
-        m = re.match(r'^(?:類題|試題演練) (\d+)', q['src'])
-        q['show'] = int(m.group(1)) if m else q['n']
+        m = re.match(r'^(?:類題|試題演練|字彙|文法|翻譯|綜合測驗|文意選填|篇章結構|閱讀測驗|混合題) (\d+)$|^(?:類題|試題演練) (\d+)', q['src'])
+        q['show'] = int(m.group(1) or m.group(2)) if m else q['n']
     # every blank question inside a passage must be referenced (informational)
 
 def collect_text(sections):
