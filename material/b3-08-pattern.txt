@@ -1,0 +1,40 @@
+# Book 3 (龍騰) Lesson 8 · Part D 句型分析 (IMG_4396–4397, source pages 341–342). Copied from the book.
+# never … without …: the book points to 句型分析 for more, but these pages have no such section; only the Part A note is included.
+@section b3-08-pattern | 句型 | Sentence patterns | Part D 句型分析
+@overview 照抄課本 Part D 句型分析的兩個句型：N, all / most / some … of which / whom，以及 It is high time that + S + V-ed；另附 Part A 解析提到的雙重否定與分詞構句。
+
+@group 一、量詞 + of which / whom
+= N, all / most / some / … of which / whom (+ S) + V …
+此句型為形容詞子句的一種型態。當先行詞的數量或比例需要特別說明或凸顯時，可在關係代名詞前面加上量詞，形成「量詞 + of + whom / which」。
+常見的量詞有 one、both、some、half、many、all、none 等。
++例 The nanny takes care of four young children, one of whom is a boy. | 這位保母照顧四個小孩，其中一個是男生。
++例 During the summer vacation, Sally read ten novels, some of which were written by Roald Dahl. | 暑假期間，Sally 讀了十本小說，有幾本是羅德．達爾寫的。
++課文 Every year, Thailand sees millions of tourists, many of whom have a lot of fun riding elephants.
++課文 Such psychological torture and physical abuse, both of which cause extreme suffering, are committed in order to make them obedient to their human trainers.
+= 補充精要
+本句型為形容詞子句的非限定用法，前面一定要有逗點。
+先行詞若是人，關係代名詞用 whom；先行詞若是事物，關係代名詞用 which。
+以下例句是應用此句型，其亦可改寫為用 and 連接的兩個子句：
++原句 Sally read ten novels, some of which were written by Roald Dahl.
++改寫 Sally read ten novels, and some of them were written by Roald Dahl.
+
+@group 二、It is high time that
+= It is high time that + S + V-ed …
+本句型表示「該是做……的時候了」。動詞用過去式，因為這是與現在事實相反的假設語氣，表示該做而還沒做。
++例 It's high time that we dealt with the problem of plastic pollution. | 該是我們處理塑膠汙染問題的時候了。
++例 It's high time that we became aware of the damage we've done to our environment. | 該是我們意識到我們對環境已造成破壞的時候了。
++例 It's high time that Steven controlled his temper and treated people more politely. | 該是 Steven 控制脾氣並更有禮貌對待別人的時候了。
++例 It's high time that Dad stopped smoking and paid attention to his health. | 該是爸爸戒菸並注意健康的時候了。
++例 It's high time that Megan sorted through her closet and threw away the clothes she never wears. | 該是 Megan 清理衣櫥並且丟掉她從未穿過的衣服的時候了。
++課文 Supply never comes without demand, so it is high time that we dealt with the roots of this problem.
+= It is (high / about) time for sb. to VR …
+其他類似的句型，也表示「該是做……的時候了」。
++例 It is high time for us to deal with the problem of plastic pollution. | 該是我們處理塑膠汙染問題的時候了。
+
+@group 三、課文其他句型
+= not / no / never … without …
+雙重否定的句型，語氣較肯定句強烈。
++課文 Supply never comes without demand.
+= 分詞構句：Confined in small cages, …
+由從屬子句 When these poor creatures are confined in small cages, … 簡化而來：省略從屬連接詞 When、主詞 these poor creatures 和 be 動詞 are；這些可憐的動物是「被拘禁」，故使用過去分詞 Confined。
++課文 Confined in small cages, these poor creatures are beaten mercilessly for days and even struck with sharp nails.

@@ -1,0 +1,355 @@
+# Book 3 (龍騰) Lesson 8 · 搭配詞 (IMG_4386–4396, source pages 321–341)
+# All collocations and examples copied from the book: 一 = Part A 解析, 二 = Part B 字彙分析, 三 = Part C 片語及慣用語.
+# Not transcribed: English definitions; grammar notes that repeat the 句型 section; the example under commit suicide.
+@section b3-08-coll | 搭配詞 | Collocations | 課文・字彙・片語
+@overview 照抄課本的搭配詞與例句。「課文」是 Part A 解析裡的用法，「字彙」是 Part B 字彙分析（含衍生字），「片語」是 Part C 片語及慣用語。英文定義沒有收錄。
+
+@group 一、課文
+= millions of
+> millions of + 複數名詞  數以百萬計的……
+> hundreds / thousands / billions of  數以百計／千計／十億計的
++比較 million 前面有數字時不加 s，後面也不接 of：two million tourists 兩百萬名觀光客。
+= have fun
+> have (a lot of) fun + V-ing  做某事得到（很多）樂趣
++例 Tina's family had a lot of fun preparing for the Christmas party. | Tina 的家人在為耶誕派對做準備時玩得很開心。
++比較 fun 是不可數名詞「樂趣」，具正向意義；funny 是形容詞「可笑的；滑稽的」，偏向負面意義。
++例 Those kids laughed at the old man wearing a funny hat. | 小孩們嘲笑那個戴著一頂可笑的帽子的老先生。
+= in fact
+> In fact, + 句子  事實上（補充說明前面的話）
++例 I see no change in the student's second draft. In fact, it looks like he did not read my notes but just copied his first draft instead. | 我沒有看到這個學生的第二稿有任何改變。事實上，看起來他沒有讀過我的註記，而只是把第一稿抄了一遍而已。
+= side
+> the serious / funny / negative / positive side of …  ……的嚴重面／好笑面／負面／正面
++例 Jenny maintains a cheerful disposition in public. Only a few people see her gloomy side. | Jenny 在公開場合保持開朗的性情。只有少數人看到她憂鬱的一面。
+= due to
+> due to + N  因為……（同 owing to、because of、on account of、as a result of）
+= away from
+> away from …  遠離；離開
++例 The mother asked her kid to stay away from the fire. | 那個媽媽要她的小孩遠離火。
+= in herds
+> live in herds  群居
+= it is natural for … to
+> It is + adj. + for sb. + to VR  對……來說，做……是……的
++例 It is common for people to take lots of photos at famous tourist attractions. | 人們在著名的觀光景點拍很多照片是很常見的。
+= once
+> Once + S + V（現在式）, …  一旦……
++例 Once you get to know these kids, you will want to spend more time with them. | 一旦你認識這些孩子，你就會想花更多的時間陪伴他們。
+= for days
+> for days / weeks / months / years  持續幾天／幾週／幾個月／幾年
+= with
+> with + N  用……
++例 The thief tried to crack open the door with a knife, but it didn't work. | 小偷試圖用刀打開門，但沒有成功。
+= make them obedient
+> make + O + adj.  使得……變得……
+= be forced into
+> be forced into  被強迫（做）……
++例 Many young children in underdeveloped areas are forced into labor for meager wages. | 許多在落後地區的年幼兒童被迫作廉價勞工。
+= be made to
+> be made to VR  被迫做……（主動為 make sb. do sth.）
+= deny
+> deny sb. sth.  不給某人某物
+= an amount of
+> an amount of + 不可數名詞（+ 單數動詞）  ……的量
++例 A tiny amount of poison was released into the environment. | 少量的毒被排到環境中。
++比較 a number of + 可數複數名詞（+ 複數動詞）
+= further
+> further + V  進一步地……
++例 Larry didn't further explain his opinion. | Larry 沒有進一步解釋他的意見。
+= contribute to
+> contribute to …  導致；促成（同 lead to、give rise to、result in）
+= as
+> as + S + V  當……的時候；因為……
++例 Peter accidentally sprained his right ankle as he walked down the stairs. | Peter 在下樓梯時不小心扭傷了右腳踝。
+= on average
+> on average  平均
+= put money in the pockets of
+> put money in the pockets of sb.  為某人累積財富（通常以非法或不道德的方式）
+= those who
+> those who …  凡是……的人（同 people who；單數 anyone who = whoever）
++例 Those who are interested can get one free sample. | 凡是有興趣的人可以拿一個免費的試用包。
+= take advantage of
+> take advantage of …  利用（事物）；佔（某人）便宜（同 use、make use of）
++例 Don't give the money to Carl—he is taking advantage of you! | 不要把錢給 Carl——他在佔你便宜！
+= allow
+> allow + O + to VR  使……成為可能
+= the root of
+> the root of sth.  某事物的根源
++例 Finally, the researchers got to the root of the problem. | 最後，研究人員終於找到了那問題的根源。
+= avoid
+> avoid + N  避開……（同 stay away from）
++例 My mother always avoids supermarkets on Sundays because they are always crowded with shoppers. | 我媽媽總是避開週日去超市，因為它們總是擠滿購物的人。
+= profit from
+> profit from …  從……獲利
++例 The mask factory profits from the epidemic. | 這家口罩工廠從疫情中獲利。
+= in peace
+> in peace  寧靜地（同 peacefully）
+
+@group 二、字彙
+= abuse
+[əˈbjus]
+n. 虐待；濫用；辱罵
+v. 虐待；濫用　[əˈbjuz]
+> child abuse  虐待兒童
+> suffer mental / physical abuse  遭受精神／身體上的虐待
+> drug / alcohol abuse  嗜毒／酗酒
+> an abuse of power / privilege  濫用權力／特權
+> at the hands of sb.  由某人造成、引起
++例 The slave suffered terrible abuse at the hands of his cruel masters and was often beaten, tortured, or left hungry. | 這個奴隸遭受殘暴主人們的可怕虐待，時常被打、被折磨，或是挨餓。
++例 Political campaigns are often full of verbal abuse from all sides. | 政治活動常充滿從各個陣營來的辱罵。
++例 Many of the animals on the farm were abused by the cruel workers there and suffered terrible injuries as a result. | 這個農場裡許多動物被那裡的殘暴的員工們虐待，因此遭受嚴重傷害。
++例 The mayor's secretary abuses her position to boss people around. | 市長的秘書濫用職權，對人頤指氣使。
+= highlight
+[ˈhaɪˌlaɪt]
+n. 最精彩的部分
+v. 強調
++例 The highlight of Benny and Liz's European honeymoon was their romantic picnic under the Eiffel Tower. | Benny 和 Liz 歐洲蜜月之旅最精彩的部分是他們在艾菲爾鐵塔下的浪漫野餐。
++例 Aside from highlighting determination as a reason for their triumph, both Olympic champions also emphasized the importance of preparation. | 除了強調決心是他們獲勝的原因之一，兩位奧運冠軍也強調準備的重要性。
+= economy
+[ɪˈkɑnəmɪ]
+n. 經濟
+> the economy recovers / grows / flourishes / collapses  經濟復甦／成長／繁榮／崩潰
+> boost / revive / stimulate the economy  振興／復甦／刺激經濟
+> the local / domestic / international / global economy  當地／國內／國際／全球的經濟
++例 Several large banks in our country have run out of money, so it will take a long time before the economy is able to recover. | 我國有幾間大銀行的錢已經用盡，所以經濟能復甦之前，需要很長的時間。
+= economic
+[ˌikəˈnɑmɪk]
+adj. 經濟上的；經濟學的
+> economic growth / state / development / reform / cooperation  經濟成長／狀況／發展／改革／合作
+> economic issues / policies  經濟議題／政策
++例 Leaders from the two nations met to discuss trade deals and other ways to ensure economic growth in the future. | 那兩個國家的領袖碰面討論貿易協議以及可以確保未來經濟成長的其他方法。
+= economics
+[ˌikəˈnɑmɪks]
+n. 經濟學（雖有 s 仍視為單數）
++例 Tony is in his second year of studying economics at the university. | Tony 在這所大學主修經濟學，現在上大二。
+= economical
+[ˌikəˈnɑmɪkl̩]
+adj. 節約的；經濟實惠的
+> be economical on …  節省……
++例 Small cars are usually more economical on fuel than big cars because they are lighter. | 小型車通常比大型車更節省燃料，因為它們比較輕。
+= demand
+[dɪˈmænd]
+n. 需求；要求
+v. 要求
+> satisfy / meet / cope with / keep up with demand  滿足需求
+> demand grows / rises / increases  需求增加
+> demand goes down / falls / declines  需求減少
+> supply and demand  供應與需求
+> be in demand  需要
+> demand to + VR  要求……
+> demand that + S + (should) VR  要求某人做……
++例 The small factory is struggling to produce enough soy yogurt products to satisfy the demand of customers. | 這間小工廠努力製造足夠的豆漿優格產品來滿足顧客的需求。
++例 Qualified teachers are in great demand in remote areas. | 偏遠地區需要大量的合格老師。
++例 When Mr. Pratt was arrested for animal cruelty, he demanded to speak to his legal advisor first before making a statement. | 當 Pratt 先生因為虐待動物而被逮捕時，他要求在做出說明前先與他的法律顧問對談。
++例 Vincent demanded that Sandy (should) return the money that she had borrowed from him. | Vincent 要求 Sandy 歸還向他借的錢。
+= demanding
+[dɪˈmændɪŋ]
+adj. 要求高的；費力的
++例 Firefighting is a physically and mentally demanding job. | 消防工作是一個在身體和心理上要求甚高的工作。
+= illegally
+[ɪˈligl̩ɪ]
+adv. 非法地
+> sb. be caught V-ing  某人當場被發現做……
++例 The fishermen were caught using nets illegally in restricted waters. | 這些漁夫被抓到在限制水域非法使用漁網捕魚。
+= illegal
+[ɪˈligl̩]
+adj. 非法的
++例 In California, it's illegal to drive a car while wearing headphones since it may distract the driver and lead to an accident. | 在加州，開車戴耳機是違法的，因為這可能會使駕駛分心而造成意外。
+= legal
+[ˈligl̩]
+adj. 合法的；法律的
+> against the law  違法的
+> legal advice  法律建議
+> take legal action against sb.  起訴某人
+> legal age / system  法定年齡／司法體系
++例 Same-sex marriage used to be against the law everywhere, but is now legal in over twenty-five countries. | 同性婚姻曾經在每個地方都是違法的，但是目前在超過二十五個國家裡是合法的。
++例 Julian needed legal advice during his divorce, so he contacted an old friend who was a lawyer to ask for help. | Julian 離婚時需要法律建議，所以他聯絡一個當律師的老朋友請求幫忙。
+= legalize
+[ˈligəlaɪz]
+v. 使合法化
++例 Euthanasia has not yet been legalized in Taiwan. | 在臺灣，安樂死尚未合法化。
+= lure
+[lʊr]
+v. 引誘
+n. 誘惑；吸引力
+> lure … into + N  把……引誘進……
+> lure sb. into + V-ing  引誘某人做某事
+> the lure of power / fame / money  權力／名聲／金錢的誘惑
++例 In the story, the hunter manages to lure the bear into a deep hole with raw meat and a pot of honey. | 在故事裡，獵人用生肉和一罐蜂蜜成功將熊引誘進一個很深的洞裡。
++例 The rich man was lured into buying a fake picture. | 那個有錢人被引誘買了一幅假畫。
++例 Mark cannot resist the lure of mystery and exploration, so he likes to visit the historic sites of ancient civilizations. | Mark 無法抵擋神祕與探險的誘惑，所以他喜歡造訪古文明的遺址。
+= herd
+[hɝd]
+n. 獸群
+> a large herd of  一大群……
+> follow the herd  跟隨主流
++例 At the dairy farm, we saw a large herd of cattle in the field; there must have been at least three hundred of them. | 在那座乳牛場，我們看到一大群牛在牧場上；那裡一定至少有三百頭牛。
++例 Don't just follow the herd; think for yourself and make your own decisions. | 不要只是跟隨主流；自己想想，自己做決定。
+= brutal
+[ˈbrutl̩]
+adj. 殘暴的
+> a brutal attack  殘暴攻擊
+> (make) an attack on  對……（發起）攻擊
++例 Sadly, many innocent women and children were killed in the army's brutal attack on the little village. | 不幸地，很多無辜的婦女和小孩喪生於軍隊對那小村莊的殘暴攻擊中。
+= brutality
+[bruˈtælətɪ]
+n. 殘忍
++例 The film documented the brutality of the agricultural industry's treatment of animals. | 這部影片記錄了農產業對待動物的殘忍。
+= operator
+[ˈɑpəˌretɚ]
+n. 經營者
++例 Due to increasing demand, one more ferry operator will begin providing transport to the island during the summer. | 由於不斷增加的需求，夏天時將會多一家渡輪業者開始提供到那島上的運輸。
+= operate
+[ˈɑpəˌret]
+v. 經營；營運
++例 I'm afraid this bus company only operates within the city. For longer trips, you'll have to try a different coach service. | 恐怕這間公車公司只在本市營運。如果要進行較長程的旅行，你將得試試不同的長途客運服務。
+= operation
+[ˌɑpəˈreʃən]
+n. 營運；業務；手術
+> be confined to  侷限於……
+> in operation  營運中
+> have / undergo an operation  動手術
+> perform an operation on sb.  給某人動手術
++例 The law firm's legal operations are confined to two small offices, one in Tokyo and the other in Kyoto. | 這間法律事務所的法律業務侷限於兩間小辦事處，一間在東京，而另一間在京都。
++例 The company has been in operation since 1973. | 這家公司從 1973 年就開始營運了。
+= mercilessly
+[ˈmɝsɪlɪslɪ]
+adv. 冷酷無情地；殘忍地
++例 The cruel king mercilessly punished all criminals by ordering his soldiers to torture them. | 這位殘暴的國王冷酷無情地懲罰所有的罪犯，命令他的士兵折磨他們。
+= merciless
+[ˈmɝsɪlɪs]
+adj. 冷酷無情的；殘忍的
++例 The reviewer was merciless in his negative comments about the restaurant, giving it only one star. | 這個評論家在他對這間餐廳的負面評論裡很冷酷無情，只給了一顆星。
+= mercy
+[ˈmɝsɪ]
+n. 仁慈；慈悲
+> show (no) mercy to  對……（毫不）憐憫
+> have mercy on sb.  憐憫、寬恕某人
+> at the mercy of  任由……擺佈
+> beg / ask / plead for mercy  求憐憫
+> tear … in / into pieces / bits  把……撕成碎片
+> mercy killing  安樂死（同 euthanasia）
++例 When hyenas found a baby buffalo separated from its herd, the beasts showed no mercy and tore it to pieces. | 當鬣狗們發現一隻脫離牛群的小水牛，那些野獸毫不憐憫地將牠撕成碎片。
+= strike
+[straɪk]
+v. 打；擊；罷工（struck—struck—striking）
+n. 罷工
+> on strike  參與罷工
+> go on strike  進行罷工
+> call for a strike  號召罷工
+> strike for better pay / a pay increase  罷工要求加薪
+> strike over pay cuts / job losses  因減薪／失業問題而罷工
++例 After hearing the news, Roy was so angry that he struck the wall with his fist. | 聽到那個消息之後，Roy 氣到用拳頭打牆。
++例 The employees of that airline have been on strike for nearly a month because they believe they have been treated unfairly. | 那家航空公司的員工已經罷工將近一個月了，因為他們認為受到不公平的對待。
+= commit
+[kəˈmɪt]
+v. 做出（錯事）；犯（罪）；承諾；保證（committed—committed—committing）
+> commit fraud / a robbery / an offence  犯詐欺罪／犯搶劫罪／犯法
+> commit suicide  自殺
+> commit oneself to …  承諾……
++例 Terry committed a criminal act when he broke into his neighbor's house and stole a loaf of bread. | Terry 闖入他鄰居的屋子並偷了一條麵包時，犯下了一宗罪行。
++例 Harry committed himself to this job by signing a five-year contract. | Harry 簽訂了一紙五年的合約，承諾接受這份工作。
++例 Lately, some people have committed fraud through a telephone scam, luring many elderly people into giving away all their savings. | 最近，有些人透過電話詐騙犯下詐欺罪，引誘許多長者將他們的積蓄送出去。
+= commitment
+[kəˈmɪtmənt]
+n. 承諾；保證
+> make a commitment to VR  承諾會……
++例 Even though I am sick now, I will still go to my best friend's wedding because I made a commitment to attend it. | 雖然我現在病著，我仍會去我摯友的婚禮，因為我承諾過會參加。
+= obedient
+[əˈbidɪənt]
+adj. 服從的；順從的
+> be obedient to  服從……
++例 Helix the guide dog is very obedient to his owner and always does what she asks immediately. | 導盲犬 Helix 非常服從牠的主人，而且總是立刻做她所要求的事。
+= obedience
+[əˈbidɪəns]
+n. 服從
+> in obedience to  服從……
+> total / complete / blind obedience  完全／完全／盲目的服從
+> demand / expect obedience of / from sb.  要求／期望某人服從
++例 If you don't act in obedience to the law, you could be fined or even sent to prison. | 如果你行事不服從法律，你可能會被罰款或甚至被關進牢裡。
+= obey
+[əˈbe]
+v. 服從
++例 The general was dismissed from the service because he refused to obey the president's order to withdraw his troops. | 那位將軍被免職了，因為他拒絕服從總統要他撤軍的命令。
++反義 disobedient [ˌdɪsəˈbidɪənt] adj. 不服從的；disobedience [ˌdɪsəˈbidɪəns] n. 不服從
+= tame
+[tem]
+v. 馴服
+adj. 馴服的
+> be used to + V-ing / N  習慣於……；適應於……
++例 By feeding the wolf daily for a month, Scott was finally able to tame it and become its master. | 藉由每天餵這匹狼一個月，Scott 終於能夠馴服牠並成為牠的主人。
++例 Although circus animals are usually tame and used to working with humans, occasional attacks do still occur. | 雖然馬戲團的動物通常已經馴服且習慣與人類一起工作，但偶爾還是會發生攻擊事件。
+= vulnerable
+[ˈvʌlnərəbl̩]
+adj. 脆弱的；容易受傷害的
+> be vulnerable to  容易受到……的傷害
++例 Without a helmet, cyclists are particularly vulnerable to head injuries in an accident. | 如果沒有戴安全帽，騎自行車的人特別容易在事故時頭部受傷。
+= permanent
+[ˈpɝmənənt]
+adj. 永久的
+> a temporary / permanent job  臨時的／固定的工作
+> a temporary / permanent place to stay  臨時的／固定的住所
+> a temporary / permanent change  暫時性的／永久性的改變
+> think twice  三思
++反義 temporary [ˈtɛmpəˌrɛrɪ] adj. 暫時的；臨時的
++例 Think twice before you get a permanent tattoo because you'll need to live with it for the rest of your life. | 在做永久性的刺青之前要三思，因為你的餘生都將需要與它共存。
+= adequate
+[ˈædəkwɪt]
+adj. 充足的；足夠的
+> be adequate for  足夠……
++例 One large pizza should be adequate for two people, but it's slightly small for three. | 一個大披薩應該足夠兩個人吃，但是三個人吃就有點小。
+= exhaustion
+[ɪɡˈzɔstʃən]
+n. 筋疲力盡
+> with exhaustion  因筋疲力盡
++例 As soon as the runner crossed the finish line, she fell to the ground, weak and stiff with exhaustion. | 那個跑者一通過終點線，她就倒在地上，筋疲力盡而虛弱得動彈不得。
+= exhaust
+[ɪɡˈzɔst]
+v. 使筋疲力盡
+n. （車輛排出的）廢氣
++例 Staying awake all night exhausted the truck driver, and he was forced to pull over and get some rest. | 一整晚沒睡讓這個卡車司機筋疲力盡，他被迫要把車開到路邊休息一下。
++例 The scientist is trying to reduce the effects of car exhaust on the atmosphere. | 這位科學家正試圖降低車輛廢氣對大氣層的影響。
+= complex
+[kəmˈplɛks]
+adj. 複雜的（同 complicated）
+n. 建築群；綜合大樓；情結；病態心理　[ˈkɑmplɛks]
+> a(n) apartment / shopping / sports complex  公寓大樓／購物中心／運動中心
+> a(n) inferiority / superiority complex  自卑感／優越感
+> Oedipus complex  戀母情結
++例 Some psychological disorders are highly complex and thus difficult to treat, even for professional psychologists. | 有些精神疾病十分複雜，因此很難治療，即使對專業的心理學家來說也是一樣。
+= intelligent
+[ɪnˈtɛlədʒənt]
+adj. 聰明的；有才智的
++例 Though he was considered highly intelligent, Albert Einstein failed an entrance exam for a college in Zurich when he was sixteen. | 雖然被認為絕頂聰明，但是阿爾伯特．愛因斯坦在十六歲時沒能通過蘇黎世一所大學的入學考試。
+= intelligence
+[ɪnˈtɛlədʒəns]
+n. 智力；才智；情報
+> artificial intelligence  人工智慧
+> of high / average / low intelligence  高／中等／低智力
+> intelligence quotient (IQ)  智力商數
+> emotional quotient (EQ)  情緒商數
+> military intelligence  軍事情報
+> gather / collect intelligence  搜集情報
+> the Central Intelligence Agency (CIA)  美國中央情報局
++例 Computers, robots, and self-driving cars are examples of artificial intelligence because they're human-made machines that function based on logic and calculation. | 電腦、機器人和自駕車都是人工智慧的例子，因為它們是基於邏輯和計算而運轉的人造機器。
+
+@group 三、片語
+= lead to
+> lead to  導致；造成（同 cause、result in、give rise to）
++例 The company's advertisements on YouTube led to a huge increase in sales. | 這家公司在 YouTube 上的廣告造成銷售量大增。
+= what's more
+> What's more, + 句子  此外（同 furthermore、moreover、in addition）
+> run a red light  闖紅燈
++例 Running a red light is illegal. What's more, it's extremely dangerous and could lead to serious injuries or even death. | 闖紅燈是違法的。此外，這極度危險，可能導致重傷或甚至死亡。
+= worse still
+> Worse still, + 句子  更糟的是
++例 During the violent storm, the building's power supply was cut off. Worse still, the entire reception area was flooded. | 在強烈的暴風雨期間，這棟建築物的電力供應被切斷。更糟的是，整個接待區被水淹了。
+= deal with
+> deal with  解決；處理
++例 The manager didn't deal with his customers' problems quickly enough and ended up getting fired. | 那位經理處理顧客的問題不夠快，結果遭到解僱了。
+= take pleasure in
+> take pleasure in + N / V-ing  以……為樂；喜歡做……
+> get pleasure out of / from sth.  從……中得到樂趣
+> find pleasure in sth.  在……中發現樂趣
++例 Bill and Jane take great pleasure in hearing their daughter sing, and they can simply listen to her all night. | Bill 和 Jane 非常喜歡聽他們的女兒唱歌，而且他們可以整晚只聽她唱歌。
+= go about
+> go about  做……；忙碌於……
++例 Debra lets her employees go about their work independently. You won't find her looking over anyone's shoulder. | Debra 讓她的員工獨立作業。你不會發現她在監督任何人。

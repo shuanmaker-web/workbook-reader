@@ -152,3 +152,9 @@
 100. **照片沒有附解答，79 題的答案與解析全部是 Claude 推導**（標「推導」），請審閱。答案不只一種、值得留意：引導式翻譯 1（Aside from／Apart from）、混合題 3 簡答、整句式翻譯 3 題。
 101. 題號顯示與課本相同：src 寫「綜合測驗 3」這類「題型 + 題號」時，題目標籤與文章空格都顯示課本題號（`app.js` 的 `qLabel`、`build_data.py` 的 `show`）。
 102. 課本註解（註＊）放在文章最後一段。混合題文章中 idiosyncratic 原書為粗體，App 不支援故未標示。`words.txt` 新增 12 個字義。CACHE 更新為 `workbook-reader-v32`。
+
+## Book 3 Lesson 8（2026-12-23，老師拍的課本 p.321–343，IMG_4386–4397）
+103. 新增 unit `b3l8`「Elephant Abuse: The Thai Tourism Industry's Dark Secret」三節：`b3-08-text`（課文 4 段 + 右欄單字 28 個）、`b3-08-coll`（搭配詞：課文・字彙・片語）、`b3-08-pattern`（句型）。內容照抄課本 Part A–D。
+104. 由 Claude 決定、請審閱：calves、trappers 與片語的詞性（課本沒印）；abuse 課本標在標題，App 標在第 2 段 physical abuse 才能跳轉。
+105. 沒有收錄：課文中譯、英文定義、Part E 課本單元參考答案（p.342–343，沒有對應的題目頁）、commit suicide 的例句（只留搭配詞）。
+106. `phrases.txt` 新增 11 個片語、`words.txt` 新增 19 個字義（含人名 Benny、Pratt、Harry 等，ECDICT 原釋義不適合學生）。CACHE 更新為 `workbook-reader-v33`。自我評量題目待老師傳照片。
